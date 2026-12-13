@@ -263,6 +263,9 @@ local Own: { [string]: string } = {
 	InkRain = "InkRain", -- Epic batch 14
 	HealingSpringRain = "HealingSpringRain", -- Epic batch 14
 	EclipseRain = "EclipseRain", -- Epic batch 14
+	LavaRain = "LavaRain", -- Epic batch 15
+	BlizzardRain = "BlizzardRain", -- Epic batch 15
+	ChainShockRain = "ChainShockRain", -- Epic batch 15
 }
 
 function Rain.cast(data)

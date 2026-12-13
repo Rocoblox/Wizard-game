@@ -14864,6 +14864,434 @@ Spells.List = {
 		Knockback = { Push = 35, Up = 12, Ragdoll = 0, Tumble = "Roll", PushTime = 0.15 },
 		Reaction = "Stagger",
 	},
+	-- ===== Epic batch 15 (2026-12-13): the 16 old Legendary recipe slots built as ordinary Epics (W-062: the new
+	-- Legendaries come from Trials, not from normal pieces). Each copies its twin and takes its family's effect.
+	-- Every number PLACEHOLDER. =====
+	-- Frost + WaterClusterBomb twin (old Legendary slot "IceCluster").
+	FrostClusterBomb = {
+		DisplayName = "Ice Shard Bomb",
+		ShopDesc = "Throw an icy ball that bursts into ice shards flying outward. Adds Slow.",
+		Icon = "🧊",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Pose = "ClusterBomb",
+		Element = "Frost",
+		Effect = "Slow",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 11, -- PLACEHOLDER: the big blast (centre)
+		Speed = 55,
+		Range = 90,
+		HitRadius = 2.2,
+		Explode = { Radius = 8, EdgeForce = 0.5 }, -- PLACEHOLDER
+		Cluster = {
+			Count = 10,
+			Speed = 75,
+			Range = 24,
+			HitRadius = 0.9,
+			Rise = 0.12,
+			Damage = 4,
+			MaxHitsEach = 2,
+			Knock = { Push = 16, Up = 8, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 45, Up = 35, Ragdoll = 1.25, Tumble = "Blast", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Fire + EarthComet twin (old Legendary slot "PhoenixDive").
+	FireComet = {
+		DisplayName = "Fireball Dash",
+		ShopDesc = "Fly forward as a blazing fireball and explode where you land. Adds Burn.",
+		Icon = "🔥",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "Comet",
+		Element = "Fire",
+		Effect = "Burn",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.35, -- PLACEHOLDER (W-037)
+		Damage = 14, -- PLACEHOLDER: the blast
+		Distance = 34, -- PLACEHOLDER
+		DashTime = 0.38, -- PLACEHOLDER
+		HitRadius = 4,
+		Comet = { Radius = 10, EdgeForce = 0.45 }, -- PLACEHOLDER
+		Knockback = { Push = 55, Up = 50, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Burn",
+	},
+	-- Earth + LightningFortress twin (old Legendary slot "StoneFortress").
+	EarthFortress = {
+		DisplayName = "Rock Fortress",
+		ShopDesc = "Rock walls rise in a ring around you, then burst outward in a spray of stones.",
+		Icon = "🪨",
+		Category = "Attack",
+		Form = "Fortress",
+		Source = "Ground",
+		Pose = "Fortress",
+		Element = "Earth",
+		Effect = "Launch",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 0,
+		Count = 6,
+		StartRadius = 4,
+		Radius = 10,
+		Height = 8,
+		Thickness = 1.2,
+		Duration = 4, -- PLACEHOLDER
+		Advance = { Time = 0.35, Push = 45, Up = 10, Damage = 8 }, -- PLACEHOLDER
+		Crash = { Fall = 0.35, Reach = 8, Damage = 10, Push = 45, Up = 25, Ragdoll = 1, Tumble = "Flip" }, -- PLACEHOLDER
+		Cluster = {
+			Count = 12,
+			Speed = 80,
+			Range = 26,
+			HitRadius = 0.9,
+			Rise = 0.05,
+			Damage = 4,
+			MaxHitsEach = 2,
+			Knock = { Push = 16, Up = 8, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		}, -- PLACEHOLDER
+	},
+	-- Earth + LightningLeapSlam twin (old Legendary slot "EarthshatterLeap").
+	EarthLeapSlam = {
+		DisplayName = "Boulder Leap",
+		ShopDesc = "Jump high and crash down, cracking the ground and sending stone spikes racing ahead.",
+		Icon = "🪨",
+		Category = "Attack",
+		Form = "LeapSlam",
+		Source = "Ground",
+		Pose = "LeapSlam",
+		Element = "Earth",
+		Effect = "Launch",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 16, -- PLACEHOLDER
+		Range = 45, -- PLACEHOLDER
+		LeapTime = 0.8, -- PLACEHOLDER
+		LeapHeight = 17, -- PLACEHOLDER
+		Busy = 0.8, -- = LeapTime
+		Radius = 12, -- PLACEHOLDER
+		EdgeForce = 0.5,
+		Spikes = {
+			Start = 5,
+			Spacing = 4.5,
+			Count = 6,
+			Delay = 0.15,
+			Gap = 0.07,
+			Reach = 3,
+			Damage = 6,
+			Knock = { Push = 8, Up = 28, Ragdoll = 1, Tumble = "Flip", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 50, Up = 65, Ragdoll = 1.75, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Flinch",
+	},
+	-- Lightning + EarthRapidFire twin (old Legendary slot "MachineZap").
+	LightningRapidFire = {
+		DisplayName = "Thunder Barrage",
+		ShopDesc = "Fire a rapid stream of lightning bolts. Adds Shock.",
+		Icon = "⚡",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "BothHands",
+		Pose = "RapidFire",
+		Element = "Lightning",
+		Effect = "Shock",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 3, -- PLACEHOLDER: per small icicle
+		Speed = 170,
+		Range = 120,
+		HitRadius = 1.0,
+		Burst = {
+			Count = 8,
+			Gap = 0.09,
+			Spread = 3,
+			Finisher = {
+				Pause = 0.18,
+				Damage = 9,
+				HitRadius = 1.8,
+				Knock = { Push = 50, Up = 26, Ragdoll = 1.25, Tumble = "Blast", PushTime = 0 },
+			},
+		}, -- PLACEHOLDER
+		Busy = 0.81, -- = (Count - 1) * Gap + Finisher.Pause
+		Knockback = { Push = 10, Up = 3, Ragdoll = 0, Tumble = "Blast", PushTime = 0.08 },
+		Reaction = "Shock",
+	},
+	-- Light + EarthCrush twin (old Legendary slot "SolarCrush").
+	LightCrush = {
+		DisplayName = "Holy Crush",
+		ShopDesc = "Pull everyone nearby in, then slam the ground in a burst of holy light. Every hit heals you a little.",
+		Icon = "✨",
+		Category = "Attack",
+		Form = "Crush",
+		Source = "BothHands",
+		Pose = "Crush",
+		Element = "Light",
+		Effect = "Heal",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 15, -- PLACEHOLDER
+		Pull = { Radius = 20, Time = 0.45, StopAt = 3.5, Up = 6 },
+		Busy = 0.45,
+		Radius = 9,
+		EdgeForce = 0.6,
+		Knockback = { Push = 35, Up = 70, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Water + FrostVortex twin (old Legendary slot "Whirlpool").
+	WaterVortex = {
+		DisplayName = "Water Vortex",
+		ShopDesc = "Throw a swirling ball of water that pulls everyone in, then bursts and leaves a puddle. Adds Soaked.",
+		Icon = "💧",
+		Category = "Attack",
+		Form = "Vortex",
+		Source = "RightHand",
+		Pose = "Vortex",
+		Element = "Water",
+		Effect = "Soaked",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 3, -- PLACEHOLDER: every DamageEvery s in the core
+		Speed = 35,
+		Range = 45,
+		HitRadius = 1.5,
+		Duration = 2.5, -- PLACEHOLDER
+		PullRadius = 16,
+		CoreRadius = 3.5,
+		PullSpeed = 18,
+		Swirl = 0.45,
+		DamageEvery = 0.5,
+		Crater = { Radius = 7, Duration = 3, TickEvery = 0.5, TickEffect = "Soaked" }, -- PLACEHOLDER
+		Knockback = { Push = 8, Up = 2, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		Reaction = "Soaked",
+	},
+	-- Shadow + WaterGrapple twin (old Legendary slot "ShadowGrapple").
+	ShadowGrapple = {
+		DisplayName = "Shadow Grapple",
+		ShopDesc = "Throw a hook of darkness, pull yourself to it and land in a burst of shadow. Adds Blind.",
+		Icon = "🌑",
+		Category = "Attack",
+		Form = "Grapple",
+		Source = "RightHand",
+		Pose = "Grapple",
+		Element = "Shadow",
+		Effect = "Blind",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.25, -- PLACEHOLDER (W-037)
+		Damage = 8, -- PLACEHOLDER
+		Range = 50,
+		HitRadius = 3.5,
+		Busy = 1,
+		Grapple = {
+			HookSpeed = 160,
+			StopShort = 2.5,
+			StandHeight = 3,
+			PullSpeed = 70,
+			MinPullTime = 0.15,
+			MaxPullTime = 0.7,
+			Carry = 0.25,
+		},
+		ArriveBlast = {
+			Radius = 8,
+			Damage = 9,
+			EdgeForce = 0.5,
+			Knock = { Push = 40, Up = 35, Ragdoll = 1, Tumble = "Blast", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 40, Up = 20, Ragdoll = 0, Tumble = "Roll", PushTime = 0.2 },
+		Reaction = "Stagger",
+	},
+	-- Firestorm + BlazeOrb twin (old Legendary slot "FireTornado").
+	FirestormOrb = {
+		DisplayName = "Firestorm Orb",
+		ShopDesc = "Throw a slow, big ball of fire wind that explodes where it hits. Adds Burn and knockback.",
+		Icon = "🔥",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Pose = "Orb",
+		Element = "Firestorm",
+		Effect = "Knockback",
+		ExtraEffects = { "Burn" },
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		Damage = 12, -- at the centre of the blast,. PLACEHOLDER
+		WindUp = 0.45, -- charge time: seconds from the key to the release; a hit during it cancels the cast (W-037). PLACEHOLDER
+		Speed = 45,
+		Range = 110,
+		HitRadius = 2.6,
+		Explode = { Radius = 10, EdgeForce = 0.45 },
+		Knockback = { Push = 60, Up = 40, Ragdoll = 1.5, Tumble = "Blast", PushTime = 0 },
+		Reaction = "Burn",
+	},
+	-- Lava + MeteorShower twin (old Legendary slot "Meteor").
+	LavaRain = {
+		DisplayName = "Lava Rain",
+		ShopDesc = "Burning lava rocks rain down on the spot you aim at after a warning. Adds a strong Burn.",
+		Icon = "🌋",
+		Category = "Attack",
+		Form = "Rain",
+		Source = "RightHand", -- a fireball held up and hurled into the sky (CastPose "MeteorShower")
+		Element = "Lava",
+		Effect = "StrongBurn",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		Damage = 7, -- per meteor,. PLACEHOLDER
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		Range = 75,
+		Warning = 0.9, -- seconds of warning before the first meteor lands (PLACEHOLDER)
+		Radius = 10,
+		Drops = 6, -- meteors
+		DropGap = 0.16,
+		FallTime = 0.45, -- they come in slanted from high up
+		DropRadius = 4,
+		MaxHitsEach = 2,
+		Knockback = { Push = 18, Up = 14, Ragdoll = 0, Tumble = "Blast", PushTime = 0.15 },
+		Reaction = "Burn",
+	},
+	-- Blizzard + Hailstorm twin (old Legendary slot "Avalanche").
+	BlizzardRain = {
+		DisplayName = "Blizzard Rain",
+		ShopDesc = "A blizzard of snow and ice crashes down on the spot you aim at after a warning. Slows a lot.",
+		Icon = "🌨️",
+		Category = "Attack",
+		Form = "Rain",
+		Source = "RightHand", -- the palm raised to the sky (CastPose "Hailstorm")
+		Element = "Blizzard",
+		Effect = "StrongSlow",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		Damage = 3, -- per hailstone,. PLACEHOLDER
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Range = 75,
+		Warning = 0.7,
+		Radius = 9,
+		Drops = 14, -- many small stones
+		DropGap = 0.06,
+		FallTime = 0.3,
+		DropRadius = 2.8,
+		MaxHitsEach = 4,
+		Knockback = { Push = 6, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.08 },
+		Reaction = "Frozen",
+	},
+	-- Freeze + IceWall twin (old Legendary slot "IcePrison").
+	FreezeWall = {
+		DisplayName = "Freeze Wall",
+		ShopDesc = "Raise a wall of freezing water that stops spells and players. Adds Freeze.",
+		Icon = "🧊",
+		Category = "Attack",
+		Form = "Wall",
+		Source = "Ground",
+		Advance = { Speed = 16, Time = 1.2, Shove = 1.5, Up = 6, Damage = 6 }, -- W-039: slides forward, shoving people; W-040: hurts whoever it hits (once per cast). PLACEHOLDER (Q-W41)
+		Crash = { Fall = 0.15, Burst = 10, Damage = 12, Push = 30, Up = 20, Ragdoll = 0, Tumble = "Blast" }, -- W-040: at the end it cracks and explodes, hurting and freezing everyone within Burst studs. PLACEHOLDER
+		Pose = "Wall",
+		Element = "Freeze",
+		Effect = "Freeze",
+		Cooldown = 9, -- PLACEHOLDER (W-029); counted from when the wall goes away
+		Damage = 0,
+		WindUp = 0.3, -- charge time: seconds from the key to the release; a hit during it cancels the cast (W-037). PLACEHOLDER
+		Duration = 5, -- ice lasts a little longer than fire
+		Distance = 7,
+		Width = 14,
+		Height = 9,
+		Thickness = 1.6,
+		TouchRange = 2,
+		EffectEvery = 1, -- (a frozen player can't be frozen again until Effects.Freeze.Immune has passed)
+	},
+	-- Magnet + BallLightning twin (old Legendary slot "MagnetOrb").
+	MagnetOrb = {
+		DisplayName = "Magnet Orb",
+		ShopDesc = "Throw a slow, big magnetic ball that explodes where it hits and pulls players in.",
+		Icon = "🧲",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Pose = "Orb",
+		Element = "Magnet",
+		Effect = "Pull",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		Damage = 12, -- at the centre of the blast,. PLACEHOLDER
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Speed = 32, -- slow, so it has time to zap people on the way
+		Range = 100,
+		HitRadius = 2.6,
+		Explode = { Radius = 10, EdgeForce = 0.45 },
+		Knockback = { Push = 50, Up = 30, Ragdoll = 1.25, Tumble = "Blast", PushTime = 0 },
+		Reaction = "Shock",
+		-- Combo Spells twist: "zaps players it passes near": a bolt leaps to the nearest body within Reach every
+		-- Every s (each body at most every Again s), for Damage. PLACEHOLDER
+		Zap = {
+			Every = 0.35,
+			Reach = 12,
+			Again = 0.9,
+			Damage = 4,
+			Knock = { Push = 12, Up = 6, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		},
+	},
+	-- ChainShock + LightningStrikes twin (old Legendary slot "Thunderstorm").
+	ChainShockRain = {
+		DisplayName = "Chain Shock Rain",
+		ShopDesc = "Lightning strikes the spot you aim at after a warning and jumps between players. Adds Shock.",
+		Icon = "🔗",
+		Category = "Attack",
+		Form = "Rain",
+		Source = "RightHand", -- the open hand raised to the storm, then chopped down (CastPose "LightningStrikes")
+		Element = "ChainShock",
+		Effect = "Shock",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		Damage = 7, -- per strike,. PLACEHOLDER
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		Range = 75,
+		Warning = 0.8,
+		Radius = 9,
+		Drops = 5, -- strikes
+		DropGap = 0.18,
+		FallTime = 0.05, -- lightning: near instant
+		DropRadius = 3.5,
+		MaxHitsEach = 2,
+		Knockback = { Push = 20, Up = 10, Ragdoll = 0, Tumble = "Blast", PushTime = 0.12 },
+		Reaction = "Shock",
+	},
+	-- Hurricane + WindOrb twin (old Legendary slot "Waterspout").
+	HurricaneOrb = {
+		DisplayName = "Hurricane Orb",
+		ShopDesc = "Throw a slow, big ball of storm water that explodes where it hits. Adds Soaked and knockback.",
+		Icon = "🌀",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Pose = "Orb",
+		Element = "Hurricane",
+		Effect = "Knockback",
+		ExtraEffects = { "Soaked" },
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER
+		Damage = 6, -- once, when it catches you. PLACEHOLDER
+		Speed = 28, -- slow: a small tornado drifting across the ground
+		Range = 50,
+		HitRadius = 2.6, -- (only walls and the ground stop it)
+		-- catches everyone it touches and carries them along, W-040: limp (ragdolled) and spinning round the funnel
+		Carry = { Radius = 4.5, Pull = 6, Lift = 6, Orbit = 2.5, Spin = 14, Rise = 5 },
+		Knockback = { Push = 40, Up = 30, Ragdoll = 1, Tumble = "Spin", PushTime = 0 }, -- thrown out at the end
+		Reaction = "Soaked",
+	},
+	-- Eclipse + DarkOrb twin (old Legendary slot "BlackHole").
+	EclipseOrb = {
+		DisplayName = "Eclipse Orb",
+		ShopDesc = "Throw a slow, big ball of eclipse light and darkness that explodes where it hits. Adds Blind.",
+		Icon = "🌘",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Pose = "Orb",
+		Element = "Eclipse",
+		Effect = "Blind",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		Damage = 12, -- at the centre of the blast,. PLACEHOLDER
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Speed = 45,
+		Range = 110,
+		HitRadius = 2.6,
+		Explode = { Radius = 10, EdgeForce = 0.45 },
+		Knockback = { Push = 55, Up = 35, Ragdoll = 1.5, Tumble = "Blast", PushTime = 0 },
+		Reaction = "Stagger",
+	},
 }
 
 -- Where a spell is fired from, per Source, relative to the caster's root turned toward the aim: right, up,

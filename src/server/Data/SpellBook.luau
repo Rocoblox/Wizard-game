@@ -925,11 +925,12 @@ SpellBook.Spells = {
 		Pieces = { "Beam", "Fire", "Wind" },
 		Desc = "Straight beam held ~1.5 s, made of Firestorm. Effect: Burn, Knockback.",
 	},
-	FireTornado = {
-		Name = "Fire Tornado",
-		Tier = 5,
+	FirestormOrb = { -- was the Legendary "FireTornado" (retired, W-062)
+		Name = "Firestorm Orb",
+		Tier = 4,
+		Shelved = true,
 		Pieces = { "Fire", "Orb", "Wind" },
-		Desc = "A ring of fire wind spins around and carries players.",
+		Desc = "Throw a slow, big ball of fire wind that explodes where it hits. Adds Burn and knockback.",
 	},
 	FirestormWall = {
 		Name = "Firestorm Wall",
@@ -994,11 +995,12 @@ SpellBook.Spells = {
 		Pieces = { "Earth", "Fire", "Wall" },
 		Desc = "Wall that stops spells and players, made of Lava. Effect: Strong Burn.",
 	},
-	Meteor = {
-		Name = "Meteor",
-		Tier = 5,
+	LavaRain = { -- was the Legendary "Meteor" (retired, W-062)
+		Name = "Lava Rain",
+		Tier = 4,
+		Shelved = true,
 		Pieces = { "Earth", "Fire", "Rain" },
-		Desc = "A giant burning rock falls on the aimed spot and leaves lava.",
+		Desc = "Burning lava rocks rain down on the spot you aim at after a warning. Adds a strong Burn.",
 	},
 	LavaHook = {
 		Name = "Lava Hook",
@@ -1273,11 +1275,12 @@ SpellBook.Spells = {
 		Pieces = { "Frost", "Wall", "Wind" },
 		Desc = "Wall that stops spells and players, made of Blizzard. Effect: Strong Slow.",
 	},
-	Avalanche = {
-		Name = "Avalanche",
-		Tier = 5,
+	BlizzardRain = { -- was the Legendary "Avalanche" (retired, W-062)
+		Name = "Blizzard Rain",
+		Tier = 4,
+		Shelved = true,
 		Pieces = { "Frost", "Rain", "Wind" },
-		Desc = "A wave of snow and ice crashes down from above.",
+		Desc = "A blizzard of snow and ice crashes down on the spot you aim at after a warning. Slows a lot.",
 	},
 	BlizzardHook = {
 		Name = "Blizzard Hook",
@@ -1377,11 +1380,12 @@ SpellBook.Spells = {
 		Pieces = { "Frost", "Orb", "Water" },
 		Desc = "Slow big ball, explodes on impact, made of Freeze. Effect: Freeze.",
 	},
-	IcePrison = {
-		Name = "Ice Prison",
-		Tier = 5,
+	FreezeWall = { -- was the Legendary "IcePrison" (retired, W-062)
+		Name = "Freeze Wall",
+		Tier = 4,
+		Shelved = true,
 		Pieces = { "Frost", "Wall", "Water" },
-		Desc = "A wall of ice that freezes whoever touches it.",
+		Desc = "Raise a wall of freezing water that stops spells and players. Adds Freeze.",
 	},
 	FreezeRain = {
 		Name = "Freeze Rain",
@@ -1593,11 +1597,12 @@ SpellBook.Spells = {
 		Pieces = { "Beam", "Earth", "Lightning" },
 		Desc = "Straight beam held ~1.5 s, made of Magnet. Effect: Pull.",
 	},
-	MagnetOrb = {
+	MagnetOrb = { -- was the Legendary "MagnetOrb" (retired, W-062)
 		Name = "Magnet Orb",
-		Tier = 5,
+		Tier = 4,
+		Shelved = true,
 		Pieces = { "Earth", "Lightning", "Orb" },
-		Desc = "An orb that drags players toward it as it flies.",
+		Desc = "Throw a slow, big magnetic ball that explodes where it hits and pulls players in.",
 	},
 	MagnetWall = {
 		Name = "Magnet Wall",
@@ -1662,11 +1667,12 @@ SpellBook.Spells = {
 		Pieces = { "Lightning", "Wall", "Water" },
 		Desc = "Wall that stops spells and players, made of Chain Shock. Effect: Shock (chains).",
 	},
-	Thunderstorm = {
-		Name = "Thunderstorm",
-		Tier = 5,
+	ChainShockRain = { -- was the Legendary "Thunderstorm" (retired, W-062)
+		Name = "Chain Shock Rain",
+		Tier = 4,
+		Shelved = true,
 		Pieces = { "Lightning", "Rain", "Water" },
-		Desc = "Lightning rains down and jumps between soaked players.",
+		Desc = "Lightning strikes the spot you aim at after a warning and jumps between players. Adds Shock.",
 	},
 	ChainShockHook = {
 		Name = "Chain Shock Hook",
@@ -1871,11 +1877,12 @@ SpellBook.Spells = {
 		Pieces = { "Beam", "Water", "Wind" },
 		Desc = "Straight beam held ~1.5 s, made of Hurricane. Effect: Soaked, Knockback.",
 	},
-	Waterspout = {
-		Name = "Waterspout",
-		Tier = 5,
+	HurricaneOrb = { -- was the Legendary "Waterspout" (retired, W-062)
+		Name = "Hurricane Orb",
+		Tier = 4,
+		Shelved = true,
 		Pieces = { "Orb", "Water", "Wind" },
-		Desc = "A water tornado that carries players and soaks them.",
+		Desc = "Throw a slow, big ball of storm water that explodes where it hits. Adds Soaked and knockback.",
 	},
 	HurricaneWall = {
 		Name = "Hurricane Wall",
@@ -2318,11 +2325,12 @@ SpellBook.Spells = {
 		Pieces = { "Beam", "Light", "Shadow" },
 		Desc = "Straight beam held ~1.5 s, made of Eclipse. Effect: Blind, big damage.",
 	},
-	BlackHole = {
-		Name = "Black Hole",
-		Tier = 5,
+	EclipseOrb = { -- was the Legendary "BlackHole" (retired, W-062)
+		Name = "Eclipse Orb",
+		Tier = 4,
+		Shelved = true,
 		Pieces = { "Light", "Orb", "Shadow" },
-		Desc = "Pulls everyone in, then bursts with light.",
+		Desc = "Throw a slow, big ball of eclipse light and darkness that explodes where it hits. Adds Blind.",
 	},
 	EclipseWall = {
 		Name = "Eclipse Wall",
@@ -2422,11 +2430,12 @@ SpellBook.Spells = {
 		Pieces = { "Beam", "Frost", "Strike" },
 		Desc = "Quick stream of small bolts, in Frost. Adds Slow.",
 	},
-	MachineZap = {
-		Name = "Machine Zap",
-		Tier = 5,
+	LightningRapidFire = { -- was the Legendary "MachineZap" (retired, W-062)
+		Name = "Thunder Barrage",
+		Tier = 4,
+		Shelved = true,
 		Pieces = { "Beam", "Lightning", "Strike" },
-		Desc = "A rapid stream of thunderbolts.",
+		Desc = "Fire a rapid stream of lightning bolts. Adds Shock.",
 	},
 	WindRapidFire = {
 		Name = "Wind Rapid Fire",
@@ -2470,11 +2479,12 @@ SpellBook.Spells = {
 		Pieces = { "Fire", "Orb", "Strike" },
 		Desc = "Orb that bursts into bolts flying outward, in Fire. Adds Burn.",
 	},
-	IceCluster = {
-		Name = "Ice Cluster",
-		Tier = 5,
+	FrostClusterBomb = { -- was the Legendary "IceCluster" (retired, W-062)
+		Name = "Ice Shard Bomb",
+		Tier = 4,
+		Shelved = true,
 		Pieces = { "Frost", "Orb", "Strike" },
-		Desc = "An orb that bursts into ice spears.",
+		Desc = "Throw an icy ball that bursts into ice shards flying outward. Adds Slow.",
 	},
 	LightningClusterBomb = {
 		Name = "Lightning Cluster Bomb",
@@ -2686,11 +2696,12 @@ SpellBook.Spells = {
 		Pieces = { "Hook", "Light", "Strike" },
 		Desc = "Long-range hook, in Light. Adds Heal.",
 	},
-	PhoenixDive = {
-		Name = "Phoenix Dive",
-		Tier = 5,
+	FireComet = { -- was the Legendary "PhoenixDive" (retired, W-062)
+		Name = "Fireball Dash",
+		Tier = 4,
+		Shelved = true,
 		Pieces = { "Dash", "Fire", "Strike" },
-		Desc = "Fly forward as a firebird and explode on landing.",
+		Desc = "Fly forward as a blazing fireball and explode where you land. Adds Burn.",
 	},
 	FrostComet = {
 		Name = "Frost Comet",
@@ -2881,11 +2892,12 @@ SpellBook.Spells = {
 		Pieces = { "Push", "Wall", "Wind" },
 		Desc = "Walls rise in a ring around you, in Wind. Adds Knockback.",
 	},
-	StoneFortress = {
-		Name = "Stone Fortress",
-		Tier = 5,
+	EarthFortress = { -- was the Legendary "StoneFortress" (retired, W-062)
+		Name = "Rock Fortress",
+		Tier = 4,
+		Shelved = true,
 		Pieces = { "Earth", "Push", "Wall" },
-		Desc = "A ring of stone walls rises around you.",
+		Desc = "Rock walls rise in a ring around you, then burst outward in a spray of stones.",
 	},
 	WaterFortress = {
 		Name = "Water Fortress",
@@ -2936,11 +2948,12 @@ SpellBook.Spells = {
 		Pieces = { "Push", "Rain", "Wind" },
 		Desc = "Jump high and crash down where you aim, in Wind. Adds Knockback.",
 	},
-	EarthshatterLeap = {
-		Name = "Earthshatter Leap",
-		Tier = 5,
+	EarthLeapSlam = { -- was the Legendary "EarthshatterLeap" (retired, W-062)
+		Name = "Boulder Leap",
+		Tier = 4,
+		Shelved = true,
 		Pieces = { "Earth", "Push", "Rain" },
-		Desc = "Leap high and crash down, cracking the ground.",
+		Desc = "Jump high and crash down, cracking the ground and sending stone spikes racing ahead.",
 	},
 	WaterLeapSlam = {
 		Name = "Water Leap Slam",
@@ -3012,11 +3025,12 @@ SpellBook.Spells = {
 		Pieces = { "Hook", "Push", "Shadow" },
 		Desc = "Pull everyone nearby in, then slam, in Shadow. Adds Blind.",
 	},
-	SolarCrush = {
-		Name = "Solar Crush",
-		Tier = 5,
+	LightCrush = { -- was the Legendary "SolarCrush" (retired, W-062)
+		Name = "Holy Crush",
+		Tier = 4,
+		Shelved = true,
 		Pieces = { "Hook", "Light", "Push" },
-		Desc = "Pull everyone in, then a bright slam that heals you.",
+		Desc = "Pull everyone nearby in, then slam the ground in a burst of holy light. Every hit heals you a little.",
 	},
 	FireRam = {
 		Name = "Fire Ram",
@@ -3501,11 +3515,12 @@ SpellBook.Spells = {
 		Pieces = { "Earth", "Hook", "Orb" },
 		Desc = "Orb that pulls nearby players into it, in Earth. Adds Launch.",
 	},
-	Whirlpool = {
-		Name = "Whirlpool",
-		Tier = 5,
+	WaterVortex = { -- was the Legendary "Whirlpool" (retired, W-062)
+		Name = "Water Vortex",
+		Tier = 4,
+		Shelved = true,
 		Pieces = { "Hook", "Orb", "Water" },
-		Desc = "A water vortex that pulls players in and soaks them.",
+		Desc = "Throw a swirling ball of water that pulls everyone in, then bursts and leaves a puddle. Adds Soaked.",
 	},
 	ShadowVortex = {
 		Name = "Shadow Vortex",
@@ -3899,11 +3914,12 @@ SpellBook.Spells = {
 		Pieces = { "Dash", "Hook", "Water" },
 		Desc = "Pull yourself to the spot you aim at, in Water. Adds Soaked.",
 	},
-	ShadowGrapple = {
+	ShadowGrapple = { -- was the Legendary "ShadowGrapple" (retired, W-062)
 		Name = "Shadow Grapple",
-		Tier = 5,
+		Tier = 4,
+		Shelved = true,
 		Pieces = { "Dash", "Hook", "Shadow" },
-		Desc = "Vanish and reappear where you aim.",
+		Desc = "Throw a hook of darkness, pull yourself to it and land in a burst of shadow. Adds Blind.",
 	},
 	LightGrapple = {
 		Name = "Light Grapple",
@@ -3912,18 +3928,21 @@ SpellBook.Spells = {
 		Pieces = { "Dash", "Hook", "Light" },
 		Desc = "Pull yourself to the spot you aim at, in Light. Adds Heal.",
 	},
+	-- (retired Mythic, W-062: the new Mythics come from the secret quest and are designed later; not built, so not craftable)
 	ElementalStorm = {
 		Name = "Elemental Storm",
 		Tier = 6,
 		Pieces = { "Fire", "Frost", "Lightning" },
 		Desc = "Fire, ice and lightning rain down together.",
 	},
+	-- (retired Mythic, W-062: the new Mythics come from the secret quest and are designed later; not built, so not craftable)
 	Volcano = {
 		Name = "Volcano",
 		Tier = 6,
 		Pieces = { "Earth", "Fire", "Water" },
 		Desc = "A volcano rises and erupts lava rocks.",
 	},
+	-- (retired Mythic, W-062: the new Mythics come from the secret quest and are designed later; not built, so not craftable)
 	Twilight = {
 		Name = "Twilight",
 		Tier = 6,

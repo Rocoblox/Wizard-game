@@ -535,3 +535,17 @@ batch 13, with these differences:
 - tuning in the Spell Lab (base-module colours that ignore the palette)
 - every number is still PLACEHOLDER
 - recording the renames and prices in the vault
+
+## Batch 15 (2026-12-13): the old Legendary recipe slots
+
+Per W-062 the 16 old Legendary recipes are now ordinary Epics (the new Legendaries will come from Trials and are designed
+later with the owner). Spell book entries renamed to Tier 4; the 3 old Mythic entries (Elemental Storm, Volcano,
+Twilight) stay unbuilt and are not craftable (three Elements has no Epic shape).
+
+- Renamed twins: FrostClusterBomb (Ice Shard Bomb), EarthFortress (Rock Fortress), EarthLeapSlam (Boulder Leap),
+  LightningRapidFire (Thunder Barrage), LightCrush (Holy Crush), WaterVortex, ShadowGrapple; FireComet (Fireball Dash)
+  written by hand with MoltenKit.
+- Mix spells via the template + new adapters FirestormMix, LavaMix, BlizzardMix, FreezeMix, MagnetMix, ChainShockMix
+  (plus HurricaneKit, EclipseKit): FirestormOrb, LavaRain, BlizzardRain, FreezeWall, MagnetOrb, ChainShockRain,
+  HurricaneOrb, EclipseOrb. Rain.luau Own table has the three Rains.
+- All 16 cast in the Showcase with a clean console; icons uploaded. Numbers PLACEHOLDER.
