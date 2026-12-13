@@ -1,5 +1,10 @@
 # NEXT SESSION – start here
 
+**Newest (2026-12-12, evening):** 3-Element crafting is live for the 136 built Epics (W-056: buyable 3rd Craft slot,
+icons in `Config/AbilityIcons.luau`). The other 296 Epics are **paused**: the owner is doing the **map / battleground
+and spawn rework** next, then Epics again (start of next week). Everything needed to resume the Epics cheaply is in
+**`Docs/EPIC_BUILD_GUIDE.md`** (list in `Docs/EPIC_TODO.json`).
+
 **Newest (2026-12-12): the Elements / crafting / Coins rework. Read `REWORK_PLAN.md` first** (status at its top;
 vault decisions W-049 – W-055). The Epic waves below are STOPPED: Epics are shelved (W-051).
 

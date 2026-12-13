@@ -1,0 +1,3258 @@
+[
+ {
+  "id": "BlackThunderBolt",
+  "name": "Black Thunder Bolt",
+  "pieces": [
+   "Lightning",
+   "Shadow",
+   "Strike"
+  ],
+  "desc": "Fast, dodgeable projectile, made of Black Thunder. Effect: Shock, Blind.",
+  "family": "Lightning+Shadow"
+ },
+ {
+  "id": "BlackThunderSlam",
+  "name": "Black Thunder Slam",
+  "pieces": [
+   "Lightning",
+   "Push",
+   "Shadow"
+  ],
+  "desc": "Ground pound around you, made of Black Thunder. Effect: Shock, Blind.",
+  "family": "Lightning+Shadow"
+ },
+ {
+  "id": "BlackThunderBeam",
+  "name": "Black Thunder Beam",
+  "pieces": [
+   "Beam",
+   "Lightning",
+   "Shadow"
+  ],
+  "desc": "Straight beam held ~1.5 s, made of Black Thunder. Effect: Shock, Blind.",
+  "family": "Lightning+Shadow"
+ },
+ {
+  "id": "BlackThunderOrb",
+  "name": "Black Thunder Orb",
+  "pieces": [
+   "Lightning",
+   "Orb",
+   "Shadow"
+  ],
+  "desc": "Slow big ball, explodes on impact, made of Black Thunder. Effect: Shock, Blind.",
+  "family": "Lightning+Shadow"
+ },
+ {
+  "id": "BlackThunderWall",
+  "name": "Black Thunder Wall",
+  "pieces": [
+   "Lightning",
+   "Shadow",
+   "Wall"
+  ],
+  "desc": "Wall that stops spells and players, made of Black Thunder. Effect: Shock, Blind.",
+  "family": "Lightning+Shadow"
+ },
+ {
+  "id": "BlackThunderRain",
+  "name": "Black Thunder Rain",
+  "pieces": [
+   "Lightning",
+   "Rain",
+   "Shadow"
+  ],
+  "desc": "Falls on the aimed spot after a warning, made of Black Thunder. Effect: Shock, Blind.",
+  "family": "Lightning+Shadow"
+ },
+ {
+  "id": "BlackThunderHook",
+  "name": "Black Thunder Hook",
+  "pieces": [
+   "Hook",
+   "Lightning",
+   "Shadow"
+  ],
+  "desc": "Grabs a target and pulls them to you, made of Black Thunder. Effect: Shock, Blind.",
+  "family": "Lightning+Shadow"
+ },
+ {
+  "id": "BlackThunderDash",
+  "name": "Black Thunder Dash",
+  "pieces": [
+   "Dash",
+   "Lightning",
+   "Shadow"
+  ],
+  "desc": "Zip forward, hitting anyone in the path, made of Black Thunder. Effect: Shock, Blind.",
+  "family": "Lightning+Shadow"
+ },
+ {
+  "id": "LaserBolt",
+  "name": "Laser Bolt",
+  "pieces": [
+   "Light",
+   "Lightning",
+   "Strike"
+  ],
+  "desc": "Fast, dodgeable projectile, made of Laser. Effect: Extra damage.",
+  "family": "Light+Lightning"
+ },
+ {
+  "id": "LaserSlam",
+  "name": "Laser Slam",
+  "pieces": [
+   "Light",
+   "Lightning",
+   "Push"
+  ],
+  "desc": "Ground pound around you, made of Laser. Effect: Extra damage.",
+  "family": "Light+Lightning"
+ },
+ {
+  "id": "LaserBeam",
+  "name": "Laser Beam",
+  "pieces": [
+   "Beam",
+   "Light",
+   "Lightning"
+  ],
+  "desc": "Straight beam held ~1.5 s, made of Laser. Effect: Extra damage.",
+  "family": "Light+Lightning"
+ },
+ {
+  "id": "LaserOrbEpic",
+  "name": "Laser Orb",
+  "pieces": [
+   "Light",
+   "Lightning",
+   "Orb"
+  ],
+  "desc": "Slow big ball, explodes on impact, made of Laser. Effect: Extra damage.",
+  "family": "Light+Lightning"
+ },
+ {
+  "id": "LaserWall",
+  "name": "Laser Wall",
+  "pieces": [
+   "Light",
+   "Lightning",
+   "Wall"
+  ],
+  "desc": "Wall that stops spells and players, made of Laser. Effect: Extra damage.",
+  "family": "Light+Lightning"
+ },
+ {
+  "id": "LaserRain",
+  "name": "Laser Rain",
+  "pieces": [
+   "Light",
+   "Lightning",
+   "Rain"
+  ],
+  "desc": "Falls on the aimed spot after a warning, made of Laser. Effect: Extra damage.",
+  "family": "Light+Lightning"
+ },
+ {
+  "id": "LaserHook",
+  "name": "Laser Hook",
+  "pieces": [
+   "Hook",
+   "Light",
+   "Lightning"
+  ],
+  "desc": "Grabs a target and pulls them to you, made of Laser. Effect: Extra damage.",
+  "family": "Light+Lightning"
+ },
+ {
+  "id": "LaserDash",
+  "name": "Laser Dash",
+  "pieces": [
+   "Dash",
+   "Light",
+   "Lightning"
+  ],
+  "desc": "Zip forward, hitting anyone in the path, made of Laser. Effect: Extra damage.",
+  "family": "Light+Lightning"
+ },
+ {
+  "id": "SandstormBolt",
+  "name": "Sandstorm Bolt",
+  "pieces": [
+   "Earth",
+   "Strike",
+   "Wind"
+  ],
+  "desc": "Fast, dodgeable projectile, made of Sandstorm. Effect: Blind, Knockback.",
+  "family": "Earth+Wind"
+ },
+ {
+  "id": "SandstormSlam",
+  "name": "Sandstorm Slam",
+  "pieces": [
+   "Earth",
+   "Push",
+   "Wind"
+  ],
+  "desc": "Ground pound around you, made of Sandstorm. Effect: Blind, Knockback.",
+  "family": "Earth+Wind"
+ },
+ {
+  "id": "SandstormBeam",
+  "name": "Sandstorm Beam",
+  "pieces": [
+   "Beam",
+   "Earth",
+   "Wind"
+  ],
+  "desc": "Straight beam held ~1.5 s, made of Sandstorm. Effect: Blind, Knockback.",
+  "family": "Earth+Wind"
+ },
+ {
+  "id": "SandstormOrb",
+  "name": "Sandstorm Orb",
+  "pieces": [
+   "Earth",
+   "Orb",
+   "Wind"
+  ],
+  "desc": "Slow big ball, explodes on impact, made of Sandstorm. Effect: Blind, Knockback.",
+  "family": "Earth+Wind"
+ },
+ {
+  "id": "SandstormWall",
+  "name": "Sandstorm Wall",
+  "pieces": [
+   "Earth",
+   "Wall",
+   "Wind"
+  ],
+  "desc": "Wall that stops spells and players, made of Sandstorm. Effect: Blind, Knockback.",
+  "family": "Earth+Wind"
+ },
+ {
+  "id": "SandstormRain",
+  "name": "Sandstorm Rain",
+  "pieces": [
+   "Earth",
+   "Rain",
+   "Wind"
+  ],
+  "desc": "Falls on the aimed spot after a warning, made of Sandstorm. Effect: Blind, Knockback.",
+  "family": "Earth+Wind"
+ },
+ {
+  "id": "SandstormHook",
+  "name": "Sandstorm Hook",
+  "pieces": [
+   "Earth",
+   "Hook",
+   "Wind"
+  ],
+  "desc": "Grabs a target and pulls them to you, made of Sandstorm. Effect: Blind, Knockback.",
+  "family": "Earth+Wind"
+ },
+ {
+  "id": "HurricaneBolt",
+  "name": "Hurricane Bolt",
+  "pieces": [
+   "Strike",
+   "Water",
+   "Wind"
+  ],
+  "desc": "Fast, dodgeable projectile, made of Hurricane. Effect: Soaked, Knockback.",
+  "family": "Water+Wind"
+ },
+ {
+  "id": "HurricaneSlam",
+  "name": "Hurricane Slam",
+  "pieces": [
+   "Push",
+   "Water",
+   "Wind"
+  ],
+  "desc": "Ground pound around you, made of Hurricane. Effect: Soaked, Knockback.",
+  "family": "Water+Wind"
+ },
+ {
+  "id": "HurricaneBeam",
+  "name": "Hurricane Beam",
+  "pieces": [
+   "Beam",
+   "Water",
+   "Wind"
+  ],
+  "desc": "Straight beam held ~1.5 s, made of Hurricane. Effect: Soaked, Knockback.",
+  "family": "Water+Wind"
+ },
+ {
+  "id": "HurricaneWall",
+  "name": "Hurricane Wall",
+  "pieces": [
+   "Wall",
+   "Water",
+   "Wind"
+  ],
+  "desc": "Wall that stops spells and players, made of Hurricane. Effect: Soaked, Knockback.",
+  "family": "Water+Wind"
+ },
+ {
+  "id": "HurricaneRain",
+  "name": "Hurricane Rain",
+  "pieces": [
+   "Rain",
+   "Water",
+   "Wind"
+  ],
+  "desc": "Falls on the aimed spot after a warning, made of Hurricane. Effect: Soaked, Knockback.",
+  "family": "Water+Wind"
+ },
+ {
+  "id": "HurricaneHook",
+  "name": "Hurricane Hook",
+  "pieces": [
+   "Hook",
+   "Water",
+   "Wind"
+  ],
+  "desc": "Grabs a target and pulls them to you, made of Hurricane. Effect: Soaked, Knockback.",
+  "family": "Water+Wind"
+ },
+ {
+  "id": "HurricaneDash",
+  "name": "Hurricane Dash",
+  "pieces": [
+   "Dash",
+   "Water",
+   "Wind"
+  ],
+  "desc": "Zip forward, hitting anyone in the path, made of Hurricane. Effect: Soaked, Knockback.",
+  "family": "Water+Wind"
+ },
+ {
+  "id": "SmokeBolt",
+  "name": "Smoke Bolt",
+  "pieces": [
+   "Shadow",
+   "Strike",
+   "Wind"
+  ],
+  "desc": "Fast, dodgeable projectile, made of Smoke. Effect: Blind.",
+  "family": "Shadow+Wind"
+ },
+ {
+  "id": "SmokeSlam",
+  "name": "Smoke Slam",
+  "pieces": [
+   "Push",
+   "Shadow",
+   "Wind"
+  ],
+  "desc": "Ground pound around you, made of Smoke. Effect: Blind.",
+  "family": "Shadow+Wind"
+ },
+ {
+  "id": "SmokeBeam",
+  "name": "Smoke Beam",
+  "pieces": [
+   "Beam",
+   "Shadow",
+   "Wind"
+  ],
+  "desc": "Straight beam held ~1.5 s, made of Smoke. Effect: Blind.",
+  "family": "Shadow+Wind"
+ },
+ {
+  "id": "SmokeOrb",
+  "name": "Smoke Orb",
+  "pieces": [
+   "Orb",
+   "Shadow",
+   "Wind"
+  ],
+  "desc": "Slow big ball, explodes on impact, made of Smoke. Effect: Blind.",
+  "family": "Shadow+Wind"
+ },
+ {
+  "id": "SmokeWall",
+  "name": "Smoke Wall",
+  "pieces": [
+   "Shadow",
+   "Wall",
+   "Wind"
+  ],
+  "desc": "Wall that stops spells and players, made of Smoke. Effect: Blind.",
+  "family": "Shadow+Wind"
+ },
+ {
+  "id": "SmokeRain",
+  "name": "Smoke Rain",
+  "pieces": [
+   "Rain",
+   "Shadow",
+   "Wind"
+  ],
+  "desc": "Falls on the aimed spot after a warning, made of Smoke. Effect: Blind.",
+  "family": "Shadow+Wind"
+ },
+ {
+  "id": "SmokeHook",
+  "name": "Smoke Hook",
+  "pieces": [
+   "Hook",
+   "Shadow",
+   "Wind"
+  ],
+  "desc": "Grabs a target and pulls them to you, made of Smoke. Effect: Blind.",
+  "family": "Shadow+Wind"
+ },
+ {
+  "id": "SmokeDash",
+  "name": "Smoke Dash",
+  "pieces": [
+   "Dash",
+   "Shadow",
+   "Wind"
+  ],
+  "desc": "Zip forward, hitting anyone in the path, made of Smoke. Effect: Blind.",
+  "family": "Shadow+Wind"
+ },
+ {
+  "id": "AuroraBolt",
+  "name": "Aurora Bolt",
+  "pieces": [
+   "Light",
+   "Strike",
+   "Wind"
+  ],
+  "desc": "Fast, dodgeable projectile, made of Aurora. Effect: Speed.",
+  "family": "Light+Wind"
+ },
+ {
+  "id": "AuroraSlam",
+  "name": "Aurora Slam",
+  "pieces": [
+   "Light",
+   "Push",
+   "Wind"
+  ],
+  "desc": "Ground pound around you, made of Aurora. Effect: Speed.",
+  "family": "Light+Wind"
+ },
+ {
+  "id": "AuroraBeam",
+  "name": "Aurora Beam",
+  "pieces": [
+   "Beam",
+   "Light",
+   "Wind"
+  ],
+  "desc": "Straight beam held ~1.5 s, made of Aurora. Effect: Speed.",
+  "family": "Light+Wind"
+ },
+ {
+  "id": "AuroraOrb",
+  "name": "Aurora Orb",
+  "pieces": [
+   "Light",
+   "Orb",
+   "Wind"
+  ],
+  "desc": "Slow big ball, explodes on impact, made of Aurora. Effect: Speed.",
+  "family": "Light+Wind"
+ },
+ {
+  "id": "AuroraWall",
+  "name": "Aurora Wall",
+  "pieces": [
+   "Light",
+   "Wall",
+   "Wind"
+  ],
+  "desc": "Wall that stops spells and players, made of Aurora. Effect: Speed.",
+  "family": "Light+Wind"
+ },
+ {
+  "id": "AuroraRain",
+  "name": "Aurora Rain",
+  "pieces": [
+   "Light",
+   "Rain",
+   "Wind"
+  ],
+  "desc": "Falls on the aimed spot after a warning, made of Aurora. Effect: Speed.",
+  "family": "Light+Wind"
+ },
+ {
+  "id": "AuroraHook",
+  "name": "Aurora Hook",
+  "pieces": [
+   "Hook",
+   "Light",
+   "Wind"
+  ],
+  "desc": "Grabs a target and pulls them to you, made of Aurora. Effect: Speed.",
+  "family": "Light+Wind"
+ },
+ {
+  "id": "AuroraDash",
+  "name": "Aurora Dash",
+  "pieces": [
+   "Dash",
+   "Light",
+   "Wind"
+  ],
+  "desc": "Zip forward, hitting anyone in the path, made of Aurora. Effect: Speed.",
+  "family": "Light+Wind"
+ },
+ {
+  "id": "MudBolt",
+  "name": "Mud Bolt",
+  "pieces": [
+   "Earth",
+   "Strike",
+   "Water"
+  ],
+  "desc": "Fast, dodgeable projectile, made of Mud. Effect: Slow, Soaked.",
+  "family": "Earth+Water"
+ },
+ {
+  "id": "MudSlam",
+  "name": "Mud Slam",
+  "pieces": [
+   "Earth",
+   "Push",
+   "Water"
+  ],
+  "desc": "Ground pound around you, made of Mud. Effect: Slow, Soaked.",
+  "family": "Earth+Water"
+ },
+ {
+  "id": "MudBeam",
+  "name": "Mud Beam",
+  "pieces": [
+   "Beam",
+   "Earth",
+   "Water"
+  ],
+  "desc": "Straight beam held ~1.5 s, made of Mud. Effect: Slow, Soaked.",
+  "family": "Earth+Water"
+ },
+ {
+  "id": "MudOrb",
+  "name": "Mud Orb",
+  "pieces": [
+   "Earth",
+   "Orb",
+   "Water"
+  ],
+  "desc": "Slow big ball, explodes on impact, made of Mud. Effect: Slow, Soaked.",
+  "family": "Earth+Water"
+ },
+ {
+  "id": "MudWall",
+  "name": "Mud Wall",
+  "pieces": [
+   "Earth",
+   "Wall",
+   "Water"
+  ],
+  "desc": "Wall that stops spells and players, made of Mud. Effect: Slow, Soaked.",
+  "family": "Earth+Water"
+ },
+ {
+  "id": "MudRain",
+  "name": "Mud Rain",
+  "pieces": [
+   "Earth",
+   "Rain",
+   "Water"
+  ],
+  "desc": "Falls on the aimed spot after a warning, made of Mud. Effect: Slow, Soaked.",
+  "family": "Earth+Water"
+ },
+ {
+  "id": "MudDash",
+  "name": "Mud Dash",
+  "pieces": [
+   "Dash",
+   "Earth",
+   "Water"
+  ],
+  "desc": "Zip forward, hitting anyone in the path, made of Mud. Effect: Slow, Soaked.",
+  "family": "Earth+Water"
+ },
+ {
+  "id": "SinkholeBolt",
+  "name": "Sinkhole Bolt",
+  "pieces": [
+   "Earth",
+   "Shadow",
+   "Strike"
+  ],
+  "desc": "Fast, dodgeable projectile, made of Sinkhole. Effect: Root.",
+  "family": "Earth+Shadow"
+ },
+ {
+  "id": "SinkholeSlam",
+  "name": "Sinkhole Slam",
+  "pieces": [
+   "Earth",
+   "Push",
+   "Shadow"
+  ],
+  "desc": "Ground pound around you, made of Sinkhole. Effect: Root.",
+  "family": "Earth+Shadow"
+ },
+ {
+  "id": "SinkholeBeam",
+  "name": "Sinkhole Beam",
+  "pieces": [
+   "Beam",
+   "Earth",
+   "Shadow"
+  ],
+  "desc": "Straight beam held ~1.5 s, made of Sinkhole. Effect: Root.",
+  "family": "Earth+Shadow"
+ },
+ {
+  "id": "SinkholeOrb",
+  "name": "Sinkhole Orb",
+  "pieces": [
+   "Earth",
+   "Orb",
+   "Shadow"
+  ],
+  "desc": "Slow big ball, explodes on impact, made of Sinkhole. Effect: Root.",
+  "family": "Earth+Shadow"
+ },
+ {
+  "id": "SinkholeWall",
+  "name": "Sinkhole Wall",
+  "pieces": [
+   "Earth",
+   "Shadow",
+   "Wall"
+  ],
+  "desc": "Wall that stops spells and players, made of Sinkhole. Effect: Root.",
+  "family": "Earth+Shadow"
+ },
+ {
+  "id": "SinkholeRain",
+  "name": "Sinkhole Rain",
+  "pieces": [
+   "Earth",
+   "Rain",
+   "Shadow"
+  ],
+  "desc": "Falls on the aimed spot after a warning, made of Sinkhole. Effect: Root.",
+  "family": "Earth+Shadow"
+ },
+ {
+  "id": "SinkholeHook",
+  "name": "Sinkhole Hook",
+  "pieces": [
+   "Earth",
+   "Hook",
+   "Shadow"
+  ],
+  "desc": "Grabs a target and pulls them to you, made of Sinkhole. Effect: Root.",
+  "family": "Earth+Shadow"
+ },
+ {
+  "id": "SinkholeDash",
+  "name": "Sinkhole Dash",
+  "pieces": [
+   "Dash",
+   "Earth",
+   "Shadow"
+  ],
+  "desc": "Zip forward, hitting anyone in the path, made of Sinkhole. Effect: Root.",
+  "family": "Earth+Shadow"
+ },
+ {
+  "id": "CrystalBolt",
+  "name": "Crystal Bolt",
+  "pieces": [
+   "Earth",
+   "Light",
+   "Strike"
+  ],
+  "desc": "Fast, dodgeable projectile, made of Crystal. Effect: Heal.",
+  "family": "Earth+Light"
+ },
+ {
+  "id": "CrystalBeam",
+  "name": "Crystal Beam",
+  "pieces": [
+   "Beam",
+   "Earth",
+   "Light"
+  ],
+  "desc": "Straight beam held ~1.5 s, made of Crystal. Effect: Heal.",
+  "family": "Earth+Light"
+ },
+ {
+  "id": "CrystalOrb",
+  "name": "Crystal Orb",
+  "pieces": [
+   "Earth",
+   "Light",
+   "Orb"
+  ],
+  "desc": "Slow big ball, explodes on impact, made of Crystal. Effect: Heal.",
+  "family": "Earth+Light"
+ },
+ {
+  "id": "CrystalWall",
+  "name": "Crystal Wall",
+  "pieces": [
+   "Earth",
+   "Light",
+   "Wall"
+  ],
+  "desc": "Wall that stops spells and players, made of Crystal. Effect: Heal.",
+  "family": "Earth+Light"
+ },
+ {
+  "id": "CrystalRain",
+  "name": "Crystal Rain",
+  "pieces": [
+   "Earth",
+   "Light",
+   "Rain"
+  ],
+  "desc": "Falls on the aimed spot after a warning, made of Crystal. Effect: Heal.",
+  "family": "Earth+Light"
+ },
+ {
+  "id": "CrystalHook",
+  "name": "Crystal Hook",
+  "pieces": [
+   "Earth",
+   "Hook",
+   "Light"
+  ],
+  "desc": "Grabs a target and pulls them to you, made of Crystal. Effect: Heal.",
+  "family": "Earth+Light"
+ },
+ {
+  "id": "CrystalDash",
+  "name": "Crystal Dash",
+  "pieces": [
+   "Dash",
+   "Earth",
+   "Light"
+  ],
+  "desc": "Zip forward, hitting anyone in the path, made of Crystal. Effect: Heal.",
+  "family": "Earth+Light"
+ },
+ {
+  "id": "InkBolt",
+  "name": "Ink Bolt",
+  "pieces": [
+   "Shadow",
+   "Strike",
+   "Water"
+  ],
+  "desc": "Fast, dodgeable projectile, made of Ink. Effect: Blind, Slow.",
+  "family": "Shadow+Water"
+ },
+ {
+  "id": "InkSlam",
+  "name": "Ink Slam",
+  "pieces": [
+   "Push",
+   "Shadow",
+   "Water"
+  ],
+  "desc": "Ground pound around you, made of Ink. Effect: Blind, Slow.",
+  "family": "Shadow+Water"
+ },
+ {
+  "id": "InkBeam",
+  "name": "Ink Beam",
+  "pieces": [
+   "Beam",
+   "Shadow",
+   "Water"
+  ],
+  "desc": "Straight beam held ~1.5 s, made of Ink. Effect: Blind, Slow.",
+  "family": "Shadow+Water"
+ },
+ {
+  "id": "InkOrb",
+  "name": "Ink Orb",
+  "pieces": [
+   "Orb",
+   "Shadow",
+   "Water"
+  ],
+  "desc": "Slow big ball, explodes on impact, made of Ink. Effect: Blind, Slow.",
+  "family": "Shadow+Water"
+ },
+ {
+  "id": "InkWall",
+  "name": "Ink Wall",
+  "pieces": [
+   "Shadow",
+   "Wall",
+   "Water"
+  ],
+  "desc": "Wall that stops spells and players, made of Ink. Effect: Blind, Slow.",
+  "family": "Shadow+Water"
+ },
+ {
+  "id": "InkRain",
+  "name": "Ink Rain",
+  "pieces": [
+   "Rain",
+   "Shadow",
+   "Water"
+  ],
+  "desc": "Falls on the aimed spot after a warning, made of Ink. Effect: Blind, Slow.",
+  "family": "Shadow+Water"
+ },
+ {
+  "id": "InkHook",
+  "name": "Ink Hook",
+  "pieces": [
+   "Hook",
+   "Shadow",
+   "Water"
+  ],
+  "desc": "Grabs a target and pulls them to you, made of Ink. Effect: Blind, Slow.",
+  "family": "Shadow+Water"
+ },
+ {
+  "id": "InkDash",
+  "name": "Ink Dash",
+  "pieces": [
+   "Dash",
+   "Shadow",
+   "Water"
+  ],
+  "desc": "Zip forward, hitting anyone in the path, made of Ink. Effect: Blind, Slow.",
+  "family": "Shadow+Water"
+ },
+ {
+  "id": "HealingSpringBolt",
+  "name": "Healing Spring Bolt",
+  "pieces": [
+   "Light",
+   "Strike",
+   "Water"
+  ],
+  "desc": "Fast, dodgeable projectile, made of Healing Spring. Effect: Heal.",
+  "family": "Light+Water"
+ },
+ {
+  "id": "HealingSpringSlam",
+  "name": "Healing Spring Slam",
+  "pieces": [
+   "Light",
+   "Push",
+   "Water"
+  ],
+  "desc": "Ground pound around you, made of Healing Spring. Effect: Heal.",
+  "family": "Light+Water"
+ },
+ {
+  "id": "HealingSpringBeam",
+  "name": "Healing Spring Beam",
+  "pieces": [
+   "Beam",
+   "Light",
+   "Water"
+  ],
+  "desc": "Straight beam held ~1.5 s, made of Healing Spring. Effect: Heal.",
+  "family": "Light+Water"
+ },
+ {
+  "id": "HealingSpringOrb",
+  "name": "Healing Spring Orb",
+  "pieces": [
+   "Light",
+   "Orb",
+   "Water"
+  ],
+  "desc": "Slow big ball, explodes on impact, made of Healing Spring. Effect: Heal.",
+  "family": "Light+Water"
+ },
+ {
+  "id": "HealingSpringWall",
+  "name": "Healing Spring Wall",
+  "pieces": [
+   "Light",
+   "Wall",
+   "Water"
+  ],
+  "desc": "Wall that stops spells and players, made of Healing Spring. Effect: Heal.",
+  "family": "Light+Water"
+ },
+ {
+  "id": "HealingSpringRain",
+  "name": "Healing Spring Rain",
+  "pieces": [
+   "Light",
+   "Rain",
+   "Water"
+  ],
+  "desc": "Falls on the aimed spot after a warning, made of Healing Spring. Effect: Heal.",
+  "family": "Light+Water"
+ },
+ {
+  "id": "HealingSpringHook",
+  "name": "Healing Spring Hook",
+  "pieces": [
+   "Hook",
+   "Light",
+   "Water"
+  ],
+  "desc": "Grabs a target and pulls them to you, made of Healing Spring. Effect: Heal.",
+  "family": "Light+Water"
+ },
+ {
+  "id": "HealingSpringDash",
+  "name": "Healing Spring Dash",
+  "pieces": [
+   "Dash",
+   "Light",
+   "Water"
+  ],
+  "desc": "Zip forward, hitting anyone in the path, made of Healing Spring. Effect: Heal.",
+  "family": "Light+Water"
+ },
+ {
+  "id": "EclipseSlam",
+  "name": "Eclipse Slam",
+  "pieces": [
+   "Light",
+   "Push",
+   "Shadow"
+  ],
+  "desc": "Ground pound around you, made of Eclipse. Effect: Blind, big damage.",
+  "family": "Light+Shadow"
+ },
+ {
+  "id": "EclipseBeam",
+  "name": "Eclipse Beam",
+  "pieces": [
+   "Beam",
+   "Light",
+   "Shadow"
+  ],
+  "desc": "Straight beam held ~1.5 s, made of Eclipse. Effect: Blind, big damage.",
+  "family": "Light+Shadow"
+ },
+ {
+  "id": "EclipseWall",
+  "name": "Eclipse Wall",
+  "pieces": [
+   "Light",
+   "Shadow",
+   "Wall"
+  ],
+  "desc": "Wall that stops spells and players, made of Eclipse. Effect: Blind, big damage.",
+  "family": "Light+Shadow"
+ },
+ {
+  "id": "EclipseRain",
+  "name": "Eclipse Rain",
+  "pieces": [
+   "Light",
+   "Rain",
+   "Shadow"
+  ],
+  "desc": "Falls on the aimed spot after a warning, made of Eclipse. Effect: Blind, big damage.",
+  "family": "Light+Shadow"
+ },
+ {
+  "id": "EclipseHook",
+  "name": "Eclipse Hook",
+  "pieces": [
+   "Hook",
+   "Light",
+   "Shadow"
+  ],
+  "desc": "Grabs a target and pulls them to you, made of Eclipse. Effect: Blind, big damage.",
+  "family": "Light+Shadow"
+ },
+ {
+  "id": "EclipseDash",
+  "name": "Eclipse Dash",
+  "pieces": [
+   "Dash",
+   "Light",
+   "Shadow"
+  ],
+  "desc": "Zip forward, hitting anyone in the path, made of Eclipse. Effect: Blind, big damage.",
+  "family": "Light+Shadow"
+ },
+ {
+  "id": "FrostMortar",
+  "name": "Frost Mortar",
+  "pieces": [
+   "Frost",
+   "Push",
+   "Strike"
+  ],
+  "desc": "Lobbed shot that pounds the ground where it lands, in Frost. Adds Slow.",
+  "family": "Frost"
+ },
+ {
+  "id": "LightningMortar",
+  "name": "Lightning Mortar",
+  "pieces": [
+   "Lightning",
+   "Push",
+   "Strike"
+  ],
+  "desc": "Lobbed shot that pounds the ground where it lands, in Lightning. Adds Shock.",
+  "family": "Lightning"
+ },
+ {
+  "id": "WindMortar",
+  "name": "Wind Mortar",
+  "pieces": [
+   "Push",
+   "Strike",
+   "Wind"
+  ],
+  "desc": "Lobbed shot that pounds the ground where it lands, in Wind. Adds Knockback.",
+  "family": "Wind"
+ },
+ {
+  "id": "EarthMortar",
+  "name": "Earth Mortar",
+  "pieces": [
+   "Earth",
+   "Push",
+   "Strike"
+  ],
+  "desc": "Lobbed shot that pounds the ground where it lands, in Earth. Adds Launch.",
+  "family": "Earth"
+ },
+ {
+  "id": "WaterMortar",
+  "name": "Water Mortar",
+  "pieces": [
+   "Push",
+   "Strike",
+   "Water"
+  ],
+  "desc": "Lobbed shot that pounds the ground where it lands, in Water. Adds Soaked.",
+  "family": "Water"
+ },
+ {
+  "id": "ShadowMortar",
+  "name": "Shadow Mortar",
+  "pieces": [
+   "Push",
+   "Shadow",
+   "Strike"
+  ],
+  "desc": "Lobbed shot that pounds the ground where it lands, in Shadow. Adds Blind.",
+  "family": "Shadow"
+ },
+ {
+  "id": "LightMortar",
+  "name": "Light Mortar",
+  "pieces": [
+   "Light",
+   "Push",
+   "Strike"
+  ],
+  "desc": "Lobbed shot that pounds the ground where it lands, in Light. Adds Heal.",
+  "family": "Light"
+ },
+ {
+  "id": "FireRapidFire",
+  "name": "Fire Rapid Fire",
+  "pieces": [
+   "Beam",
+   "Fire",
+   "Strike"
+  ],
+  "desc": "Quick stream of small bolts, in Fire. Adds Burn.",
+  "family": "Fire"
+ },
+ {
+  "id": "FrostRapidFire",
+  "name": "Frost Rapid Fire",
+  "pieces": [
+   "Beam",
+   "Frost",
+   "Strike"
+  ],
+  "desc": "Quick stream of small bolts, in Frost. Adds Slow.",
+  "family": "Frost"
+ },
+ {
+  "id": "WindRapidFire",
+  "name": "Wind Rapid Fire",
+  "pieces": [
+   "Beam",
+   "Strike",
+   "Wind"
+  ],
+  "desc": "Quick stream of small bolts, in Wind. Adds Knockback.",
+  "family": "Wind"
+ },
+ {
+  "id": "EarthRapidFire",
+  "name": "Earth Rapid Fire",
+  "pieces": [
+   "Beam",
+   "Earth",
+   "Strike"
+  ],
+  "desc": "Quick stream of small bolts, in Earth. Adds Launch.",
+  "family": "Earth"
+ },
+ {
+  "id": "WaterRapidFire",
+  "name": "Water Rapid Fire",
+  "pieces": [
+   "Beam",
+   "Strike",
+   "Water"
+  ],
+  "desc": "Quick stream of small bolts, in Water. Adds Soaked.",
+  "family": "Water"
+ },
+ {
+  "id": "LightRapidFire",
+  "name": "Light Rapid Fire",
+  "pieces": [
+   "Beam",
+   "Light",
+   "Strike"
+  ],
+  "desc": "Quick stream of small bolts, in Light. Adds Heal.",
+  "family": "Light"
+ },
+ {
+  "id": "FireClusterBomb",
+  "name": "Fire Cluster Bomb",
+  "pieces": [
+   "Fire",
+   "Orb",
+   "Strike"
+  ],
+  "desc": "Orb that bursts into bolts flying outward, in Fire. Adds Burn.",
+  "family": "Fire"
+ },
+ {
+  "id": "WindClusterBomb",
+  "name": "Wind Cluster Bomb",
+  "pieces": [
+   "Orb",
+   "Strike",
+   "Wind"
+  ],
+  "desc": "Orb that bursts into bolts flying outward, in Wind. Adds Knockback.",
+  "family": "Wind"
+ },
+ {
+  "id": "EarthClusterBomb",
+  "name": "Earth Cluster Bomb",
+  "pieces": [
+   "Earth",
+   "Orb",
+   "Strike"
+  ],
+  "desc": "Orb that bursts into bolts flying outward, in Earth. Adds Launch.",
+  "family": "Earth"
+ },
+ {
+  "id": "WaterClusterBomb",
+  "name": "Water Cluster Bomb",
+  "pieces": [
+   "Orb",
+   "Strike",
+   "Water"
+  ],
+  "desc": "Orb that bursts into bolts flying outward, in Water. Adds Soaked.",
+  "family": "Water"
+ },
+ {
+  "id": "ShadowClusterBomb",
+  "name": "Shadow Cluster Bomb",
+  "pieces": [
+   "Orb",
+   "Shadow",
+   "Strike"
+  ],
+  "desc": "Orb that bursts into bolts flying outward, in Shadow. Adds Blind.",
+  "family": "Shadow"
+ },
+ {
+  "id": "LightClusterBomb",
+  "name": "Light Cluster Bomb",
+  "pieces": [
+   "Light",
+   "Orb",
+   "Strike"
+  ],
+  "desc": "Orb that bursts into bolts flying outward, in Light. Adds Heal.",
+  "family": "Light"
+ },
+ {
+  "id": "FireTurret",
+  "name": "Fire Turret",
+  "pieces": [
+   "Fire",
+   "Strike",
+   "Wall"
+  ],
+  "desc": "Small tower that shoots bolts at nearby players, in Fire. Adds Burn.",
+  "family": "Fire"
+ },
+ {
+  "id": "FrostTurret",
+  "name": "Frost Turret",
+  "pieces": [
+   "Frost",
+   "Strike",
+   "Wall"
+  ],
+  "desc": "Small tower that shoots bolts at nearby players, in Frost. Adds Slow.",
+  "family": "Frost"
+ },
+ {
+  "id": "LightningTurret",
+  "name": "Lightning Turret",
+  "pieces": [
+   "Lightning",
+   "Strike",
+   "Wall"
+  ],
+  "desc": "Small tower that shoots bolts at nearby players, in Lightning. Adds Shock.",
+  "family": "Lightning"
+ },
+ {
+  "id": "WindTurret",
+  "name": "Wind Turret",
+  "pieces": [
+   "Strike",
+   "Wall",
+   "Wind"
+  ],
+  "desc": "Small tower that shoots bolts at nearby players, in Wind. Adds Knockback.",
+  "family": "Wind"
+ },
+ {
+  "id": "EarthTurret",
+  "name": "Earth Turret",
+  "pieces": [
+   "Earth",
+   "Strike",
+   "Wall"
+  ],
+  "desc": "Small tower that shoots bolts at nearby players, in Earth. Adds Launch.",
+  "family": "Earth"
+ },
+ {
+  "id": "ShadowTurret",
+  "name": "Shadow Turret",
+  "pieces": [
+   "Shadow",
+   "Strike",
+   "Wall"
+  ],
+  "desc": "Small tower that shoots bolts at nearby players, in Shadow. Adds Blind.",
+  "family": "Shadow"
+ },
+ {
+  "id": "LightTurret",
+  "name": "Light Turret",
+  "pieces": [
+   "Light",
+   "Strike",
+   "Wall"
+  ],
+  "desc": "Small tower that shoots bolts at nearby players, in Light. Adds Heal.",
+  "family": "Light"
+ },
+ {
+  "id": "FireVolley",
+  "name": "Fire Volley",
+  "pieces": [
+   "Fire",
+   "Rain",
+   "Strike"
+  ],
+  "desc": "Fan of bolts arcing down on the aimed area, in Fire. Adds Burn.",
+  "family": "Fire"
+ },
+ {
+  "id": "FrostVolley",
+  "name": "Frost Volley",
+  "pieces": [
+   "Frost",
+   "Rain",
+   "Strike"
+  ],
+  "desc": "Fan of bolts arcing down on the aimed area, in Frost. Adds Slow.",
+  "family": "Frost"
+ },
+ {
+  "id": "LightningVolley",
+  "name": "Lightning Volley",
+  "pieces": [
+   "Lightning",
+   "Rain",
+   "Strike"
+  ],
+  "desc": "Fan of bolts arcing down on the aimed area, in Lightning. Adds Shock.",
+  "family": "Lightning"
+ },
+ {
+  "id": "WindVolley",
+  "name": "Wind Volley",
+  "pieces": [
+   "Rain",
+   "Strike",
+   "Wind"
+  ],
+  "desc": "Fan of bolts arcing down on the aimed area, in Wind. Adds Knockback.",
+  "family": "Wind"
+ },
+ {
+  "id": "EarthVolley",
+  "name": "Earth Volley",
+  "pieces": [
+   "Earth",
+   "Rain",
+   "Strike"
+  ],
+  "desc": "Fan of bolts arcing down on the aimed area, in Earth. Adds Launch.",
+  "family": "Earth"
+ },
+ {
+  "id": "WaterVolley",
+  "name": "Water Volley",
+  "pieces": [
+   "Rain",
+   "Strike",
+   "Water"
+  ],
+  "desc": "Fan of bolts arcing down on the aimed area, in Water. Adds Soaked.",
+  "family": "Water"
+ },
+ {
+  "id": "ShadowVolley",
+  "name": "Shadow Volley",
+  "pieces": [
+   "Rain",
+   "Shadow",
+   "Strike"
+  ],
+  "desc": "Fan of bolts arcing down on the aimed area, in Shadow. Adds Blind.",
+  "family": "Shadow"
+ },
+ {
+  "id": "LightVolley",
+  "name": "Light Volley",
+  "pieces": [
+   "Light",
+   "Rain",
+   "Strike"
+  ],
+  "desc": "Fan of bolts arcing down on the aimed area, in Light. Adds Heal.",
+  "family": "Light"
+ },
+ {
+  "id": "FireHarpoon",
+  "name": "Fire Harpoon",
+  "pieces": [
+   "Fire",
+   "Hook",
+   "Strike"
+  ],
+  "desc": "Long-range hook, in Fire. Adds Burn.",
+  "family": "Fire"
+ },
+ {
+  "id": "LightningHarpoon",
+  "name": "Lightning Harpoon",
+  "pieces": [
+   "Hook",
+   "Lightning",
+   "Strike"
+  ],
+  "desc": "Long-range hook, in Lightning. Adds Shock.",
+  "family": "Lightning"
+ },
+ {
+  "id": "WindHarpoon",
+  "name": "Wind Harpoon",
+  "pieces": [
+   "Hook",
+   "Strike",
+   "Wind"
+  ],
+  "desc": "Long-range hook, in Wind. Adds Knockback.",
+  "family": "Wind"
+ },
+ {
+  "id": "EarthHarpoon",
+  "name": "Earth Harpoon",
+  "pieces": [
+   "Earth",
+   "Hook",
+   "Strike"
+  ],
+  "desc": "Long-range hook, in Earth. Adds Launch.",
+  "family": "Earth"
+ },
+ {
+  "id": "WaterHarpoon",
+  "name": "Water Harpoon",
+  "pieces": [
+   "Hook",
+   "Strike",
+   "Water"
+  ],
+  "desc": "Long-range hook, in Water. Adds Soaked.",
+  "family": "Water"
+ },
+ {
+  "id": "ShadowHarpoon",
+  "name": "Shadow Harpoon",
+  "pieces": [
+   "Hook",
+   "Shadow",
+   "Strike"
+  ],
+  "desc": "Long-range hook, in Shadow. Adds Blind.",
+  "family": "Shadow"
+ },
+ {
+  "id": "LightHarpoon",
+  "name": "Light Harpoon",
+  "pieces": [
+   "Hook",
+   "Light",
+   "Strike"
+  ],
+  "desc": "Long-range hook, in Light. Adds Heal.",
+  "family": "Light"
+ },
+ {
+  "id": "FrostComet",
+  "name": "Frost Comet",
+  "pieces": [
+   "Dash",
+   "Frost",
+   "Strike"
+  ],
+  "desc": "Fly forward as a bolt and explode at the end, in Frost. Adds Slow.",
+  "family": "Frost"
+ },
+ {
+  "id": "LightningComet",
+  "name": "Lightning Comet",
+  "pieces": [
+   "Dash",
+   "Lightning",
+   "Strike"
+  ],
+  "desc": "Fly forward as a bolt and explode at the end, in Lightning. Adds Shock.",
+  "family": "Lightning"
+ },
+ {
+  "id": "WindComet",
+  "name": "Wind Comet",
+  "pieces": [
+   "Dash",
+   "Strike",
+   "Wind"
+  ],
+  "desc": "Fly forward as a bolt and explode at the end, in Wind. Adds Knockback.",
+  "family": "Wind"
+ },
+ {
+  "id": "EarthComet",
+  "name": "Earth Comet",
+  "pieces": [
+   "Dash",
+   "Earth",
+   "Strike"
+  ],
+  "desc": "Fly forward as a bolt and explode at the end, in Earth. Adds Launch.",
+  "family": "Earth"
+ },
+ {
+  "id": "WaterComet",
+  "name": "Water Comet",
+  "pieces": [
+   "Dash",
+   "Strike",
+   "Water"
+  ],
+  "desc": "Fly forward as a bolt and explode at the end, in Water. Adds Soaked.",
+  "family": "Water"
+ },
+ {
+  "id": "ShadowComet",
+  "name": "Shadow Comet",
+  "pieces": [
+   "Dash",
+   "Shadow",
+   "Strike"
+  ],
+  "desc": "Fly forward as a bolt and explode at the end, in Shadow. Adds Blind.",
+  "family": "Shadow"
+ },
+ {
+  "id": "LightComet",
+  "name": "Light Comet",
+  "pieces": [
+   "Dash",
+   "Light",
+   "Strike"
+  ],
+  "desc": "Fly forward as a bolt and explode at the end, in Light. Adds Heal.",
+  "family": "Light"
+ },
+ {
+  "id": "FireFissure",
+  "name": "Fire Fissure",
+  "pieces": [
+   "Beam",
+   "Fire",
+   "Push"
+  ],
+  "desc": "Crack races along the ground, then bursts, in Fire. Adds Burn.",
+  "family": "Fire"
+ },
+ {
+  "id": "FrostFissure",
+  "name": "Frost Fissure",
+  "pieces": [
+   "Beam",
+   "Frost",
+   "Push"
+  ],
+  "desc": "Crack races along the ground, then bursts, in Frost. Adds Slow.",
+  "family": "Frost"
+ },
+ {
+  "id": "LightningFissure",
+  "name": "Lightning Fissure",
+  "pieces": [
+   "Beam",
+   "Lightning",
+   "Push"
+  ],
+  "desc": "Crack races along the ground, then bursts, in Lightning. Adds Shock.",
+  "family": "Lightning"
+ },
+ {
+  "id": "WindFissure",
+  "name": "Wind Fissure",
+  "pieces": [
+   "Beam",
+   "Push",
+   "Wind"
+  ],
+  "desc": "Crack races along the ground, then bursts, in Wind. Adds Knockback.",
+  "family": "Wind"
+ },
+ {
+  "id": "EarthFissure",
+  "name": "Earth Fissure",
+  "pieces": [
+   "Beam",
+   "Earth",
+   "Push"
+  ],
+  "desc": "Crack races along the ground, then bursts, in Earth. Adds Launch.",
+  "family": "Earth"
+ },
+ {
+  "id": "WaterFissure",
+  "name": "Water Fissure",
+  "pieces": [
+   "Beam",
+   "Push",
+   "Water"
+  ],
+  "desc": "Crack races along the ground, then bursts, in Water. Adds Soaked.",
+  "family": "Water"
+ },
+ {
+  "id": "ShadowFissure",
+  "name": "Shadow Fissure",
+  "pieces": [
+   "Beam",
+   "Push",
+   "Shadow"
+  ],
+  "desc": "Crack races along the ground, then bursts, in Shadow. Adds Blind.",
+  "family": "Shadow"
+ },
+ {
+  "id": "LightFissure",
+  "name": "Light Fissure",
+  "pieces": [
+   "Beam",
+   "Light",
+   "Push"
+  ],
+  "desc": "Crack races along the ground, then bursts, in Light. Adds Heal.",
+  "family": "Light"
+ },
+ {
+  "id": "FireBounceBomb",
+  "name": "Fire Bounce Bomb",
+  "pieces": [
+   "Fire",
+   "Orb",
+   "Push"
+  ],
+  "desc": "Orb that slams the ground each bounce, in Fire. Adds Burn.",
+  "family": "Fire"
+ },
+ {
+  "id": "FrostBounceBomb",
+  "name": "Frost Bounce Bomb",
+  "pieces": [
+   "Frost",
+   "Orb",
+   "Push"
+  ],
+  "desc": "Orb that slams the ground each bounce, in Frost. Adds Slow.",
+  "family": "Frost"
+ },
+ {
+  "id": "LightningBounceBomb",
+  "name": "Lightning Bounce Bomb",
+  "pieces": [
+   "Lightning",
+   "Orb",
+   "Push"
+  ],
+  "desc": "Orb that slams the ground each bounce, in Lightning. Adds Shock.",
+  "family": "Lightning"
+ },
+ {
+  "id": "WindBounceBomb",
+  "name": "Wind Bounce Bomb",
+  "pieces": [
+   "Orb",
+   "Push",
+   "Wind"
+  ],
+  "desc": "Orb that slams the ground each bounce, in Wind. Adds Knockback.",
+  "family": "Wind"
+ },
+ {
+  "id": "EarthBounceBomb",
+  "name": "Earth Bounce Bomb",
+  "pieces": [
+   "Earth",
+   "Orb",
+   "Push"
+  ],
+  "desc": "Orb that slams the ground each bounce, in Earth. Adds Launch.",
+  "family": "Earth"
+ },
+ {
+  "id": "WaterBounceBomb",
+  "name": "Water Bounce Bomb",
+  "pieces": [
+   "Orb",
+   "Push",
+   "Water"
+  ],
+  "desc": "Orb that slams the ground each bounce, in Water. Adds Soaked.",
+  "family": "Water"
+ },
+ {
+  "id": "ShadowBounceBomb",
+  "name": "Shadow Bounce Bomb",
+  "pieces": [
+   "Orb",
+   "Push",
+   "Shadow"
+  ],
+  "desc": "Orb that slams the ground each bounce, in Shadow. Adds Blind.",
+  "family": "Shadow"
+ },
+ {
+  "id": "LightBounceBomb",
+  "name": "Light Bounce Bomb",
+  "pieces": [
+   "Light",
+   "Orb",
+   "Push"
+  ],
+  "desc": "Orb that slams the ground each bounce, in Light. Adds Heal.",
+  "family": "Light"
+ },
+ {
+  "id": "FireFortress",
+  "name": "Fire Fortress",
+  "pieces": [
+   "Fire",
+   "Push",
+   "Wall"
+  ],
+  "desc": "Walls rise in a ring around you, in Fire. Adds Burn.",
+  "family": "Fire"
+ },
+ {
+  "id": "FrostFortress",
+  "name": "Frost Fortress",
+  "pieces": [
+   "Frost",
+   "Push",
+   "Wall"
+  ],
+  "desc": "Walls rise in a ring around you, in Frost. Adds Slow.",
+  "family": "Frost"
+ },
+ {
+  "id": "LightningFortress",
+  "name": "Lightning Fortress",
+  "pieces": [
+   "Lightning",
+   "Push",
+   "Wall"
+  ],
+  "desc": "Walls rise in a ring around you, in Lightning. Adds Shock.",
+  "family": "Lightning"
+ },
+ {
+  "id": "WindFortress",
+  "name": "Wind Fortress",
+  "pieces": [
+   "Push",
+   "Wall",
+   "Wind"
+  ],
+  "desc": "Walls rise in a ring around you, in Wind. Adds Knockback.",
+  "family": "Wind"
+ },
+ {
+  "id": "WaterFortress",
+  "name": "Water Fortress",
+  "pieces": [
+   "Push",
+   "Wall",
+   "Water"
+  ],
+  "desc": "Walls rise in a ring around you, in Water. Adds Soaked.",
+  "family": "Water"
+ },
+ {
+  "id": "ShadowFortress",
+  "name": "Shadow Fortress",
+  "pieces": [
+   "Push",
+   "Shadow",
+   "Wall"
+  ],
+  "desc": "Walls rise in a ring around you, in Shadow. Adds Blind.",
+  "family": "Shadow"
+ },
+ {
+  "id": "LightFortress",
+  "name": "Light Fortress",
+  "pieces": [
+   "Light",
+   "Push",
+   "Wall"
+  ],
+  "desc": "Walls rise in a ring around you, in Light. Adds Heal.",
+  "family": "Light"
+ },
+ {
+  "id": "FireLeapSlam",
+  "name": "Fire Leap Slam",
+  "pieces": [
+   "Fire",
+   "Push",
+   "Rain"
+  ],
+  "desc": "Jump high and crash down where you aim, in Fire. Adds Burn.",
+  "family": "Fire"
+ },
+ {
+  "id": "FrostLeapSlam",
+  "name": "Frost Leap Slam",
+  "pieces": [
+   "Frost",
+   "Push",
+   "Rain"
+  ],
+  "desc": "Jump high and crash down where you aim, in Frost. Adds Slow.",
+  "family": "Frost"
+ },
+ {
+  "id": "LightningLeapSlam",
+  "name": "Lightning Leap Slam",
+  "pieces": [
+   "Lightning",
+   "Push",
+   "Rain"
+  ],
+  "desc": "Jump high and crash down where you aim, in Lightning. Adds Shock.",
+  "family": "Lightning"
+ },
+ {
+  "id": "WindLeapSlam",
+  "name": "Wind Leap Slam",
+  "pieces": [
+   "Push",
+   "Rain",
+   "Wind"
+  ],
+  "desc": "Jump high and crash down where you aim, in Wind. Adds Knockback.",
+  "family": "Wind"
+ },
+ {
+  "id": "WaterLeapSlam",
+  "name": "Water Leap Slam",
+  "pieces": [
+   "Push",
+   "Rain",
+   "Water"
+  ],
+  "desc": "Jump high and crash down where you aim, in Water. Adds Soaked.",
+  "family": "Water"
+ },
+ {
+  "id": "ShadowLeapSlam",
+  "name": "Shadow Leap Slam",
+  "pieces": [
+   "Push",
+   "Rain",
+   "Shadow"
+  ],
+  "desc": "Jump high and crash down where you aim, in Shadow. Adds Blind.",
+  "family": "Shadow"
+ },
+ {
+  "id": "LightLeapSlam",
+  "name": "Light Leap Slam",
+  "pieces": [
+   "Light",
+   "Push",
+   "Rain"
+  ],
+  "desc": "Jump high and crash down where you aim, in Light. Adds Heal.",
+  "family": "Light"
+ },
+ {
+  "id": "FireCrush",
+  "name": "Fire Crush",
+  "pieces": [
+   "Fire",
+   "Hook",
+   "Push"
+  ],
+  "desc": "Pull everyone nearby in, then slam, in Fire. Adds Burn.",
+  "family": "Fire"
+ },
+ {
+  "id": "FrostCrush",
+  "name": "Frost Crush",
+  "pieces": [
+   "Frost",
+   "Hook",
+   "Push"
+  ],
+  "desc": "Pull everyone nearby in, then slam, in Frost. Adds Slow.",
+  "family": "Frost"
+ },
+ {
+  "id": "LightningCrush",
+  "name": "Lightning Crush",
+  "pieces": [
+   "Hook",
+   "Lightning",
+   "Push"
+  ],
+  "desc": "Pull everyone nearby in, then slam, in Lightning. Adds Shock.",
+  "family": "Lightning"
+ },
+ {
+  "id": "WindCrush",
+  "name": "Wind Crush",
+  "pieces": [
+   "Hook",
+   "Push",
+   "Wind"
+  ],
+  "desc": "Pull everyone nearby in, then slam, in Wind. Adds Knockback.",
+  "family": "Wind"
+ },
+ {
+  "id": "EarthCrush",
+  "name": "Earth Crush",
+  "pieces": [
+   "Earth",
+   "Hook",
+   "Push"
+  ],
+  "desc": "Pull everyone nearby in, then slam, in Earth. Adds Launch.",
+  "family": "Earth"
+ },
+ {
+  "id": "WaterCrush",
+  "name": "Water Crush",
+  "pieces": [
+   "Hook",
+   "Push",
+   "Water"
+  ],
+  "desc": "Pull everyone nearby in, then slam, in Water. Adds Soaked.",
+  "family": "Water"
+ },
+ {
+  "id": "ShadowCrush",
+  "name": "Shadow Crush",
+  "pieces": [
+   "Hook",
+   "Push",
+   "Shadow"
+  ],
+  "desc": "Pull everyone nearby in, then slam, in Shadow. Adds Blind.",
+  "family": "Shadow"
+ },
+ {
+  "id": "FireRam",
+  "name": "Fire Ram",
+  "pieces": [
+   "Dash",
+   "Fire",
+   "Push"
+  ],
+  "desc": "Charge forward and slam at the end, in Fire. Adds Burn.",
+  "family": "Fire"
+ },
+ {
+  "id": "FrostRam",
+  "name": "Frost Ram",
+  "pieces": [
+   "Dash",
+   "Frost",
+   "Push"
+  ],
+  "desc": "Charge forward and slam at the end, in Frost. Adds Slow.",
+  "family": "Frost"
+ },
+ {
+  "id": "LightningRam",
+  "name": "Lightning Ram",
+  "pieces": [
+   "Dash",
+   "Lightning",
+   "Push"
+  ],
+  "desc": "Charge forward and slam at the end, in Lightning. Adds Shock.",
+  "family": "Lightning"
+ },
+ {
+  "id": "WindRam",
+  "name": "Wind Ram",
+  "pieces": [
+   "Dash",
+   "Push",
+   "Wind"
+  ],
+  "desc": "Charge forward and slam at the end, in Wind. Adds Knockback.",
+  "family": "Wind"
+ },
+ {
+  "id": "EarthRam",
+  "name": "Earth Ram",
+  "pieces": [
+   "Dash",
+   "Earth",
+   "Push"
+  ],
+  "desc": "Charge forward and slam at the end, in Earth. Adds Launch.",
+  "family": "Earth"
+ },
+ {
+  "id": "WaterRam",
+  "name": "Water Ram",
+  "pieces": [
+   "Dash",
+   "Push",
+   "Water"
+  ],
+  "desc": "Charge forward and slam at the end, in Water. Adds Soaked.",
+  "family": "Water"
+ },
+ {
+  "id": "ShadowRam",
+  "name": "Shadow Ram",
+  "pieces": [
+   "Dash",
+   "Push",
+   "Shadow"
+  ],
+  "desc": "Charge forward and slam at the end, in Shadow. Adds Blind.",
+  "family": "Shadow"
+ },
+ {
+  "id": "LightRam",
+  "name": "Light Ram",
+  "pieces": [
+   "Dash",
+   "Light",
+   "Push"
+  ],
+  "desc": "Charge forward and slam at the end, in Light. Adds Heal.",
+  "family": "Light"
+ },
+ {
+  "id": "FireLaserOrb",
+  "name": "Fire Laser Orb",
+  "pieces": [
+   "Beam",
+   "Fire",
+   "Orb"
+  ],
+  "desc": "Floating orb that fires short beams around it, in Fire. Adds Burn.",
+  "family": "Fire"
+ },
+ {
+  "id": "FrostLaserOrb",
+  "name": "Frost Laser Orb",
+  "pieces": [
+   "Beam",
+   "Frost",
+   "Orb"
+  ],
+  "desc": "Floating orb that fires short beams around it, in Frost. Adds Slow.",
+  "family": "Frost"
+ },
+ {
+  "id": "LightningLaserOrb",
+  "name": "Lightning Laser Orb",
+  "pieces": [
+   "Beam",
+   "Lightning",
+   "Orb"
+  ],
+  "desc": "Floating orb that fires short beams around it, in Lightning. Adds Shock.",
+  "family": "Lightning"
+ },
+ {
+  "id": "WindLaserOrb",
+  "name": "Wind Laser Orb",
+  "pieces": [
+   "Beam",
+   "Orb",
+   "Wind"
+  ],
+  "desc": "Floating orb that fires short beams around it, in Wind. Adds Knockback.",
+  "family": "Wind"
+ },
+ {
+  "id": "EarthLaserOrb",
+  "name": "Earth Laser Orb",
+  "pieces": [
+   "Beam",
+   "Earth",
+   "Orb"
+  ],
+  "desc": "Floating orb that fires short beams around it, in Earth. Adds Launch.",
+  "family": "Earth"
+ },
+ {
+  "id": "WaterLaserOrb",
+  "name": "Water Laser Orb",
+  "pieces": [
+   "Beam",
+   "Orb",
+   "Water"
+  ],
+  "desc": "Floating orb that fires short beams around it, in Water. Adds Soaked.",
+  "family": "Water"
+ },
+ {
+  "id": "ShadowLaserOrb",
+  "name": "Shadow Laser Orb",
+  "pieces": [
+   "Beam",
+   "Orb",
+   "Shadow"
+  ],
+  "desc": "Floating orb that fires short beams around it, in Shadow. Adds Blind.",
+  "family": "Shadow"
+ },
+ {
+  "id": "LightLaserOrb",
+  "name": "Light Laser Orb",
+  "pieces": [
+   "Beam",
+   "Light",
+   "Orb"
+  ],
+  "desc": "Floating orb that fires short beams around it, in Light. Adds Heal.",
+  "family": "Light"
+ },
+ {
+  "id": "FireLaserGate",
+  "name": "Fire Laser Gate",
+  "pieces": [
+   "Beam",
+   "Fire",
+   "Wall"
+  ],
+  "desc": "Gate of beams that hurts anyone walking through, in Fire. Adds Burn.",
+  "family": "Fire"
+ },
+ {
+  "id": "FrostLaserGate",
+  "name": "Frost Laser Gate",
+  "pieces": [
+   "Beam",
+   "Frost",
+   "Wall"
+  ],
+  "desc": "Gate of beams that hurts anyone walking through, in Frost. Adds Slow.",
+  "family": "Frost"
+ },
+ {
+  "id": "LightningLaserGate",
+  "name": "Lightning Laser Gate",
+  "pieces": [
+   "Beam",
+   "Lightning",
+   "Wall"
+  ],
+  "desc": "Gate of beams that hurts anyone walking through, in Lightning. Adds Shock.",
+  "family": "Lightning"
+ },
+ {
+  "id": "WindLaserGate",
+  "name": "Wind Laser Gate",
+  "pieces": [
+   "Beam",
+   "Wall",
+   "Wind"
+  ],
+  "desc": "Gate of beams that hurts anyone walking through, in Wind. Adds Knockback.",
+  "family": "Wind"
+ },
+ {
+  "id": "EarthLaserGate",
+  "name": "Earth Laser Gate",
+  "pieces": [
+   "Beam",
+   "Earth",
+   "Wall"
+  ],
+  "desc": "Gate of beams that hurts anyone walking through, in Earth. Adds Launch.",
+  "family": "Earth"
+ },
+ {
+  "id": "WaterLaserGate",
+  "name": "Water Laser Gate",
+  "pieces": [
+   "Beam",
+   "Wall",
+   "Water"
+  ],
+  "desc": "Gate of beams that hurts anyone walking through, in Water. Adds Soaked.",
+  "family": "Water"
+ },
+ {
+  "id": "ShadowLaserGate",
+  "name": "Shadow Laser Gate",
+  "pieces": [
+   "Beam",
+   "Shadow",
+   "Wall"
+  ],
+  "desc": "Gate of beams that hurts anyone walking through, in Shadow. Adds Blind.",
+  "family": "Shadow"
+ },
+ {
+  "id": "LightLaserGate",
+  "name": "Light Laser Gate",
+  "pieces": [
+   "Beam",
+   "Light",
+   "Wall"
+  ],
+  "desc": "Gate of beams that hurts anyone walking through, in Light. Adds Heal.",
+  "family": "Light"
+ },
+ {
+  "id": "FireSkyBeam",
+  "name": "Fire Sky Beam",
+  "pieces": [
+   "Beam",
+   "Fire",
+   "Rain"
+  ],
+  "desc": "Beam from the sky that you steer, in Fire. Adds Burn.",
+  "family": "Fire"
+ },
+ {
+  "id": "FrostSkyBeam",
+  "name": "Frost Sky Beam",
+  "pieces": [
+   "Beam",
+   "Frost",
+   "Rain"
+  ],
+  "desc": "Beam from the sky that you steer, in Frost. Adds Slow.",
+  "family": "Frost"
+ },
+ {
+  "id": "LightningSkyBeam",
+  "name": "Lightning Sky Beam",
+  "pieces": [
+   "Beam",
+   "Lightning",
+   "Rain"
+  ],
+  "desc": "Beam from the sky that you steer, in Lightning. Adds Shock.",
+  "family": "Lightning"
+ },
+ {
+  "id": "WindSkyBeam",
+  "name": "Wind Sky Beam",
+  "pieces": [
+   "Beam",
+   "Rain",
+   "Wind"
+  ],
+  "desc": "Beam from the sky that you steer, in Wind. Adds Knockback.",
+  "family": "Wind"
+ },
+ {
+  "id": "EarthSkyBeam",
+  "name": "Earth Sky Beam",
+  "pieces": [
+   "Beam",
+   "Earth",
+   "Rain"
+  ],
+  "desc": "Beam from the sky that you steer, in Earth. Adds Launch.",
+  "family": "Earth"
+ },
+ {
+  "id": "WaterSkyBeam",
+  "name": "Water Sky Beam",
+  "pieces": [
+   "Beam",
+   "Rain",
+   "Water"
+  ],
+  "desc": "Beam from the sky that you steer, in Water. Adds Soaked.",
+  "family": "Water"
+ },
+ {
+  "id": "ShadowSkyBeam",
+  "name": "Shadow Sky Beam",
+  "pieces": [
+   "Beam",
+   "Rain",
+   "Shadow"
+  ],
+  "desc": "Beam from the sky that you steer, in Shadow. Adds Blind.",
+  "family": "Shadow"
+ },
+ {
+  "id": "LightSkyBeam",
+  "name": "Light Sky Beam",
+  "pieces": [
+   "Beam",
+   "Light",
+   "Rain"
+  ],
+  "desc": "Beam from the sky that you steer, in Light. Adds Heal.",
+  "family": "Light"
+ },
+ {
+  "id": "FireTractorBeam",
+  "name": "Fire Tractor Beam",
+  "pieces": [
+   "Beam",
+   "Fire",
+   "Hook"
+  ],
+  "desc": "Beam that slowly drags the target to you, in Fire. Adds Burn.",
+  "family": "Fire"
+ },
+ {
+  "id": "FrostTractorBeam",
+  "name": "Frost Tractor Beam",
+  "pieces": [
+   "Beam",
+   "Frost",
+   "Hook"
+  ],
+  "desc": "Beam that slowly drags the target to you, in Frost. Adds Slow.",
+  "family": "Frost"
+ },
+ {
+  "id": "LightningTractorBeam",
+  "name": "Lightning Tractor Beam",
+  "pieces": [
+   "Beam",
+   "Hook",
+   "Lightning"
+  ],
+  "desc": "Beam that slowly drags the target to you, in Lightning. Adds Shock.",
+  "family": "Lightning"
+ },
+ {
+  "id": "WindTractorBeam",
+  "name": "Wind Tractor Beam",
+  "pieces": [
+   "Beam",
+   "Hook",
+   "Wind"
+  ],
+  "desc": "Beam that slowly drags the target to you, in Wind. Adds Knockback.",
+  "family": "Wind"
+ },
+ {
+  "id": "EarthTractorBeam",
+  "name": "Earth Tractor Beam",
+  "pieces": [
+   "Beam",
+   "Earth",
+   "Hook"
+  ],
+  "desc": "Beam that slowly drags the target to you, in Earth. Adds Launch.",
+  "family": "Earth"
+ },
+ {
+  "id": "WaterTractorBeam",
+  "name": "Water Tractor Beam",
+  "pieces": [
+   "Beam",
+   "Hook",
+   "Water"
+  ],
+  "desc": "Beam that slowly drags the target to you, in Water. Adds Soaked.",
+  "family": "Water"
+ },
+ {
+  "id": "ShadowTractorBeam",
+  "name": "Shadow Tractor Beam",
+  "pieces": [
+   "Beam",
+   "Hook",
+   "Shadow"
+  ],
+  "desc": "Beam that slowly drags the target to you, in Shadow. Adds Blind.",
+  "family": "Shadow"
+ },
+ {
+  "id": "LightTractorBeam",
+  "name": "Light Tractor Beam",
+  "pieces": [
+   "Beam",
+   "Hook",
+   "Light"
+  ],
+  "desc": "Beam that slowly drags the target to you, in Light. Adds Heal.",
+  "family": "Light"
+ },
+ {
+  "id": "FrostLance",
+  "name": "Frost Lance",
+  "pieces": [
+   "Beam",
+   "Dash",
+   "Frost"
+  ],
+  "desc": "Dash forward with a beam pointed ahead, in Frost. Adds Slow.",
+  "family": "Frost"
+ },
+ {
+  "id": "LightningLance",
+  "name": "Lightning Lance",
+  "pieces": [
+   "Beam",
+   "Dash",
+   "Lightning"
+  ],
+  "desc": "Dash forward with a beam pointed ahead, in Lightning. Adds Shock.",
+  "family": "Lightning"
+ },
+ {
+  "id": "WindLance",
+  "name": "Wind Lance",
+  "pieces": [
+   "Beam",
+   "Dash",
+   "Wind"
+  ],
+  "desc": "Dash forward with a beam pointed ahead, in Wind. Adds Knockback.",
+  "family": "Wind"
+ },
+ {
+  "id": "EarthLance",
+  "name": "Earth Lance",
+  "pieces": [
+   "Beam",
+   "Dash",
+   "Earth"
+  ],
+  "desc": "Dash forward with a beam pointed ahead, in Earth. Adds Launch.",
+  "family": "Earth"
+ },
+ {
+  "id": "WaterLance",
+  "name": "Water Lance",
+  "pieces": [
+   "Beam",
+   "Dash",
+   "Water"
+  ],
+  "desc": "Dash forward with a beam pointed ahead, in Water. Adds Soaked.",
+  "family": "Water"
+ },
+ {
+  "id": "ShadowLance",
+  "name": "Shadow Lance",
+  "pieces": [
+   "Beam",
+   "Dash",
+   "Shadow"
+  ],
+  "desc": "Dash forward with a beam pointed ahead, in Shadow. Adds Blind.",
+  "family": "Shadow"
+ },
+ {
+  "id": "LightLance",
+  "name": "Light Lance",
+  "pieces": [
+   "Beam",
+   "Dash",
+   "Light"
+  ],
+  "desc": "Dash forward with a beam pointed ahead, in Light. Adds Heal.",
+  "family": "Light"
+ },
+ {
+  "id": "FireDome",
+  "name": "Fire Dome",
+  "pieces": [
+   "Fire",
+   "Orb",
+   "Wall"
+  ],
+  "desc": "Bubble around you that stops spells for a moment, in Fire. Adds Burn.",
+  "family": "Fire"
+ },
+ {
+  "id": "FrostDome",
+  "name": "Frost Dome",
+  "pieces": [
+   "Frost",
+   "Orb",
+   "Wall"
+  ],
+  "desc": "Bubble around you that stops spells for a moment, in Frost. Adds Slow.",
+  "family": "Frost"
+ },
+ {
+  "id": "LightningDome",
+  "name": "Lightning Dome",
+  "pieces": [
+   "Lightning",
+   "Orb",
+   "Wall"
+  ],
+  "desc": "Bubble around you that stops spells for a moment, in Lightning. Adds Shock.",
+  "family": "Lightning"
+ },
+ {
+  "id": "WindDome",
+  "name": "Wind Dome",
+  "pieces": [
+   "Orb",
+   "Wall",
+   "Wind"
+  ],
+  "desc": "Bubble around you that stops spells for a moment, in Wind. Adds Knockback.",
+  "family": "Wind"
+ },
+ {
+  "id": "EarthDome",
+  "name": "Earth Dome",
+  "pieces": [
+   "Earth",
+   "Orb",
+   "Wall"
+  ],
+  "desc": "Bubble around you that stops spells for a moment, in Earth. Adds Launch.",
+  "family": "Earth"
+ },
+ {
+  "id": "WaterDome",
+  "name": "Water Dome",
+  "pieces": [
+   "Orb",
+   "Wall",
+   "Water"
+  ],
+  "desc": "Bubble around you that stops spells for a moment, in Water. Adds Soaked.",
+  "family": "Water"
+ },
+ {
+  "id": "ShadowDome",
+  "name": "Shadow Dome",
+  "pieces": [
+   "Orb",
+   "Shadow",
+   "Wall"
+  ],
+  "desc": "Bubble around you that stops spells for a moment, in Shadow. Adds Blind.",
+  "family": "Shadow"
+ },
+ {
+  "id": "FireGiantDrop",
+  "name": "Fire Giant Drop",
+  "pieces": [
+   "Fire",
+   "Orb",
+   "Rain"
+  ],
+  "desc": "One huge orb falls from the sky, in Fire. Adds Burn.",
+  "family": "Fire"
+ },
+ {
+  "id": "FrostGiantDrop",
+  "name": "Frost Giant Drop",
+  "pieces": [
+   "Frost",
+   "Orb",
+   "Rain"
+  ],
+  "desc": "One huge orb falls from the sky, in Frost. Adds Slow.",
+  "family": "Frost"
+ },
+ {
+  "id": "LightningGiantDrop",
+  "name": "Lightning Giant Drop",
+  "pieces": [
+   "Lightning",
+   "Orb",
+   "Rain"
+  ],
+  "desc": "One huge orb falls from the sky, in Lightning. Adds Shock.",
+  "family": "Lightning"
+ },
+ {
+  "id": "WindGiantDrop",
+  "name": "Wind Giant Drop",
+  "pieces": [
+   "Orb",
+   "Rain",
+   "Wind"
+  ],
+  "desc": "One huge orb falls from the sky, in Wind. Adds Knockback.",
+  "family": "Wind"
+ },
+ {
+  "id": "EarthGiantDrop",
+  "name": "Earth Giant Drop",
+  "pieces": [
+   "Earth",
+   "Orb",
+   "Rain"
+  ],
+  "desc": "One huge orb falls from the sky, in Earth. Adds Launch.",
+  "family": "Earth"
+ },
+ {
+  "id": "WaterGiantDrop",
+  "name": "Water Giant Drop",
+  "pieces": [
+   "Orb",
+   "Rain",
+   "Water"
+  ],
+  "desc": "One huge orb falls from the sky, in Water. Adds Soaked.",
+  "family": "Water"
+ },
+ {
+  "id": "ShadowGiantDrop",
+  "name": "Shadow Giant Drop",
+  "pieces": [
+   "Orb",
+   "Rain",
+   "Shadow"
+  ],
+  "desc": "One huge orb falls from the sky, in Shadow. Adds Blind.",
+  "family": "Shadow"
+ },
+ {
+  "id": "LightGiantDrop",
+  "name": "Light Giant Drop",
+  "pieces": [
+   "Light",
+   "Orb",
+   "Rain"
+  ],
+  "desc": "One huge orb falls from the sky, in Light. Adds Heal.",
+  "family": "Light"
+ },
+ {
+  "id": "FireVortex",
+  "name": "Fire Vortex",
+  "pieces": [
+   "Fire",
+   "Hook",
+   "Orb"
+  ],
+  "desc": "Orb that pulls nearby players into it, in Fire. Adds Burn.",
+  "family": "Fire"
+ },
+ {
+  "id": "FrostVortex",
+  "name": "Frost Vortex",
+  "pieces": [
+   "Frost",
+   "Hook",
+   "Orb"
+  ],
+  "desc": "Orb that pulls nearby players into it, in Frost. Adds Slow.",
+  "family": "Frost"
+ },
+ {
+  "id": "LightningVortex",
+  "name": "Lightning Vortex",
+  "pieces": [
+   "Hook",
+   "Lightning",
+   "Orb"
+  ],
+  "desc": "Orb that pulls nearby players into it, in Lightning. Adds Shock.",
+  "family": "Lightning"
+ },
+ {
+  "id": "EarthVortex",
+  "name": "Earth Vortex",
+  "pieces": [
+   "Earth",
+   "Hook",
+   "Orb"
+  ],
+  "desc": "Orb that pulls nearby players into it, in Earth. Adds Launch.",
+  "family": "Earth"
+ },
+ {
+  "id": "ShadowVortex",
+  "name": "Shadow Vortex",
+  "pieces": [
+   "Hook",
+   "Orb",
+   "Shadow"
+  ],
+  "desc": "Orb that pulls nearby players into it, in Shadow. Adds Blind.",
+  "family": "Shadow"
+ },
+ {
+  "id": "LightVortex",
+  "name": "Light Vortex",
+  "pieces": [
+   "Hook",
+   "Light",
+   "Orb"
+  ],
+  "desc": "Orb that pulls nearby players into it, in Light. Adds Heal.",
+  "family": "Light"
+ },
+ {
+  "id": "FireRollingOrb",
+  "name": "Fire Rolling Orb",
+  "pieces": [
+   "Dash",
+   "Fire",
+   "Orb"
+  ],
+  "desc": "Roll forward inside an orb, knocking players aside, in Fire. Adds Burn.",
+  "family": "Fire"
+ },
+ {
+  "id": "FrostRollingOrb",
+  "name": "Frost Rolling Orb",
+  "pieces": [
+   "Dash",
+   "Frost",
+   "Orb"
+  ],
+  "desc": "Roll forward inside an orb, knocking players aside, in Frost. Adds Slow.",
+  "family": "Frost"
+ },
+ {
+  "id": "LightningRollingOrb",
+  "name": "Lightning Rolling Orb",
+  "pieces": [
+   "Dash",
+   "Lightning",
+   "Orb"
+  ],
+  "desc": "Roll forward inside an orb, knocking players aside, in Lightning. Adds Shock.",
+  "family": "Lightning"
+ },
+ {
+  "id": "WindRollingOrb",
+  "name": "Wind Rolling Orb",
+  "pieces": [
+   "Dash",
+   "Orb",
+   "Wind"
+  ],
+  "desc": "Roll forward inside an orb, knocking players aside, in Wind. Adds Knockback.",
+  "family": "Wind"
+ },
+ {
+  "id": "EarthRollingOrb",
+  "name": "Earth Rolling Orb",
+  "pieces": [
+   "Dash",
+   "Earth",
+   "Orb"
+  ],
+  "desc": "Roll forward inside an orb, knocking players aside, in Earth. Adds Launch.",
+  "family": "Earth"
+ },
+ {
+  "id": "WaterRollingOrb",
+  "name": "Water Rolling Orb",
+  "pieces": [
+   "Dash",
+   "Orb",
+   "Water"
+  ],
+  "desc": "Roll forward inside an orb, knocking players aside, in Water. Adds Soaked.",
+  "family": "Water"
+ },
+ {
+  "id": "ShadowRollingOrb",
+  "name": "Shadow Rolling Orb",
+  "pieces": [
+   "Dash",
+   "Orb",
+   "Shadow"
+  ],
+  "desc": "Roll forward inside an orb, knocking players aside, in Shadow. Adds Blind.",
+  "family": "Shadow"
+ },
+ {
+  "id": "LightRollingOrb",
+  "name": "Light Rolling Orb",
+  "pieces": [
+   "Dash",
+   "Light",
+   "Orb"
+  ],
+  "desc": "Roll forward inside an orb, knocking players aside, in Light. Adds Heal.",
+  "family": "Light"
+ },
+ {
+  "id": "FireCage",
+  "name": "Fire Cage",
+  "pieces": [
+   "Fire",
+   "Rain",
+   "Wall"
+  ],
+  "desc": "Walls drop from the sky around the target, in Fire. Adds Burn.",
+  "family": "Fire"
+ },
+ {
+  "id": "LightningCage",
+  "name": "Lightning Cage",
+  "pieces": [
+   "Lightning",
+   "Rain",
+   "Wall"
+  ],
+  "desc": "Walls drop from the sky around the target, in Lightning. Adds Shock.",
+  "family": "Lightning"
+ },
+ {
+  "id": "WindCage",
+  "name": "Wind Cage",
+  "pieces": [
+   "Rain",
+   "Wall",
+   "Wind"
+  ],
+  "desc": "Walls drop from the sky around the target, in Wind. Adds Knockback.",
+  "family": "Wind"
+ },
+ {
+  "id": "EarthCage",
+  "name": "Earth Cage",
+  "pieces": [
+   "Earth",
+   "Rain",
+   "Wall"
+  ],
+  "desc": "Walls drop from the sky around the target, in Earth. Adds Launch.",
+  "family": "Earth"
+ },
+ {
+  "id": "WaterCage",
+  "name": "Water Cage",
+  "pieces": [
+   "Rain",
+   "Wall",
+   "Water"
+  ],
+  "desc": "Walls drop from the sky around the target, in Water. Adds Soaked.",
+  "family": "Water"
+ },
+ {
+  "id": "ShadowCage",
+  "name": "Shadow Cage",
+  "pieces": [
+   "Rain",
+   "Shadow",
+   "Wall"
+  ],
+  "desc": "Walls drop from the sky around the target, in Shadow. Adds Blind.",
+  "family": "Shadow"
+ },
+ {
+  "id": "LightCage",
+  "name": "Light Cage",
+  "pieces": [
+   "Light",
+   "Rain",
+   "Wall"
+  ],
+  "desc": "Walls drop from the sky around the target, in Light. Adds Heal.",
+  "family": "Light"
+ },
+ {
+  "id": "FirePin",
+  "name": "Fire Pin",
+  "pieces": [
+   "Fire",
+   "Hook",
+   "Wall"
+  ],
+  "desc": "Pull the target and slam them into a wall, in Fire. Adds Burn.",
+  "family": "Fire"
+ },
+ {
+  "id": "FrostPin",
+  "name": "Frost Pin",
+  "pieces": [
+   "Frost",
+   "Hook",
+   "Wall"
+  ],
+  "desc": "Pull the target and slam them into a wall, in Frost. Adds Slow.",
+  "family": "Frost"
+ },
+ {
+  "id": "LightningPin",
+  "name": "Lightning Pin",
+  "pieces": [
+   "Hook",
+   "Lightning",
+   "Wall"
+  ],
+  "desc": "Pull the target and slam them into a wall, in Lightning. Adds Shock.",
+  "family": "Lightning"
+ },
+ {
+  "id": "WindPin",
+  "name": "Wind Pin",
+  "pieces": [
+   "Hook",
+   "Wall",
+   "Wind"
+  ],
+  "desc": "Pull the target and slam them into a wall, in Wind. Adds Knockback.",
+  "family": "Wind"
+ },
+ {
+  "id": "EarthPin",
+  "name": "Earth Pin",
+  "pieces": [
+   "Earth",
+   "Hook",
+   "Wall"
+  ],
+  "desc": "Pull the target and slam them into a wall, in Earth. Adds Launch.",
+  "family": "Earth"
+ },
+ {
+  "id": "WaterPin",
+  "name": "Water Pin",
+  "pieces": [
+   "Hook",
+   "Wall",
+   "Water"
+  ],
+  "desc": "Pull the target and slam them into a wall, in Water. Adds Soaked.",
+  "family": "Water"
+ },
+ {
+  "id": "ShadowPin",
+  "name": "Shadow Pin",
+  "pieces": [
+   "Hook",
+   "Shadow",
+   "Wall"
+  ],
+  "desc": "Pull the target and slam them into a wall, in Shadow. Adds Blind.",
+  "family": "Shadow"
+ },
+ {
+  "id": "LightPin",
+  "name": "Light Pin",
+  "pieces": [
+   "Hook",
+   "Light",
+   "Wall"
+  ],
+  "desc": "Pull the target and slam them into a wall, in Light. Adds Heal.",
+  "family": "Light"
+ },
+ {
+  "id": "FireBulldozer",
+  "name": "Fire Bulldozer",
+  "pieces": [
+   "Dash",
+   "Fire",
+   "Wall"
+  ],
+  "desc": "Wall that moves forward, pushing everyone, in Fire. Adds Burn.",
+  "family": "Fire"
+ },
+ {
+  "id": "FrostBulldozer",
+  "name": "Frost Bulldozer",
+  "pieces": [
+   "Dash",
+   "Frost",
+   "Wall"
+  ],
+  "desc": "Wall that moves forward, pushing everyone, in Frost. Adds Slow.",
+  "family": "Frost"
+ },
+ {
+  "id": "LightningBulldozer",
+  "name": "Lightning Bulldozer",
+  "pieces": [
+   "Dash",
+   "Lightning",
+   "Wall"
+  ],
+  "desc": "Wall that moves forward, pushing everyone, in Lightning. Adds Shock.",
+  "family": "Lightning"
+ },
+ {
+  "id": "WindBulldozer",
+  "name": "Wind Bulldozer",
+  "pieces": [
+   "Dash",
+   "Wall",
+   "Wind"
+  ],
+  "desc": "Wall that moves forward, pushing everyone, in Wind. Adds Knockback.",
+  "family": "Wind"
+ },
+ {
+  "id": "WaterBulldozer",
+  "name": "Water Bulldozer",
+  "pieces": [
+   "Dash",
+   "Wall",
+   "Water"
+  ],
+  "desc": "Wall that moves forward, pushing everyone, in Water. Adds Soaked.",
+  "family": "Water"
+ },
+ {
+  "id": "ShadowBulldozer",
+  "name": "Shadow Bulldozer",
+  "pieces": [
+   "Dash",
+   "Shadow",
+   "Wall"
+  ],
+  "desc": "Wall that moves forward, pushing everyone, in Shadow. Adds Blind.",
+  "family": "Shadow"
+ },
+ {
+  "id": "LightBulldozer",
+  "name": "Light Bulldozer",
+  "pieces": [
+   "Dash",
+   "Light",
+   "Wall"
+  ],
+  "desc": "Wall that moves forward, pushing everyone, in Light. Adds Heal.",
+  "family": "Light"
+ },
+ {
+  "id": "FireSkyLift",
+  "name": "Fire Sky Lift",
+  "pieces": [
+   "Fire",
+   "Hook",
+   "Rain"
+  ],
+  "desc": "Pull the target up into the air, in Fire. Adds Burn.",
+  "family": "Fire"
+ },
+ {
+  "id": "FrostSkyLift",
+  "name": "Frost Sky Lift",
+  "pieces": [
+   "Frost",
+   "Hook",
+   "Rain"
+  ],
+  "desc": "Pull the target up into the air, in Frost. Adds Slow.",
+  "family": "Frost"
+ },
+ {
+  "id": "LightningSkyLift",
+  "name": "Lightning Sky Lift",
+  "pieces": [
+   "Hook",
+   "Lightning",
+   "Rain"
+  ],
+  "desc": "Pull the target up into the air, in Lightning. Adds Shock.",
+  "family": "Lightning"
+ },
+ {
+  "id": "WindSkyLift",
+  "name": "Wind Sky Lift",
+  "pieces": [
+   "Hook",
+   "Rain",
+   "Wind"
+  ],
+  "desc": "Pull the target up into the air, in Wind. Adds Knockback.",
+  "family": "Wind"
+ },
+ {
+  "id": "EarthSkyLift",
+  "name": "Earth Sky Lift",
+  "pieces": [
+   "Earth",
+   "Hook",
+   "Rain"
+  ],
+  "desc": "Pull the target up into the air, in Earth. Adds Launch.",
+  "family": "Earth"
+ },
+ {
+  "id": "WaterSkyLift",
+  "name": "Water Sky Lift",
+  "pieces": [
+   "Hook",
+   "Rain",
+   "Water"
+  ],
+  "desc": "Pull the target up into the air, in Water. Adds Soaked.",
+  "family": "Water"
+ },
+ {
+  "id": "ShadowSkyLift",
+  "name": "Shadow Sky Lift",
+  "pieces": [
+   "Hook",
+   "Rain",
+   "Shadow"
+  ],
+  "desc": "Pull the target up into the air, in Shadow. Adds Blind.",
+  "family": "Shadow"
+ },
+ {
+  "id": "LightSkyLift",
+  "name": "Light Sky Lift",
+  "pieces": [
+   "Hook",
+   "Light",
+   "Rain"
+  ],
+  "desc": "Pull the target up into the air, in Light. Adds Heal.",
+  "family": "Light"
+ },
+ {
+  "id": "FireBomberRun",
+  "name": "Fire Bomber Run",
+  "pieces": [
+   "Dash",
+   "Fire",
+   "Rain"
+  ],
+  "desc": "Dash forward while bolts rain down behind you, in Fire. Adds Burn.",
+  "family": "Fire"
+ },
+ {
+  "id": "FrostBomberRun",
+  "name": "Frost Bomber Run",
+  "pieces": [
+   "Dash",
+   "Frost",
+   "Rain"
+  ],
+  "desc": "Dash forward while bolts rain down behind you, in Frost. Adds Slow.",
+  "family": "Frost"
+ },
+ {
+  "id": "LightningBomberRun",
+  "name": "Lightning Bomber Run",
+  "pieces": [
+   "Dash",
+   "Lightning",
+   "Rain"
+  ],
+  "desc": "Dash forward while bolts rain down behind you, in Lightning. Adds Shock.",
+  "family": "Lightning"
+ },
+ {
+  "id": "WindBomberRun",
+  "name": "Wind Bomber Run",
+  "pieces": [
+   "Dash",
+   "Rain",
+   "Wind"
+  ],
+  "desc": "Dash forward while bolts rain down behind you, in Wind. Adds Knockback.",
+  "family": "Wind"
+ },
+ {
+  "id": "EarthBomberRun",
+  "name": "Earth Bomber Run",
+  "pieces": [
+   "Dash",
+   "Earth",
+   "Rain"
+  ],
+  "desc": "Dash forward while bolts rain down behind you, in Earth. Adds Launch.",
+  "family": "Earth"
+ },
+ {
+  "id": "WaterBomberRun",
+  "name": "Water Bomber Run",
+  "pieces": [
+   "Dash",
+   "Rain",
+   "Water"
+  ],
+  "desc": "Dash forward while bolts rain down behind you, in Water. Adds Soaked.",
+  "family": "Water"
+ },
+ {
+  "id": "ShadowBomberRun",
+  "name": "Shadow Bomber Run",
+  "pieces": [
+   "Dash",
+   "Rain",
+   "Shadow"
+  ],
+  "desc": "Dash forward while bolts rain down behind you, in Shadow. Adds Blind.",
+  "family": "Shadow"
+ },
+ {
+  "id": "LightBomberRun",
+  "name": "Light Bomber Run",
+  "pieces": [
+   "Dash",
+   "Light",
+   "Rain"
+  ],
+  "desc": "Dash forward while bolts rain down behind you, in Light. Adds Heal.",
+  "family": "Light"
+ },
+ {
+  "id": "FireGrapple",
+  "name": "Fire Grapple",
+  "pieces": [
+   "Dash",
+   "Fire",
+   "Hook"
+  ],
+  "desc": "Pull yourself to the spot you aim at, in Fire. Adds Burn.",
+  "family": "Fire"
+ },
+ {
+  "id": "FrostGrapple",
+  "name": "Frost Grapple",
+  "pieces": [
+   "Dash",
+   "Frost",
+   "Hook"
+  ],
+  "desc": "Pull yourself to the spot you aim at, in Frost. Adds Slow.",
+  "family": "Frost"
+ },
+ {
+  "id": "LightningGrapple",
+  "name": "Lightning Grapple",
+  "pieces": [
+   "Dash",
+   "Hook",
+   "Lightning"
+  ],
+  "desc": "Pull yourself to the spot you aim at, in Lightning. Adds Shock.",
+  "family": "Lightning"
+ },
+ {
+  "id": "WindGrapple",
+  "name": "Wind Grapple",
+  "pieces": [
+   "Dash",
+   "Hook",
+   "Wind"
+  ],
+  "desc": "Pull yourself to the spot you aim at, in Wind. Adds Knockback.",
+  "family": "Wind"
+ },
+ {
+  "id": "EarthGrapple",
+  "name": "Earth Grapple",
+  "pieces": [
+   "Dash",
+   "Earth",
+   "Hook"
+  ],
+  "desc": "Pull yourself to the spot you aim at, in Earth. Adds Launch.",
+  "family": "Earth"
+ },
+ {
+  "id": "WaterGrapple",
+  "name": "Water Grapple",
+  "pieces": [
+   "Dash",
+   "Hook",
+   "Water"
+  ],
+  "desc": "Pull yourself to the spot you aim at, in Water. Adds Soaked.",
+  "family": "Water"
+ },
+ {
+  "id": "LightGrapple",
+  "name": "Light Grapple",
+  "pieces": [
+   "Dash",
+   "Hook",
+   "Light"
+  ],
+  "desc": "Pull yourself to the spot you aim at, in Light. Adds Heal.",
+  "family": "Light"
+ }
+]
