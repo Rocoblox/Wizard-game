@@ -1,4 +1,4 @@
-"""Build ability icons for the 2-Element crafts.
+"""Build ability icons for the crafts: 2-Element, and the built 3-Element Epics with --epics.
 
     python Tools/AbilityIcons/build.py                  all
     python Tools/AbilityIcons/build.py Fireball IceWall only those
@@ -16,27 +16,36 @@ from PIL import Image, ImageDraw, ImageFont
 import forms
 import specials
 from fxlib import MATERIALS
+from mixes import mix_for
 
 HERE = pathlib.Path(__file__).resolve().parent
 OUT = HERE / "out"
 BOOK = HERE.parent.parent / "src" / "server" / "Data" / "SpellBook.luau"
+SPELLS = HERE.parent.parent / "src" / "shared" / "Config" / "Spells.luau"
 ELEMENTS = ["Fire", "Frost", "Lightning", "Wind", "Earth", "Water", "Shadow", "Light"]
 MOVES = ["Strike", "Push", "Beam", "Orb", "Wall", "Rain", "Hook", "Dash"]
 
 
-def read_book():
+def read_book(size=2, built_only=False):
+    """{id: (Name, pieces)}: size 2 = the unshelved crafts; size 3 = Epics (built_only: only those in Config.Spells)."""
     s = BOOK.read_text(encoding="utf-8")
     s = s[: s.index("SpellBook.Recipes")]
+    cfg = SPELLS.read_text(encoding="utf-8") if built_only else ""
     out = {}
     for m in re.finditer(r"\n\t(\w+) = \{(.*?)(?=\n\t\w+ = \{|\n\}\n)", s, re.S):
         blk = m.group(2)
-        if "Shelved" in blk:
-            continue
         pieces = re.findall(r'"(\w+)"', re.search(r"Pieces = \{([^}]*)\}", blk).group(1))
-        if len(pieces) != 2:
+        if len(pieces) != size:
+            continue
+        if size == 2 and "Shelved" in blk:
+            continue
+        if size == 3 and ("Tier = 4" not in blk or (built_only and f"\n\t{m.group(1)} = {{" not in cfg)):
             continue
         out[m.group(1)] = (re.search(r'Name = "([^"]*)"', blk).group(1), pieces)
     return out
+
+
+TECHNIQUES = {frozenset(p): sid for sid, (_, p) in read_book().items() if all(x in MOVES for x in p)}
 
 
 def make(sid, pieces):
@@ -46,6 +55,10 @@ def make(sid, pieces):
     moves = [p for p in pieces if p in MOVES]
     if len(elems) == 1 and len(moves) == 1:
         return forms.FORMS[moves[0]](MATERIALS[elems[0]]()).render()
+    if len(elems) == 2 and len(moves) == 1:  # Reaction + move
+        return forms.FORMS[moves[0]](mix_for(elems)).render()
+    if len(elems) == 1 and len(moves) == 2:  # Element + Technique: the move + move scene in that Element
+        return getattr(specials, TECHNIQUES[frozenset(moves)])(MATERIALS[elems[0]]())
     raise KeyError(f"no icon recipe for {sid} {pieces}")
 
 
@@ -78,8 +91,11 @@ def sheet(items, name, cols=4, cell=300):
 
 def main():
     OUT.mkdir(exist_ok=True)
-    book = read_book()
     args = sys.argv[1:]
+    epics = bool(args) and args[0] == "--epics"
+    if epics:
+        args = args[1:]
+    book = read_book(3, built_only=True) if epics else read_book()
     name = "all"
     if args and args[0] == "--sheet":
         name = args[1]
@@ -87,6 +103,8 @@ def main():
             "elem_moves": lambda p: len([x for x in p if x in ELEMENTS]) == 1,
             "elem_elem": lambda p: all(x in ELEMENTS for x in p),
             "move_moves": lambda p: all(x in MOVES for x in p),
+            "reaction": lambda p: len([x for x in p if x in ELEMENTS]) == 2,
+            "technique": lambda p: len([x for x in p if x in ELEMENTS]) == 1,
         }
         test = groups.get(name, lambda p: name in p)
         ids = [k for k, (_, p) in book.items() if test(p)]

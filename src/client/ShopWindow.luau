@@ -49,7 +49,7 @@ local W, H = 880, 560
 local TABS = { { "Elements", "Elements" }, { "Craft", "Craft" }, { "Book", "Abilities  (B)" }, { "Tree", "Tree" } }
 local HEAD = {
 	Elements = { "Elements", "Earn Coins by hitting players, then unlock new Elements." },
-	Craft = { "Crafting", "Put two Elements together to craft a new ability." },
+	Craft = { "Crafting", "Put two (or three) Elements together to craft a new ability." },
 	Book = { "Abilities", "Choose which abilities sit on keys 1-4." },
 	Tree = { "Element Tree", "Pick an Element to see everything it crafts into." },
 	Cosmetics = { "Cosmetics", "Spell colours, hand auras and more. Coming soon." },
@@ -380,8 +380,14 @@ end
 
 -- ===== Craft =====
 
+-- how many Craft-bench slots this player has (2, or 3 once the 3rd is bought, W-056)
+local function slotCount(): number
+	local snap = SpellData.Current
+	return snap and snap.craftSlots or shopCfg.CraftSlots
+end
+
 local function craftResult(): any?
-	if #bench < shopCfg.CraftSlots then
+	if #bench < 2 then
 		return nil
 	end
 	return recipes[key(bench)]
@@ -398,7 +404,8 @@ local function drawCraft()
 		corner(10),
 		outline(C.Line, 1),
 	})
-	heading(tray, "YOUR ELEMENTS  ·  pick two", 10)
+	local slots = slotCount()
+	heading(tray, if slots >= 3 then "YOUR ELEMENTS  ·  pick two or three" else "YOUR ELEMENTS  ·  pick two", 10)
 	local g = new("Frame", {
 		Position = UDim2.fromOffset(12, 34),
 		Size = UDim2.new(1, -24, 1, -44),
@@ -416,26 +423,80 @@ local function drawCraft()
 			lastCraft = nil
 			if at then
 				table.remove(bench, at)
-			elseif #bench < shopCfg.CraftSlots then
+			elseif #bench < slots then
 				table.insert(bench, id)
 			else
-				bench[#bench] = id -- both slots full: swap the second one
+				bench[#bench] = id -- every slot full: swap the last one
 			end
 			ShopWindow.redraw()
 		end)
 	end
 
-	-- middle/right: the two slots and the result
+	-- middle/right: the slots (the 3rd locked until bought) and the result
 	local area = new("Frame", {
 		Position = UDim2.fromOffset(346, 0),
 		Size = UDim2.new(1, -346, 1, 0),
 		BackgroundTransparency = 1,
 		Parent = content,
 	})
-	local slotSize = 120
-	for i = 1, shopCfg.CraftSlots do
+	local maxSlots = (snap and snap.maxCraftSlots) or shopCfg.MaxCraftSlots or 2
+	local slotSize = if maxSlots >= 3 then 112 else 120
+	local xs = if maxSlots >= 3 then { 0.17, 0.5, 0.83 } else { 0.27, 0.73 }
+	for i = 1, maxSlots do
 		local id = bench[i]
-		local x = if i == 1 then 0.27 else 0.73
+		local x = xs[i]
+		if i > slots then
+			-- locked 3rd slot: click to buy it once (W-056)
+			local price = (snap and snap.slotPrice) or shopCfg.ThirdSlotPrice or 0
+			local short = math.max(price - (snap and snap.coins or 0), 0)
+			local lock = button({
+				AnchorPoint = Vector2.new(0.5, 0),
+				Position = UDim2.new(x, 0, 0, 10),
+				Size = UDim2.fromOffset(slotSize, slotSize),
+				Text = "",
+				BackgroundColor3 = C.Side,
+				Parent = area,
+			}, function()
+				if short > 0 then
+					showToast("You need " .. coinsText(short) .. " more Coins for the 3rd slot.", false)
+					return
+				end
+				local ok, msg = SpellData.request("BuySlot")
+				showToast(msg or "", ok)
+			end)
+			outline(if short > 0 then C.Line else C.Gold, 2, 0.2).Parent = lock
+			label({
+				Position = UDim2.fromOffset(0, 12),
+				Size = UDim2.new(1, 0, 0, 34),
+				Text = "🔒",
+				TextSize = 30,
+				TextXAlignment = Enum.TextXAlignment.Center,
+				Parent = lock,
+			})
+			label({
+				Position = UDim2.fromOffset(4, 50),
+				Size = UDim2.new(1, -8, 0, 18),
+				Text = "3rd slot",
+				Font = Enum.Font.GothamBold,
+				TextSize = 14,
+				TextXAlignment = Enum.TextXAlignment.Center,
+				Parent = lock,
+			})
+			label({
+				Position = UDim2.fromOffset(4, 72),
+				Size = UDim2.new(1, -8, 0, 32),
+				Text = if short > 0
+					then (coinsText(price) .. " Coins")
+					else ("Unlock  ·  " .. coinsText(price) .. " Coins"),
+				Font = Enum.Font.GothamBold,
+				TextSize = 12,
+				TextWrapped = true,
+				TextColor3 = if short > 0 then C.Faint else C.Gold,
+				TextXAlignment = Enum.TextXAlignment.Center,
+				Parent = lock,
+			})
+			continue
+		end
 		local slot = button({
 			AnchorPoint = Vector2.new(0.5, 0),
 			Position = UDim2.new(x, 0, 0, 10),
@@ -466,17 +527,19 @@ local function drawCraft()
 			})
 		end
 	end
-	label({
-		AnchorPoint = Vector2.new(0.5, 0),
-		Position = UDim2.new(0.5, 0, 0, 52),
-		Size = UDim2.fromOffset(40, 40),
-		Text = "+",
-		Font = Enum.Font.GothamBlack,
-		TextSize = 36,
-		TextColor3 = C.Dim,
-		TextXAlignment = Enum.TextXAlignment.Center,
-		Parent = area,
-	})
+	for k = 1, maxSlots - 1 do
+		label({
+			AnchorPoint = Vector2.new(0.5, 0),
+			Position = UDim2.new((xs[k] + xs[k + 1]) / 2, 0, 0, 48),
+			Size = UDim2.fromOffset(40, 40),
+			Text = "+",
+			Font = Enum.Font.GothamBlack,
+			TextSize = 36,
+			TextColor3 = if k + 1 > slots then C.Line else C.Dim,
+			TextXAlignment = Enum.TextXAlignment.Center,
+			Parent = area,
+		})
+	end
 
 	local result = lastCraft or craftResult()
 	local box = new("Frame", {
@@ -489,7 +552,12 @@ local function drawCraft()
 	if not result then
 		label({
 			Size = UDim2.fromScale(1, 1),
-			Text = if #bench == 0 then "Add two Elements to see what they can become." else "Add one more Element.",
+			Text = if #bench == 0
+				then (if slots >= 3
+					then "Add two or three Elements to see what they can become."
+					else "Add two Elements to see what they can become.")
+				elseif #bench == 1 then "Add one more Element."
+				else "These three don't make anything yet.",
 			TextColor3 = C.Faint,
 			TextSize = 16,
 			TextXAlignment = Enum.TextXAlignment.Center,
@@ -634,11 +702,13 @@ local function drawBook()
 			ShopWindow.redraw()
 		end)
 		outline(if isSel then C.Text else tierColor(info.Tier), if isSel then 2.5 else 1.5, 0.1).Parent = card
-		if not AbilityIcon.make(card, info.Id, {
-			AnchorPoint = Vector2.new(0.5, 0),
-			Position = UDim2.new(0.5, 0, 0, 6),
-			Size = UDim2.fromOffset(74, 74),
-		}) then
+		if
+			not AbilityIcon.make(card, info.Id, {
+				AnchorPoint = Vector2.new(0.5, 0),
+				Position = UDim2.new(0.5, 0, 0, 6),
+				Size = UDim2.fromOffset(74, 74),
+			})
+		then
 			label({
 				Position = UDim2.fromOffset(0, 16),
 				Size = UDim2.new(1, 0, 0, 52),
@@ -712,11 +782,12 @@ local function drawBook()
 			TextColor3 = C.Dim,
 			Parent = row,
 		})
-		local pic = info and AbilityIcon.make(row, info.Id, {
-			AnchorPoint = Vector2.new(0, 0.5),
-			Position = UDim2.new(0, 34, 0.5, 0),
-			Size = UDim2.fromOffset(36, 36),
-		})
+		local pic = info
+			and AbilityIcon.make(row, info.Id, {
+				AnchorPoint = Vector2.new(0, 0.5),
+				Position = UDim2.new(0, 34, 0.5, 0),
+				Size = UDim2.fromOffset(36, 36),
+			})
 		label({
 			Position = UDim2.fromOffset(if pic then 78 else 36, 0),
 			Size = UDim2.new(1, if pic then -120 else -80, 1, 0),
@@ -865,6 +936,85 @@ local function drawTree()
 		if partner ~= id then
 			row(i, partner, recipes[key({ id, partner })])
 		end
+	end
+
+	-- 3-Element crafts with this Element (W-056): need the 3rd Craft-bench slot
+	local triples = {}
+	for _, info in pairs(byId) do
+		if #info.Pieces == 3 and table.find(info.Pieces, id) then
+			table.insert(triples, info)
+		end
+	end
+	if #triples == 0 then
+		return
+	end
+	table.sort(triples, function(a, b)
+		if a.Tier ~= b.Tier then
+			return a.Tier < b.Tier
+		end
+		return a.Name < b.Name
+	end)
+	local hasSlot = slotCount() >= 3
+	for k = 0, 1 do -- a heading across the full width (two grid cells)
+		local h = new("Frame", { LayoutOrder = 100 + k, BackgroundTransparency = 1, Parent = area })
+		if k == 0 then
+			label({
+				Position = UDim2.fromOffset(2, 26),
+				Size = UDim2.new(2, 0, 0, 26),
+				Text = "3-ELEMENT CRAFTS" .. (if hasSlot then "" else "  ·  unlock the 3rd slot in Crafting"),
+				Font = Enum.Font.GothamBold,
+				TextSize = 14,
+				TextColor3 = C.Dim,
+				Parent = h,
+			})
+		end
+	end
+	for i, info in ipairs(triples) do
+		local partners = {}
+		for _, p in ipairs(info.Pieces) do
+			if p ~= id then
+				table.insert(partners, p)
+			end
+		end
+		local known = knows(info.Id)
+		local need = {}
+		for _, p in ipairs(info.Pieces) do
+			if not owns(p) then
+				table.insert(need, p)
+			end
+		end
+		local f = button({ LayoutOrder = 200 + i, Text = "", BackgroundColor3 = C.Card, Parent = area }, function()
+			if hasSlot and not known and #need == 0 then
+				bench = { id, partners[1], partners[2] }
+				lastCraft = nil
+				current = "Craft"
+				ShopWindow.redraw()
+			end
+		end)
+		outline(tierColor(info.Tier), 1.5, if known then 0.1 else 0.5).Parent = f
+		Emblem.make(f, partners[1], { Size = UDim2.fromOffset(30, 30), Position = UDim2.fromOffset(5, 4) })
+		Emblem.make(f, partners[2], { Size = UDim2.fromOffset(30, 30), Position = UDim2.fromOffset(21, 24) })
+		label({
+			Position = UDim2.fromOffset(58, 6),
+			Size = UDim2.new(1, -64, 0, 22),
+			Text = "+ " .. partners[1] .. " + " .. partners[2] .. "  =  " .. info.Name,
+			Font = Enum.Font.GothamBold,
+			TextSize = 14,
+			TextTruncate = Enum.TextTruncate.AtEnd,
+			Parent = f,
+		})
+		label({
+			Position = UDim2.fromOffset(58, 30),
+			Size = UDim2.new(1, -64, 0, 20),
+			Text = if known
+				then "✓ Known"
+				elseif #need > 0 then ("Unlock " .. table.concat(need, " and ") .. " first")
+				elseif not hasSlot then "Needs the 3rd craft slot"
+				else ("Click to craft  ·  " .. coinsText(info.Fee or 0) .. " Coins"),
+			TextSize = 12,
+			TextColor3 = if known then C.Good elseif #need > 0 or not hasSlot then C.Faint else C.Gold,
+			Parent = f,
+		})
 	end
 end
 

@@ -782,12 +782,23 @@ def HealingSpring():
 from fxlib import Arcane  # noqa: E402
 
 
+_CUR = [None]
+
+
+def use(m=None):
+    """Pick the material for a move + move scene (Arcane unless an Element is given)."""
+    _CUR[0] = m or Arcane()
+    return _CUR[0]
+
+
 def A():
     return Arcane()
 
 
-def slab(x, y, w, h, skew=0.0, fill="url(#arcane_diag)", op=1.0, runes=True):
-    """An upright panel standing on (x, y): a glowing arcane wall piece."""
+def slab(x, y, w, h, skew=0.0, fill=None, op=1.0, runes=True):
+    """An upright panel standing on (x, y): a glowing wall piece in the current material."""
+    fill = fill or f"url(#{_CUR[0].key}_diag)"
+    runes = runes and _CUR[0].key == "arcane"  # runes are the Arcane look only
     pts = [(x - w / 2, y), (x - w / 2 + skew, y - h), (x + w / 2 + skew, y - h), (x + w / 2, y)]
     r = ""
     if runes:
@@ -800,7 +811,8 @@ def slab(x, y, w, h, skew=0.0, fill="url(#arcane_diag)", op=1.0, runes=True):
             f'fill="#ffffff" opacity="0.3"/>{r}</g>')
 
 
-def rune_ring(cam, c, r, y=0.0, color="#b9c2ff"):
+def rune_ring(cam, c, r, y=0.0, color=None):
+    color = color or _CUR[0].glow
     out = f'<polygon points="{P(ellipse_pts(cam, c, r, y=y))}" fill="{color}" opacity="0.18"/>'
     for rr, w in ((r, 5), (r * 0.72, 3)):
         out += f'<polygon points="{P(ellipse_pts(cam, c, rr, y=y))}" fill="none" stroke="{color}" stroke-width="{w}"/>'
@@ -810,13 +822,14 @@ def rune_ring(cam, c, r, y=0.0, color="#b9c2ff"):
     return out
 
 
-def dotted(pts, color="#b9c2ff", w=6):
+def dotted(pts, color=None, w=6):
+    color = color or _CUR[0].glow
     return (f'<path d="{smooth_path(pts)}" fill="none" stroke="{color}" stroke-width="{w}" stroke-dasharray="4 16" '
             f'stroke-linecap="round" opacity="0.85"/>')
 
 
-def Mortar():
-    m = A()
+def Mortar(m=None):
+    m = use(m)
     s = Scene(cam_left(scale=30, cy=440), m)
     b, _ = s.body(PZ.THROW, TURN)
     hand = s.sc(b.world("RightHand", (0, -0.4, 0)))
@@ -831,8 +844,8 @@ def Mortar():
     return s.render()
 
 
-def RapidFire():
-    m = A()
+def RapidFire(m=None):
+    m = use(m)
     s = Scene(cam_left(scale=34), m)
     b, _ = s.body(PZ.PUNCH, TURN)
     fist = s.sc(b.world("RightHand", (0, -0.45, 0)))
@@ -845,8 +858,8 @@ def RapidFire():
     return s.render()
 
 
-def ClusterBomb():
-    m = A()
+def ClusterBomb(m=None):
+    m = use(m)
     s = Scene(cam_left(scale=32), m)
     s.body(PZ.THROW, TURN)
     cx, cy = 340, 190
@@ -859,16 +872,16 @@ def ClusterBomb():
     return s.render()
 
 
-def Turret():
-    m = A()
+def Turret(m=None):
+    m = use(m)
     s = Scene(cam_left(scale=30), m)
     s.body(PZ.PALM, TURN, x=-1.0)
     tx, ty = 290, 420
-    tur = (f'<ellipse cx="{tx}" cy="{ty}" rx="56" ry="16" fill="#2a2e6a" stroke="{INK}" stroke-width="5"/>'
-           f'<rect x="{tx - 30}" y="{ty - 110}" width="60" height="110" fill="url(#arcane_diag)" stroke="{INK}" stroke-width="5"/>'
+    tur = (f'<ellipse cx="{tx}" cy="{ty}" rx="56" ry="16" fill="{m.dark}" stroke="{INK}" stroke-width="5"/>'
+           f'<rect x="{tx - 30}" y="{ty - 110}" width="60" height="110" fill="url(#{m.key}_diag)" stroke="{INK}" stroke-width="5"/>'
            f'<rect x="{tx - 22}" y="{ty - 104}" width="12" height="96" fill="#ffffff" opacity="0.35"/>'
-           f'<rect x="{tx}" y="{ty - 150}" width="80" height="26" rx="8" fill="#5d6bff" stroke="{INK}" stroke-width="5"/>'
-           f'<circle cx="{tx}" cy="{ty - 136}" r="38" fill="url(#arcane_ball)" stroke="{INK}" stroke-width="6"/>'
+           f'<rect x="{tx}" y="{ty - 150}" width="80" height="26" rx="8" fill="{m.edge}" stroke="{INK}" stroke-width="5"/>'
+           f'<circle cx="{tx}" cy="{ty - 136}" r="38" fill="url(#{m.key}_ball)" stroke="{INK}" stroke-width="6"/>'
            + sparkle(tx - 8, ty - 146, 14))
     s.add("body", tur)
     s.body(PZ.FLUNG, FACE_LEFT, x=9.4, z=-5.0, k=0.6, lift=1.4)
@@ -878,8 +891,8 @@ def Turret():
     return s.render()
 
 
-def Volley():
-    m = A()
+def Volley(m=None):
+    m = use(m)
     s = Scene(cam_left(scale=30, cy=440), m)
     b, _ = s.body(PZ.SKY, TURN)
     hand = s.sc(b.world("RightHand", (0, -0.4, 0)))
@@ -895,8 +908,8 @@ def Volley():
     return s.render()
 
 
-def Harpoon():
-    m = A()
+def Harpoon(m=None):
+    m = use(m)
     s = Scene(cam_left(scale=30), m)
     b, _ = s.body(PZ.PUNCH, TURN)
     fist = s.sc(b.world("RightHand", (0, -0.45, 0)))
@@ -907,24 +920,24 @@ def Harpoon():
     c, sn = math.cos(ang), math.sin(ang)
     head = [(tip[0] + c * 40, tip[1] + sn * 40), (tip[0] - sn * 18, tip[1] + c * 18), (tip[0] + c * 6, tip[1] + sn * 6),
             (tip[0] + sn * 18, tip[1] - c * 18)]
-    s.add("front", f'<polygon points="{P(head)}" fill="url(#arcane_diag)" stroke="{INK}" stroke-width="5" stroke-linejoin="round"/>')
+    s.add("front", f'<polygon points="{P(head)}" fill="url(#{m.key}_diag)" stroke="{INK}" stroke-width="5" stroke-linejoin="round"/>')
     s.add("back", forms.speed_lines(fist[0] + 40, tip[0] - 40, (fist[1] - 40, fist[1] + 50), m.glow, 0.4, 5))
     return s.render()
 
 
-def Comet():
-    m = A()
+def Comet(m=None):
+    m = use(m)
     s = Scene(cam_mid(scale=36, cy=380, cx=280), m)
     s.add("back", f'<polygon points="{P(teardrop(330, 210, 110, 1, -0.25, 400, 0.12, 1.1))}" fill="{m.glow}" opacity="0.45"/>'
-                  f'<polygon points="{P(teardrop(330, 210, 80, 1, -0.25, 320, 0.1, 1.2))}" fill="#7f8cff" opacity="0.6"/>'
+                  f'<polygon points="{P(teardrop(330, 210, 80, 1, -0.25, 320, 0.1, 1.2))}" fill="{m.light}" opacity="0.6"/>'
                   f'<polygon points="{P(teardrop(330, 210, 50, 1, -0.25, 220, 0.0, 1.2))}" fill="#ffffff" opacity="0.6"/>')
     s.body(PZ.FLY, (70, 75, 0), x=0.5, lift=3.0, glow=(m.light, (1, 0, 0.4), 0.5), rim=(m.glow, 0.5))
     s.add("top", m.burst(445, 170, 40, 10) + m.particles(8, (20, 40, 480, 440)))
     return s.render()
 
 
-def Fissure():
-    m = A()
+def Fissure(m=None):
+    m = use(m)
     s = Scene(cam_left(scale=30, cy=440), m)
     s.body(PZ.SLAM, TURN)
     cam = s.cam
@@ -942,8 +955,8 @@ def Fissure():
     return s.render()
 
 
-def BounceBomb():
-    m = A()
+def BounceBomb(m=None):
+    m = use(m)
     s = Scene(cam_left(scale=30, cy=440), m)
     s.body(PZ.THROW, TURN)
     cam = s.cam
@@ -959,8 +972,8 @@ def BounceBomb():
     return s.render()
 
 
-def Fortress():
-    m = A()
+def Fortress(m=None):
+    m = use(m)
     s = Scene(cam_mid(scale=30, cy=400), m)
     cam = s.cam
     s.add("back", rune_ring(cam, (0.0, 0.0), 5.2))
@@ -979,8 +992,8 @@ def Fortress():
     return s.render()
 
 
-def LeapSlam():
-    m = A()
+def LeapSlam(m=None):
+    m = use(m)
     s = Scene(cam_left(scale=30, cy=450), m)
     cam = s.cam
     s.add("back", rune_ring(cam, (8.0, -2.0), 3.0))
@@ -995,8 +1008,8 @@ def LeapSlam():
     return s.render()
 
 
-def Crush():
-    m = A()
+def Crush(m=None):
+    m = use(m)
     s = Scene(cam_mid(scale=34, cy=420), m)
     cam = s.cam
     s.add("back", rune_ring(cam, (0.0, 0.0), 4.0))
@@ -1012,8 +1025,8 @@ def Crush():
     return s.render()
 
 
-def Ram():
-    m = A()
+def Ram(m=None):
+    m = use(m)
     s = Scene(cam_mid(scale=36, cx=200, cy=420), m)
     for dx, op in ((-5.0, 0.18), (-2.6, 0.32)):
         s.body(PZ.DASH, (22, 60, 0), x=dx, layer="back", opacity=op, outline=3)
@@ -1026,8 +1039,8 @@ def Ram():
     return s.render()
 
 
-def LaserOrb():
-    m = A()
+def LaserOrb(m=None):
+    m = use(m)
     s = Scene(cam_left(scale=30), m)
     s.body(PZ.SKY, TURN)
     cx, cy = 330, 190
@@ -1038,8 +1051,8 @@ def LaserOrb():
     return s.render()
 
 
-def LaserGate():
-    m = A()
+def LaserGate(m=None):
+    m = use(m)
     s = Scene(cam_left(scale=30), m)
     s.body(PZ.PALM, TURN, x=-1.0)
     cam = s.cam
@@ -1058,8 +1071,8 @@ def LaserGate():
     return s.render()
 
 
-def SkyBeam():
-    m = A()
+def SkyBeam(m=None):
+    m = use(m)
     s = Scene(cam_left(scale=30, cy=440), m)
     s.body(PZ.SKY, TURN)
     cam = s.cam
@@ -1071,8 +1084,8 @@ def SkyBeam():
     return s.render()
 
 
-def TractorBeam():
-    m = A()
+def TractorBeam(m=None):
+    m = use(m)
     s = Scene(cam_left(scale=30), m)
     b, _ = s.body(PZ.PULL, TURN)
     hand = s.sc(b.world("LeftHand", (0, -0.4, 0)))
@@ -1091,8 +1104,8 @@ def TractorBeam():
     return s.render()
 
 
-def Lance():
-    m = A()
+def Lance(m=None):
+    m = use(m)
     s = Scene(cam_mid(scale=34, cx=180, cy=420), m)
     for dx, op in ((-5.0, 0.16), (-2.6, 0.3)):
         s.body(PZ.DASH, (22, 60, 0), x=dx, layer="back", opacity=op, outline=3)
@@ -1104,8 +1117,8 @@ def Lance():
     return s.render()
 
 
-def Dome():
-    m = A()
+def Dome(m=None):
+    m = use(m)
     s = Scene(cam_mid(scale=34, cy=420), m)
     cam = s.cam
     s.body(PZ.BOTH_UP, (0, 20, 0), glow=(m.light, (0, 1, 0.5), 0.35))
@@ -1129,8 +1142,8 @@ def Dome():
     return s.render()
 
 
-def GiantDrop():
-    m = A()
+def GiantDrop(m=None):
+    m = use(m)
     s = Scene(cam_left(scale=28, cy=450), m)
     s.body(PZ.SKY, TURN, x=-1.0)
     cam = s.cam
@@ -1143,8 +1156,8 @@ def GiantDrop():
     return s.render()
 
 
-def Vortex():
-    m = A()
+def Vortex(m=None):
+    m = use(m)
     s = Scene(cam_left(scale=30), m)
     s.body(PZ.PALM, TURN)
     cx, cy = 340, 230
@@ -1156,14 +1169,14 @@ def Vortex():
     return s.render()
 
 
-def RollingOrb():
-    m = A()
+def RollingOrb(m=None):
+    m = use(m)
     s = Scene(cam_mid(scale=30, cx=200, cy=420), m)
     b, pts = s.body(dict(PZ.LEAP, Waist=(30, 0, 0)), (40, 60, 0), x=0.5, lift=0.8)
     tor = pts["UpperTorso"]
     cx, cy, R = tor[0] + 10, tor[1] + 30, 140
     s.add("front", f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{R}" fill="{m.glow}" opacity="0.25" stroke="{INK}" stroke-width="8"/>'
-                   f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{R}" fill="none" stroke="#dfe3ff" stroke-width="4"/>'
+                   f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{R}" fill="none" stroke="{m.core}" stroke-width="4"/>'
                    f'<path d="M{cx - 100:.1f},{cy - 40:.1f} A110,110 0 0 1 {cx - 30:.1f},{cy - 112:.1f}" stroke="#ffffff" stroke-width="12" fill="none" '
                    f'stroke-linecap="round" opacity="0.8"/>'
                    + "".join(f'<path d="M{cx + (R + 14) * math.cos(a):.1f},{cy + (R + 14) * math.sin(a):.1f} A{R + 14},{R + 14} 0 0 0 '
@@ -1174,8 +1187,8 @@ def RollingOrb():
     return s.render()
 
 
-def Cage():
-    m = A()
+def Cage(m=None):
+    m = use(m)
     s = Scene(cam_left(scale=30, cy=440), m)
     s.body(PZ.SKY, TURN, x=-1.0)
     cam = s.cam
@@ -1196,8 +1209,8 @@ def Cage():
     return s.render()
 
 
-def Pin():
-    m = A()
+def Pin(m=None):
+    m = use(m)
     s = Scene(cam_left(scale=30), m)
     b, _ = s.body(PZ.PULL, TURN)
     hand = s.sc(b.world("LeftHand", (0, -0.4, 0)))
@@ -1211,8 +1224,8 @@ def Pin():
     return s.render()
 
 
-def Bulldozer():
-    m = A()
+def Bulldozer(m=None):
+    m = use(m)
     s = Scene(cam_left(scale=30), m)
     b, _ = s.body(PZ.PALM, TURN, x=-0.5)
     cam = s.cam
@@ -1225,8 +1238,8 @@ def Bulldozer():
     return s.render()
 
 
-def SkyLift():
-    m = A()
+def SkyLift(m=None):
+    m = use(m)
     s = Scene(cam_left(scale=30, cy=440), m)
     b, _ = s.body(dict(PZ.SKY, RightShoulder=(-150, 0, -10)), TURN)
     hand = s.sc(b.world("RightHand", (0, -0.4, 0)))
@@ -1243,8 +1256,8 @@ def SkyLift():
     return s.render()
 
 
-def BomberRun():
-    m = A()
+def BomberRun(m=None):
+    m = use(m)
     s = Scene(cam_mid(scale=34, cx=330, cy=420), m)
     cam = s.cam
     for i, xx in enumerate((-8.0, -5.5, -3.0)):
@@ -1257,8 +1270,8 @@ def BomberRun():
     return s.render()
 
 
-def Grapple():
-    m = A()
+def Grapple(m=None):
+    m = use(m)
     s = Scene(cam_left(scale=30, cy=470), m)
     ax, ay = 430, 90
     s.add("back", slab(470, 200, 90, 220, 0, runes=False))
@@ -1266,7 +1279,7 @@ def Grapple():
                     glow=(m.light, (1, 0.5, 0.4), 0.35))
     hand = s.sc(b.world("RightHand", (0, -0.4, 0)))
     s.add("front", m.rope([hand, ((hand[0] + ax) / 2, (hand[1] + ay) / 2), (ax, ay)], 8)
-          + f'<polygon points="{P([(ax - 18, ay + 10), (ax, ay - 26), (ax + 18, ay + 10)])}" fill="url(#arcane_diag)" stroke="{INK}" stroke-width="5"/>'
+          + f'<polygon points="{P([(ax - 18, ay + 10), (ax, ay - 26), (ax + 18, ay + 10)])}" fill="url(#{m.key}_diag)" stroke="{INK}" stroke-width="5"/>'
           + m.burst(ax, ay - 6, 20, 8))
     s.add("back", dotted([(40, 460), (120, 380), (hand[0] - 60, hand[1] + 80)]))
     return s.render()

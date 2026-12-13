@@ -42,10 +42,13 @@ return {
 
 	-- Craft fee by the tier of the ability made (Common .. Mythic). PLACEHOLDER; the 3-Element specials
 	-- (Legendary, Mythic) get their price when each one is made with the owner (W-045, W-051).
-	CraftFee = { 0, 50, 150, 0, 1000, 2500 },
+	-- Epic (tier 4) = the 3-Element Epic crafts brought back by W-056.
+	CraftFee = { 0, 50, 150, 400, 1000, 2500 },
 
-	-- A craft is 2 Elements (W-051); 3 only for the special spells, which aren't built yet.
+	-- A craft is 2 Elements (W-051). 3-Element crafts (W-056) need a 3rd Craft-bench slot, bought once.
 	CraftSlots = 2,
+	MaxCraftSlots = 3,
+	ThirdSlotPrice = 1500, -- PLACEHOLDER Coins (W-056)
 
 	AttackSlots = 4, -- keys 1-4; Block on F; the Punch on left click (W-054)
 

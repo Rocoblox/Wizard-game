@@ -6,12 +6,14 @@
 --   - 16 Elements, bought with Coins (Config.Shop.ElementPrices); Strike, Push and Wind are free starters.
 --     Owning an Element gives the ability it casts alone (Strike: the Punch on left click).
 --   - A craft = 2 owned Elements -> their ability (SpellBook.Recipes), for a Coin fee (Config.Shop.CraftFee).
---     The 3-piece Epic variants are shelved (never craftable); 3-Element specials come later, one by one.
+--   - 3-Element crafts (W-056) need the 3rd Craft-bench slot, bought once (Config.Shop.ThirdSlotPrice). Only the
+--     3-Element spells that are built (in Config.Spells) can be crafted; the rest come in later stages.
 --   - Coins come from hits (Config.Shop.CoinsPerHit) and kills (CoinsPerKill): PlayerSpells.award.
 --
 -- Actions a player can ask for:
 --   BuyElement (elementId)            Elements shop: buy an Element
---   Craft      ({ elementId, ... })   Crafting: 2 owned Elements -> their ability
+--   Craft      ({ elementId, ... })   Crafting: 2 (or 3, with the 3rd slot) owned Elements -> their ability
+--   BuySlot    ()                     Crafting: buy the 3rd Craft-bench slot
 --   Equip      (slot, spellId | nil)  Spellbook: put a known ability in attack slot 1-4 (or clear it)
 --   GiveAll / GiveCoins ()            Studio test runs only (or Config.Shop.TestMode)
 
@@ -36,17 +38,34 @@ type Data = {
 	elements: { [string]: boolean },
 	known: { [string]: boolean },
 	loadout: { [number]: string },
+	slot3: boolean, -- bought the 3rd Craft-bench slot (W-056)
 }
 local data: { [Player]: Data } = {}
 local loaded: { [Player]: boolean } = {} -- true once the saved data was read (only then is it saved back)
 
 local cheats = shop.TestMode or RunService:IsStudio()
 
+-- Can this ability be crafted now? 1-2 Element ones: unless shelved. 3-Element ones (W-056): once built.
+local function craftable(id: string): boolean
+	local s = SpellBook.Spells[id]
+	if not s then
+		return false
+	end
+	if #s.Pieces >= 3 then
+		return spellCfg.List[id] ~= nil
+	end
+	return not s.Shelved
+end
+
 local totalSpells = 0
-for _, s in pairs(SpellBook.Spells) do
-	if not s.Shelved then
+for id in pairs(SpellBook.Spells) do
+	if craftable(id) then
 		totalSpells += 1
 	end
+end
+
+local function craftSlots(d: Data): number
+	return if d.slot3 then shop.MaxCraftSlots else shop.CraftSlots
 end
 
 -- Which attack slot holds this spell (the loadout can have empty slots, so no table.find).
@@ -102,7 +121,9 @@ local function snapshot(player: Player)
 		elements = elements,
 		known = known,
 		loadout = loadout,
-		craftSlots = shop.CraftSlots,
+		craftSlots = craftSlots(d),
+		maxCraftSlots = shop.MaxCraftSlots,
+		slotPrice = shop.ThirdSlotPrice,
 		attackSlots = shop.AttackSlots,
 		totalSpells = totalSpells,
 	}
@@ -136,7 +157,7 @@ local function giveElement(d: Data, elementId: string)
 end
 
 local function newData(): Data
-	local d: Data = { coins = shop.StartCoins, elements = {}, known = { Block = true }, loadout = {} }
+	local d: Data = { coins = shop.StartCoins, elements = {}, known = { Block = true }, loadout = {}, slot3 = false }
 	for _, id in ipairs(shop.StarterElements) do
 		giveElement(d, id)
 	end
@@ -173,12 +194,13 @@ local function toSave(d: Data)
 	for slot = 1, shop.AttackSlots do
 		loadout[slot] = d.loadout[slot] or ""
 	end
-	return { v = 1, coins = d.coins, elements = elements, known = known, loadout = loadout }
+	return { v = 1, coins = d.coins, elements = elements, known = known, loadout = loadout, slot3 = d.slot3 }
 end
 
 local function fromSave(saved): Data
 	local d = newData() -- starters always present, even if the save is older than them
 	d.coins = math.max(0, math.floor(tonumber(saved.coins) or 0))
+	d.slot3 = saved.slot3 == true
 	for _, id in ipairs(saved.elements or {}) do
 		if Pieces.List[id] then
 			giveElement(d, id)
@@ -186,7 +208,7 @@ local function fromSave(saved): Data
 	end
 	for _, id in ipairs(saved.known or {}) do
 		local book = SpellBook.Spells[id]
-		if (book and not book.Shelved) or spellCfg.List[id] then
+		if (book and craftable(id)) or spellCfg.List[id] then
 			d.known[id] = true
 		end
 	end
@@ -315,12 +337,16 @@ function actions.Craft(_player: Player, d: Data, list: any)
 		seen[id] = true
 		table.insert(chosen, id)
 	end
-	if #chosen ~= shop.CraftSlots then
-		return false, "A craft needs " .. shop.CraftSlots .. " Elements."
+	if #chosen < 2 then
+		return false, "A craft needs at least 2 Elements."
+	end
+	if #chosen > craftSlots(d) then
+		return false, if #chosen <= shop.MaxCraftSlots then "Unlock the 3rd craft slot first." else "Too many Elements."
 	end
 	local spellId = SpellBook.Recipes[SpellBook.key(chosen)]
-	if not spellId then
-		return false, "These Elements don't make anything."
+	if not spellId or not craftable(spellId) then
+		return false,
+			if #chosen >= 3 then "These three don't make anything yet." else "These Elements don't make anything."
 	end
 	local book = SpellBook.Spells[spellId]
 	if d.known[spellId] then
@@ -333,6 +359,19 @@ function actions.Craft(_player: Player, d: Data, list: any)
 	d.coins -= fee
 	learn(d, spellId)
 	return true, "You crafted " .. book.Name .. "!", { spell = spellInfo(spellId), new = true }
+end
+
+function actions.BuySlot(_player: Player, d: Data)
+	if d.slot3 then
+		return false, "You already have the 3rd craft slot."
+	end
+	local price = if shop.TestMode then 0 else shop.ThirdSlotPrice
+	if d.coins < price then
+		return false, "You need " .. (price - d.coins) .. " more " .. shop.Currency .. "."
+	end
+	d.coins -= price
+	d.slot3 = true
+	return true, "3rd craft slot unlocked! Now mix three Elements."
 end
 
 function actions.Equip(_player: Player, d: Data, slot: any, spellId: any)
@@ -450,10 +489,10 @@ function PlayerSpells.start()
 	Remotes.GetSpellData.OnServerInvoke = function(player)
 		return data[player] and snapshot(player)
 	end
-	-- Every craftable ability and its 2 Elements, for the Tree page (W-044, W-051); shelved Epics left out.
+	-- Every craftable ability and its Elements, for the Tree page (W-044, W-051, W-056); unbuilt ones left out.
 	local tree = {}
 	for id, s in pairs(SpellBook.Spells) do
-		if not s.Shelved then
+		if craftable(id) then
 			local cfg = spellCfg.List[id]
 			table.insert(tree, {
 				Id = id,

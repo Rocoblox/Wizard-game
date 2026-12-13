@@ -379,13 +379,14 @@ class Lightning(Material):
     glow, light = "#ffe14a", "#ffe14a"
     core, mid, edge, dark = "#ffffff", "#fff07a", "#ffae1a", "#5a3a00"
     tint = (1.0, 0.97, 0.82)
+    spark = "#fff6b0"
 
     def ball_extra(self, x, y, r, dx, dy):
         rnd = self.rnd
         out = ""
         for _ in range(6):
             a = rnd.uniform(0, TAU)
-            out += bolt(jag((x, y), (x + r * 1.9 * math.cos(a), y + r * 1.9 * math.sin(a)), rnd, 4, r * 0.25), 3.5, glow=False)
+            out += bolt(jag((x, y), (x + r * 1.9 * math.cos(a), y + r * 1.9 * math.sin(a)), rnd, 4, r * 0.25), 3.5, color=self.glow, glow=False)
         return out
 
     def ball(self, x, y, r, dx=1.0, dy=0.0, tail=2.2):
@@ -396,7 +397,7 @@ class Lightning(Material):
         c, s_ = math.cos(ang), math.sin(ang)
         pts = [(x + (u * c - v * s_) * r * 1.2, y + (u * s_ + v * c) * r * 1.2) for u, v in shape]
         rnd = self.rnd
-        trail = "".join(bolt(jag((x - c * r * 1.2, y - s_ * r * 1.2 + o), (x - c * r * 4, y - s_ * r * 4 + o * 1.8), rnd, 5, 8), 4, glow=False)
+        trail = "".join(bolt(jag((x - c * r * 1.2, y - s_ * r * 1.2 + o), (x - c * r * 4, y - s_ * r * 4 + o * 1.8), rnd, 5, 8), 4, color=self.glow, glow=False)
                         for o in (-18, 0, 18))
         return (f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r * 1.9:.1f}" fill="{self.glow}" opacity="0.45" filter="url(#blur20)"/>' + trail
                 + f'<polygon points="{P(pts)}" fill="url(#zap_diag)" stroke="{INK}" stroke-width="6" stroke-linejoin="round"/>'
@@ -404,31 +405,31 @@ class Lightning(Material):
 
     def spike(self, x, y, h, w, lean=0.0, scale=1.0):
         rnd = self.rnd
-        return (f'<ellipse cx="{x:.1f}" cy="{y:.1f}" rx="{w * 1.4:.1f}" ry="{w * 0.4:.1f}" fill="#fff6b0" opacity="0.6" filter="url(#blur3)"/>'
-                + bolt(jag((x, y), (x + lean * h * scale, y - h * scale), rnd, 5, w * 0.7), max(3, w * 0.45 * scale), glow=False))
+        return (f'<ellipse cx="{x:.1f}" cy="{y:.1f}" rx="{w * 1.4:.1f}" ry="{w * 0.4:.1f}" fill="{self.spark}" opacity="0.6" filter="url(#blur3)"/>'
+                + bolt(jag((x, y), (x + lean * h * scale, y - h * scale), rnd, 5, w * 0.7), max(3, w * 0.45 * scale), color=self.glow, glow=False))
 
     def stream(self, p0, p1, w):
         rnd = self.rnd
         out = (f'<path d="M{p0[0]:.1f},{p0[1]:.1f} L{p1[0]:.1f},{p1[1]:.1f}" stroke="{self.glow}" stroke-width="{w * 2.4:.1f}" '
                f'opacity="0.35" filter="url(#blur8)" stroke-linecap="round"/>')
         for k, ww in ((0, w * 0.5), (1, w * 0.25), (2, w * 0.2)):
-            out += bolt(jag(p0, p1, rnd, 12, w * 0.6), ww, glow=False)
+            out += bolt(jag(p0, p1, rnd, 12, w * 0.6), ww, color=self.glow, glow=False)
         return out
 
     def rope(self, pts, w):
         rnd = self.rnd
         out = ""
         for i in range(len(pts) - 1):
-            out += bolt(jag(pts[i], pts[i + 1], rnd, 4, w * 0.5), w * 0.55, glow=i == 0)
+            out += bolt(jag(pts[i], pts[i + 1], rnd, 4, w * 0.5), w * 0.55, color=self.glow, glow=i == 0)
         return out
 
     def particle(self, x, y, s):
-        return sparkle(x, y, s, "#fff6b0")
+        return sparkle(x, y, s, self.spark)
 
     def falling(self, x, y, s, dx=-0.35, dy=1.0):  # a lightning strike from the sky to this point
         rnd = self.rnd
-        return (bolt(jag((x + rnd.uniform(-40, 40), -20), (x, y), rnd, 9, 22), s * 0.55)
-                + f'<ellipse cx="{x:.1f}" cy="{y:.1f}" rx="{s * 2.4:.1f}" ry="{s * 0.8:.1f}" fill="#fff6b0" opacity="0.8" filter="url(#blur8)"/>')
+        return (bolt(jag((x + rnd.uniform(-40, 40), -20), (x, y), rnd, 9, 22), s * 0.55, self.glow)
+                + f'<ellipse cx="{x:.1f}" cy="{y:.1f}" rx="{s * 2.4:.1f}" ry="{s * 0.8:.1f}" fill="{self.spark}" opacity="0.8" filter="url(#blur8)"/>')
 
 
 class Wind(Material):
