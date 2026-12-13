@@ -15,7 +15,15 @@
 --   Craft      ({ elementId, ... })   Crafting: 2 (or 3, with the 3rd slot) owned Elements -> their ability
 --   BuySlot    ()                     Crafting: buy the 3rd Craft-bench slot
 --   Equip      (slot, spellId | nil)  Spellbook: put a known ability in attack slot 1-4 (or clear it)
---   GiveAll / GiveCoins ()            Studio test runs only (or Config.Shop.TestMode)
+--   GiveAll / GiveCoins ()            Studio test runs only (or Config.Shop.TestMode). GiveAll =
+--                                     every Element + craftable ability + 3rd slot (MainHud test button)
+--   TestUltimate (id?)                Studio test runs only: a test Legendary (that one, or the next) in the G
+--                                     slot + a full meter
+--                                     (W-067; real players get Legendaries from Trials later, W-060)
+--
+-- The Ultimate slot (G, W-059): one Legendary / Mythic at most (d.ultimate). Its meter is the player attribute
+-- "UltimateMeter" (0..Config.Ultimate.MeterMax), filled by HitService through PlayerSpells.addMeter and kept on
+-- death (it lives on the Player, not the character). Not saved between sessions.
 
 local DataStoreService = game:GetService("DataStoreService")
 local Players = game:GetService("Players")
@@ -32,6 +40,7 @@ local PlayerSpells = {}
 
 local shop = Config.Shop
 local spellCfg = Config.Spells
+local ultCfg = Config.Ultimate
 
 type Data = {
 	coins: number,
@@ -39,6 +48,7 @@ type Data = {
 	known: { [string]: boolean },
 	loadout: { [number]: string },
 	slot3: boolean, -- bought the 3rd Craft-bench slot (W-056)
+	ultimate: string?, -- the Legendary / Mythic in the G slot (W-059)
 }
 local data: { [Player]: Data } = {}
 local loaded: { [Player]: boolean } = {} -- true once the saved data was read (only then is it saved back)
@@ -84,6 +94,12 @@ local function isPlayable(spellId: string): boolean
 	return s ~= nil and s.Category == "Attack"
 end
 
+-- Goes in the Ultimate slot on G (a Legendary or Mythic, W-059).
+local function isUltimate(spellId: string): boolean
+	local s = spellCfg.List[spellId]
+	return s ~= nil and s.Category == "Ultimate"
+end
+
 -- The name players see: the Config DisplayName once a spell is built (so Epics can get a plain name, owner
 -- 2026-12-12), else the SpellBook name.
 local function nameOf(id: string): string
@@ -118,6 +134,7 @@ local function snapshot(player: Player)
 	for slot = 1, shop.AttackSlots do
 		loadout[tostring(slot)] = d.loadout[slot]
 	end
+	loadout.Ultimate = d.ultimate -- the G slot (W-059)
 	local elements = {}
 	for id in pairs(d.elements) do
 		table.insert(elements, id)
@@ -202,7 +219,15 @@ local function toSave(d: Data)
 	for slot = 1, shop.AttackSlots do
 		loadout[slot] = d.loadout[slot] or ""
 	end
-	return { v = 1, coins = d.coins, elements = elements, known = known, loadout = loadout, slot3 = d.slot3 }
+	return {
+		v = 1,
+		coins = d.coins,
+		elements = elements,
+		known = known,
+		loadout = loadout,
+		slot3 = d.slot3,
+		ultimate = d.ultimate,
+	}
 end
 
 local function fromSave(saved): Data
@@ -228,6 +253,10 @@ local function fromSave(saved): Data
 		end
 	end
 	d.loadout = loadout
+	local ult = saved.ultimate
+	if typeof(ult) == "string" and d.known[ult] and isUltimate(ult) then
+		d.ultimate = ult
+	end
 	return d
 end
 
@@ -412,7 +441,43 @@ function actions.GiveAll(_player: Player, d: Data)
 	for _, id in ipairs(Pieces.Order) do
 		giveElement(d, id)
 	end
-	return true, "Every Element unlocked (test)."
+	-- every ability that can be crafted right now, plus the 3rd craft slot
+	local count = 0
+	for id in pairs(SpellBook.Spells) do
+		if craftable(id) and not d.known[id] then
+			learn(d, id)
+			count += 1
+		end
+	end
+	d.slot3 = true
+	return true, "Every Element and ability unlocked (test, +" .. count .. " abilities)."
+end
+
+-- W-067: the Studio-only test grant. The test Legendary goes in the G slot with a full meter.
+-- `wanted` (the Legendary picker, client/LegendPicker.luau): that one, if it is in TestSpells.
+function actions.TestUltimate(player: Player, d: Data, wanted: any)
+	if not cheats then
+		return false, "Test only."
+	end
+	local list = ultCfg.TestSpells or {}
+	local id
+	if typeof(wanted) == "string" then
+		if not table.find(list, wanted) then
+			return false, "Not a test Legendary."
+		end
+		id = wanted
+	else
+		-- each press gives the next test Legendary (the one after the one now on G)
+		local at = table.find(list, d.ultimate) or 0
+		id = list[at % math.max(#list, 1) + 1]
+	end
+	if not id or not isUltimate(id) then
+		return false, "No test Legendary set."
+	end
+	d.known[id] = true
+	d.ultimate = id
+	PlayerSpells.setMeter(player, ultCfg.MeterMax)
+	return true, nameOf(id) .. " on G, meter full (test)."
 end
 
 function actions.GiveCoins(player: Player, _d: Data)
@@ -438,7 +503,36 @@ function PlayerSpells.canCast(player: Player, spellId: string): boolean
 	if spell.Category == "Defence" or spell.Category == "Basic" then
 		return true
 	end
+	if spell.Category == "Ultimate" then
+		return d.ultimate == spellId and PlayerSpells.meterFull(player) -- W-059: only when the meter is full
+	end
 	return slotOf(d, spellId) ~= nil
+end
+
+-- ===== The Ultimate meter (W-059, W-067) =====
+
+function PlayerSpells.getMeter(player: Player): number
+	return player:GetAttribute("UltimateMeter") or 0
+end
+
+function PlayerSpells.setMeter(player: Player, value: number)
+	player:SetAttribute("UltimateMeter", math.clamp(value, 0, ultCfg.MeterMax))
+end
+
+-- Add meter points (HitService: damage dealt / taken). Nothing fills while a Legendary is being cast.
+function PlayerSpells.addMeter(player: Player, amount: number)
+	if amount <= 0 then
+		return
+	end
+	local char = player.Character
+	if char and char:GetAttribute("UltimateCasting") then
+		return
+	end
+	PlayerSpells.setMeter(player, PlayerSpells.getMeter(player) + amount)
+end
+
+function PlayerSpells.meterFull(player: Player): boolean
+	return PlayerSpells.getMeter(player) >= ultCfg.MeterMax - 1e-3
 end
 
 function PlayerSpells.start()
@@ -448,12 +542,16 @@ function PlayerSpells.start()
 			return -- left while loading
 		end
 		data[player] = d
+		PlayerSpells.setMeter(player, 0)
 		push(player)
 		local function onChar(char: Model)
 			local hum = char:WaitForChild("Humanoid", 10) :: Humanoid?
 			if hum then
 				hum.Died:Once(function()
 					onDied(player, char)
+					if not ultCfg.KeepOnDeath then
+						PlayerSpells.setMeter(player, 0)
+					end
 				end)
 			end
 		end

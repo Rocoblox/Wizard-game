@@ -1,0 +1,101 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); offsets already in Roblox axes",
+ "meshes": {
+  "DawnBow": {
+   "size": [
+    1.2807,
+    7.6019,
+    0.8326
+   ],
+   "tris": 2468
+  },
+  "DawnEdge": {
+   "size": [
+    0.4116,
+    6.705,
+    0.7257
+   ],
+   "tris": 1036
+  },
+  "DawnWingL": {
+   "size": [
+    5.8499,
+    2.5576,
+    1.2624
+   ],
+   "tris": 1284
+  },
+  "DawnWingR": {
+   "size": [
+    5.8499,
+    2.5575,
+    1.2624
+   ],
+   "tris": 1284
+  },
+  "DawnArrow": {
+   "size": [
+    0.2787,
+    3.22,
+    0.3218
+   ],
+   "tris": 156
+  },
+  "DawnSun": {
+   "size": [
+    2.08,
+    0.04,
+    2.0484
+   ],
+   "tris": 3312
+  },
+  "DawnSigil": {
+   "size": [
+    2.03,
+    0.012,
+    2.03
+   ],
+   "tris": 6528
+  }
+ },
+ "groups": {
+  "Bow": {
+   "DawnBow": [
+    -0.0,
+    0.0,
+    0.1841
+   ],
+   "DawnEdge": [
+    -0.0,
+    0.0,
+    0.1
+   ]
+  },
+  "WingL": {
+   "DawnWingL": [
+    -3.1522,
+    0.6008,
+    0.8572
+   ]
+  },
+  "WingR": {
+   "DawnWingR": [
+    3.1522,
+    0.6008,
+    0.8572
+   ]
+  }
+ },
+ "points": {
+  "StringTop": [
+   -0.0,
+   3.45,
+   0.32
+  ],
+  "StringBottom": [
+   -0.0,
+   -3.45,
+   0.32
+  ]
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); offsets already in Roblox axes",
+ "meshes": {
+  "FrenzyBlade": {
+   "size": [
+    0.22,
+    3.7584,
+    1.88
+   ],
+   "tris": 768
+  },
+  "FrenzyEdge": {
+   "size": [
+    0.07,
+    2.2573,
+    1.1757
+   ],
+   "tris": 176
+  },
+  "FrenzyHorns": {
+   "size": [
+    1.0959,
+    0.5291,
+    1.6429
+   ],
+   "tris": 928
+  },
+  "FrenzyMark": {
+   "size": [
+    2.09,
+    0.04,
+    2.09
+   ],
+   "tris": 1304
+  }
+ },
+ "groups": {
+  "Blade": {
+   "FrenzyBlade": [
+    -0.0,
+    1.0275,
+    -0.56
+   ],
+   "FrenzyEdge": [
+    -0.0,
+    1.7413,
+    -0.9258
+   ]
+  },
+  "Horns": {
+   "FrenzyHorns": [
+    -0.0,
+    0.6434,
+    0.8302
+   ]
+  }
+ }
+}

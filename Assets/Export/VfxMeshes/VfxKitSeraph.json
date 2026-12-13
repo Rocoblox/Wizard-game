@@ -1,0 +1,202 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); offsets already in Roblox axes",
+ "meshes": {
+  "SeraphBlade": {
+   "size": [
+    1.24,
+    9.8875,
+    0.4256
+   ],
+   "tris": 1798
+  },
+  "SeraphBladeEdge": {
+   "size": [
+    1.33,
+    7.0,
+    0.29
+   ],
+   "tris": 828
+  },
+  "SeraphGuard": {
+   "size": [
+    7.0063,
+    3.5373,
+    0.4
+   ],
+   "tris": 7612
+  },
+  "SeraphWingL": {
+   "size": [
+    7.2188,
+    5.6374,
+    0.9495
+   ],
+   "tris": 4876
+  },
+  "SeraphWingR": {
+   "size": [
+    7.2188,
+    5.6374,
+    0.9705
+   ],
+   "tris": 4876
+  },
+  "SeraphSlab1": {
+   "size": [
+    1.8865,
+    3.137,
+    1.4425
+   ],
+   "tris": 106
+  },
+  "SeraphSeam1": {
+   "size": [
+    0.7035,
+    2.8401,
+    0.9078
+   ],
+   "tris": 324
+  },
+  "SeraphSlab2": {
+   "size": [
+    1.8591,
+    3.5898,
+    1.3863
+   ],
+   "tris": 106
+  },
+  "SeraphSeam2": {
+   "size": [
+    0.7973,
+    3.2498,
+    0.6857
+   ],
+   "tris": 216
+  },
+  "SeraphSlab3": {
+   "size": [
+    1.9865,
+    3.9927,
+    1.3448
+   ],
+   "tris": 106
+  },
+  "SeraphSeam3": {
+   "size": [
+    0.4185,
+    3.5691,
+    1.2284
+   ],
+   "tris": 216
+  },
+  "SeraphHalo": {
+   "size": [
+    2.64,
+    0.05,
+    2.64
+   ],
+   "tris": 2424
+  },
+  "SeraphSigil": {
+   "size": [
+    2.018,
+    0.012,
+    2.018
+   ],
+   "tris": 9520
+  },
+  "SeraphCracks": {
+   "size": [
+    1.8156,
+    0.008,
+    1.833
+   ],
+   "tris": 3474
+  },
+  "SeraphCrown": {
+   "size": [
+    2.2146,
+    3.1965,
+    2.7552
+   ],
+   "tris": 432
+  },
+  "SeraphFeather": {
+   "size": [
+    0.2998,
+    1.0,
+    0.027
+   ],
+   "tris": 92
+  }
+ },
+ "groups": {
+  "Sword": {
+   "SeraphBlade": [
+    -0.0,
+    2.3063,
+    0.0
+   ],
+   "SeraphBladeEdge": [
+    -0.0,
+    3.75,
+    0.0
+   ],
+   "SeraphGuard": [
+    0.0032,
+    1.0465,
+    0.0
+   ]
+  },
+  "WingL": {
+   "SeraphWingL": [
+    -3.6589,
+    -0.0591,
+    0.3618
+   ]
+  },
+  "WingR": {
+   "SeraphWingR": [
+    3.6589,
+    -0.0591,
+    0.3513
+   ]
+  },
+  "Slab1": {
+   "SeraphSlab1": [
+    -0.0467,
+    1.2395,
+    0.0027
+   ],
+   "SeraphSeam1": [
+    -0.6876,
+    1.1328,
+    0.1437
+   ]
+  },
+  "Slab2": {
+   "SeraphSlab2": [
+    -0.0962,
+    1.4451,
+    0.0692
+   ],
+   "SeraphSeam2": [
+    0.4827,
+    1.2633,
+    -0.2809
+   ]
+  },
+  "Slab3": {
+   "SeraphSlab3": [
+    -0.0713,
+    1.6756,
+    -0.0068
+   ],
+   "SeraphSeam3": [
+    -0.2974,
+    1.4997,
+    0.0853
+   ]
+  }
+ }
+}

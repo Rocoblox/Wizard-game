@@ -1,6 +1,7 @@
 -- Client entry point: starts each system on the player's own computer.
 
 require(script.CastPose).start() -- casting poses for every wizard
+require(script.LegendAnim).start() -- full-body Legendary animations (LegendClips)
 require(script.Fx).start() -- spell effects from the server
 require(script.HitReaction).start() -- your own body being pushed / ragdolled
 require(script.IceTrail).start() -- you slide on Ice Slide's trail

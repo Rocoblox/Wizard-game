@@ -1,0 +1,46 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); offsets already in Roblox axes",
+ "meshes": {
+  "ChainsHorns": {
+   "size": [
+    1.1952,
+    0.8222,
+    0.5443
+   ],
+   "tris": 900
+  },
+  "ChainsSigil": {
+   "size": [
+    2.035,
+    0.012,
+    2.035
+   ],
+   "tris": 6632
+  },
+  "ChainsShackle": {
+   "size": [
+    2.8409,
+    0.33,
+    2.4625
+   ],
+   "tris": 1224
+  },
+  "ChainsBarb": {
+   "size": [
+    0.656,
+    1.85,
+    0.7575
+   ],
+   "tris": 108
+  }
+ },
+ "groups": {
+  "Horns": {
+   "ChainsHorns": [
+    -0.0001,
+    0.7975,
+    -0.0862
+   ]
+  }
+ }
+}

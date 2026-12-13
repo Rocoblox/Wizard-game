@@ -217,7 +217,7 @@ local function arcaneUp(data)
 		end
 		light.Brightness = 1.8 + math.sin(age * 9) * 0.5
 	end)
-	Common.sound("WallUp", cf.Position)
+	Common.sound("WallUp", cf.Position, el)
 
 	-- the crash: rear up, topple forward, slam flat and shatter over the ground in front
 	function state.crash(d)
@@ -307,7 +307,7 @@ local function arcaneUp(data)
 			Common.tween(light, 0.3, { Brightness = 0 })
 			Common.light(holder, el.Light, zl * 1.5, 4, 0.5)
 			Common.shake(0.5, 0.3, zone.Position, 45)
-			Common.sound("WallBreak", zone.Position)
+			Common.sound("WallBreak", zone.Position, el)
 		end)
 	end
 	return state

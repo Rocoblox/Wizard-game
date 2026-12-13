@@ -1,0 +1,117 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); offsets already in Roblox axes",
+ "meshes": {
+  "AegisShield": {
+   "size": [
+    2.4,
+    4.2,
+    0.36
+   ],
+   "tris": 280
+  },
+  "AegisShieldTrim": {
+   "size": [
+    2.468,
+    4.2362,
+    0.329
+   ],
+   "tris": 1670
+  },
+  "AegisSword": {
+   "size": [
+    1.1262,
+    2.95,
+    0.2121
+   ],
+   "tris": 1420
+  },
+  "AegisSwordEdge": {
+   "size": [
+    0.4536,
+    2.0058,
+    0.0288
+   ],
+   "tris": 576
+  },
+  "AegisWingL": {
+   "size": [
+    1.6995,
+    2.9548,
+    2.2569
+   ],
+   "tris": 2826
+  },
+  "AegisWingR": {
+   "size": [
+    1.8021,
+    2.9548,
+    2.2378
+   ],
+   "tris": 2826
+  },
+  "AegisDome": {
+   "size": [
+    1.9597,
+    0.9439,
+    1.8854
+   ],
+   "tris": 496
+  },
+  "AegisDomeFrame": {
+   "size": [
+    2.048,
+    0.9979,
+    2.048
+   ],
+   "tris": 1788
+  },
+  "AegisShard": {
+   "size": [
+    0.3374,
+    1.25,
+    0.0951
+   ],
+   "tris": 10
+  }
+ },
+ "groups": {
+  "Shield": {
+   "AegisShield": [
+    -0.0,
+    0.0,
+    -0.11
+   ],
+   "AegisShieldTrim": [
+    -0.0,
+    0.0099,
+    -0.2215
+   ]
+  },
+  "Sword": {
+   "AegisSword": [
+    -0.0,
+    0.845,
+    -0.0125
+   ],
+   "AegisSwordEdge": [
+    -0.0,
+    1.3218,
+    0.0
+   ]
+  },
+  "WingL": {
+   "AegisWingL": [
+    -0.7743,
+    0.4529,
+    0.1456
+   ]
+  },
+  "WingR": {
+   "AegisWingR": [
+    0.7304,
+    0.4529,
+    0.1321
+   ]
+  }
+ }
+}

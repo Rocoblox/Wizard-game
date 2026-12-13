@@ -25,7 +25,7 @@ function Hook.muzzle(origin: Vector3, dir: Vector3, el, _data)
 		SpreadAngle = Vector2.new(30, 30),
 		EmissionDirection = Enum.NormalId.Front,
 	})
-	Common.sound("HookCast", origin)
+	Common.sound("HookCast", origin, el)
 end
 
 function Hook.make(origin: Vector3, dir: Vector3, el, data)
@@ -219,7 +219,7 @@ function Hook.impact(data, el, _entry)
 		local out = (CFrame.lookAt(point, point + normal) * CFrame.Angles(math.random() - 0.5, math.random() - 0.5, 0)).LookVector
 		Common.arc(point, point + out * 3, el.Secondary, 0.1, 0.1, nil, 4)
 	end
-	Common.sound(if data.victim then "HookGrab" else "HookMiss", point)
+	Common.sound(if data.victim then "HookGrab" else "HookMiss", point, el)
 end
 
 return Hook

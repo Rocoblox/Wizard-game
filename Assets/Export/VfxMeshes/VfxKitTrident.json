@@ -1,0 +1,99 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); offsets already in Roblox axes",
+ "meshes": {
+  "TridentHaft": {
+   "size": [
+    0.4845,
+    7.1,
+    0.4845
+   ],
+   "tris": 2480
+  },
+  "TridentHead": {
+   "size": [
+    1.7831,
+    2.9,
+    0.3
+   ],
+   "tris": 1112
+  },
+  "TridentEdge": {
+   "size": [
+    1.7067,
+    2.5602,
+    0.0951
+   ],
+   "tris": 970
+  },
+  "TridentCrown": {
+   "size": [
+    1.2523,
+    1.0979,
+    1.241
+   ],
+   "tris": 2046
+  },
+  "TridentVent": {
+   "size": [
+    3.0,
+    0.7882,
+    3.0
+   ],
+   "tris": 224
+  },
+  "TridentVentGlow": {
+   "size": [
+    3.0719,
+    0.7534,
+    2.9566
+   ],
+   "tris": 276
+  },
+  "TridentSigil": {
+   "size": [
+    2.0998,
+    0.012,
+    2.0718
+   ],
+   "tris": 6528
+  }
+ },
+ "groups": {
+  "Trident": {
+   "TridentHaft": [
+    -0.0,
+    -0.15,
+    0.0
+   ],
+   "TridentHead": [
+    -0.0,
+    4.7,
+    0.0
+   ],
+   "TridentEdge": [
+    -0.0,
+    4.8199,
+    -0.0604
+   ]
+  },
+  "Crown": {
+   "TridentCrown": [
+    -0.0012,
+    0.8889,
+    -0.0597
+   ]
+  },
+  "Vent": {
+   "TridentVent": [
+    -0.0,
+    0.3941,
+    0.0
+   ],
+   "TridentVentGlow": [
+    -0.0097,
+    0.3889,
+    -0.0167
+   ]
+  }
+ }
+}

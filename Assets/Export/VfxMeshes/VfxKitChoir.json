@@ -1,0 +1,43 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); offsets already in Roblox axes",
+ "meshes": {
+  "ChoirBlade": {
+   "size": [
+    0.9125,
+    5.46,
+    0.2
+   ],
+   "tris": 1180
+  },
+  "ChoirEdge": {
+   "size": [
+    0.5496,
+    4.3102,
+    0.156
+   ],
+   "tris": 1584
+  },
+  "ChoirMark": {
+   "size": [
+    2.08,
+    0.04,
+    2.08
+   ],
+   "tris": 1324
+  }
+ },
+ "groups": {
+  "Blade": {
+   "ChoirBlade": [
+    -0.0,
+    1.99,
+    0.0
+   ],
+   "ChoirEdge": [
+    -0.0416,
+    2.5679,
+    0.0
+   ]
+  }
+ }
+}

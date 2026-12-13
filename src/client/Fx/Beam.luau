@@ -130,7 +130,7 @@ function BeamFx.cast(data)
 		Transparency = 0.5,
 	})
 	Common.tween(glowBall, spell.WindUp, { Size = Vector3.one * 2.6 })
-	Common.sound("BeamCharge", root)
+	Common.sound("BeamCharge", root, el)
 
 	-- 2. the beam
 	local startPart = Common.part({ Size = Vector3.one * 0.2, Transparency = 1, CFrame = CFrame.new(startPos()) })
@@ -229,7 +229,7 @@ function BeamFx.cast(data)
 			)
 			light.Brightness = 4
 			startLight.Brightness = 3
-			Common.sound("BeamFire", root)
+			Common.sound("BeamFire", root, el)
 		end
 		if firing then
 			local hit = workspace:Spherecast(s, spell.Radius * 0.5, dir * spell.Range, params)

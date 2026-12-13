@@ -1,0 +1,22 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); offsets already in Roblox axes",
+ "meshes": {
+  "HaloRing": {
+   "size": [
+    1.9948,
+    0.14,
+    1.9948
+   ],
+   "tris": 2592
+  },
+  "HaloFire": {
+   "size": [
+    1.9874,
+    0.124,
+    1.9874
+   ],
+   "tris": 3336
+  }
+ },
+ "groups": {}
+}

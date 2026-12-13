@@ -22,7 +22,8 @@ local downAt: { [Model]: number } = setmetatable({}, { __mode = "k" }) :: any --
 -- FLING_GRACE: the hit that knocked you down may still add its own follow-up throw for this long.
 local FLING_GRACE = 0.15
 function RagdollService.isProtected(char: Model): boolean
-	return char:GetAttribute("Ragdolled") == true
+	-- (also while casting a Legendary / Mythic: nothing touches the caster, W-064)
+	return char:GetAttribute("Ragdolled") == true or char:GetAttribute("UltimateCasting") == true
 		or (char:GetAttribute("DomeUntil") or 0) > workspace:GetServerTimeNow()
 end
 
@@ -99,6 +100,9 @@ function RagdollService.knock(
 		return
 	end
 	if not selfMove then
+		if char:GetAttribute("UltimateCasting") then
+			return -- casting a Legendary / Mythic: can't be moved or ragdolled (W-064)
+		end
 		if (char:GetAttribute("DomeUntil") or 0) > now() then
 			return -- inside their own Dome: nothing moves them
 		end

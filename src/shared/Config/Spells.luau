@@ -386,6 +386,487 @@ Spells.Effects = {
 }
 
 Spells.List = {
+	-- ===== Legendaries (vault W-059, W-063 – W-067; design: Wizard Legendary Abilities.md) =====
+	-- Category "Ultimate": the single Legendary / Mythic slot on G (Config.Ultimate), cast when the meter is full.
+	-- The caster can't be hurt while casting (ImmuneTime s); hits ignore the down-shield but one cast deals at most
+	-- Config.Ultimate.DamageCapPerCast to one player.
+	-- A1 Seraph's Verdict (Angel, greatsword, area clear): rise, gold warning ring, dive, a rock wave racing from
+	-- the centre to the edge (server Forms/SeraphVerdict.luau, client Fx/SeraphsVerdict.luau). Stage 2 = how it
+	-- plays; stage 3 = its look (sword, wings, halo, Blender rock). All numbers PLACEHOLDER.
+	SeraphsVerdict = {
+		DisplayName = "Seraph's Verdict",
+		Summary = "Rise on light wings and drive a giant sword down: a ring of light blasts everyone inside.", -- one line for the test Legendary picker (client/LegendPicker.luau)
+		Icon = "⚔️",
+		Category = "Ultimate",
+		Legendary = "Angel",
+		Form = "SeraphVerdict",
+		Pose = "Legendary", -- no CastPose: its own full-body animation (client LegendAnim + LegendClips.Seraph)
+		Source = "Ground",
+		Element = "Light",
+		Cooldown = 1, -- the meter is the real gate
+		-- Owner 2026-12-13: the whole cast 1-2 s longer, with more time to run out of the ring. Impact now 3.07 s after
+		-- the press (was 1.65); the warning ring shows 2.17 s before it (was 1.25). PLACEHOLDER
+		WindUp = 0.9, -- the sword is summoned: hand raised to the sky, light gathers, the sword forms, a flourish
+		RiseTime = 1.0, -- up into the air, arms and wings spread; the warning ring shows from here
+		RiseHeight = 12, -- studs
+		HoverTime = 0.95, -- sword raised overhead in both hands, energy swirling, coiling for the dive
+		DiveTime = 0.22, -- down onto the ring's centre with an overhead swing
+		Busy = 3.4, -- after the charge: rise + hover + dive + wave + the kneeling landing and getting up
+		ImmuneTime = 3.9, -- seconds the caster can't be touched from the press (W-064): charge to end of wave
+		Radius = 26, -- studs: the gold ring
+		InnerRadius = 10, -- studs: Damage inside, EdgeDamage outside
+		Damage = 28, -- W-065 (never above 35)
+		EdgeDamage = 22,
+		HitHeight = 10, -- studs above the ground the wave still reaches (a jump doesn't dodge it)
+		WaveTime = 0.45, -- seconds for the wave to race from the centre to the edge (W-066)
+		RockStay = 4, -- seconds the risen rock stays (W-066)
+		Knockback = { Push = 200, Up = 64, Ragdoll = 2.0, Tumble = "Flip", PushTime = 0 }, -- ~20-30 studs back
+		Reaction = "Flinch",
+	},
+	-- Legendary D1 (vault Wizard Legendary Abilities.md "Legendary 2", W-068): Demon, black-iron war scythe, group pull.
+	-- The caster floats, a dark circle warns, a full-turn sweep closes a wave from the edge to the centre that yanks
+	-- everyone it passes in to the caster, then the scythe is driven into the ground: the reap. All PLACEHOLDER.
+	ReapersHarvest = {
+		DisplayName = "Reaper's Harvest",
+		Summary = "Float up as a smoke demon, sweep the scythe to pull everyone in, then reap them into the air.", -- one line for the test Legendary picker (client/LegendPicker.luau)
+		Icon = "🌑",
+		Category = "Ultimate",
+		Legendary = "Demon",
+		Form = "ReaperHarvest",
+		Pose = "Legendary", -- its own full-body animation (client LegendAnim + LegendClips.Reaper)
+		Source = "Ground",
+		Element = "Shadow",
+		Cooldown = 1, -- the meter is the real gate
+		WindUp = 0.9, -- smoke and molten iron pour up into the hands and harden into the scythe
+		RiseTime = 0.8, -- float up, smoke wings unfold; the dark circle shows from here (2 s before the sweep)
+		RiseHeight = 4, -- studs
+		HoverTime = 1.2, -- the scythe drawn back, coiling; ash and wisps spiral in
+		SweepTime = 0.5, -- the full-turn sweep: the wave closes from Radius to the centre in this time
+		ReapDelay = 0.35, -- after the sweep: down and the scythe into the ground (the yanked land meanwhile)
+		Busy = 3.4, -- after the charge: rise + hover + sweep + reap + getting up
+		ImmuneTime = 4.6, -- from the press to just after the reap (W-064)
+		Radius = 28, -- studs: the dark circle
+		PullStop = 4, -- studs from the centre a yanked body lands
+		PullFlight = 0.45, -- seconds a yanked body flies
+		PullDamage = 6, -- W-065: yank + reap stay at 30, under the 35 cap
+		ReapRadius = 10, -- studs: the reap hits everything this close to the centre
+		Damage = 24, -- the reap
+		HitHeight = 10, -- studs above the ground the wave still reaches
+		LeftoverStay = 4, -- seconds the ash spiral and red cracks stay (W-066)
+		Knockback = { Push = 40, Up = 75, Ragdoll = 1.8, Tumble = "Flip", PushTime = 0 }, -- the reap: up and a bit out
+		Reaction = "Flinch",
+	},
+	-- ===== Legendary batch 1 (W-069; vault Wizard Legendary Abilities.md "Batch 1"). All numbers PLACEHOLDER =====
+	-- A2 Heaven's Lance (Angel, spear of light, long-range snipe): the point under the mouse at the press is locked;
+	-- a blue-white circle warns there; the spear is thrown and strikes it (server Forms/HeavensLance.luau, client
+	-- Fx/HeavensLance.luau).
+	HeavensLance = {
+		DisplayName = "Heaven's Lance",
+		Summary = "Aim a spear of light at a far spot, throw it, and a huge bolt strikes there.", -- one line for the test Legendary picker (client/LegendPicker.luau)
+		Icon = "🔱",
+		Category = "Ultimate",
+		Legendary = "Angel",
+		Form = "HeavensLance",
+		Pose = "Legendary", -- its own full-body animation (client LegendAnim + LegendClips.Lance)
+		Source = "Ground",
+		Element = "Light",
+		Cooldown = 1,
+		WindUp = 0.8, -- lightning into the raised hand, the spear forms, wings and visor
+		AimTime = 1.5, -- the target circle shows; the caster aims and draws back (the warning: 1.75 s with the flight)
+		FlightTime = 0.25, -- the spear's flight to the circle
+		ArcHeight = 14, -- studs the spear's flight rises in the middle
+		Busy = 2.6, -- after the charge: aim + flight + the follow-through
+		ImmuneTime = 3.0, -- from the press to just after the strike (W-064)
+		MinRange = 20, -- studs: a closer aim is pushed out to this
+		MaxRange = 140, -- studs: a further aim is pulled in to this
+		Radius = 9, -- studs: the strike circle
+		Damage = 30, -- one big hit (W-065: never above 35)
+		HitHeight = 12, -- studs above the ground the strike still reaches
+		LeftoverStay = 4, -- seconds the crater glow and the fading light pillar stay (W-066)
+		Knockback = { Push = 14, Up = 58, Ragdoll = 1.4, Tumble = "Flip", PushTime = 0 }, -- a small knock-up
+		Reaction = "Flinch",
+	},
+	-- D4 Cleaver of Ruin (Demon, great axe, divide the arena): a glowing line races forward along the aim; the axe is
+	-- chopped into the ground; the fissure tears along the line hitting those on it, and a lava wall rises along it
+	-- that nobody can cross for WallStay s (server Forms/CleaverRuin.luau, client Fx/CleaverOfRuin.luau).
+	CleaverOfRuin = {
+		DisplayName = "Cleaver of Ruin",
+		Summary = "Chop a great axe into the ground: a fissure tears forward and a lava wall splits the arena.", -- one line for the test Legendary picker (client/LegendPicker.luau)
+		Icon = "🪓",
+		Category = "Ultimate",
+		Legendary = "Demon",
+		Form = "CleaverRuin",
+		Pose = "Legendary", -- LegendClips.Cleaver
+		Source = "Ground",
+		Element = "Fire",
+		Cooldown = 1,
+		WindUp = 0.9, -- magma pours up into the hands and cools into the axe; ram horns
+		WarnTime = 1.3, -- the line races out and glows; the axe raised overhead
+		ChopTime = 0.25, -- a small leap and the chop into the ground
+		TearTime = 0.4, -- the fissure races from the caster to the line's end
+		Busy = 2.9, -- after the charge
+		ImmuneTime = 3.2,
+		Length = 60, -- studs of the line
+		Width = 7, -- studs: the line's width (hit: within Width / 2 + 1 of its middle)
+		Start = 4, -- studs in front of the caster the line starts
+		Damage = 26,
+		HitHeight = 10,
+		WallHeight = 12, -- studs (the wall mesh is 12 high, 6 long, 3 thick per segment)
+		WallThick = 3,
+		WallRise = 0.3, -- seconds a wall segment takes to rise once the tear has passed it
+		WallStay = 4, -- seconds it stands (W-066), then cools, cracks and sinks
+		Knockback = { Push = 70, Up = 55, Ragdoll = 1.6, Tumble = "Flip", PushTime = 0 }, -- sideways off the line
+		Reaction = "Flinch",
+	},
+	-- A4 Throne Hammer (Angel, warhammer, engage / gap-closer): the point under the mouse is locked; a landing ring
+	-- warns there; the caster leaps and flies to it and slams down; a wave from the centre stuns everyone in the ring
+	-- (server Forms/ThroneHammer.luau, client Fx/ThroneHammer.luau). The caster ends the cast at the landing point.
+	ThroneHammer = {
+		DisplayName = "Throne Hammer",
+		Summary = "Leap to a spot with a storm hammer and slam down: a shockwave stuns everyone in the ring.", -- one line for the test Legendary picker (client/LegendPicker.luau)
+		Icon = "🔨",
+		Category = "Ultimate",
+		Legendary = "Angel",
+		Form = "ThroneHammer",
+		Pose = "Legendary", -- LegendClips.Hammer
+		Source = "Ground",
+		Element = "Lightning",
+		Cooldown = 1,
+		WindUp = 0.8, -- storm light gathers, the hammer forms with a thunder crack; wings and storm halo
+		CrouchTime = 0.25, -- a crouch before the leap; the landing ring shows from here
+		FlightTime = 1.3, -- the leap to the ring
+		ApexHeight = 24, -- studs above the higher end the leap rises
+		Busy = 2.5, -- after the charge
+		ImmuneTime = 2.9,
+		MinRange = 15,
+		MaxRange = 80,
+		Radius = 14, -- studs: the landing ring
+		WaveTime = 0.3, -- seconds the wave races from the centre to the edge (W-066)
+		Damage = 24,
+		StunTime = 1.2, -- seconds the legs are locked (can't walk or jump, can still cast)
+		HitHeight = 10,
+		LeftoverStay = 4,
+		Reaction = "Flinch",
+	},
+	-- D3 Infernal Frenzy (Demon, twin blades, assassin): up to MaxTargets enemies in Reach that the caster can see are
+	-- marked; the caster dashes from one to the next, slashing each once, then dashes back (server
+	-- Forms/InfernalFrenzy.luau, client Fx/InfernalFrenzy.luau). A target out of Reach of the start when their turn
+	-- comes is skipped.
+	InfernalFrenzy = {
+		DisplayName = "Infernal Frenzy",
+		Summary = "Mark up to 5 enemies nearby, dash to each with twin fire blades, then dash back.", -- one line for the test Legendary picker (client/LegendPicker.luau)
+		Icon = "🗡️",
+		Category = "Ultimate",
+		Legendary = "Demon",
+		Form = "InfernalFrenzy",
+		Pose = "Legendary", -- LegendClips.Frenzy
+		Source = "Ground",
+		Element = "Fire",
+		Cooldown = 1,
+		WindUp = 0.7, -- fire up both arms hardens into the blades; horns, a tail of fire
+		MarkTime = 1.0, -- the marks over the targets and the reach ring; a low crouch
+		DashTime = 0.16, -- seconds per dash
+		SlashTime = 0.12, -- seconds held after each slash
+		ReturnTime = 0.25, -- the dash back to the start
+		Busy = 3.2, -- after the charge (enough for MaxTargets)
+		ImmuneTime = 3.5,
+		Reach = 40, -- studs from the start point
+		MaxTargets = 5,
+		StopShort = 2.5, -- studs short of the target a dash stops
+		Damage = 26, -- each target once (W-065)
+		HitHeight = 12,
+		Knockback = { Push = 50, Up = 38, Ragdoll = 1.2, Tumble = "Flip", PushTime = 0 }, -- knocked aside
+		Reaction = "Flinch",
+	},
+	-- ===== Legendary batch 2 (W-070): vault Wizard Legendary Abilities.md "Batch 2". All numbers PLACEHOLDER =====
+	-- D2 Chains of the Abyss (Demon, chains, lockdown): red cracks spread over a circle at the point under the mouse;
+	-- black chains burst up and bind everyone inside (rooted, can still cast), then drag them down (server
+	-- Forms/ChainsAbyss.luau, client Fx/ChainsOfTheAbyss.luau).
+	ChainsOfTheAbyss = {
+		DisplayName = "Chains of the Abyss",
+		Summary = "Red cracks spread at a spot; chains burst up, root everyone inside, then drag them down.", -- one line for the test Legendary picker (client/LegendPicker.luau)
+		Icon = "⛓️",
+		Category = "Ultimate",
+		Legendary = "Demon",
+		Form = "ChainsAbyss",
+		Pose = "Legendary", -- LegendClips.Chains
+		Source = "Ground",
+		Element = "Earth",
+		Cooldown = 1,
+		WindUp = 0.8, -- red cracks at the feet, chains coil up the arms; horns
+		WarnTime = 1.4, -- the cracks spread over the circle; chained fists raised (the warning)
+		DragDelay = 1.2, -- seconds from the bind to the drag down
+		Busy = 3.2, -- after the charge: warning + bind + drag + a settle
+		ImmuneTime = 3.6, -- from the press to just after the drag (W-064)
+		MinRange = 12,
+		MaxRange = 45,
+		Radius = 15, -- studs: the cracked circle
+		BindDamage = 8, -- the chains wrapping (a small hit)
+		RootTime = 1.6, -- seconds rooted (can't walk or jump, can still cast)
+		DragDamage = 20, -- the drag down (28 in all, W-065)
+		HitHeight = 10,
+		DragKnock = { Push = 4, Up = 0, Ragdoll = 1.0, PushTime = 0 }, -- the drag: knocked flat, not thrown (the bind
+		-- itself has no push: no Knockback on this spell)
+		LeftoverStay = 4,
+		Reaction = "Flinch",
+	},
+	-- A3 Dawnbreaker (Angel, great bow, zone denial): a volley loosed at the sky; light arrows rain into a circle at
+	-- the point under the mouse for RainTime s, a small hit every TickEvery s to anyone inside (server
+	-- Forms/Dawnbreaker.luau, client Fx/Dawnbreaker.luau). The caster is free once the volley is loosed.
+	Dawnbreaker = {
+		DisplayName = "Dawnbreaker",
+		Summary = "Loose a volley at the sky: light arrows rain on a big circle for a few seconds.", -- one line for the test Legendary picker (client/LegendPicker.luau)
+		Icon = "🏹",
+		Category = "Ultimate",
+		Legendary = "Angel",
+		Form = "Dawnbreaker",
+		Pose = "Legendary", -- LegendClips.Dawn
+		Source = "Ground",
+		Element = "Light",
+		Cooldown = 1,
+		WindUp = 0.8, -- dawn light, the bow draws itself out of light lines; light-line wings, a sun disc
+		DrawTime = 1.0, -- the circle shows; the bow drawn up at the sky; loosed at the end
+		Busy = 1.25, -- after the charge: the draw and the loose (then free while it rains)
+		ImmuneTime = 2.0, -- from the press to the loose (W-064)
+		MinRange = 20,
+		MaxRange = 100,
+		Radius = 18, -- studs: the rain circle
+		RainTime = 3.5, -- seconds the arrows fall
+		TickEvery = 0.5, -- seconds between hits
+		TickDamage = 5, -- each hit (7 at most: 35, W-065)
+		HitHeight = 14,
+		LeftoverStay = 2,
+		Reaction = "Flinch",
+	},
+	-- D5 Brimstone Trident (Demon, trident, launcher): a ring of steaming vents cracks open at the point under the
+	-- mouse; the trident is driven into the ground and fire geysers throw everyone inside high into the air (server
+	-- Forms/BrimstoneTrident.luau, client Fx/BrimstoneTrident.luau).
+	BrimstoneTrident = {
+		DisplayName = "Brimstone Trident",
+		Summary = "A ring of steaming vents cracks open; fire geysers throw everyone inside high into the air.", -- one line for the test Legendary picker (client/LegendPicker.luau)
+		Icon = "🔱",
+		Category = "Ultimate",
+		Legendary = "Demon",
+		Form = "BrimstoneTrident",
+		Pose = "Legendary", -- LegendClips.Trident
+		Source = "Ground",
+		Element = "Fire",
+		Cooldown = 1,
+		WindUp = 0.8, -- lava drips upward into the hand and hardens into the trident; a crown of horns
+		WarnTime = 1.3, -- the vents crack open and steam, brighter toward the blast; the trident raised
+		Busy = 1.9, -- after the charge: the warning, the plunge and a hold
+		ImmuneTime = 2.5, -- from the press to just after the eruption (W-064)
+		MinRange = 14,
+		MaxRange = 50,
+		Radius = 12, -- studs: the ring of vents
+		Damage = 22,
+		HitHeight = 10,
+		Knockback = { Push = 6, Up = 95, Ragdoll = 2.0, Tumble = "Flip", PushTime = 0 }, -- thrown high, helpless
+		LeftoverStay = 4,
+		Reaction = "Flinch",
+	},
+	-- A6 Choir of Blades (Angel, a ring of feather-swords, multi-target): the caster rises; up to MaxTargets bodies
+	-- within Reach that the caster can see are marked, then one blade flies at each (server Forms/ChoirBlades.luau,
+	-- client Fx/ChoirOfBlades.luau). A target behind a wall at the launch: the blade strikes the wall.
+	ChoirOfBlades = {
+		DisplayName = "Choir of Blades",
+		Summary = "Rise with a ring of feather-swords; up to 4 enemies you can see are marked, then each is struck.", -- one line for the test Legendary picker (client/LegendPicker.luau)
+		Icon = "🪶",
+		Category = "Ultimate",
+		Legendary = "Angel",
+		Form = "ChoirBlades",
+		Pose = "Legendary", -- LegendClips.Choir
+		Source = "Ground",
+		Element = "Light",
+		Cooldown = 1,
+		WindUp = 0.8, -- the caster rises; the blades form one by one in a ring behind them
+		MarkTime = 1.2, -- the marks over the targets; the ring turns faster
+		FlightTime = 0.35, -- a blade's flight to its target
+		Busy = 2.0, -- after the charge: the marks, the launch and a settle
+		ImmuneTime = 2.5, -- from the press to just after the blades land (W-064)
+		Rise = 3, -- studs the caster floats up
+		Reach = 50,
+		MaxTargets = 4,
+		Damage = 28,
+		HitHeight = 12,
+		Knockback = { Push = 40, Up = 25, Ragdoll = 1.0, Tumble = "Blast", PushTime = 0 },
+		Reaction = "Flinch",
+	},
+	-- ===== Legendary batch 3 (W-071): vault Wizard Legendary Abilities.md "Batch 3". All numbers PLACEHOLDER =====
+	-- A7 Halo of Judgement (Angel, a giant saw-toothed halo thrown like a chakram): a white line warns along the aim;
+	-- the halo flies out, hangs, and comes back to the caster, cutting through walls and everyone on its line both
+	-- ways (server Forms/HaloJudgement.luau, client Fx/HaloOfJudgement.luau).
+	HaloOfJudgement = {
+		DisplayName = "Halo of Judgement",
+		Summary = "Throw a giant blazing halo along a line; it cuts through walls and everyone in its path, then comes back.",
+		Icon = "⭕",
+		Category = "Ultimate",
+		Legendary = "Angel",
+		Form = "HaloJudgement",
+		Pose = "Legendary", -- LegendClips.Halo
+		Source = "Ground",
+		Element = "Light",
+		Cooldown = 1,
+		WindUp = 0.8, -- the halo forms over the head and grows, held overhead
+		WarnTime = 1.0, -- the white line along the locked aim; the halo drawn back to throw
+		OutTime = 0.55, -- the flight out
+		HangTime = 0.15, -- spinning in place at the far end
+		BackTime = 0.55, -- the flight back to the caster
+		Busy = 2.4, -- after the charge: warn, the flight both ways and a catch
+		ImmuneTime = 1.9, -- from the press to the throw (W-064)
+		Reach = 70, -- studs along the aim
+		Width = 4, -- studs from the line that count as on it
+		HitHeight = 8,
+		Damage = 14, -- per pass: out and back (28 in all)
+		BreakPower = 3, -- what the halo breaks on its line (ArenaBreak.line)
+		LineStay = 3, -- s the burnt cut stays on the ground
+		Knockback = { Push = 22, Up = 14, Ragdoll = 0.8, Tumble = "Blast", PushTime = 0 }, -- knocked aside
+		Reaction = "Flinch",
+	},
+	-- D6 Hellfire Lash (Demon, a burning bone whip, grab and launch): the nearest player in a narrow cone in front is
+	-- lashed, yanked in front of the caster, then launched by a second crack (server Forms/HellfireLash.luau, client
+	-- Fx/HellfireLash.luau).
+	HellfireLash = {
+		DisplayName = "Hellfire Lash",
+		Summary = "Crack a burning whip at the nearest enemy in front of you, yank them in, then launch them sky-high.",
+		Icon = "🔥",
+		Category = "Ultimate",
+		Legendary = "Demon",
+		Form = "HellfireLash",
+		Pose = "Legendary", -- LegendClips.Lash
+		Source = "Ground",
+		Element = "Fire",
+		Cooldown = 1,
+		WindUp = 0.7, -- the whip forms; bat wings open; the whip swirls overhead
+		AimTime = 1.0, -- a burning aim line to the chosen target
+		YankTime = 0.35, -- the target is dragged to YankStop studs in front of the caster
+		LaunchDelay = 0.1, -- after the drag: the second crack
+		Busy = 2.0,
+		ImmuneTime = 1.8, -- from the press to the crack (W-064)
+		Reach = 45,
+		ConeAngle = 12, -- degrees either side of the aim
+		YankStop = 5,
+		CrackDamage = 8,
+		Damage = 20, -- the launch
+		TrailStay = 2.5, -- s the burning line on the ground stays
+		Knockback = { Push = 75, Up = 45, Ragdoll = 1.8, Tumble = "Blast", PushTime = 0 }, -- the launch
+		Reaction = "Flinch",
+	},
+	-- A8 Mercy's Radiance (Angel, a sceptre, a wide cone of light): the angel raises the sceptre, a fan of light warns
+	-- in front, then a blinding wave sweeps out: everyone in it is hurt, dazzled (white screen) and shoved back; the
+	-- caster heals (server Forms/MercyRadiance.luau, client Fx/MercysRadiance.luau).
+	MercysRadiance = {
+		DisplayName = "Mercy's Radiance",
+		Summary = "Raise a sceptre and sweep a wide cone with blinding light: enemies are hurt, blinded and pushed back; you heal.",
+		Icon = "🌟",
+		Category = "Ultimate",
+		Legendary = "Angel",
+		Form = "MercyRadiance",
+		Pose = "Legendary", -- LegendClips.Mercy
+		Source = "Ground",
+		Element = "Light",
+		Cooldown = 1,
+		WindUp = 0.8, -- the sceptre forms in a burst of petals; sky wings open
+		WarnTime = 1.2, -- the fan of light on the ground in front, brightening
+		WaveTime = 0.3, -- the wave sweeping out to Length
+		Busy = 2.2,
+		ImmuneTime = 2.1, -- from the press to the wave (W-064)
+		Length = 32,
+		ConeAngle = 80, -- degrees, full width
+		HitHeight = 10,
+		Damage = 12,
+		DazzleTime = 3, -- s of white screen (ShadowVision's Dazzle, a longer one)
+		Heal = 15, -- HP the caster gets back when the wave goes out
+		Knockback = { Push = 18, Up = 10, Ragdoll = 0.6, Tumble = "Blast", PushTime = 0 }, -- shoved back
+		Reaction = "Flinch",
+	},
+	-- D7 Pact of Embers (Demon, a cursed dagger, a spreading curse): a thrown dagger brands the first body it hits;
+	-- a fuse ring ticks round them, then the brand bursts and hits everyone near them (server Forms/PactEmbers.luau,
+	-- client Fx/PactOfEmbers.luau).
+	PactOfEmbers = {
+		DisplayName = "Pact of Embers",
+		Summary = "Throw a cursed dagger; whoever it hits is branded and soon bursts into flame, hurting everyone near them.",
+		Icon = "🗡️",
+		Category = "Ultimate",
+		Legendary = "Demon",
+		Form = "PactEmbers",
+		Pose = "Legendary", -- LegendClips.Pact
+		Source = "Ground",
+		Element = "Fire",
+		Cooldown = 1,
+		WindUp = 0.7, -- the dagger forms in the hand; a horn and a half-mask burn on
+		Speed = 110, -- studs/s
+		Range = 80,
+		HitRadius = 2.5,
+		Busy = 0.6, -- after the throw (the caster is free while the fuse burns)
+		ImmuneTime = 0.9, -- from the press to just after the throw (W-064)
+		MarkDamage = 6,
+		FuseTime = 2.2, -- the ticking ring round the branded body
+		SpreadRadius = 12, -- the burst: everyone within this of the branded body
+		HitHeight = 8,
+		Damage = 22, -- the burst (the branded body too)
+		Knockback = { Push = 35, Up = 35, Ragdoll = 1.4, Tumble = "Blast", PushTime = 0 }, -- thrown out of the burst
+		Reaction = "Flinch",
+	},
+	-- A5 Aegis Sanctum (Angel, a tower shield and short sword, a dome that stops spells then bursts): vault Wizard
+	-- Legendary Abilities.md "Batch 4", W-072 (server Forms/AegisSanctum.luau, client Fx/AegisSanctum.luau). All
+	-- numbers PLACEHOLDER.
+	AegisSanctum = {
+		DisplayName = "Aegis Sanctum",
+		Summary = "Plant your shield: a dome of light stops every enemy spell, then shatters and throws everyone back.",
+		Icon = "🛡️",
+		Category = "Ultimate",
+		Legendary = "Angel",
+		Form = "AegisSanctum",
+		Pose = "Legendary", -- LegendClips.Aegis
+		Source = "Ground",
+		Element = "Light",
+		Cooldown = 1,
+		WindUp = 0.8, -- shield and sword form, the wings wrap forward
+		RiseTime = 0.4, -- the dome rising from the ground
+		HoldTime = 3, -- the dome stands (the caster can't walk; enemy spells are stopped on it)
+		GlowTime = 0.8, -- the last part of the hold: the edge glows brighter (the warning)
+		Busy = 3.6, -- after the charge: rise, hold and the burst
+		ImmuneTime = 1.3, -- from the press until the dome is up (then the dome itself protects, W-034 Dome)
+		Radius = 14, -- the dome
+		DomeFx = "AegisSanctum", -- a spell it stops splashes on its glass (DeflectService.deflected)
+		RiseDamage = 6, -- enemies inside as it rises: hit and shoved out past its edge
+		RiseKnock = { Push = 55, Up = 22, Ragdoll = 1, Tumble = "Blast", PushTime = 0 },
+		ShoveSpeed = 45, -- an enemy who walks into the dome is pushed back out (no damage)
+		BurstRadius = 20,
+		HitHeight = 12,
+		Damage = 22, -- the burst (28 at most with the rise)
+		Knockback = { Push = 75, Up = 40, Ragdoll = 1.6, Tumble = "Blast", PushTime = 0 }, -- thrown out
+		Reaction = "Flinch",
+	},
+	-- D8 Warlord's Flail (Demon, a giant spiked flail, a walking fire whirl): vault Wizard Legendary Abilities.md
+	-- "Batch 4", W-072 (server Forms/WarlordFlail.luau, client Fx/WarlordsFlail.luau). All numbers PLACEHOLDER.
+	WarlordsFlail = {
+		DisplayName = "Warlord's Flail",
+		Summary = "Whirl a giant burning flail around you and stride through the arena, smashing everyone it touches.",
+		Icon = "⛓️",
+		Category = "Ultimate",
+		Legendary = "Demon",
+		Form = "WarlordFlail",
+		Pose = "Legendary", -- LegendClips.Flail
+		Source = "Ground",
+		Element = "Fire",
+		Cooldown = 1,
+		WindUp = 0.7, -- horns and a mane of fire grow, the flail forms in both hands
+		WhirlTime = 4, -- the walking fire whirl
+		SpinTime = 0.6, -- s per turn of the ball
+		WalkScale = 0.55, -- the caster's walk speed while whirling (of their normal speed)
+		BallRadius = 8, -- how far out the ball circles
+		Reach = 10, -- studs from the caster that the whirl hits
+		RehitTime = 1, -- the same body can be struck again after this
+		SlamTime = 0.4, -- the last slam into the ground in front
+		Busy = 4.5, -- after the charge: the whirl and the slam
+		ImmuneTime = 0.9, -- the wind-up only: while whirling the caster can be hit (W-064)
+		HitHeight = 8,
+		Damage = 9, -- each strike (the cap of 35 per cast stops a fourth)
+		Knockback = { Push = 60, Up = 30, Ragdoll = 1.2, Tumble = "Spin", PushTime = 0 }, -- knocked aside along the spin
+		Reaction = "Flinch",
+	},
 	-- W-054: Strike alone is a punch on left click (was Arcane Bolt). Category "Basic": its own key, never in a slot.
 	-- A punch that lands knocks the target down (W-054, W-055). All numbers PLACEHOLDER.
 	Punch = {

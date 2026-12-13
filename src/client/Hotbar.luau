@@ -1,4 +1,6 @@
 -- The spell bar at the bottom of the screen: one button per spell slot (1-4) plus the Block button.
+-- Last comes the Ultimate slot (G, W-059): the Legendary / Mythic, with a dark cover that shrinks as its meter
+-- fills (W-067) and a gold glow when it is ready.
 -- Shows the key, the spell, and a dark cover that shrinks while the spell cools down.
 -- Tapping/clicking a button casts it too (phones). Rebuilt whenever the loadout changes (Spellbook).
 
@@ -14,7 +16,11 @@ local AbilityIcon = require(script.Parent.AbilityIcon)
 
 local Hotbar = {}
 
-local KEYS = { [1] = "1", [2] = "2", [3] = "3", [4] = "4", Defence = "F", Basic = "LMB" }
+local KEYS = { [1] = "1", [2] = "2", [3] = "3", [4] = "4", Defence = "F", Basic = "LMB", Ultimate = "G" }
+local GOLD = Color3.fromRGB(255, 205, 90)
+
+-- the Ultimate slot's meter (filled in RenderStepped)
+local ult: { cover: Frame, label: TextLabel, stroke: UIStroke }? = nil
 
 local slots: { [string]: { cover: Frame, label: TextLabel, total: number } } = {}
 
@@ -122,10 +128,35 @@ local function makeSlot(parent: Instance, order: number, slot, spellId: string, 
 	slots[spellId] = { cover = cover, label = left, total = 1 }
 end
 
-local function makeEmpty(parent: Instance, slot: number, size: number)
+-- The Ultimate slot's meter on top of its button: a cover over the part not yet charged.
+local function addMeter(button: Instance)
+	local cover = Instance.new("Frame")
+	cover.Name = "Meter"
+	cover.BackgroundColor3 = Color3.fromRGB(10, 8, 20)
+	cover.BackgroundTransparency = 0.25
+	cover.Size = UDim2.fromScale(1, 1)
+	cover.ZIndex = 2
+	cover.Parent = button
+	corner(cover, 14)
+	local label = Instance.new("TextLabel")
+	label.BackgroundTransparency = 1
+	label.Size = UDim2.fromScale(1, 0.4)
+	label.Position = UDim2.fromScale(0, 0.3)
+	label.ZIndex = 4
+	label.Text = ""
+	label.TextScaled = true
+	label.Font = Enum.Font.FredokaOne
+	label.TextColor3 = GOLD
+	label.Parent = button
+	-- the button's own border turns gold and pulses when ready (one UIStroke per object)
+	local stroke = button:FindFirstChildOfClass("UIStroke") :: UIStroke
+	ult = { cover = cover, label = label, stroke = stroke }
+end
+
+local function makeEmpty(parent: Instance, slot: number | string, size: number, order: number?)
 	local f = Instance.new("Frame")
 	f.Name = "Empty" .. slot
-	f.LayoutOrder = slot
+	f.LayoutOrder = order or slot :: number
 	f.Size = UDim2.fromOffset(size, size)
 	f.BackgroundColor3 = Color3.fromRGB(20, 22, 32)
 	f.BackgroundTransparency = 0.35
@@ -160,7 +191,7 @@ function Hotbar.start()
 	bar.BackgroundTransparency = 1
 	bar.AnchorPoint = Vector2.new(0.5, 1)
 	bar.Position = UDim2.new(0.5, 0, 1, -18)
-	bar.Size = UDim2.fromOffset(size * 6 + 80, size)
+	bar.Size = UDim2.fromOffset(size * 7 + 116, size)
 	bar.Parent = gui
 	local layout = Instance.new("UIListLayout")
 	layout.FillDirection = Enum.FillDirection.Horizontal
@@ -195,6 +226,18 @@ function Hotbar.start()
 		gap.Parent = bar
 		makeSlot(bar, 11, "Defence", SpellInput.Loadout.Defence, size)
 		makeSlot(bar, 12, "Basic", SpellInput.Loadout.Basic, size) -- the Punch (W-054); tappable on phones
+		-- the Ultimate slot on G (W-059): empty until a Legendary is owned
+		local gap2 = gap:Clone()
+		gap2.LayoutOrder = 13
+		gap2.Parent = bar
+		ult = nil
+		local ultId = SpellInput.Loadout.Ultimate
+		if ultId then
+			makeSlot(bar, 14, "Ultimate", ultId, size)
+			addMeter(bar:FindFirstChild(ultId) :: Instance)
+		else
+			makeEmpty(bar, "Ultimate", size, 14)
+		end
 		for id, s in pairs(slots) do
 			s.total = keepTotals[id] or s.total
 		end
@@ -215,6 +258,16 @@ function Hotbar.start()
 			s.label.Text = if leftTime > 0.05
 				then string.format(if leftTime < 1 then "%.1f" else "%d", leftTime)
 				else ""
+		end
+		if ult then
+			local m = SpellInput.ultimateMeter()
+			local full = m >= 0.999
+			ult.cover.Size = UDim2.fromScale(1, 1 - m)
+			ult.label.Text = if full then "" else string.format("%d%%", math.floor(m * 100))
+			ult.stroke.Color = if full then GOLD else Color3.fromRGB(40, 20, 70)
+			ult.stroke.Thickness = if full then 4 else 3
+			-- a slow gold pulse while it is ready
+			ult.stroke.Transparency = if full then 0.35 * (0.5 + 0.5 * math.sin(os.clock() * 5)) else 0
 		end
 	end)
 end

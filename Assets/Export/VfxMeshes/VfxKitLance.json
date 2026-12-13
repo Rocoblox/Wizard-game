@@ -1,0 +1,94 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); offsets already in Roblox axes",
+ "meshes": {
+  "LanceShaft": {
+   "size": [
+    1.6194,
+    8.1,
+    0.24
+   ],
+   "tris": 1872
+  },
+  "LanceHead": {
+   "size": [
+    1.48,
+    2.88,
+    0.2473
+   ],
+   "tris": 364
+  },
+  "LanceEdge": {
+   "size": [
+    0.7459,
+    6.1075,
+    0.1906
+   ],
+   "tris": 2636
+  },
+  "LanceWingL": {
+   "size": [
+    6.1486,
+    2.5106,
+    1.8134
+   ],
+   "tris": 2366
+  },
+  "LanceWingR": {
+   "size": [
+    6.1486,
+    2.5048,
+    1.8134
+   ],
+   "tris": 2366
+  },
+  "LanceVisor": {
+   "size": [
+    2.4408,
+    0.06,
+    2.483
+   ],
+   "tris": 1212
+  },
+  "LanceSigil": {
+   "size": [
+    2.03,
+    0.012,
+    2.03
+   ],
+   "tris": 7496
+  }
+ },
+ "groups": {
+  "Spear": {
+   "LanceShaft": [
+    -0.0,
+    0.55,
+    0.0
+   ],
+   "LanceHead": [
+    -0.0,
+    5.56,
+    0.0
+   ],
+   "LanceEdge": [
+    -0.0,
+    3.9462,
+    0.0003
+   ]
+  },
+  "WingL": {
+   "LanceWingL": [
+    -3.2152,
+    0.4706,
+    0.9881
+   ]
+  },
+  "WingR": {
+   "LanceWingR": [
+    3.2152,
+    0.4677,
+    0.9881
+   ]
+  }
+ }
+}

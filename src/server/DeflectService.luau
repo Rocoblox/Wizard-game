@@ -161,8 +161,8 @@ function DeflectService.deflected(victim: Model, point: Vector3, from: Vector3, 
 			d.healed += amount
 			healed = require(script.Parent.StatusService).heal(victim, amount) -- (required here: no load cycle)
 		end
-		Remotes.SpellFx:FireAllClients("SpellStep", { -- client Fx/Dome.luau stop()
-			fx = "Dome",
+		Remotes.SpellFx:FireAllClients("SpellStep", { -- client Fx/Dome.luau stop() (or the spell's own DomeFx)
+			fx = cfg and cfg.DomeFx or "Dome",
 			step = "stop",
 			caster = victim,
 			spell = domeSpell,

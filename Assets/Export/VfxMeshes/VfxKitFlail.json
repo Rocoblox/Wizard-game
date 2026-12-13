@@ -1,0 +1,65 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); offsets already in Roblox axes",
+ "meshes": {
+  "FlailHandle": {
+   "size": [
+    0.8428,
+    3.661,
+    0.7317
+   ],
+   "tris": 2028
+  },
+  "FlailBall": {
+   "size": [
+    2.959,
+    3.0665,
+    3.059
+   ],
+   "tris": 1448
+  },
+  "FlailBallCracks": {
+   "size": [
+    1.8818,
+    1.9281,
+    1.9351
+   ],
+   "tris": 648
+  },
+  "WarlordHorns": {
+   "size": [
+    3.4126,
+    1.698,
+    0.7643
+   ],
+   "tris": 2928
+  }
+ },
+ "groups": {
+  "Handle": {
+   "FlailHandle": [
+    -0.0,
+    0.9745,
+    0.0
+   ]
+  },
+  "Ball": {
+   "FlailBall": [
+    0.0106,
+    0.0,
+    0.0135
+   ],
+   "FlailBallCracks": [
+    -0.04,
+    0.0494,
+    -0.0265
+   ]
+  },
+  "Horns": {
+   "WarlordHorns": [
+    -0.0,
+    0.9054,
+    -0.2319
+   ]
+  }
+ }
+}

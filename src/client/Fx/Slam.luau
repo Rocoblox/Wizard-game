@@ -91,7 +91,7 @@ function Slam.charge(data)
 	local light = Common.light(root, el.Light, 10, 0)
 	Common.tween(light, data.windUp, { Brightness = 2, Range = 12 })
 	Common.cleanup(light, data.windUp + 0.1)
-	Common.sound("SlamCharge", root)
+	Common.sound("SlamCharge", root, el)
 	-- electricity crackling over the body while charging
 	task.spawn(function()
 		local t = 0
@@ -305,7 +305,7 @@ function Slam.impact(data)
 		})
 	end
 	Common.light(holder, el.Light, r * 1.2, 4, 0.5)
-	Common.sound("SlamImpact", center)
+	Common.sound("SlamImpact", center, el)
 	Common.shake(0.8, 0.4, center, 45)
 end
 

@@ -11,4 +11,5 @@ return {
 	Spells = require(script.Spells),
 	AbilityIcons = require(script.AbilityIcons),
 	Vfx = require(script.Vfx),
+	Ultimate = require(script.Ultimate), -- the Legendary / Mythic slot on G (W-059, W-064 – W-067)
 }

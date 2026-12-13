@@ -190,26 +190,28 @@ end
 -- Shock (Lightning): legs locked for Shock.Time (no walking or jumping), then can't be shocked again for
 -- Shock.Immune seconds. Unlike Freeze the body isn't anchored, so the hit's jolt still pushes it.
 -- Returns 0 when it didn't shock (immune).
-local function shock(victim: Model): number
+local function shock(victim: Model, time: number?): number
 	local e = effects.Shock
 	local hum = victim:FindFirstChildOfClass("Humanoid")
 	-- (a body the same hit knocked down is still shocked: the crackle shows and the legs stay locked)
-	if not hum or (victim:GetAttribute("ShockImmuneUntil") or 0) > now() then
+	-- (a given time is a Legendary's stun: it skips the Shock immunity)
+	if not hum or (not time and (victim:GetAttribute("ShockImmuneUntil") or 0) > now()) then
 		return 0
 	end
+	local length = time or e.Time
 	if victim:GetAttribute("BaseWalkSpeed") == nil then
 		victim:SetAttribute("BaseWalkSpeed", hum.WalkSpeed)
 	end
 	if victim:GetAttribute("BaseJumpHeight") == nil then
 		victim:SetAttribute("BaseJumpHeight", hum.JumpHeight)
 	end
-	local untilT = now() + e.Time
+	local untilT = now() + length
 	shockUntil[victim] = untilT
 	victim:SetAttribute("ShockedUntil", untilT)
 	victim:SetAttribute("ShockImmuneUntil", untilT + e.Immune)
 	hum.WalkSpeed = 0
 	hum.JumpHeight = 0
-	task.delay(e.Time, function()
+	task.delay(length, function()
 		if shockUntil[victim] ~= untilT or not hum.Parent then
 			return
 		end
@@ -221,7 +223,7 @@ local function shock(victim: Model): number
 		hum.WalkSpeed = freeWalkSpeed(victim)
 		hum.JumpHeight = victim:GetAttribute("BaseJumpHeight")
 	end)
-	return e.Time
+	return length
 end
 
 -- ===== Pull and Speed (Reactions only, Wizard Combo Spells §2; Phase E Rare, Lightning + Wind helper) =====
@@ -376,6 +378,17 @@ end
 
 -- Bubble (Water + Orb): the victim floats up in a bubble and can't move for trap.Time seconds.
 -- Any spell hitting them pops it early (HitService).
+-- A Legendary's stun (Throne Hammer): the legs locked for `time` s like a Shock (can still cast), whatever Shock
+-- immunity the body has. Every screen draws it as a Shock (SpellFx "Status") unless `quiet` (the spell draws its own
+-- hold: Chains of the Abyss's chains). Returns the time, 0 if none.
+function StatusService.stun(victim: Model, time: number, quiet: boolean?): number
+	local t = shock(victim, time)
+	if t > 0 and not quiet then
+		Remotes.SpellFx:FireAllClients("Status", { victim = victim, effect = "Shock", time = t })
+	end
+	return t
+end
+
 function StatusService.trap(victim: Model, trap)
 	local root = victim:FindFirstChild("HumanoidRootPart") :: BasePart?
 	if not root or victim:GetAttribute("Ragdolled") then

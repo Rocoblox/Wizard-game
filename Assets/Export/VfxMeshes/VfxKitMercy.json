@@ -1,0 +1,88 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); offsets already in Roblox axes",
+ "meshes": {
+  "MercySceptre": {
+   "size": [
+    0.2444,
+    3.876,
+    0.24
+   ],
+   "tris": 1900
+  },
+  "MercyHead": {
+   "size": [
+    0.8644,
+    0.5919,
+    0.7486
+   ],
+   "tris": 984
+  },
+  "MercyWingL": {
+   "size": [
+    4.5505,
+    2.4151,
+    1.5334
+   ],
+   "tris": 3010
+  },
+  "MercyWingR": {
+   "size": [
+    4.5505,
+    2.4101,
+    1.5334
+   ],
+   "tris": 3010
+  },
+  "MercyFan": {
+   "size": [
+    1.3009,
+    0.012,
+    1.0031
+   ],
+   "tris": 3060
+  },
+  "MercyPetal": {
+   "size": [
+    0.7272,
+    1.0,
+    0.0749
+   ],
+   "tris": 108
+  }
+ },
+ "groups": {
+  "Sceptre": {
+   "MercySceptre": [
+    -0.0,
+    0.762,
+    0.0
+   ],
+   "MercyHead": [
+    -0.0,
+    2.981,
+    0.0
+   ]
+  },
+  "WingL": {
+   "MercyWingL": [
+    -2.4045,
+    0.4778,
+    0.7648
+   ]
+  },
+  "WingR": {
+   "MercyWingR": [
+    2.4045,
+    0.4753,
+    0.7648
+   ]
+  },
+  "Fan": {
+   "MercyFan": [
+    -0.0,
+    0.0,
+    -0.5104
+   ]
+  }
+ }
+}

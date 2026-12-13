@@ -1068,7 +1068,7 @@ end
 --   Decal / Texture / ImageLabel / ImageButton   fade
 --   PointLight / SpotLight / SurfaceLight        Brightness goes to 0
 --   ParticleEmitter / Trail   stop emitting; destroyed once their particles have lived out
--- what: one instance or a list. opts: thin, delay (seconds before it starts), destroy (default true),
+-- what: one instance or a list. opts: thin ("YZ" too, for cylinders), delay (seconds before it starts), destroy (default true),
 --       ease ("out" default: fast then slow | "in" | "linear").
 function Kit.fade(what: any, time: number, opts: any?)
 	local o = opts or {}
@@ -1126,6 +1126,8 @@ function Kit.fade(what: any, time: number, opts: any?)
 							sz = Vector3.new(sz.X, sz.Y, sz.Z * th)
 						elseif thin == "XZ" then
 							sz = Vector3.new(sz.X * th, sz.Y, sz.Z * th)
+						elseif thin == "YZ" then -- a cylinder's round section (its length is X)
+							sz = Vector3.new(sz.X, sz.Y * th, sz.Z * th)
 						end
 						if thin then
 							(inst :: BasePart).Size = sz

@@ -79,7 +79,7 @@ end
 -- ===== one drop =====
 
 local function landing(at: Vector3, el, lance: BasePart?, lanceCf: CFrame?)
-	Common.sound("RainDrop", at)
+	Common.sound("RainDrop", at, el)
 	local up = Vector3.yAxis
 	local spin = math.random() * math.pi * 2
 	local size = 0.85 + math.random() * 0.3

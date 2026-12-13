@@ -570,3 +570,67 @@ by the helper). Preview `Assets/Blender/VfxMeshes/Renders/epic_tech1_meshes.png`
   crown of eight curling horns round the top, base at -Y/2; 3.45 x 7.55 x 3.46, 5536 tris. Water Turret.
 - IceHarpoon: a jagged icicle blade with two side icicles, seven swept-back crystal barbs, an ice collar and socket,
   pointing forward (-Z); 1.55 x 1.27 x 3.52, 284 tris. Frost Harpoon.
+
+Seraph's Verdict (Legendary A1) meshes (added 2026-12-13, owner: Legendaries look like the 3 reels, built in Blender,
+"10x better and grander") are built by `vfxkit_legend_seraph.py` and exported alone as `VfxKitSeraph.fbx` (asset
+129256788519487), added the same way. Previews: `Renders/seraph_meshes.png`, `seraph_sword.png`, `seraph_wings.png`,
+`seraph_ground.png`. Multi-part pieces (sword, wings, slab + seam) keep their offsets from the group origin in
+`VfxKitSeraph.json` → `groups` (Roblox axes). Meshes: SeraphBlade, SeraphBladeEdge, SeraphGuard (sword, origin = the
+crossguard), SeraphWingL/R, SeraphHalo, SeraphSigil, SeraphCracks, SeraphSlab1-3 + SeraphSeam1-3, SeraphCrown,
+SeraphFeather.
+
+Reaper's Harvest (Legendary D1, W-068) meshes (added 2026-12-13) are built by `vfxkit_legend_reaper.py` and exported
+alone as `VfxKitReaper.fbx` (asset 119148543183240), inserted by `studio_add_reaper.luau` (size /100). Previews:
+`Renders/reaper_meshes.png`, `reaper_scythe.png`, `reaper_body.png`, `reaper_ground.png`. Multi-part pieces keep their
+offsets in `VfxKitReaper.json` → `groups`. Meshes: ReaperShaft, ReaperBlade, ReaperEdge, ReaperVeins (the scythe,
+origin = the right hand's grip, shaft up +Y, blade toward -Z), ReaperHorns (origin = the head's centre),
+ReaperWingL/R (tattered membrane wings), ReaperSigil (warning ring, teeth pointing inward, no stars/crosses/
+pentagrams), ReaperSpiral (ash spiral leftover), ReaperThorn (one hooked black thorn for the reap's burst).
+
+## Legendary batch 1 (W-069): Heaven's Lance, Cleaver of Ruin, Throne Hammer, Infernal Frenzy
+
+- Script: `vfxkit_legend_batch1.py` (Blender) writes `Assets/Export/VfxMeshes/VfxKitLance|Cleaver|Hammer|Frenzy.fbx`
+  and `.json` (the group offsets the client code uses), plus preview renders and `VfxKitBatch1.blend`.
+- Uploaded (ids in `asset_ids.json`): VfxKitLance 117867616264600, VfxKitCleaver 128659921145950,
+  VfxKitHammer 127025113146041, VfxKitFrenzy 121928494997598.
+- Inserted into `ReplicatedStorage.Assets.VfxMeshes` (25 parts) with `studio_add_batch1.luau` in Edit mode.
+- Weapons: origin at the right-hand grip, long axis +Y, blade / head toward -Z. Client code: `src/client/Fx/LegendKit.luau`
+  (shared helpers), `Fx/HeavensLance|CleaverOfRuin|ThroneHammer|InfernalFrenzy.luau`, clips in `LegendClips.luau`.
+
+## Legendary batch 2 (W-070): Chains of the Abyss, Dawnbreaker, Brimstone Trident, Choir of Blades
+
+- Script: `vfxkit_legend_batch2.py` (Blender) writes `Assets/Export/VfxMeshes/VfxKitChains|Dawn|Trident|Choir.fbx`
+  and `.json` (group offsets), plus preview renders and `VfxKitBatch2.blend`.
+- Uploaded (ids in `asset_ids.json`): VfxKitChains 139652918351535, VfxKitDawn 71453638722524,
+  VfxKitTrident 122907296599645, VfxKitChoir 94550258710855.
+- Inserted into `ReplicatedStorage.Assets.VfxMeshes` (21 parts) with `studio_add_batch2.luau` in Edit mode.
+- Meshes: ChainsSigil/Horns/Shackle/Barb (chains themselves reuse ChainLink); DawnBow/Edge (left hand, string points
+  ±3.45 Y), DawnArrow, DawnSun, DawnWingL/R, DawnSigil; TridentHaft/Head/Edge, TridentCrown, TridentVent/VentGlow,
+  TridentSigil; ChoirBlade/Edge (grip at origin, blade up +Y), ChoirMark.
+- Client code: `Fx/ChainsOfTheAbyss|Dawnbreaker|BrimstoneTrident|ChoirOfBlades.luau`, clips in `LegendClips.luau`.
+- `Fx/Mesh.luau` now preloads every VfxMesh at game start (a first use otherwise appeared ~0.5 s late).
+
+## Legendary batch 3 (W-071): Halo of Judgement, Hellfire Lash, Mercy's Radiance, Pact of Embers
+
+- Script: `vfxkit_legend_batch3.py` (Blender) writes `Assets/Export/VfxMeshes/VfxKitHalo|Lash|Mercy|Pact.fbx`
+  and `.json` (group offsets), plus preview renders and `VfxKitBatch3.blend`.
+- Uploaded (ids in `asset_ids.json`): VfxKitHalo 115665953771315, VfxKitLash 106911281866617,
+  VfxKitMercy 98911121283590, VfxKitPact 119794367760627.
+- Inserted into `ReplicatedStorage.Assets.VfxMeshes` (20 parts) with `studio_add_batch3.luau` in Edit mode.
+- Meshes: HaloRing/HaloFire (flat, radius ~1); LashHandle, LashTip, LashWingL/R + LashWingGlowL/R (the whip itself is
+  drawn from parts); MercySceptre/Head, MercyWingL/R, MercyFan (an 80 degree fan pointing -Z, its point 0.51 behind its
+  centre), MercyPetal; PactDagger/Edge (grip at origin, blade up +Y), PactHorn, PactMask/MaskCracks, PactBrand.
+- Client code: `Fx/HaloOfJudgement|HellfireLash|MercysRadiance|PactOfEmbers.luau`, clips in `LegendClips.luau`.
+
+## Legendary batch 4 (W-072): Aegis Sanctum, Warlord's Flail
+
+- Script: `vfxkit_legend_batch4.py` (Blender) writes `Assets/Export/VfxMeshes/VfxKitAegis|Flail.fbx` and `.json`,
+  plus preview renders and `VfxKitBatch4.blend`.
+- Uploaded (ids in `asset_ids.json`): VfxKitAegis 111316008774759, VfxKitFlail 77532152013806.
+- Inserted into `ReplicatedStorage.Assets.VfxMeshes` (13 parts) with `studio_add_batch4.luau` in Edit mode.
+- Meshes: AegisShield/ShieldTrim (centre origin, face -Z), AegisSword/SwordEdge (grip at origin, blade +Y),
+  AegisDome/DomeFrame (hexagon half sphere, radius 1, foot at y 0), AegisShard, AegisWingL/R (wrapped forward like a
+  cloak; group origin = the torso's middle); FlailHandle (grip at origin, chain ring 2.6 up), FlailBall/BallCracks
+  (ring 1.15 over the middle), WarlordHorns (head centre). The flail's chain is the base kit's ChainLink.
+- Client code: `Fx/AegisSanctum|WarlordsFlail.luau`, clips `LegendClips.Aegis|Flail` (the Flail clip leaves the legs to
+  the walk animation: `clip.free` in LegendAnim).

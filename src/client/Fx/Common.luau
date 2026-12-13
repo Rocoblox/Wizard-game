@@ -284,17 +284,103 @@ end
 -- ===== Sound (each sound has its own hearing distance, owner rule) =====
 -- Id may be one id or a list of variants (each an id string or { Id, Pitch?, Volume? }): one is picked at
 -- random per play, never the same one twice in a row, so repeats don't all sound alike.
+-- Optional fields: StartAt = seconds into the clip to start from (skip a slow lead-in); NoJitter = true keeps the
+-- pitch exact (a riser timed to land on a beat). Returns the Sound (nil when there is none).
+--
+-- Element layer (owner 2026-12-13: spells "sound like all the other ones"): a shared Form sound listed in
+-- Config.Sounds.LayerRoles (BoltCast, OrbImpact, SlamImpact...) also plays the element's own layer on top
+-- (Layer_Fire_Hit, Layer_Frost_Cast...). The element comes from the optional 3rd argument (an element name,
+-- a spell id, an Elements colour table or a spell data table) or, when left out, from the calling module's
+-- name when that module is one spell's own effect (its name is the spell id). Mixes use Config.Sounds.LayerMixes.
 local lastVariant: { [string]: number } = {}
-function Common.sound(name: string, at: Vector3 | Instance)
-	local s = Config.Sounds[name]
-	if type(s) ~= "table" or s.Id == "" then
+local elementOfTable: { [any]: string } = {}
+for elementName, el in Config.Spells.Elements do
+	elementOfTable[el] = elementName
+end
+local elementOfSource: { [string]: string | false } = {}
+local layerLast: { [string]: number } = {}
+
+local function elementOf(e: any): string?
+	local list = Config.Spells.List
+	if type(e) == "string" then
+		if Config.Spells.Elements[e] then
+			return e
+		end
+		local spell = list[e]
+		return spell and spell.Element or nil
+	elseif type(e) == "table" then
+		if elementOfTable[e] then
+			return elementOfTable[e]
+		end
+		if type(e.Element) == "string" then
+			return e.Element
+		end
+		local id = e.spell or e.spellId or e.Spell
+		if type(id) == "string" then
+			return elementOf(id)
+		elseif type(id) == "table" and type(id.Element) == "string" then
+			return id.Element
+		end
+	end
+	return nil
+end
+
+local function elementOfCaller(source: string?): string?
+	if not source then
+		return nil
+	end
+	local known = elementOfSource[source]
+	if known == nil then
+		local moduleName = string.match(source, "([%w_]+)$")
+		known = (moduleName and elementOf(moduleName)) or false
+		if not known and moduleName then -- "SteamBolt", "FirestormKit": the longest element name it starts with
+			local best = ""
+			for elementName in Config.Spells.Elements do
+				if #elementName > #best and string.sub(moduleName, 1, #elementName) == elementName then
+					best = elementName
+				end
+			end
+			known = best ~= "" and best or false
+		end
+		elementOfSource[source] = known
+	end
+	return known or nil
+end
+
+local function playLayer(name: string, at: Vector3 | Instance, element: any, source: string?)
+	local roles = Config.Sounds.LayerRoles
+	local role = roles and roles[name]
+	if not role then
 		return
 	end
+	local el = elementOf(element) or elementOfCaller(source)
+	if not el then
+		return
+	end
+	local mix = Config.Sounds.LayerMixes and Config.Sounds.LayerMixes[el]
+	if mix then
+		el = if role == "Cast" then mix[1] else (mix[2] or mix[1])
+	end
+	local key = "Layer_" .. el .. "_" .. role
+	local now = os.clock()
+	if now - (layerLast[key] or 0) < 0.1 then -- rain and multi-hits: one layer per tenth of a second
+		return
+	end
+	layerLast[key] = now
+	Common.sound(key, at)
+end
+
+function Common.sound(name: string, at: Vector3 | Instance, element: any?): Sound?
+	local s = Config.Sounds[name]
+	if type(s) ~= "table" or s.Id == "" then
+		return nil
+	end
+	playLayer(name, at, element, debug.info(2, "s"))
 	local id, pitch, volume = s.Id, s.Pitch, s.Volume
 	if type(id) == "table" then
 		local n = #id
 		if n == 0 then
-			return
+			return nil
 		end
 		local i = math.random(n)
 		if n > 1 and i == lastVariant[name] then
@@ -310,7 +396,7 @@ function Common.sound(name: string, at: Vector3 | Instance)
 	end
 	local parent: Instance
 	if typeof(at) == "Vector3" then
-		parent = Common.anchor(CFrame.new(at), 6)
+		parent = Common.anchor(CFrame.new(at), math.max(6, (s.Length or 0) + 0.5))
 	else
 		parent = at
 	end
@@ -320,9 +406,12 @@ function Common.sound(name: string, at: Vector3 | Instance)
 	sound.RollOffMode = Enum.RollOffMode.InverseTapered
 	sound.RollOffMinDistance = s.MinRange
 	sound.RollOffMaxDistance = s.Range
-	local jitter = Config.Sounds.PitchJitter or 0.05
+	local jitter = if s.NoJitter then 0 else (Config.Sounds.PitchJitter or 0.05)
 	sound.PlaybackSpeed = (pitch or 1) * (1 - jitter + math.random() * 2 * jitter)
 	sound.Parent = parent
+	if s.StartAt then
+		sound.TimePosition = s.StartAt
+	end
 	sound:Play()
 	if s.Length then -- cut long clips short with a quick fade
 		task.delay(s.Length, function()
@@ -334,6 +423,7 @@ function Common.sound(name: string, at: Vector3 | Instance)
 	else
 		Common.cleanup(sound, 6)
 	end
+	return sound
 end
 
 -- ===== Camera shake for this player (kept light) =====

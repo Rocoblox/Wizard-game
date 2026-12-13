@@ -233,7 +233,7 @@ local function impact(point: Vector3, normal: Vector3, el, blocked: boolean?)
 		Common.arc(point, point + out * (3 + math.random() * 4), el.Secondary, 0.14, 0.12, nil, 4)
 	end
 	Common.light(holder, el.Light, 16, 4, 0.35)
-	Common.sound(if blocked then "BlockHit" else "BoltImpact", point)
+	Common.sound(if blocked then "BlockHit" else "BoltImpact", point, el)
 	Common.shake(0.3, 0.2, point, 30)
 end
 
@@ -420,7 +420,7 @@ local function muzzle(origin: Vector3, dir: Vector3, el)
 		local out = (CFrame.lookAt(origin, origin + dir) * CFrame.Angles(math.random() - 0.5, math.random() - 0.5, 0)).LookVector
 		Common.arc(origin, origin + out * 2.5, el.Secondary, 0.1, 0.08, nil, 3)
 	end
-	Common.sound("BoltCast", origin)
+	Common.sound("BoltCast", origin, el)
 end
 
 -- An Epic module that says OwnSteps = true and has a bolt look (make) draws its bolts too (EPIC_BUILD_GUIDE)

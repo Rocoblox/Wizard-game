@@ -19,7 +19,7 @@ function Orb.muzzle(origin: Vector3, dir: Vector3, el, _data)
 		LightInfluence = 0,
 		Transparency = Common.nseq({ { 0, 0.4 }, { 1, 0.85 } }),
 	})
-	Common.sound("OrbCast", origin)
+	Common.sound("OrbCast", origin, el)
 end
 
 function Orb.make(origin: Vector3, dir: Vector3, el, data)
@@ -303,7 +303,7 @@ function Orb.impact(data, el, _entry)
 		end
 	end
 	Common.light(holder, el.Light, r * 2, 5, 0.5)
-	Common.sound("OrbImpact", center)
+	Common.sound("OrbImpact", center, el)
 	Common.shake(0.7, 0.35, center, 50)
 end
 

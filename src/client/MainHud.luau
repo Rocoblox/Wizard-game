@@ -7,6 +7,7 @@ local TweenService = game:GetService("TweenService")
 
 local SpellData = require(script.Parent.SpellData)
 local ShopWindow = require(script.Parent.ShopWindow)
+local LegendPicker = require(script.Parent.LegendPicker)
 
 local MainHud = {}
 
@@ -106,6 +107,58 @@ function MainHud.start()
 			pop:Destroy()
 		end)
 	end)
+
+	-- TEST ONLY: unlock every Element and ability with one click. Shown only when the server allows cheats
+	-- (Studio test runs, or Config.Shop.TestMode); the server refuses it otherwise (PlayerSpells GiveAll).
+	local unlockAll = new("TextButton", {
+		AnchorPoint = Vector2.new(1, 1),
+		Position = UDim2.new(1, -16, 1, -76),
+		Size = UDim2.fromOffset(190, 34),
+		BackgroundColor3 = Color3.fromRGB(150, 40, 40),
+		BackgroundTransparency = 0.1,
+		Font = Enum.Font.GothamBold,
+		TextSize = 14,
+		TextColor3 = Color3.new(1, 1, 1),
+		Text = "TEST: Unlock everything",
+		AutoButtonColor = true,
+		Visible = false,
+		Parent = gui,
+	}, { corner(10) })
+	local busy = false
+	unlockAll.Activated:Connect(function()
+		if busy then
+			return
+		end
+		busy = true
+		unlockAll.Text = "Unlocking..."
+		local ok, msg = SpellData.request("GiveAll")
+		unlockAll.Text = if ok then "Unlocked!" else (msg or "Failed")
+		task.wait(1.5)
+		unlockAll.Text = "TEST: Unlock everything"
+		busy = false
+	end)
+	-- TEST ONLY (W-067): the Legendary picker (client/LegendPicker.luau): choose any test Legendary, it goes in the G
+	-- slot with a full meter. Real players get Legendaries from Trials later (W-060).
+	local testUlt = unlockAll:Clone()
+	testUlt.Position = UDim2.new(1, -16, 1, -116)
+	testUlt.BackgroundColor3 = Color3.fromRGB(170, 125, 30)
+	testUlt.Text = "TEST: Legendaries (G)"
+	testUlt.Parent = gui
+	local picker = LegendPicker.build(gui, function(_id, name)
+		testUlt.Text = name .. ": press G"
+		task.delay(2.5, function()
+			testUlt.Text = "TEST: Legendaries (G)"
+		end)
+	end)
+	testUlt.Activated:Connect(function()
+		picker.toggle()
+	end)
+	local function showTest(snap)
+		unlockAll.Visible = snap ~= nil and snap.cheats == true
+		testUlt.Visible = unlockAll.Visible
+	end
+	SpellData.Changed.Event:Connect(showTest)
+	showTest(SpellData.Current)
 
 	-- buttons that open the main window
 	local row = new("Frame", {

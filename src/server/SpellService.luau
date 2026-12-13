@@ -62,6 +62,26 @@ local Forms = {
 	-- Rare: Frost reactions (Crystal Shock / Blizzard / Frostbite = IceField, Prism; Glacier uses Pillar, Freeze Zap)
 	IceField = require(script.Parent.Forms.IceField),
 	Prism = require(script.Parent.Forms.Prism),
+	-- Legendaries (W-063): each has its own form
+	SeraphVerdict = require(script.Parent.Forms.SeraphVerdict),
+	ReaperHarvest = require(script.Parent.Forms.ReaperHarvest),
+	-- Legendary batch 1 (W-069)
+	HeavensLance = require(script.Parent.Forms.HeavensLance),
+	CleaverRuin = require(script.Parent.Forms.CleaverRuin),
+	ThroneHammer = require(script.Parent.Forms.ThroneHammer),
+	InfernalFrenzy = require(script.Parent.Forms.InfernalFrenzy),
+	ChainsAbyss = require(script.Parent.Forms.ChainsAbyss),
+	Dawnbreaker = require(script.Parent.Forms.Dawnbreaker),
+	BrimstoneTrident = require(script.Parent.Forms.BrimstoneTrident),
+	ChoirBlades = require(script.Parent.Forms.ChoirBlades),
+	-- Legendary batch 3 (W-071)
+	HaloJudgement = require(script.Parent.Forms.HaloJudgement),
+	HellfireLash = require(script.Parent.Forms.HellfireLash),
+	MercyRadiance = require(script.Parent.Forms.MercyRadiance),
+	PactEmbers = require(script.Parent.Forms.PactEmbers),
+	-- Legendary batch 4 (W-072)
+	AegisSanctum = require(script.Parent.Forms.AegisSanctum),
+	WarlordFlail = require(script.Parent.Forms.WarlordFlail),
 }
 
 local SpellService = {}
@@ -119,6 +139,20 @@ function SpellService.cast(player: Player?, char: Model, spellId: string, aim: V
 		return false
 	end
 	s.busyUntil = t + busyTime(spell)
+	if spell.Category == "Ultimate" then
+		-- Legendary / Mythic (W-059, W-064): uses up the meter, and the caster can't be touched while casting
+		if player then
+			PlayerSpells.setMeter(player, 0)
+		end
+		local castId = (char:GetAttribute("UltimateCastId") or 0) + 1
+		char:SetAttribute("UltimateCastId", castId)
+		char:SetAttribute("UltimateCasting", true)
+		task.delay(spell.ImmuneTime or Config.Ultimate.DefaultImmuneTime, function()
+			if char:GetAttribute("UltimateCastId") == castId then
+				char:SetAttribute("UltimateCasting", nil)
+			end
+		end)
+	end
 	local stands = spell.Duration or 0
 	if spell.Form == "Wall" and spell.Advance then -- a sliding wall falls when it stops (Forms/Wall.luau)
 		stands = math.min(stands, spell.Advance.Time)

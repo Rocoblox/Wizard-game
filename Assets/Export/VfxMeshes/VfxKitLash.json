@@ -1,0 +1,86 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); offsets already in Roblox axes",
+ "meshes": {
+  "LashHandle": {
+   "size": [
+    0.5479,
+    2.7008,
+    0.576
+   ],
+   "tris": 2038
+  },
+  "LashWingL": {
+   "size": [
+    3.4859,
+    3.0755,
+    1.3747
+   ],
+   "tris": 1326
+  },
+  "LashWingGlowL": {
+   "size": [
+    2.0815,
+    2.8158,
+    0.8724
+   ],
+   "tris": 840
+  },
+  "LashWingR": {
+   "size": [
+    3.4859,
+    3.0755,
+    1.3747
+   ],
+   "tris": 1326
+  },
+  "LashWingGlowR": {
+   "size": [
+    2.0815,
+    2.8158,
+    0.8724
+   ],
+   "tris": 840
+  },
+  "LashTip": {
+   "size": [
+    0.4871,
+    1.0,
+    0.5624
+   ],
+   "tris": 252
+  }
+ },
+ "groups": {
+  "Handle": {
+   "LashHandle": [
+    -0.0289,
+    0.2704,
+    0.0
+   ]
+  },
+  "WingL": {
+   "LashWingL": [
+    -1.8592,
+    0.0839,
+    0.7307
+   ],
+   "LashWingGlowL": [
+    -2.5603,
+    -0.0439,
+    0.9
+   ]
+  },
+  "WingR": {
+   "LashWingR": [
+    1.8592,
+    0.0839,
+    0.7307
+   ],
+   "LashWingGlowR": [
+    2.5603,
+    -0.0439,
+    0.9
+   ]
+  }
+ }
+}

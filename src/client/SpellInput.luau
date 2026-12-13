@@ -1,5 +1,6 @@
 -- Casting from the keyboard, gamepad or the on-screen buttons (Q-W01, placeholder W-025).
 --   1 / 2 / 3 / 4 cast the ability in that slot toward the mouse; F raises the Block; left click punches (W-054).
+--   G casts the Legendary / Mythic in the Ultimate slot once its meter is full (W-059, Config.Ultimate).
 --   On phones, spells go where the middle of the screen points.
 -- The cast is drawn straight away on this computer, then the server checks it and tells
 -- everyone else.
@@ -43,6 +44,10 @@ function SpellInput.setLoadout(fromServer: { [string]: string })
 			new[slot] = id
 		end
 	end
+	local ult = fromServer.Ultimate
+	if ult and spells.List[ult] then
+		new.Ultimate = ult -- the G slot (W-059)
+	end
 	SpellInput.Loadout = new
 	SpellInput.LoadoutChanged:Fire()
 end
@@ -77,6 +82,11 @@ local function aimPoint(useCenter: boolean): Vector3
 	return if hit then hit.Position else ray.Origin + ray.Direction * controls.MaxAimDistance
 end
 
+-- The Ultimate meter, 0..1 (the server keeps it on the player, W-067).
+function SpellInput.ultimateMeter(): number
+	return math.clamp((player:GetAttribute("UltimateMeter") or 0) / Config.Ultimate.MeterMax, 0, 1)
+end
+
 function SpellInput.cooldownLeft(spellId: string): number
 	return math.max((readyAt[spellId] or 0) - os.clock(), 0)
 end
@@ -95,6 +105,9 @@ function SpellInput.cast(spellId: string?, useCenter: boolean?)
 	local t = os.clock()
 	if t < busyUntil or t < (readyAt[spellId] or 0) then
 		return
+	end
+	if spell.Category == "Ultimate" and SpellInput.ultimateMeter() < 0.999 then
+		return -- the meter isn't full yet (W-059)
 	end
 	local aim = aimPoint(useCenter or UserInputService.TouchEnabled and not UserInputService.MouseEnabled)
 
@@ -225,6 +238,11 @@ function SpellInput.start()
 				SpellInput.castSlot(slot, input.UserInputType == Enum.UserInputType.Gamepad1)
 				return
 			end
+		end
+		local ult = Config.Ultimate
+		if input.KeyCode == ult.Key or input.KeyCode == ult.Pad then
+			SpellInput.castSlot("Ultimate", input.UserInputType == Enum.UserInputType.Gamepad1) -- W-059
+			return
 		end
 		if input.KeyCode == controls.Block.Key or input.KeyCode == controls.Block.Pad then
 			SpellInput.castSlot("Defence", input.UserInputType == Enum.UserInputType.Gamepad1)

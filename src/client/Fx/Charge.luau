@@ -542,7 +542,7 @@ function Charge.start(data)
 	local light = Common.light(holder, el.Light, 4, 0.3)
 	Common.cleanup(holder, windUp + 1)
 	local root = char:FindFirstChild("HumanoidRootPart") :: BasePart?
-	Common.sound("CastCharge", root or holder)
+	Common.sound("CastCharge", root or holder, el)
 
 	-- 4. heavy spells gather on the ground too: a ring closing in on the feet, dust drawn inwards
 	if GROUND[spell.Form] and root then

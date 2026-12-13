@@ -356,4 +356,22 @@ end
 
 RunService.RenderStepped:Connect(step)
 
+-- Fetch every effect mesh in the background when the game starts: a mesh used for the first time otherwise
+-- appears about half a second late while it downloads (seen on Brimstone Trident's geysers).
+task.spawn(function()
+	local assets = ReplicatedStorage:WaitForChild("Assets", 30)
+	local folder = assets and assets:WaitForChild("VfxMeshes", 30)
+	if folder then
+		local list = {}
+		for _, m in ipairs(folder:GetChildren()) do
+			if m:IsA("MeshPart") then
+				table.insert(list, m)
+			end
+		end
+		pcall(function()
+			game:GetService("ContentProvider"):PreloadAsync(list)
+		end)
+	end
+end)
+
 return Mesh

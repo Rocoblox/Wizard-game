@@ -218,7 +218,7 @@ function Dash.cast(data)
 		SpreadAngle = Vector2.new(180, 180),
 	})
 	local light = Common.light(root, el.Light, 12, 2.5)
-	Common.sound("DashCast", root)
+	Common.sound("DashCast", root, el)
 
 	local t0 = os.clock()
 	local nextGhost = 0

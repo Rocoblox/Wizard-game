@@ -1,0 +1,86 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); offsets already in Roblox axes",
+ "meshes": {
+  "PactDagger": {
+   "size": [
+    0.789,
+    3.155,
+    0.19
+   ],
+   "tris": 1564
+  },
+  "PactEdge": {
+   "size": [
+    0.4531,
+    2.0105,
+    0.11
+   ],
+   "tris": 1918
+  },
+  "PactHorn": {
+   "size": [
+    0.3924,
+    0.7074,
+    0.7717
+   ],
+   "tris": 740
+  },
+  "PactMask": {
+   "size": [
+    0.8008,
+    0.86,
+    0.7191
+   ],
+   "tris": 3640
+  },
+  "PactMaskCracks": {
+   "size": [
+    0.5593,
+    0.4637,
+    0.2151
+   ],
+   "tris": 576
+  },
+  "PactBrand": {
+   "size": [
+    2.0711,
+    0.03,
+    1.9804
+   ],
+   "tris": 2488
+  }
+ },
+ "groups": {
+  "Dagger": {
+   "PactDagger": [
+    -0.0,
+    0.8025,
+    0.0
+   ],
+   "PactEdge": [
+    -0.0159,
+    1.3796,
+    0.0
+   ]
+  },
+  "Horn": {
+   "PactHorn": [
+    -0.4123,
+    0.5947,
+    0.1525
+   ]
+  },
+  "Mask": {
+   "PactMask": [
+    0.2995,
+    0.01,
+    -0.3759
+   ],
+   "PactMaskCracks": [
+    0.2013,
+    -0.0072,
+    -0.6146
+   ]
+  }
+ }
+}
