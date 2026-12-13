@@ -376,4 +376,7 @@ function LeapSlam.slam(data)
 	end
 end
 
+LeapSlam.moveOwnBody = moveOwnBody -- (Element versions, e.g. Fx/FireLeapSlam.luau, move the body the same way)
+LeapSlam.pathAt = pathAt
+
 return LeapSlam

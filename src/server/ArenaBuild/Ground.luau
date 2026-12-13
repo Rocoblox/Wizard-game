@@ -96,30 +96,67 @@ local function face(parent, axis, p, s, a0, a1, y0, y1, lipColor, withLip, big)
 			end
 			local prot = r(0.15, 0.85)
 			local depth = 1.6 + prot
-			put(t + w / 2, y - h / 2, w - 0.12, h - 0.12, prot - depth / 2, depth, shade(pick(C.Stone), 0.035), M.Slate, r(-2.5, 2.5))
+			local blk = put(
+				t + w / 2,
+				y - h / 2,
+				w - 0.12,
+				h - 0.12,
+				prot - depth / 2,
+				depth,
+				shade(pick(C.Stone), 0.035),
+				M.Slate,
+				r(-2.5, 2.5)
+			)
+			-- edge chips (Phase 2): the top row of a cliff's detailed blocks can be knocked off; the rock column
+			-- behind stays, so it never makes a hole and the floor above never breaks
+			if not big and row == 1 then
+				blk:SetAttribute("Toughness", 1)
+			end
 			t += w
 		end
 		y -= h
 	end
 	if withLip then
-		put((a0 + a1) / 2, y1 - lipH / 2, a1 - a0 + 0.5, lipH, 0.15, 1.5, lipColor, M.Grass)
+		put((a0 + a1) / 2, y1 - lipH / 2, a1 - a0 + 0.5, lipH, 0.15, 1.5, lipColor, M.Grass):SetAttribute(
+			"Toughness",
+			1
+		)
 		local drips = Lib.ri(0, 2)
 		for _ = 1, drips do
 			local w, h = r(1, 2.4), r(0.8, 2.2)
-			put(r(a0 + 1, a1 - 1), y1 - lipH - h / 2 + 0.2, w, h, 0.45, 0.9, shade(C.GrassDark, 0.04), M.Grass)
+			put(r(a0 + 1, a1 - 1), y1 - lipH - h / 2 + 0.2, w, h, 0.45, 0.9, shade(C.GrassDark, 0.04), M.Grass):SetAttribute(
+				"Toughness",
+				1
+			)
 		end
 	end
 end
 
 local function rock(parent, x, y, n, s, collide)
-	return Lib.at(parent, "Pebble", x, y, n, s * r(0.8, 1.3), s * r(0.6, 1), s, shade(pick(C.Stone), 0.05), M.Slate, r(0, 360), r(-25, 25), r(-25, 25), collide == false and { Collide = false } or nil)
+	return Lib.at(
+		parent,
+		"Pebble",
+		x,
+		y,
+		n,
+		s * r(0.8, 1.3),
+		s * r(0.6, 1),
+		s,
+		shade(pick(C.Stone), 0.05),
+		M.Slate,
+		r(0, 360),
+		r(-25, 25),
+		r(-25, 25),
+		collide == false and { Collide = false } or nil
+	)
 end
 
 function Ground.build(arena)
 	local f = Lib.folder("Ground", arena)
 	local caps = Lib.folder("Floor", f)
 	local cols = Lib.folder("Rock", f)
-	local faces = Lib.folder("Cliffs", f)
+	-- cliff faces: their lips, drips and top blocks are breakable edge chips (each one on its own)
+	local faces = Lib.model("Cliffs", f, { Breakable = true, PieceMode = "parts" })
 	local under = Lib.folder("Underside", f)
 	local deco = Lib.folder("GroundDetail", f)
 
@@ -160,10 +197,33 @@ function Ground.build(arena)
 						local on = axis == "n" and p + s * 1.5 or mid
 						if not Layout.inStairsOrRamp(ox, on, 0.5) then
 							local y0 = nb and nb.top or math.max(c.bottom, c.top - 14)
-							face(faces, axis, p, s, mid - CELL / 2, mid + CELL / 2, y0, c.top, capCol, c.region ~= "Pond")
+							face(
+								faces,
+								axis,
+								p,
+								s,
+								mid - CELL / 2,
+								mid + CELL / 2,
+								y0,
+								c.top,
+								capCol,
+								c.region ~= "Pond"
+							)
 							if not nb and y0 > c.bottom + 1 then
 								-- rest of the island edge, down to the underside: bigger, rougher blocks
-								face(faces, axis, p, s, mid - CELL / 2, mid + CELL / 2, c.bottom, y0, capCol, false, true)
+								face(
+									faces,
+									axis,
+									p,
+									s,
+									mid - CELL / 2,
+									mid + CELL / 2,
+									c.bottom,
+									y0,
+									capCol,
+									false,
+									true
+								)
 							end
 							if nb and chance(0.45) then
 								local px = axis == "x" and p + s * r(1, 2.5) or r(mid - 2.5, mid + 2.5)
@@ -180,10 +240,34 @@ function Ground.build(arena)
 				if chance(0.17) then
 					local w, h = r(2.5, 5), r(4, 12)
 					local hx, hn = c.x + r(-1.5, 1.5), c.n + r(-1.5, 1.5)
-					Lib.at(under, "Hang", hx, c.bottom - h / 2 + 1, hn, w, h, w * r(0.8, 1.1), shade(C.StoneDark, 0.04), M.Slate, r(0, 90))
+					Lib.at(
+						under,
+						"Hang",
+						hx,
+						c.bottom - h / 2 + 1,
+						hn,
+						w,
+						h,
+						w * r(0.8, 1.1),
+						shade(C.StoneDark, 0.04),
+						M.Slate,
+						r(0, 90)
+					)
 					if chance(0.4) then
 						local w2, h2 = w * 0.55, h * r(0.4, 0.7)
-						Lib.at(under, "Hang", hx + r(-0.6, 0.6), c.bottom - h - h2 / 2 + 1.5, hn + r(-0.6, 0.6), w2, h2, w2, shade(C.StoneDark, 0.05), M.Slate, r(0, 90))
+						Lib.at(
+							under,
+							"Hang",
+							hx + r(-0.6, 0.6),
+							c.bottom - h - h2 / 2 + 1.5,
+							hn + r(-0.6, 0.6),
+							w2,
+							h2,
+							w2,
+							shade(C.StoneDark, 0.05),
+							M.Slate,
+							r(0, 90)
+						)
 					end
 				end
 			end
@@ -220,7 +304,19 @@ function Ground.build(arena)
 					if y < c.top and h < 1 then
 						h = c.top - y + 1
 					end
-					Lib.at(m, "Stone", cx, y + h / 2, cn, s, h, s * r(0.85, 1.05), shade(pick(C.Stone), 0.04), M.Slate, r(0, 90))
+					Lib.at(
+						m,
+						"Stone",
+						cx,
+						y + h / 2,
+						cn,
+						s,
+						h,
+						s * r(0.85, 1.05),
+						shade(pick(C.Stone), 0.04),
+						M.Slate,
+						r(0, 90)
+					)
 					y += h
 					if y > c.top then
 						s *= r(0.84, 0.95)
@@ -231,7 +327,19 @@ function Ground.build(arena)
 				-- grass cap with drips
 				Lib.at(m, "GrassTop", cx, y + 0.6, cn, s + 0.8, 1.2, s + 0.6, pick(C.Grass), M.Grass, r(0, 90))
 				for _ = 1, 3 do
-					Lib.at(m, "Drip", cx + r(-s / 2, s / 2), y - 0.4, cn + r(-s / 2, s / 2), r(1, 2.2), r(1, 2.4), r(1, 2.2), shade(C.GrassDark, 0.04), M.Grass, r(0, 90))
+					Lib.at(
+						m,
+						"Drip",
+						cx + r(-s / 2, s / 2),
+						y - 0.4,
+						cn + r(-s / 2, s / 2),
+						r(1, 2.2),
+						r(1, 2.4),
+						r(1, 2.2),
+						shade(C.GrassDark, 0.04),
+						M.Grass,
+						r(0, 90)
+					)
 				end
 				m:SetAttribute("TopY", y + 1.2)
 			end
@@ -251,11 +359,41 @@ function Ground.build(arena)
 						local base = shade(col, 0.06)
 						for b = 1, 3 do
 							local h = r(1, 1.9)
-							Lib.at(tufts, "Blade", x + r(-0.5, 0.5), c.top + h / 2 - 0.1, n + r(-0.5, 0.5), 0.3, h, 0.7, base, M.Grass, b * 60 + r(-20, 20), r(-14, 14), r(-14, 14), { Collide = false, Shadow = false })
+							Lib.at(
+								tufts,
+								"Blade",
+								x + r(-0.5, 0.5),
+								c.top + h / 2 - 0.1,
+								n + r(-0.5, 0.5),
+								0.3,
+								h,
+								0.7,
+								base,
+								M.Grass,
+								b * 60 + r(-20, 20),
+								r(-14, 14),
+								r(-14, 14),
+								{ Collide = false, Shadow = false }
+							)
 						end
 						if chance(0.14) then
 							local fc = chance(0.5) and Color3.fromRGB(248, 246, 232) or Color3.fromRGB(250, 208, 76)
-							Lib.at(tufts, "Flower", x, c.top + 1.6, n, 0.5, 0.5, 0.5, fc, M.SmoothPlastic, r(0, 90), 0, 0, { Collide = false, Shadow = false })
+							Lib.at(
+								tufts,
+								"Flower",
+								x,
+								c.top + 1.6,
+								n,
+								0.5,
+								0.5,
+								0.5,
+								fc,
+								M.SmoothPlastic,
+								r(0, 90),
+								0,
+								0,
+								{ Collide = false, Shadow = false }
+							)
 						end
 					end
 				end

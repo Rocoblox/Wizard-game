@@ -38,6 +38,18 @@ local Own: { [string]: string } = {
 	BlizzardBeam = "BlizzardBeam", -- Epic wave 3, Blizzard: a held gale of driving snow, snow drifting off its sides
 	FreezeBeam = "FreezeBeam", -- Epic wave 3, Freeze: a jet of freezing water (the freeze jumps on by SpellStep)
 	FrostbiteBeam = "FrostbiteBeam", -- Epic wave 3, Frostbite: cold darkness pouring along a pale ice core (its bites by SpellStep)
+	BlackThunderBeam = "BlackThunderBeam", -- Epic batch 12, Black Thunder: Lightning Beam + black bolts along its line
+	LaserBeam = "LaserBeam", -- Epic batch 13
+	SandstormBeam = "SandstormBeam", -- Epic batch 13
+	HurricaneBeam = "HurricaneBeam", -- Epic batch 13
+	SmokeBeam = "SmokeBeam", -- Epic batch 13
+	AuroraBeam = "AuroraBeam", -- Epic batch 13
+	MudBeam = "MudBeam", -- Epic batch 14
+	SinkholeBeam = "SinkholeBeam", -- Epic batch 14
+	CrystalBeam = "CrystalBeam", -- Epic batch 14
+	InkBeam = "InkBeam", -- Epic batch 14
+	HealingSpringBeam = "HealingSpringBeam", -- Epic batch 14
+	EclipseBeam = "EclipseBeam", -- Epic batch 14
 }
 
 local function ownLook(spellId: string)

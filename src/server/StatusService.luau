@@ -322,6 +322,11 @@ end
 -- checked they weren't down or domed before it landed), so a Launch + Slow spell still slows them.
 function StatusService.apply(victim: Model, effect: string, attacker: Model?, amount: number?, sameHit: boolean?)
 	local time = 0
+	if effect == "Speed" and attacker and attacker ~= victim then
+		-- Aurora ("speeds you up", Wizard Combo Spells row 22): an Aurora attack that hits someone speeds up
+		-- its CASTER, never the one it hit (like Heal; Epic batch 13)
+		victim = attacker
+	end
 	if not sameHit and attacker ~= victim and effect ~= "Heal" and RagdollService.isProtected(victim) then
 		return -- owner rule (2026-12-10): someone knocked down or inside their Dome gets no effects from others
 	end

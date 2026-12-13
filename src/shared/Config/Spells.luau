@@ -7332,6 +7332,7538 @@ Spells.List = {
 		Knockback = { Push = 30, Up = 10, Ragdoll = 0, Tumble = "Blast", PushTime = 0.15 },
 		Reaction = "Stagger",
 	},
+	-- ===== Epic batch 1 (2026-12-12, test of 3 for the owner; Docs/EPIC_BUILD_GUIDE.md). Owner: names a normal player
+	-- understands, effects that fit what the spell is; Light and Shadow are the priciest Elements, so their crafts
+	-- may be stronger and bigger. Each draws itself in Fx/<spell id>.luau (OwnSteps). ShopDesc = the shop's text. =====
+	-- Fire + Push + Rain (SpellBook "Fire Leap Slam"). Wrapped in fire, the caster leaps and crashes down like a
+	-- meteor; the landing leaves a burning crater for a few seconds (Forms/LeapSlam option Crater).
+	FireLeapSlam = {
+		DisplayName = "Meteor Leap",
+		ShopDesc = "Leap into the air wrapped in fire and crash down like a meteor. Leaves a burning crater. Adds Burn.",
+		Icon = "☄️",
+		Category = "Attack",
+		Form = "LeapSlam",
+		Source = "Ground",
+		Pose = "LeapSlam",
+		Element = "Fire",
+		Effect = "Burn",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 18, -- PLACEHOLDER (Leap Slam 16)
+		Range = 45, -- PLACEHOLDER
+		LeapTime = 0.8, -- PLACEHOLDER
+		LeapHeight = 18, -- PLACEHOLDER
+		Busy = 0.8, -- = LeapTime
+		Radius = 13, -- PLACEHOLDER
+		EdgeForce = 0.5,
+		Crater = { Radius = 7, Duration = 3.5, TickEvery = 0.5, TickEffect = "Burn" }, -- PLACEHOLDER
+		Knockback = { Push = 50, Up = 65, Ragdoll = 1.75, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Burn",
+	},
+	-- Hook + Orb + Shadow (SpellBook "Shadow Vortex"). A ball of pure darkness hangs where it stops and drags
+	-- everyone in; whoever reaches its middle is swallowed (limp, whirled inside the dark, screen black) and spat
+	-- out blinded when it ends (Forms/Vortex option Carry + ThrowEffect). Shadow is the priciest Element: bigger pull.
+	ShadowVortex = {
+		DisplayName = "Void Vortex",
+		ShopDesc = "Throw a ball of darkness that sucks everyone in. Anyone it swallows is spat out blinded. Adds Blind.",
+		Icon = "🕳️",
+		Category = "Attack",
+		Form = "Vortex",
+		Source = "RightHand",
+		Pose = "Vortex",
+		Element = "Shadow",
+		Effect = "Blind",
+		Cooldown = 10, -- PLACEHOLDER (W-029); counted from when the orb goes away
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 9, -- PLACEHOLDER: once, when it swallows you
+		Speed = 32, -- PLACEHOLDER
+		Range = 45, -- PLACEHOLDER
+		HitRadius = 1.5,
+		Duration = 3.2, -- PLACEHOLDER
+		PullRadius = 22, -- PLACEHOLDER (Vortex 16, Wind Vortex 18)
+		CoreRadius = 4, -- PLACEHOLDER
+		PullSpeed = 22, -- PLACEHOLDER
+		Swirl = 0.4, -- PLACEHOLDER
+		DamageEvery = 0.3, -- how often the middle checks for someone to swallow
+		Carry = {
+			Rise = 0.5,
+			Orbit = 1.2,
+			Spin = 7,
+			Pull = 6,
+			Ragdoll = 1.5,
+			Throw = 38,
+			ThrowUp = 20,
+			ThrowEffect = "Blind",
+		}, -- PLACEHOLDER
+		Knockback = { Push = 8, Up = 2, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 }, -- (unused: the void moves them)
+		Reaction = "Stagger",
+	},
+	-- Beam + Light + Rain (SpellBook "Light Sky Beam"). A wide beam of holy light pours down from a glowing halo in the
+	-- sky; you steer it, each hit heals you a little (Heal), and when it ends it slams down in one blinding flash that
+	-- throws people back and whites out their screen (Forms/SkyBeam option FinalBlast, Dazzle). Light is the second
+	-- priciest Element: wider beam and the final blast.
+	LightSkyBeam = {
+		DisplayName = "Heaven's Ray",
+		ShopDesc = "Call down a beam of holy light from the sky and steer it. Every hit heals you, and it ends in a blinding blast. Adds Heal.",
+		Icon = "🌟",
+		Category = "Attack",
+		Form = "SkyBeam",
+		Source = "RightHand",
+		Pose = "SkyBeam",
+		Element = "Light",
+		Effect = "Heal",
+		Cooldown = 11, -- PLACEHOLDER (W-029)
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		Damage = 4, -- PLACEHOLDER: per tick in the beam
+		Range = 60, -- PLACEHOLDER
+		Warning = 0.7, -- PLACEHOLDER
+		BeamTime = 2.8, -- PLACEHOLDER
+		Tick = 0.3, -- PLACEHOLDER
+		Radius = 5.5, -- PLACEHOLDER (Sky Beam 4)
+		SteerSpeed = 15, -- PLACEHOLDER
+		Busy = 3.5, -- = Warning + BeamTime
+		FinalBlast = {
+			Radius = 11, -- PLACEHOLDER
+			Damage = 12, -- PLACEHOLDER
+			EdgeForce = 0.5,
+			Effect = "Dazzle",
+			Knock = { Push = 55, Up = 45, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		},
+		Knockback = { Push = 10, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 }, -- a jolt per tick
+		Reaction = "Stagger",
+	},
+	-- ===== Epic batch 2 (2026-12-12): the Fire family, 10 spells (owner approved the 3-spell test). Each draws itself
+	-- in Fx/<spell id>.luau (OwnSteps) reusing the approved fire looks (Fireball, Fire Whip, Fire Mortar, Blaze Dash).
+	-- Every number PLACEHOLDER. =====
+	-- Beam + Fire + Strike (SpellBook "Fire Rapid Fire"): a stream of small fireballs from both palms, then one big one.
+	FireRapidFire = {
+		DisplayName = "Fireball Barrage",
+		ShopDesc = "Fire a quick stream of small fireballs from both hands, then one big fireball. Adds Burn.",
+		Icon = "🔥",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "BothHands",
+		Pose = "RapidFire",
+		Element = "Fire",
+		Effect = "Burn",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 3, -- PLACEHOLDER: per small fireball
+		Speed = 160,
+		Range = 120,
+		HitRadius = 1.0,
+		Burst = {
+			Count = 8,
+			Gap = 0.09,
+			Spread = 3,
+			Finisher = {
+				Pause = 0.18,
+				Damage = 9,
+				HitRadius = 1.8,
+				Knock = { Push = 50, Up = 26, Ragdoll = 1.25, Tumble = "Blast", PushTime = 0 },
+			},
+		}, -- PLACEHOLDER
+		Busy = 0.81, -- = (Count - 1) * Gap + Finisher.Pause
+		Knockback = { Push = 10, Up = 3, Ragdoll = 0, Tumble = "Blast", PushTime = 0.08 },
+		Reaction = "Burn",
+	},
+	-- Fire + Hook + Strike (SpellBook "Fire Harpoon"): a long rope of fire that pulls the target in; the caught
+	-- body bursts into flame and burns those next to it (Bolt option Splatter).
+	FireHarpoon = {
+		DisplayName = "Flame Harpoon",
+		ShopDesc = "Throw a long rope of fire that drags your target to you. They burst into flames and burn anyone next to them. Adds Burn.",
+		Icon = "🔥",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Pose = "Harpoon",
+		Element = "Fire",
+		Effect = "Burn",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 8, -- PLACEHOLDER
+		Speed = 190,
+		Range = 110, -- PLACEHOLDER
+		HitRadius = 1.4,
+		Pull = { StopAt = 5 },
+		Splatter = { Radius = 7, Damage = 5, Push = 22, Up = 10 }, -- PLACEHOLDER
+		Knockback = { Push = 100, Up = 6, Ragdoll = 0, Tumble = "Blast", PushTime = 0.7 }, -- pull speed
+		Reaction = "Yank",
+	},
+	-- Fire + Rain + Strike (SpellBook "Fire Volley"): a fan of small molten rocks rains down on the aimed area.
+	FireVolley = {
+		DisplayName = "Fire Rain",
+		ShopDesc = "Throw a fan of burning rocks into the air that rain down on the spot you aim at. Adds Burn.",
+		Icon = "🔥",
+		Category = "Attack",
+		Form = "Lob",
+		Source = "RightHand",
+		Pose = "Volley",
+		Element = "Fire",
+		Effect = "Burn",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 6, -- PLACEHOLDER: per rock
+		Range = 75,
+		FlightTime = 0.85, -- PLACEHOLDER
+		Apex = 14, -- PLACEHOLDER
+		HitRadius = 0.8,
+		Radius = 4.5, -- PLACEHOLDER
+		EdgeForce = 0.6,
+		MaxHitsEach = 2,
+		Volley = { Count = 7, Stagger = 0.07, Width = 13, Depth = 3 }, -- PLACEHOLDER
+		Knockback = { Push = 16, Up = 12, Ragdoll = 0, Tumble = "Blast", PushTime = 0.12 },
+		Reaction = "Burn",
+	},
+	-- Fire + Orb + Rain (SpellBook "Fire Giant Drop"): a huge fireball falls from the sky and leaves a lake of fire.
+	FireGiantDrop = {
+		DisplayName = "Giant Fireball",
+		ShopDesc = "Call a huge fireball down from the sky. It explodes where it lands and leaves the ground burning. Adds Burn.",
+		Icon = "🔥",
+		Category = "Attack",
+		Form = "GiantDrop",
+		Source = "BothHands",
+		Pose = "GiantDrop",
+		Element = "Fire",
+		Effect = "Burn",
+		Cooldown = 11, -- PLACEHOLDER (W-029)
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		Damage = 22, -- PLACEHOLDER
+		Range = 60,
+		Warning = 1, -- PLACEHOLDER
+		FallTime = 0.5, -- PLACEHOLDER
+		Radius = 14, -- PLACEHOLDER
+		EdgeForce = 0.45,
+		Crater = { Radius = 9, Duration = 4, TickEvery = 0.5, TickEffect = "Burn" }, -- PLACEHOLDER
+		Knockback = { Push = 60, Up = 55, Ragdoll = 1.75, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Burn",
+	},
+	-- Beam + Fire + Rain (SpellBook "Fire Sky Beam"): a column of fire from the sky that you steer; the ground it
+	-- sweeps keeps burning (SkyBeam option Crater: a burning patch every few studs).
+	FireSkyBeam = {
+		DisplayName = "Pillar of Flame",
+		ShopDesc = "Call down a pillar of fire from the sky and steer it. The ground it touches keeps burning. Adds Burn.",
+		Icon = "🔥",
+		Category = "Attack",
+		Form = "SkyBeam",
+		Source = "RightHand",
+		Pose = "SkyBeam",
+		Element = "Fire",
+		Effect = "Burn",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		Damage = 4, -- PLACEHOLDER: per tick
+		Range = 60,
+		Warning = 0.6, -- PLACEHOLDER
+		BeamTime = 2.5, -- PLACEHOLDER
+		Tick = 0.3,
+		Radius = 4.5, -- PLACEHOLDER
+		SteerSpeed = 14,
+		Busy = 3.1, -- = Warning + BeamTime
+		Crater = { Radius = 3.5, Duration = 3, TickEvery = 0.5, TickEffect = "Burn" }, -- PLACEHOLDER
+		Knockback = { Push = 10, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		Reaction = "Burn",
+	},
+	-- Fire + Hook + Orb (SpellBook "Fire Vortex"): a whirling ball of fire pulls everyone in, then leaves a pool of
+	-- fire where it ends (Vortex option Crater).
+	FireVortex = {
+		DisplayName = "Inferno Vortex",
+		ShopDesc = "Throw a whirling ball of fire that pulls everyone in, then leaves a pool of fire behind. Adds Burn.",
+		Icon = "🔥",
+		Category = "Attack",
+		Form = "Vortex",
+		Source = "RightHand",
+		Pose = "Vortex",
+		Element = "Fire",
+		Effect = "Burn",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 3, -- PLACEHOLDER: every DamageEvery s in the core
+		Speed = 35,
+		Range = 45,
+		HitRadius = 1.5,
+		Duration = 2.5, -- PLACEHOLDER
+		PullRadius = 16,
+		CoreRadius = 3.5,
+		PullSpeed = 18,
+		Swirl = 0.45,
+		DamageEvery = 0.5,
+		Crater = { Radius = 7, Duration = 3, TickEvery = 0.5, TickEffect = "Burn" }, -- PLACEHOLDER
+		Knockback = { Push = 8, Up = 2, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		Reaction = "Burn",
+	},
+	-- Dash + Fire + Push (SpellBook "Fire Ram"): a flaming charge that leaves a burning path and ends in a fire blast.
+	FireRam = {
+		DisplayName = "Blazing Charge",
+		ShopDesc = "Charge forward wrapped in fire, leaving a burning path, and end with a fiery blast. Adds Burn.",
+		Icon = "🔥",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "Ram",
+		Element = "Fire",
+		Effect = "Burn",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 6, -- PLACEHOLDER
+		Distance = 30,
+		DashTime = 0.4,
+		HitRadius = 4,
+		Knockback = { Push = 45, Up = 14, Ragdoll = 0, Tumble = "Roll", PushTime = 0.2 },
+		EndSlam = { Radius = 10, Damage = 14, EdgeForce = 0.5, Push = 50, Up = 60, Ragdoll = 1.5, Tumble = "Flip" }, -- PLACEHOLDER
+		Trail = { Kind = "Fire", Time = 3, Width = 4, Every = 1 }, -- PLACEHOLDER
+		Reaction = "Burn",
+	},
+	-- Dash + Fire + Rain (SpellBook "Fire Bomber Run"): dash forward while firebombs fall behind you, each leaving a
+	-- small fire (Forms/BomberRun + Crater).
+	FireBomberRun = {
+		DisplayName = "Firebomb Run",
+		ShopDesc = "Dash forward while firebombs fall behind you. Each one explodes and leaves a small fire. Adds Burn.",
+		Icon = "🔥",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "BomberRun",
+		Element = "Fire",
+		Effect = "Burn",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 6, -- PLACEHOLDER: per bomb
+		Distance = 32,
+		DashTime = 0.5,
+		HitRadius = 4,
+		Bombs = {
+			Drops = 6,
+			Every = 0.08,
+			Delay = 0.05,
+			Behind = 3,
+			Spread = 3,
+			Fall = 0.35,
+			Radius = 4,
+			MaxHitsEach = 2,
+		}, -- PLACEHOLDER
+		Crater = { Radius = 3, Duration = 2.5, TickEvery = 0.5, TickEffect = "Burn" }, -- PLACEHOLDER
+		Knockback = { Push = 20, Up = 30, Ragdoll = 0, Tumble = "Blast", PushTime = 0.15 },
+		Reaction = "Burn",
+	},
+	-- Fire + Orb + Push (SpellBook "Fire Bounce Bomb"): a fireball that slams the ground each bounce, growing bigger and
+	-- hotter every time (BounceBomb option Grow).
+	FireBounceBomb = {
+		DisplayName = "Bouncing Fireball",
+		ShopDesc = "Bowl a fireball that bounces along the ground, exploding on every bounce and growing bigger each time. Adds Burn.",
+		Icon = "🔥",
+		Category = "Attack",
+		Form = "BounceBomb",
+		Source = "RightHand",
+		Pose = "BounceBomb",
+		Element = "Fire",
+		Effect = "Burn",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 8, -- PLACEHOLDER: per bounce
+		Bounces = 3,
+		FirstHop = 12,
+		HopLength = 13,
+		HopHeight = 6,
+		HopTime = 0.42,
+		Radius = 6, -- PLACEHOLDER: the first bounce
+		Grow = 0.3, -- each bounce 30% wider than the first. PLACEHOLDER
+		EdgeForce = 0.5,
+		MaxHitsEach = 2,
+		Knockback = { Push = 35, Up = 45, Ragdoll = 1.25, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Burn",
+	},
+	-- Fire + Push + Wall (SpellBook "Fire Fortress"): walls of fire burst up in a ring round you, shove outward and
+	-- burn whoever they touch, then fall outward in a burst of flame (Forms/Fortress).
+	FireFortress = {
+		DisplayName = "Ring of Fire",
+		ShopDesc = "Walls of fire burst up in a ring around you, pushing and burning everyone they touch. Adds Burn.",
+		Icon = "🔥",
+		Category = "Attack",
+		Form = "Fortress",
+		Source = "Ground",
+		Pose = "Fortress",
+		Element = "Fire",
+		Effect = "Burn",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 0,
+		Count = 6,
+		StartRadius = 4,
+		Radius = 10,
+		Height = 8,
+		Thickness = 1.2,
+		Duration = 4, -- PLACEHOLDER
+		Advance = { Time = 0.35, Push = 45, Up = 10, Damage = 8 }, -- PLACEHOLDER
+		Crash = { Fall = 0.35, Reach = 8, Damage = 10, Push = 45, Up = 25, Ragdoll = 1, Tumble = "Flip" }, -- PLACEHOLDER
+	},
+	-- ===== Epic batch 3 (2026-12-12): the rest of the Fire family (10 of the 14 left). Each draws itself in
+	-- Fx/<spell id>.luau (OwnSteps): the base Technique's look in fire colours plus a fire layer, or an approved fire
+	-- look (Fire Wall, Fireball, Blaze Dash, Fire Mortar). Every number PLACEHOLDER. =====
+	-- Fire + Orb + Strike (SpellBook "Fire Cluster Bomb"): a fireball that bursts into small fireballs.
+	FireClusterBomb = {
+		DisplayName = "Cluster Fireball",
+		ShopDesc = "Throw a big fireball that bursts into a ring of small fireballs flying outward. Adds Burn.",
+		Icon = "🔥",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Pose = "ClusterBomb",
+		Element = "Fire",
+		Effect = "Burn",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 11, -- PLACEHOLDER: the big blast (centre)
+		Speed = 55,
+		Range = 90,
+		HitRadius = 2.2,
+		Explode = { Radius = 8, EdgeForce = 0.5 }, -- PLACEHOLDER
+		Cluster = {
+			Count = 10,
+			Speed = 75,
+			Range = 24,
+			HitRadius = 0.9,
+			Rise = 0.12,
+			Damage = 4,
+			MaxHitsEach = 2,
+			Knock = { Push = 16, Up = 8, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 45, Up = 35, Ragdoll = 1.25, Tumble = "Blast", PushTime = 0 },
+		Reaction = "Burn",
+	},
+	-- Fire + Strike + Wall (SpellBook "Fire Turret"): a tower with a burning eye that shoots fireballs.
+	FireTurret = {
+		DisplayName = "Flame Tower",
+		ShopDesc = "Raise a tower with a burning eye that shoots fireballs at nearby enemies. Adds Burn.",
+		Icon = "🔥",
+		Category = "Attack",
+		Form = "Turret",
+		Source = "Ground",
+		Pose = "Turret",
+		Element = "Fire",
+		Effect = "Burn",
+		Cooldown = 9, -- PLACEHOLDER (W-029); counted from when the tower goes away
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 4, -- PLACEHOLDER: per fireball
+		Distance = 6,
+		Duration = 5.5, -- PLACEHOLDER
+		Turret = { Height = 3.9, Range = 38, Every = 0.55, FirstShot = 0.5, Speed = 100, HitRadius = 1.1, Lead = 0.6 }, -- PLACEHOLDER
+		Knockback = { Push = 14, Up = 6, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		Reaction = "Burn",
+	},
+	-- Beam + Fire + Push (SpellBook "Fire Fissure"): a crack of lava, then a line of fire that keeps burning
+	-- (Fissure option Crater).
+	FireFissure = {
+		DisplayName = "Lava Crack",
+		ShopDesc = "A glowing crack races along the ground, then erupts in a line of fire that keeps burning. Adds Burn.",
+		Icon = "🔥",
+		Category = "Attack",
+		Form = "Fissure",
+		Source = "Ground",
+		Pose = "Fissure",
+		Element = "Fire",
+		Effect = "Burn",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 16, -- PLACEHOLDER
+		Length = 42,
+		Speed = 70,
+		BurstDelay = 0.15,
+		Width = 5,
+		Crater = { Radius = 3, Duration = 3, TickEvery = 0.5, TickEffect = "Burn" }, -- PLACEHOLDER
+		Knockback = { Push = 22, Up = 75, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Burn",
+	},
+	-- Fire + Hook + Push (SpellBook "Fire Crush"): ropes of fire pull everyone in, a fire slam, a burning crater.
+	FireCrush = {
+		DisplayName = "Inferno Crush",
+		ShopDesc = "Pull everyone nearby in with ropes of fire, then slam the ground in a fiery blast that leaves it burning. Adds Burn.",
+		Icon = "🔥",
+		Category = "Attack",
+		Form = "Crush",
+		Source = "BothHands",
+		Pose = "Crush",
+		Element = "Fire",
+		Effect = "Burn",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 15, -- PLACEHOLDER
+		Pull = { Radius = 20, Time = 0.45, StopAt = 3.5, Up = 6 },
+		Busy = 0.45,
+		Radius = 9,
+		EdgeForce = 0.6,
+		Crater = { Radius = 7, Duration = 3, TickEvery = 0.5, TickEffect = "Burn" }, -- PLACEHOLDER
+		Knockback = { Push = 35, Up = 70, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Burn",
+	},
+	-- Beam + Fire + Wall (SpellBook "Fire Laser Gate"): a curtain of fire you can walk through, but it burns.
+	FireLaserGate = {
+		DisplayName = "Gate of Fire",
+		ShopDesc = "Raise a curtain of fire. Anyone who walks through it is burned and pushed back. Adds Burn.",
+		Icon = "🔥",
+		Category = "Attack",
+		Form = "Wall",
+		Source = "Ground",
+		Pose = "LaserGate",
+		Element = "Fire",
+		Effect = "Burn", -- anyone touching it starts burning (Forms/Wall touch effects)
+		TouchRange = 2, -- studs from the wall that count as touching it
+		EffectEvery = 1, -- seconds before the same player can be set alight again
+		Solid = false,
+		Gate = { Damage = 5, Every = 0.5, Depth = 1.5, Push = 30, Up = 8 }, -- PLACEHOLDER
+		Advance = { Speed = 12, Time = 0.8, Shove = 1, Up = 4, Damage = 0 }, -- PLACEHOLDER (Q-W41)
+		Crash = { Fall = 0.3, Reach = 8, Damage = 10, Push = 40, Up = 20, Ragdoll = 1, Tumble = "Flip" }, -- PLACEHOLDER
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		Damage = 0,
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Duration = 4.5, -- PLACEHOLDER
+		Distance = 8,
+		Width = 14,
+		Height = 8,
+		Thickness = 0.6,
+		Reaction = "Burn",
+	},
+	-- Beam + Fire + Hook (SpellBook "Fire Tractor Beam"): a beam of fire that drags the target to you.
+	FireTractorBeam = {
+		DisplayName = "Flame Tether",
+		ShopDesc = "Catch an enemy with a beam of fire and slowly drag them to you while they burn. Adds Burn.",
+		Icon = "🔥",
+		Category = "Attack",
+		Form = "TractorBeam",
+		Source = "BothHands",
+		Pose = "TractorBeam",
+		Element = "Fire",
+		Effect = "Burn",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 3, -- PLACEHOLDER: when caught, then every DamageEvery
+		Range = 50,
+		Radius = 1.6,
+		BeamTime = 2,
+		Busy = 2,
+		Tick = 0.1,
+		DragSpeed = 16,
+		StopAt = 6,
+		DamageEvery = 0.5,
+		MissTime = 0.35,
+		Knockback = { Push = 10, Up = 2, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		Reaction = "Yank",
+	},
+	-- Fire + Orb + Wall (SpellBook "Fire Dome"): a dome of fire that stops spells and burns whoever touches it
+	-- (Dome option Crater following the caster).
+	FireDome = {
+		DisplayName = "Fire Dome",
+		ShopDesc = "Surround yourself with a dome of fire that stops spells and burns anyone who touches it. Adds Burn.",
+		Icon = "🔥",
+		Category = "Attack",
+		Form = "Dome",
+		Source = "Chest",
+		Pose = "Dome",
+		Element = "Fire",
+		Effect = "Burn",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 0,
+		Radius = 7,
+		Duration = 2.5, -- PLACEHOLDER
+		Crater = { Radius = 8, Duration = 2.5, TickEvery = 0.5, TickEffect = "Burn" }, -- = Radius + 1, Duration. PLACEHOLDER
+	},
+	-- Dash + Fire + Orb (SpellBook "Fire Rolling Orb"): roll inside a giant fireball, leaving a line of fire.
+	FireRollingOrb = {
+		DisplayName = "Rolling Fireball",
+		ShopDesc = "Roll forward inside a giant fireball, knocking players aside and leaving a trail of fire. Adds Burn.",
+		Icon = "🔥",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Chest",
+		Pose = "RollingOrb",
+		Element = "Fire",
+		Effect = "Burn",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.35, -- PLACEHOLDER (W-037)
+		Damage = 12, -- PLACEHOLDER
+		Distance = 34,
+		DashTime = 0.55,
+		HitRadius = 4.5,
+		Trail = { Kind = "Fire", Time = 3, Width = 4.5, Every = 1 }, -- PLACEHOLDER
+		Knockback = { Push = 65, Up = 35, Ragdoll = 1.25, Tumble = "Roll", PushTime = 0 },
+		Reaction = "Burn",
+	},
+	-- Dash + Fire + Wall (SpellBook "Fire Bulldozer"): a wall of fire that rolls forward, carrying everyone along.
+	FireBulldozer = {
+		DisplayName = "Fire Wave",
+		ShopDesc = "Send a wall of fire rolling forward, pushing and burning everyone in its way. Adds Burn.",
+		Icon = "🔥",
+		Category = "Attack",
+		Form = "Wall",
+		Source = "Ground",
+		Pose = "Bulldozer",
+		Element = "Fire",
+		Effect = "Burn", -- anyone touching it starts burning (Forms/Wall touch effects)
+		TouchRange = 2, -- studs from the wall that count as touching it
+		EffectEvery = 1, -- seconds before the same player can be set alight again
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 0,
+		Distance = 5,
+		Width = 12,
+		Height = 7,
+		Thickness = 1.5,
+		Duration = 2.2,
+		Advance = { Speed = 22, Time = 1.6, Shove = 1.3, Up = 6, Damage = 10 }, -- PLACEHOLDER (Q-W41)
+		Crash = { Fall = 0.35, Reach = 8, Damage = 10, Push = 50, Up = 30, Ragdoll = 1.25, Tumble = "Flip" }, -- PLACEHOLDER
+	},
+	-- Dash + Fire + Hook (SpellBook "Fire Grapple"): a burning hook pulls you to the spot; you land in a fire burst
+	-- (Grapple option ArriveBlast).
+	FireGrapple = {
+		DisplayName = "Flame Grapple",
+		ShopDesc = "Throw a burning hook, pull yourself to it and land in a burst of fire. Adds Burn.",
+		Icon = "🔥",
+		Category = "Attack",
+		Form = "Grapple",
+		Source = "RightHand",
+		Pose = "Grapple",
+		Element = "Fire",
+		Effect = "Burn",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.25, -- PLACEHOLDER (W-037)
+		Damage = 8, -- PLACEHOLDER: anyone the body rushes into
+		Range = 50,
+		HitRadius = 3.5,
+		Busy = 1,
+		Grapple = {
+			HookSpeed = 160,
+			StopShort = 2.5,
+			StandHeight = 3,
+			PullSpeed = 70,
+			MinPullTime = 0.15,
+			MaxPullTime = 0.7,
+			Carry = 0.25,
+		},
+		ArriveBlast = {
+			Radius = 8,
+			Damage = 9,
+			EdgeForce = 0.5,
+			Knock = { Push = 40, Up = 35, Ragdoll = 1, Tumble = "Blast", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 40, Up = 20, Ragdoll = 0, Tumble = "Roll", PushTime = 0.2 },
+		Reaction = "Burn",
+	},
+	-- ===== Epic batch 4 (2026-12-13): the last 4 Fire + the first 6 Frost. Same pattern as batch 3: each draws itself
+	-- in Fx/<spell id>.luau (OwnSteps), the base Technique's look in the Element's colours plus an Element layer
+	-- (Fx/FireEpic.luau, Fx/FrostEpic.luau). Every number PLACEHOLDER. =====
+	-- Beam + Fire + Orb (SpellBook "Fire Laser Orb"): a spinning fire orb that sprays jets of flame round it, then
+	-- bursts (LaserOrb option EndBlast).
+	FireLaserOrb = {
+		DisplayName = "Spinning Fire Orb",
+		ShopDesc = "Send out a spinning ball of fire that sprays jets of flame all around it, then bursts. Adds Burn.",
+		Icon = "🔥",
+		Category = "Attack",
+		Form = "LaserOrb",
+		Source = "RightHand",
+		Pose = "LaserOrb",
+		Element = "Fire",
+		Effect = "Burn",
+		Cooldown = 9, -- PLACEHOLDER (W-029); counted from when the orb goes away
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 4, -- PLACEHOLDER: per jet that touches you
+		Speed = 40,
+		Range = 40,
+		Hover = 3,
+		Duration = 4, -- PLACEHOLDER
+		Every = 0.5, -- PLACEHOLDER
+		Beams = 3, -- PLACEHOLDER
+		Turn = 40,
+		BeamLength = 16, -- PLACEHOLDER
+		BeamRadius = 1.6,
+		EndBlast = {
+			Radius = 9,
+			Damage = 10,
+			EdgeForce = 0.5,
+			Knock = { Push = 45, Up = 35, Ragdoll = 1.25, Tumble = "Blast", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 14, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.12 },
+		Reaction = "Burn",
+	},
+	-- Fire + Rain + Wall (SpellBook "Fire Cage"): walls of fire drop around the target; inside keeps burning (Chill).
+	FireCage = {
+		DisplayName = "Flame Cage",
+		ShopDesc = "Walls of fire drop from the sky around your target and trap them. Anyone inside keeps burning. Adds Burn.",
+		Icon = "🔥",
+		Category = "Attack",
+		Form = "Cage",
+		Source = "RightHand",
+		Pose = "Cage",
+		Element = "Fire",
+		Effect = "Burn",
+		Cooldown = 10, -- PLACEHOLDER (W-029); counted from when the walls go away
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 10, -- PLACEHOLDER: when the walls land
+		Range = 60, -- PLACEHOLDER
+		Warning = 0.8, -- PLACEHOLDER
+		Height = 9, -- PLACEHOLDER
+		Duration = 3, -- PLACEHOLDER
+		Cage = {
+			Snap = 6, -- PLACEHOLDER
+			Half = 5, -- PLACEHOLDER
+			Thickness = 1.2,
+			Fall = 0.3, -- PLACEHOLDER
+			Chill = { Every = 1 }, -- Burn given again every second inside. PLACEHOLDER
+			Crash = { Fall = 0.3, Damage = 12, Push = 30, Up = 40, Ragdoll = 1.25, Tumble = "Flip" }, -- PLACEHOLDER
+		},
+		Knockback = { Push = 40, Up = 18, Ragdoll = 0, Tumble = "Blast", PushTime = 0.2 },
+		Reaction = "Burn",
+	},
+	-- Fire + Hook + Wall (SpellBook "Fire Pin"): a fire hook drags the target into a wall of fire; the ground where
+	-- they crumple keeps burning (Pin + Crater).
+	FirePin = {
+		DisplayName = "Fire Wall Slam",
+		ShopDesc = "Hook your target with fire and slam them into a wall of flames. The ground there keeps burning. Adds Burn.",
+		Icon = "🔥",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Look = "Hook",
+		Pose = "Pin",
+		Element = "Fire",
+		Effect = "Burn",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 4, -- PLACEHOLDER: the hook's bite
+		Speed = 140,
+		Range = 55, -- PLACEHOLDER
+		HitRadius = 1.6,
+		Pull = { StopAt = 4 },
+		Pin = {
+			WallAt = 6, -- PLACEHOLDER
+			Width = 6, -- PLACEHOLDER
+			Height = 7, -- PLACEHOLDER
+			Thickness = 1.2,
+			WallTime = 1.6, -- PLACEHOLDER
+			Damage = 12, -- PLACEHOLDER
+			Bounce = 18, -- PLACEHOLDER
+			Up = 14, -- PLACEHOLDER
+			Ragdoll = 1.5, -- PLACEHOLDER
+		},
+		Crater = { Radius = 5, Duration = 3.5, TickEvery = 0.5, TickEffect = "Burn" }, -- PLACEHOLDER
+		Knockback = { Push = 75, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.4 },
+		Reaction = "Yank",
+	},
+	-- Fire + Hook + Rain (SpellBook "Fire Sky Lift"): a geyser of fire bursts out of the ground and throws the target
+	-- up into the air; the spot keeps burning when they land back in it (SkyLift + Crater).
+	FireSkyLift = {
+		DisplayName = "Flame Geyser",
+		ShopDesc = "A geyser of fire bursts from the ground under your target and throws them into the air. The spot keeps burning. Adds Burn.",
+		Icon = "🔥",
+		Category = "Attack",
+		Form = "SkyLift",
+		Source = "RightHand",
+		Pose = "SkyLift",
+		Element = "Fire",
+		Effect = "Burn",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 10, -- PLACEHOLDER: the grab
+		Range = 60, -- PLACEHOLDER
+		Warning = 0.7, -- PLACEHOLDER
+		Radius = 5, -- PLACEHOLDER
+		Lift = {
+			Snap = 6, -- PLACEHOLDER
+			Height = 14, -- PLACEHOLDER
+			Time = 0.45, -- PLACEHOLDER
+			Hold = 0.5, -- PLACEHOLDER
+			Spin = 6,
+			Drop = 40, -- PLACEHOLDER
+		},
+		Crater = { Radius = 5, Duration = 3.5, TickEvery = 0.5, TickEffect = "Burn" }, -- PLACEHOLDER
+		Knockback = { Push = 0, Up = 0, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Yank",
+	},
+	-- Frost + Push + Strike (SpellBook "Frost Mortar"): a lobbed ice bomb that pounds the ground and leaves a patch of
+	-- ice that keeps slowing (Lob + Crater, TickEffect Slow).
+	FrostMortar = {
+		DisplayName = "Ice Mortar",
+		ShopDesc = "Lob a heavy ball of ice that smashes into the ground and leaves a patch of ice that slows. Adds Slow.",
+		Icon = "🧊",
+		Category = "Attack",
+		Form = "Lob",
+		Source = "BothHands",
+		Pose = "Mortar",
+		Element = "Frost",
+		Effect = "Slow",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		Damage = 16, -- PLACEHOLDER
+		Range = 70, -- PLACEHOLDER
+		FlightTime = 0.95, -- PLACEHOLDER
+		Apex = 15, -- PLACEHOLDER
+		HitRadius = 1.3,
+		Radius = 10, -- PLACEHOLDER
+		EdgeForce = 0.45,
+		Crater = { Radius = 7, Duration = 3.5, TickEvery = 0.5, TickEffect = "Slow" }, -- PLACEHOLDER
+		Knockback = { Push = 45, Up = 55, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Flinch",
+	},
+	-- Beam + Frost + Strike (SpellBook "Frost Rapid Fire"): a stream of icicles, then one big icicle (Burst.Finisher).
+	FrostRapidFire = {
+		DisplayName = "Icicle Barrage",
+		ShopDesc = "Fire a quick stream of icicles from both hands, then one big icicle. Adds Slow.",
+		Icon = "🧊",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "BothHands",
+		Pose = "RapidFire",
+		Element = "Frost",
+		Effect = "Slow",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 3, -- PLACEHOLDER: per small icicle
+		Speed = 170,
+		Range = 120,
+		HitRadius = 1.0,
+		Burst = {
+			Count = 8,
+			Gap = 0.09,
+			Spread = 3,
+			Finisher = {
+				Pause = 0.18,
+				Damage = 9,
+				HitRadius = 1.8,
+				Knock = { Push = 50, Up = 26, Ragdoll = 1.25, Tumble = "Blast", PushTime = 0 },
+			},
+		}, -- PLACEHOLDER
+		Busy = 0.81, -- = (Count - 1) * Gap + Finisher.Pause
+		Knockback = { Push = 10, Up = 3, Ragdoll = 0, Tumble = "Blast", PushTime = 0.08 },
+		Reaction = "Stagger",
+	},
+	-- Frost + Rain + Strike (SpellBook "Frost Volley"): a fan of icicles arcing down on the aimed area.
+	FrostVolley = {
+		DisplayName = "Icicle Rain",
+		ShopDesc = "Throw a fan of icicles into the air that rain down on the spot you aim at. Adds Slow.",
+		Icon = "🧊",
+		Category = "Attack",
+		Form = "Lob",
+		Source = "RightHand",
+		Pose = "Volley",
+		Element = "Frost",
+		Effect = "Slow",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 6, -- PLACEHOLDER: per icicle
+		Range = 75,
+		FlightTime = 0.8, -- PLACEHOLDER
+		Apex = 13, -- PLACEHOLDER
+		HitRadius = 0.8,
+		Radius = 4.5, -- PLACEHOLDER
+		EdgeForce = 0.6,
+		MaxHitsEach = 2,
+		Volley = { Count = 8, Stagger = 0.06, Width = 13, Depth = 3 }, -- PLACEHOLDER
+		Knockback = { Push = 14, Up = 10, Ragdoll = 0, Tumble = "Blast", PushTime = 0.12 },
+		Reaction = "Flinch",
+	},
+	-- Dash + Frost + Strike (SpellBook "Frost Comet"): fly forward as an ice comet and explode at the end, leaving a
+	-- frozen path that slows (Dash Comet + Trail, Kind Snow, Effect Slow).
+	FrostComet = {
+		DisplayName = "Ice Comet",
+		ShopDesc = "Fly forward as an ice comet and explode where you stop, leaving a frozen path that slows. Adds Slow.",
+		Icon = "🧊",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "Comet",
+		Element = "Frost",
+		Effect = "Slow",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.35, -- PLACEHOLDER (W-037)
+		Damage = 14, -- PLACEHOLDER: the blast
+		Distance = 34, -- PLACEHOLDER
+		DashTime = 0.38, -- PLACEHOLDER
+		HitRadius = 4,
+		Comet = { Radius = 10, EdgeForce = 0.45 }, -- PLACEHOLDER
+		Trail = { Kind = "Snow", Effect = "Slow", Time = 3.5, Width = 5, Every = 1 }, -- PLACEHOLDER
+		Knockback = { Push = 55, Up = 50, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Flinch",
+	},
+	-- Frost + Push + Wall (SpellBook "Frost Fortress"): ice walls burst up in a ring; when they fall they shatter into
+	-- icicles flying outward (Fortress option Cluster).
+	FrostFortress = {
+		DisplayName = "Ice Fortress",
+		ShopDesc = "Walls of ice burst up in a ring around you. When they fall they shatter into icicles that fly outward. Adds Slow.",
+		Icon = "🧊",
+		Category = "Attack",
+		Form = "Fortress",
+		Source = "Ground",
+		Pose = "Fortress",
+		Element = "Frost",
+		Effect = "Slow",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 0,
+		Count = 6,
+		StartRadius = 4,
+		Radius = 10,
+		Height = 8,
+		Thickness = 1.2,
+		Duration = 4, -- PLACEHOLDER
+		Advance = { Time = 0.35, Push = 45, Up = 10, Damage = 8 }, -- PLACEHOLDER
+		Crash = { Fall = 0.35, Reach = 8, Damage = 10, Push = 45, Up = 25, Ragdoll = 1, Tumble = "Flip" }, -- PLACEHOLDER
+		Cluster = {
+			Count = 12,
+			Speed = 80,
+			Range = 26,
+			HitRadius = 0.9,
+			Rise = 0.05,
+			Damage = 4,
+			MaxHitsEach = 2,
+			Knock = { Push = 16, Up = 8, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		}, -- PLACEHOLDER
+	},
+	-- Frost + Push + Rain (SpellBook "Frost Leap Slam"): leap and crash down; the crash sends a row of ice spikes
+	-- racing on ahead (LeapSlam option Spikes, Forms/GlacierSpikes).
+	FrostLeapSlam = {
+		DisplayName = "Frozen Leap",
+		ShopDesc = "Leap high and crash down in a burst of ice that sends a row of ice spikes racing ahead. Adds Slow.",
+		Icon = "🧊",
+		Category = "Attack",
+		Form = "LeapSlam",
+		Source = "Ground",
+		Pose = "LeapSlam",
+		Element = "Frost",
+		Effect = "Slow",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 16, -- PLACEHOLDER
+		Range = 45, -- PLACEHOLDER
+		LeapTime = 0.8, -- PLACEHOLDER
+		LeapHeight = 17, -- PLACEHOLDER
+		Busy = 0.8, -- = LeapTime
+		Radius = 12, -- PLACEHOLDER
+		EdgeForce = 0.5,
+		Spikes = {
+			Start = 5,
+			Spacing = 4.5,
+			Count = 6,
+			Delay = 0.15,
+			Gap = 0.07,
+			Reach = 3,
+			Damage = 6,
+			Knock = { Push = 8, Up = 28, Ragdoll = 1, Tumble = "Flip", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 50, Up = 65, Ragdoll = 1.75, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Flinch",
+	},
+	-- ===== Epic batch 5 (2026-12-13): 10 more Frost. Each draws itself in Fx/<spell id>.luau (OwnSteps): the base
+	-- Technique's look in frost colours plus a frost layer (Fx/FrostEpic.luau). Every twist reuses an existing option.
+	-- Every number PLACEHOLDER. =====
+	-- Frost + Strike + Wall (SpellBook "Frost Turret"): an ice tower that shoots icicles, then shatters, hitting anyone
+	-- close (Turret option Collapse).
+	FrostTurret = {
+		DisplayName = "Ice Tower",
+		ShopDesc = "Raise a tower of ice that shoots icicles at nearby enemies, then shatters, hitting anyone close. Adds Slow.",
+		Icon = "🧊",
+		Category = "Attack",
+		Form = "Turret",
+		Source = "Ground",
+		Pose = "Turret",
+		Element = "Frost",
+		Effect = "Slow",
+		Cooldown = 9, -- PLACEHOLDER (W-029); counted from when the tower goes away
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 4, -- PLACEHOLDER: per icicle
+		Distance = 6,
+		Duration = 5.5, -- PLACEHOLDER
+		Turret = { Height = 3.9, Range = 38, Every = 0.55, FirstShot = 0.5, Speed = 110, HitRadius = 1.0, Lead = 0.6 }, -- PLACEHOLDER
+		Collapse = {
+			Radius = 9,
+			Damage = 8,
+			Knock = { Push = 34, Up = 22, Ragdoll = 1, Tumble = "Flip", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 12, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		Reaction = "Stagger",
+	},
+	-- Beam + Frost + Push (SpellBook "Frost Fissure"): a frost crack races along the ground and bursts, leaving a line
+	-- of ice that slows (Fissure option Crater, TickEffect Slow).
+	FrostFissure = {
+		DisplayName = "Ice Crack",
+		ShopDesc = "A crack of frost races along the ground, then bursts into ice and leaves a line of ice that slows. Adds Slow.",
+		Icon = "🧊",
+		Category = "Attack",
+		Form = "Fissure",
+		Source = "Ground",
+		Pose = "Fissure",
+		Element = "Frost",
+		Effect = "Slow",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 15, -- PLACEHOLDER
+		Length = 42,
+		Speed = 70,
+		BurstDelay = 0.15,
+		Width = 5,
+		Crater = { Radius = 3, Duration = 3.5, TickEvery = 0.5, TickEffect = "Slow" }, -- PLACEHOLDER
+		Knockback = { Push = 22, Up = 70, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Flinch",
+	},
+	-- Frost + Hook + Push (SpellBook "Frost Crush"): chains of ice pull everyone in, an ice slam, frozen ground (Crater).
+	FrostCrush = {
+		DisplayName = "Ice Crush",
+		ShopDesc = "Pull everyone nearby in with chains of ice, then slam the ground and freeze it so it slows. Adds Slow.",
+		Icon = "🧊",
+		Category = "Attack",
+		Form = "Crush",
+		Source = "BothHands",
+		Pose = "Crush",
+		Element = "Frost",
+		Effect = "Slow",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 15, -- PLACEHOLDER
+		Pull = { Radius = 20, Time = 0.45, StopAt = 3.5, Up = 6 },
+		Busy = 0.45,
+		Radius = 9,
+		EdgeForce = 0.6,
+		Crater = { Radius = 7, Duration = 3.5, TickEvery = 0.5, TickEffect = "Slow" }, -- PLACEHOLDER
+		Knockback = { Push = 35, Up = 70, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Flinch",
+	},
+	-- Beam + Frost + Wall (SpellBook "Frost Laser Gate"): a curtain of freezing mist you can walk through, but it
+	-- slows you and pushes you back.
+	FrostLaserGate = {
+		DisplayName = "Frozen Gate",
+		ShopDesc = "Raise a curtain of freezing frost. Anyone who walks through it is slowed and pushed back. Adds Slow.",
+		Icon = "🧊",
+		Category = "Attack",
+		Form = "Wall",
+		Source = "Ground",
+		Pose = "LaserGate",
+		Element = "Frost",
+		Effect = "Slow", -- anyone touching it is slowed (Forms/Wall touch effects)
+		TouchRange = 2,
+		EffectEvery = 1,
+		Solid = false,
+		Gate = { Damage = 5, Every = 0.5, Depth = 1.5, Push = 30, Up = 8 }, -- PLACEHOLDER
+		Advance = { Speed = 12, Time = 0.8, Shove = 1, Up = 4, Damage = 0 }, -- PLACEHOLDER (Q-W41)
+		Crash = { Fall = 0.3, Reach = 8, Damage = 10, Push = 40, Up = 20, Ragdoll = 1, Tumble = "Flip" }, -- PLACEHOLDER
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		Damage = 0,
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Duration = 4.5, -- PLACEHOLDER
+		Distance = 8,
+		Width = 14,
+		Height = 8,
+		Thickness = 0.6,
+		Reaction = "Frozen",
+	},
+	-- Beam + Frost + Hook (SpellBook "Frost Tractor Beam"): a freezing beam that drags the target to you.
+	FrostTractorBeam = {
+		DisplayName = "Ice Tether",
+		ShopDesc = "Catch an enemy with a freezing beam and slowly drag them to you while they freeze. Adds Slow.",
+		Icon = "🧊",
+		Category = "Attack",
+		Form = "TractorBeam",
+		Source = "BothHands",
+		Pose = "TractorBeam",
+		Element = "Frost",
+		Effect = "Slow",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 3, -- PLACEHOLDER: when caught, then every DamageEvery
+		Range = 50,
+		Radius = 1.6,
+		BeamTime = 2,
+		Busy = 2,
+		Tick = 0.1,
+		DragSpeed = 16,
+		StopAt = 6,
+		DamageEvery = 0.5,
+		MissTime = 0.35,
+		Knockback = { Push = 10, Up = 2, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		Reaction = "Yank",
+	},
+	-- Frost + Orb + Wall (SpellBook "Frost Dome"): a dome of ice that stops spells; the ground round it freezes and
+	-- slows anyone close (Dome option Crater following the caster).
+	FrostDome = {
+		DisplayName = "Ice Dome",
+		ShopDesc = "Surround yourself with a dome of ice that stops spells. The ground around it freezes and slows anyone close. Adds Slow.",
+		Icon = "🧊",
+		Category = "Attack",
+		Form = "Dome",
+		Source = "Chest",
+		Pose = "Dome",
+		Element = "Frost",
+		Effect = "Slow",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 0,
+		Radius = 7,
+		Duration = 2.5, -- PLACEHOLDER
+		Crater = { Radius = 9, Duration = 2.5, TickEvery = 0.5, TickEffect = "Slow" }, -- PLACEHOLDER
+	},
+	-- Dash + Frost + Orb (SpellBook "Frost Rolling Orb"): roll inside a giant snowball, leaving a snowy path that slows.
+	FrostRollingOrb = {
+		DisplayName = "Giant Snowball",
+		ShopDesc = "Roll forward inside a giant snowball, knocking players aside and leaving a snowy path that slows. Adds Slow.",
+		Icon = "🧊",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Chest",
+		Pose = "RollingOrb",
+		Element = "Frost",
+		Effect = "Slow",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.35, -- PLACEHOLDER (W-037)
+		Damage = 12, -- PLACEHOLDER
+		Distance = 34,
+		DashTime = 0.55,
+		HitRadius = 4.5,
+		Trail = { Kind = "Snow", Effect = "Slow", Time = 3.5, Width = 5, Every = 1 }, -- PLACEHOLDER
+		Knockback = { Push = 65, Up = 35, Ragdoll = 1.25, Tumble = "Roll", PushTime = 0 },
+		Reaction = "Flinch",
+	},
+	-- Dash + Frost + Wall (SpellBook "Frost Bulldozer"): a wall of ice that drives forward, carrying everyone along.
+	FrostBulldozer = {
+		DisplayName = "Ice Wave",
+		ShopDesc = "Send a wall of ice sliding forward, pushing everyone in its way and slowing them. Adds Slow.",
+		Icon = "🧊",
+		Category = "Attack",
+		Form = "Wall",
+		Source = "Ground",
+		Pose = "Bulldozer",
+		Element = "Frost",
+		Effect = "Slow",
+		TouchRange = 2,
+		EffectEvery = 1,
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 0,
+		Distance = 5,
+		Width = 12,
+		Height = 7,
+		Thickness = 1.5,
+		Duration = 2.2,
+		Advance = { Speed = 22, Time = 1.6, Shove = 1.3, Up = 6, Damage = 10 }, -- PLACEHOLDER (Q-W41)
+		Crash = { Fall = 0.35, Reach = 8, Damage = 10, Push = 50, Up = 30, Ragdoll = 1.25, Tumble = "Flip" }, -- PLACEHOLDER
+	},
+	-- Dash + Frost + Hook (SpellBook "Frost Grapple"): an ice hook pulls you to the spot; you land in an ice burst
+	-- (Grapple option ArriveBlast).
+	FrostGrapple = {
+		DisplayName = "Ice Grapple",
+		ShopDesc = "Throw an ice hook, pull yourself to it and land in a burst of ice. Adds Slow.",
+		Icon = "🧊",
+		Category = "Attack",
+		Form = "Grapple",
+		Source = "RightHand",
+		Pose = "Grapple",
+		Element = "Frost",
+		Effect = "Slow",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.25, -- PLACEHOLDER (W-037)
+		Damage = 8, -- PLACEHOLDER
+		Range = 50,
+		HitRadius = 3.5,
+		Busy = 1,
+		Grapple = {
+			HookSpeed = 160,
+			StopShort = 2.5,
+			StandHeight = 3,
+			PullSpeed = 70,
+			MinPullTime = 0.15,
+			MaxPullTime = 0.7,
+			Carry = 0.25,
+		},
+		ArriveBlast = {
+			Radius = 8,
+			Damage = 9,
+			EdgeForce = 0.5,
+			Knock = { Push = 40, Up = 35, Ragdoll = 1, Tumble = "Blast", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 40, Up = 20, Ragdoll = 0, Tumble = "Roll", PushTime = 0.2 },
+		Reaction = "Flinch",
+	},
+	-- Beam + Frost + Orb (SpellBook "Frost Laser Orb"): a spinning ice orb that fires freezing beams round it, then
+	-- shatters (LaserOrb option EndBlast).
+	FrostLaserOrb = {
+		DisplayName = "Spinning Ice Orb",
+		ShopDesc = "Send out a spinning ball of ice that fires freezing beams all around it, then shatters. Adds Slow.",
+		Icon = "🧊",
+		Category = "Attack",
+		Form = "LaserOrb",
+		Source = "RightHand",
+		Pose = "LaserOrb",
+		Element = "Frost",
+		Effect = "Slow",
+		Cooldown = 9, -- PLACEHOLDER (W-029); counted from when the orb goes away
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 4, -- PLACEHOLDER: per beam
+		Speed = 40,
+		Range = 40,
+		Hover = 3,
+		Duration = 4, -- PLACEHOLDER
+		Every = 0.5, -- PLACEHOLDER
+		Beams = 3, -- PLACEHOLDER
+		Turn = 40,
+		BeamLength = 17, -- PLACEHOLDER
+		BeamRadius = 1.5,
+		EndBlast = {
+			Radius = 9,
+			Damage = 10,
+			EdgeForce = 0.5,
+			Knock = { Push = 45, Up = 35, Ragdoll = 1.25, Tumble = "Blast", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 14, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.12 },
+		Reaction = "Stagger",
+	},
+	-- ===== Epic batch 6 (2026-12-13): the last 9 Frost (Frost family done) + the first Earth. Each draws itself in
+	-- Fx/<spell id>.luau (OwnSteps): the base Technique's look in the Element's colours plus an Element layer. Every
+	-- twist reuses an existing option. Every number PLACEHOLDER. =====
+	-- Frost + Orb + Push (SpellBook "Frost Bounce Bomb"): an ice bomb that bounces, bursting bigger each bounce (Grow).
+	FrostBounceBomb = {
+		DisplayName = "Bouncing Ice Bomb",
+		ShopDesc = "Bowl a ball of ice that bounces along the ground, bursting on every bounce and growing bigger each time. Adds Slow.",
+		Icon = "🧊",
+		Category = "Attack",
+		Form = "BounceBomb",
+		Source = "RightHand",
+		Pose = "BounceBomb",
+		Element = "Frost",
+		Effect = "Slow",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 8, -- PLACEHOLDER: per bounce
+		Bounces = 3,
+		FirstHop = 12,
+		HopLength = 13,
+		HopHeight = 6,
+		HopTime = 0.42,
+		Radius = 6, -- PLACEHOLDER: the first bounce
+		Grow = 0.3, -- PLACEHOLDER
+		EdgeForce = 0.5,
+		MaxHitsEach = 2,
+		Knockback = { Push = 35, Up = 45, Ragdoll = 1.25, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Flinch",
+	},
+	-- Dash + Frost + Push (SpellBook "Frost Ram"): charge forward and slam; ice spikes burst up along the path behind
+	-- (Dash EndSlam + Spikes, Forms/GlacierSpikes).
+	FrostRam = {
+		DisplayName = "Ice Charge",
+		ShopDesc = "Charge forward and slam at the end, while ice spikes burst up along the path behind you. Adds Slow.",
+		Icon = "🧊",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "Ram",
+		Element = "Frost",
+		Effect = "Slow",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 6, -- PLACEHOLDER
+		Distance = 30,
+		DashTime = 0.4,
+		HitRadius = 4,
+		Knockback = { Push = 45, Up = 14, Ragdoll = 0, Tumble = "Roll", PushTime = 0.2 },
+		EndSlam = { Radius = 10, Damage = 14, EdgeForce = 0.5, Push = 50, Up = 60, Ragdoll = 1.5, Tumble = "Flip" }, -- PLACEHOLDER
+		Spikes = {
+			Spacing = 4.5,
+			Count = 6,
+			StopShort = 6,
+			Delay = 0.1,
+			Gap = 0.05,
+			Reach = 3,
+			Damage = 6,
+			Knock = { Push = 6, Up = 28, Ragdoll = 1, Tumble = "Flip", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Reaction = "Flinch",
+	},
+	-- Beam + Frost + Rain (SpellBook "Frost Sky Beam"): a freezing beam from the sky you steer; the ground it touches
+	-- freezes and slows (SkyBeam + Crater).
+	FrostSkyBeam = {
+		DisplayName = "Frozen Sky Beam",
+		ShopDesc = "Call down a freezing beam from the sky and steer it. The ground it touches freezes and slows. Adds Slow.",
+		Icon = "🧊",
+		Category = "Attack",
+		Form = "SkyBeam",
+		Source = "RightHand",
+		Pose = "SkyBeam",
+		Element = "Frost",
+		Effect = "Slow",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		Damage = 4, -- PLACEHOLDER: per tick
+		Range = 60,
+		Warning = 0.6, -- PLACEHOLDER
+		BeamTime = 2.5, -- PLACEHOLDER
+		Tick = 0.3,
+		Radius = 4.5, -- PLACEHOLDER
+		SteerSpeed = 14,
+		Busy = 3.1, -- = Warning + BeamTime
+		Crater = { Radius = 3.5, Duration = 3, TickEvery = 0.5, TickEffect = "Slow" }, -- PLACEHOLDER
+		Knockback = { Push = 10, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		Reaction = "Frozen",
+	},
+	-- Beam + Dash + Frost (SpellBook "Frost Lance"): dash with an ice lance held ahead, leaving a snowy path that slows.
+	FrostLance = {
+		DisplayName = "Ice Lance",
+		ShopDesc = "Dash forward with a lance of ice held out in front, leaving a snowy path that slows. Adds Slow.",
+		Icon = "🧊",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "RightHand",
+		Pose = "Lance",
+		Element = "Frost",
+		Effect = "Slow",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 14, -- PLACEHOLDER
+		Distance = 32, -- PLACEHOLDER
+		DashTime = 0.35, -- PLACEHOLDER
+		HitRadius = 4,
+		Lance = { Reach = 13, Width = 2.2 }, -- PLACEHOLDER
+		Trail = { Kind = "Snow", Effect = "Slow", Time = 3, Width = 4, Every = 1 }, -- PLACEHOLDER
+		Knockback = { Push = 55, Up = 25, Ragdoll = 1.25, Tumble = "Roll", PushTime = 0 },
+		Reaction = "Flinch",
+	},
+	-- Frost + Orb + Rain (SpellBook "Frost Giant Drop"): an iceberg falls from the sky and leaves a frozen lake
+	-- (GiantDrop + Crater).
+	FrostGiantDrop = {
+		DisplayName = "Falling Iceberg",
+		ShopDesc = "Drop a huge iceberg from the sky. It smashes where it lands and leaves a patch of ice that slows. Adds Slow.",
+		Icon = "🧊",
+		Category = "Attack",
+		Form = "GiantDrop",
+		Source = "BothHands",
+		Pose = "GiantDrop",
+		Element = "Frost",
+		Effect = "Slow",
+		Cooldown = 11, -- PLACEHOLDER (W-029)
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		Damage = 22, -- PLACEHOLDER
+		Range = 60,
+		Warning = 1, -- PLACEHOLDER
+		FallTime = 0.5, -- PLACEHOLDER
+		Radius = 14, -- PLACEHOLDER
+		EdgeForce = 0.45,
+		Crater = { Radius = 9, Duration = 4, TickEvery = 0.5, TickEffect = "Slow" }, -- PLACEHOLDER
+		Knockback = { Push = 60, Up = 55, Ragdoll = 1.75, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Flinch",
+	},
+	-- Frost + Hook + Orb (SpellBook "Frost Vortex"): a whirling ball of snow that pulls everyone in, then leaves a
+	-- patch of ice (Vortex + Crater).
+	FrostVortex = {
+		DisplayName = "Freezing Whirlwind",
+		ShopDesc = "Throw a whirling ball of snow that pulls everyone in, then leaves a patch of ice that slows. Adds Slow.",
+		Icon = "🧊",
+		Category = "Attack",
+		Form = "Vortex",
+		Source = "RightHand",
+		Pose = "Vortex",
+		Element = "Frost",
+		Effect = "Slow",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 3, -- PLACEHOLDER: every DamageEvery s in the core
+		Speed = 35,
+		Range = 45,
+		HitRadius = 1.5,
+		Duration = 2.5, -- PLACEHOLDER
+		PullRadius = 16,
+		CoreRadius = 3.5,
+		PullSpeed = 18,
+		Swirl = 0.45,
+		DamageEvery = 0.5,
+		Crater = { Radius = 7, Duration = 3, TickEvery = 0.5, TickEffect = "Slow" }, -- PLACEHOLDER
+		Knockback = { Push = 8, Up = 2, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		Reaction = "Frozen",
+	},
+	-- Frost + Hook + Wall (SpellBook "Frost Pin"): an ice hook drags the target into a wall of ice; the ground there
+	-- freezes (Pin + Crater).
+	FrostPin = {
+		DisplayName = "Ice Wall Slam",
+		ShopDesc = "Hook your target with ice and slam them into a wall of ice. The ground there freezes and slows. Adds Slow.",
+		Icon = "🧊",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Look = "Hook",
+		Pose = "Pin",
+		Element = "Frost",
+		Effect = "Slow",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 4, -- PLACEHOLDER: the hook's bite
+		Speed = 140,
+		Range = 55, -- PLACEHOLDER
+		HitRadius = 1.6,
+		Pull = { StopAt = 4 },
+		Pin = {
+			WallAt = 6, -- PLACEHOLDER
+			Width = 6, -- PLACEHOLDER
+			Height = 7, -- PLACEHOLDER
+			Thickness = 1.2,
+			WallTime = 1.6, -- PLACEHOLDER
+			Damage = 12, -- PLACEHOLDER
+			Bounce = 18, -- PLACEHOLDER
+			Up = 14, -- PLACEHOLDER
+			Ragdoll = 1.5, -- PLACEHOLDER
+		},
+		Crater = { Radius = 5, Duration = 3.5, TickEvery = 0.5, TickEffect = "Slow" }, -- PLACEHOLDER
+		Knockback = { Push = 75, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.4 },
+		Reaction = "Yank",
+	},
+	-- Frost + Hook + Rain (SpellBook "Frost Sky Lift"): a pillar of ice bursts up under the target and lifts them into
+	-- the air; the spot stays frozen (SkyLift + Crater).
+	FrostSkyLift = {
+		DisplayName = "Ice Pillar",
+		ShopDesc = "A pillar of ice bursts up under your target and lifts them into the air. The spot stays frozen and slows. Adds Slow.",
+		Icon = "🧊",
+		Category = "Attack",
+		Form = "SkyLift",
+		Source = "RightHand",
+		Pose = "SkyLift",
+		Element = "Frost",
+		Effect = "Slow",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 10, -- PLACEHOLDER: the grab
+		Range = 60, -- PLACEHOLDER
+		Warning = 0.7, -- PLACEHOLDER
+		Radius = 5, -- PLACEHOLDER
+		Lift = {
+			Snap = 6, -- PLACEHOLDER
+			Height = 14, -- PLACEHOLDER
+			Time = 0.45, -- PLACEHOLDER
+			Hold = 0.5, -- PLACEHOLDER
+			Spin = 6,
+			Drop = 40, -- PLACEHOLDER
+		},
+		Crater = { Radius = 5, Duration = 3.5, TickEvery = 0.5, TickEffect = "Slow" }, -- PLACEHOLDER
+		Knockback = { Push = 0, Up = 0, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Yank",
+	},
+	-- Dash + Frost + Rain (SpellBook "Frost Bomber Run"): dash while ice bombs fall behind; each leaves a small patch of
+	-- ice (Dash Bombs + Crater).
+	FrostBomberRun = {
+		DisplayName = "Ice Bomb Run",
+		ShopDesc = "Dash forward while ice bombs fall behind you. Each one smashes and leaves a small patch of ice that slows. Adds Slow.",
+		Icon = "🧊",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "BomberRun",
+		Element = "Frost",
+		Effect = "Slow",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 6, -- PLACEHOLDER: per bomb
+		Distance = 32,
+		DashTime = 0.5,
+		HitRadius = 4,
+		Bombs = {
+			Drops = 6,
+			Every = 0.08,
+			Delay = 0.05,
+			Behind = 3,
+			Spread = 3,
+			Fall = 0.35,
+			Radius = 4,
+			MaxHitsEach = 2,
+		}, -- PLACEHOLDER
+		Crater = { Radius = 3, Duration = 2.5, TickEvery = 0.5, TickEffect = "Slow" }, -- PLACEHOLDER
+		Knockback = { Push = 20, Up = 30, Ragdoll = 0, Tumble = "Blast", PushTime = 0.15 },
+		Reaction = "Flinch",
+	},
+	-- Dash + Earth + Orb (SpellBook "Earth Rolling Orb"): roll forward inside a boulder and crash at the end, throwing
+	-- everyone near up into the air (Dash EndSlam; Effect Launch, Earth's effect).
+	EarthRollingOrb = {
+		DisplayName = "Boulder Rush",
+		ShopDesc = "Roll forward inside a huge boulder, knocking players aside, then crash and throw everyone near into the air. Adds Launch.",
+		Icon = "🪨",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Chest",
+		Pose = "RollingOrb",
+		Element = "Earth",
+		Effect = "Launch",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.35, -- PLACEHOLDER (W-037)
+		Damage = 10, -- PLACEHOLDER
+		Distance = 34,
+		DashTime = 0.55,
+		HitRadius = 4.5,
+		EndSlam = { Radius = 10, Damage = 12, EdgeForce = 0.5, Push = 35, Up = 55, Ragdoll = 1.5, Tumble = "Flip" }, -- PLACEHOLDER
+		Knockback = { Push = 60, Up = 30, Ragdoll = 1.25, Tumble = "Roll", PushTime = 0 },
+		Reaction = "Flinch",
+	},
+	-- ===== Epic batch 7 (2026-12-13): 20 Earth. Earth's effect is Launch (every hit throws the body up; it is a hit
+	-- shape, not a status), so the twists are extra hits drawn as rock. Each draws itself in Fx/<spell id>.luau
+	-- (OwnSteps) with the shared Fx/EarthEpic kit. Copied from the approved Fire / Frost twin; every number PLACEHOLDER. =====
+	-- Earth + Mortar (Earth + Push + Strike): a heavy boulder lobbed in an arc (Lob).
+	EarthMortar = {
+		DisplayName = "Boulder Mortar",
+		ShopDesc = "Lob a heavy boulder that smashes into the ground and throws everyone near it into the air. Adds Launch.",
+		Icon = "🪨",
+		Category = "Attack",
+		Form = "Lob",
+		Source = "BothHands",
+		Pose = "Mortar",
+		Element = "Earth",
+		Effect = "Launch",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		Damage = 16, -- PLACEHOLDER
+		Range = 70, -- PLACEHOLDER
+		FlightTime = 0.95, -- PLACEHOLDER
+		Apex = 15, -- PLACEHOLDER
+		HitRadius = 1.3,
+		Radius = 10, -- PLACEHOLDER
+		EdgeForce = 0.45,
+		Knockback = { Push = 45, Up = 55, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Flinch",
+	},
+	-- Earth + Rapid Fire: a burst of rocks and a big finisher (Bolt Burst + Finisher).
+	EarthRapidFire = {
+		DisplayName = "Rock Barrage",
+		ShopDesc = "Fire a quick stream of small rocks, ending with one big boulder. Adds Launch.",
+		Icon = "🪨",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "BothHands",
+		Pose = "RapidFire",
+		Element = "Earth",
+		Effect = "Launch",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 3, -- PLACEHOLDER: per small icicle
+		Speed = 170,
+		Range = 120,
+		HitRadius = 1.0,
+		Burst = {
+			Count = 8,
+			Gap = 0.09,
+			Spread = 3,
+			Finisher = {
+				Pause = 0.18,
+				Damage = 9,
+				HitRadius = 1.8,
+				Knock = { Push = 50, Up = 26, Ragdoll = 1.25, Tumble = "Blast", PushTime = 0 },
+			},
+		}, -- PLACEHOLDER
+		Busy = 0.81, -- = (Count - 1) * Gap + Finisher.Pause
+		Knockback = { Push = 10, Up = 3, Ragdoll = 0, Tumble = "Blast", PushTime = 0.08 },
+		Reaction = "Stagger",
+	},
+	-- Earth + Cluster Bomb: a boulder that bursts into rock shots (Bolt Explode + Cluster).
+	EarthClusterBomb = {
+		DisplayName = "Cluster Boulder",
+		ShopDesc = "Throw a boulder that bursts into a spray of rocks flying outward. Adds Launch.",
+		Icon = "🪨",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Pose = "ClusterBomb",
+		Element = "Earth",
+		Effect = "Launch",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 11, -- PLACEHOLDER: the big blast (centre)
+		Speed = 55,
+		Range = 90,
+		HitRadius = 2.2,
+		Explode = { Radius = 8, EdgeForce = 0.5 }, -- PLACEHOLDER
+		Cluster = {
+			Count = 10,
+			Speed = 75,
+			Range = 24,
+			HitRadius = 0.9,
+			Rise = 0.12,
+			Damage = 4,
+			MaxHitsEach = 2,
+			Knock = { Push = 16, Up = 8, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 45, Up = 35, Ragdoll = 1.25, Tumble = "Blast", PushTime = 0 },
+		Reaction = "Flinch",
+	},
+	-- Earth + Turret: a stone tower; when it ends it crumbles and hits anyone near (Turret + Collapse).
+	EarthTurret = {
+		DisplayName = "Stone Tower",
+		ShopDesc = "Raise a stone tower that throws rocks at nearby players, then crumbles and hits anyone close. Adds Launch.",
+		Icon = "🪨",
+		Category = "Attack",
+		Form = "Turret",
+		Source = "Ground",
+		Pose = "Turret",
+		Element = "Earth",
+		Effect = "Launch",
+		Cooldown = 9, -- PLACEHOLDER (W-029); counted from when the tower goes away
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 4, -- PLACEHOLDER: per icicle
+		Distance = 6,
+		Duration = 5.5, -- PLACEHOLDER
+		Turret = { Height = 3.9, Range = 38, Every = 0.55, FirstShot = 0.5, Speed = 110, HitRadius = 1.0, Lead = 0.6 }, -- PLACEHOLDER
+		Collapse = {
+			Radius = 9,
+			Damage = 8,
+			Knock = { Push = 34, Up = 22, Ragdoll = 1, Tumble = "Flip", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 12, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		Reaction = "Stagger",
+	},
+	-- Earth + Volley: rocks arcing down on the aimed area (Rain Volley).
+	EarthVolley = {
+		DisplayName = "Rock Shower",
+		ShopDesc = "Throw a fan of rocks that arc down on the spot you aim at. Adds Launch.",
+		Icon = "🪨",
+		Category = "Attack",
+		Form = "Lob",
+		Source = "RightHand",
+		Pose = "Volley",
+		Element = "Earth",
+		Effect = "Launch",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 6, -- PLACEHOLDER: per icicle
+		Range = 75,
+		FlightTime = 0.8, -- PLACEHOLDER
+		Apex = 13, -- PLACEHOLDER
+		HitRadius = 0.8,
+		Radius = 4.5, -- PLACEHOLDER
+		EdgeForce = 0.6,
+		MaxHitsEach = 2,
+		Volley = { Count = 8, Stagger = 0.06, Width = 13, Depth = 3 }, -- PLACEHOLDER
+		Knockback = { Push = 14, Up = 10, Ragdoll = 0, Tumble = "Blast", PushTime = 0.12 },
+		Reaction = "Flinch",
+	},
+	-- Earth + Harpoon: a long-range stone hook (Bolt Pull).
+	EarthHarpoon = {
+		DisplayName = "Stone Harpoon",
+		ShopDesc = "Throw a long stone harpoon that drags your target to you. Adds Launch.",
+		Icon = "🪨",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Pose = "Harpoon",
+		Element = "Earth",
+		Effect = "Launch",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 8, -- PLACEHOLDER
+		Speed = 190,
+		Range = 110, -- PLACEHOLDER
+		HitRadius = 1.4,
+		Pull = { StopAt = 5 },
+		Knockback = { Push = 100, Up = 6, Ragdoll = 0, Tumble = "Blast", PushTime = 0.7 }, -- pull speed
+		Reaction = "Yank",
+	},
+	-- Earth + Comet: fly as a meteor and crash (Dash Comet).
+	EarthComet = {
+		DisplayName = "Meteor Dash",
+		ShopDesc = "Fly forward as a meteor and crash with a huge blast that throws everyone into the air. Adds Launch.",
+		Icon = "🪨",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "Comet",
+		Element = "Earth",
+		Effect = "Launch",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.35, -- PLACEHOLDER (W-037)
+		Damage = 14, -- PLACEHOLDER: the blast
+		Distance = 34, -- PLACEHOLDER
+		DashTime = 0.38, -- PLACEHOLDER
+		HitRadius = 4,
+		Comet = { Radius = 10, EdgeForce = 0.45 }, -- PLACEHOLDER
+		Knockback = { Push = 55, Up = 50, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Flinch",
+	},
+	-- Earth + Fissure: a crack that bursts into stone spikes (Fissure).
+	EarthFissure = {
+		DisplayName = "Earth Crack",
+		ShopDesc = "A crack races along the ground, then stone spikes burst up all along it. Adds Launch.",
+		Icon = "🪨",
+		Category = "Attack",
+		Form = "Fissure",
+		Source = "Ground",
+		Pose = "Fissure",
+		Element = "Earth",
+		Effect = "Launch",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 16, -- PLACEHOLDER
+		Length = 42,
+		Speed = 70,
+		BurstDelay = 0.15,
+		Width = 5,
+		Knockback = { Push = 22, Up = 75, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Flinch",
+	},
+	-- Earth + Bounce Bomb: a bouncing boulder (BounceBomb).
+	EarthBounceBomb = {
+		DisplayName = "Bouncing Boulder",
+		ShopDesc = "Bowl a boulder that bounces along the ground, smashing on every bounce and growing bigger each time. Adds Launch.",
+		Icon = "🪨",
+		Category = "Attack",
+		Form = "BounceBomb",
+		Source = "RightHand",
+		Pose = "BounceBomb",
+		Element = "Earth",
+		Effect = "Launch",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 8, -- PLACEHOLDER: per bounce
+		Bounces = 3,
+		FirstHop = 12,
+		HopLength = 13,
+		HopHeight = 6,
+		HopTime = 0.42,
+		Radius = 6, -- PLACEHOLDER: the first bounce
+		Grow = 0.3, -- PLACEHOLDER
+		EdgeForce = 0.5,
+		MaxHitsEach = 2,
+		Knockback = { Push = 35, Up = 45, Ragdoll = 1.25, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Flinch",
+	},
+	-- Earth + Crush: pull in, then a rock slam (Crush).
+	EarthCrush = {
+		DisplayName = "Earth Crush",
+		ShopDesc = "Pull everyone nearby in, then slam the ground and throw them all into the air. Adds Launch.",
+		Icon = "🪨",
+		Category = "Attack",
+		Form = "Crush",
+		Source = "BothHands",
+		Pose = "Crush",
+		Element = "Earth",
+		Effect = "Launch",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 15, -- PLACEHOLDER
+		Pull = { Radius = 20, Time = 0.45, StopAt = 3.5, Up = 6 },
+		Busy = 0.45,
+		Radius = 9,
+		EdgeForce = 0.6,
+		Knockback = { Push = 35, Up = 70, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Flinch",
+	},
+	-- Earth + Ram: charge, slam, stone spikes along the path (Dash EndSlam + Spikes).
+	EarthRam = {
+		DisplayName = "Rock Charge",
+		ShopDesc = "Charge forward and slam at the end, while stone spikes burst up along the path behind you. Adds Launch.",
+		Icon = "🪨",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "Ram",
+		Element = "Earth",
+		Effect = "Launch",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 6, -- PLACEHOLDER
+		Distance = 30,
+		DashTime = 0.4,
+		HitRadius = 4,
+		Knockback = { Push = 45, Up = 14, Ragdoll = 0, Tumble = "Roll", PushTime = 0.2 },
+		EndSlam = { Radius = 10, Damage = 14, EdgeForce = 0.5, Push = 50, Up = 60, Ragdoll = 1.5, Tumble = "Flip" }, -- PLACEHOLDER
+		Spikes = {
+			Spacing = 4.5,
+			Count = 6,
+			StopShort = 6,
+			Delay = 0.1,
+			Gap = 0.05,
+			Reach = 3,
+			Damage = 6,
+			Knock = { Push = 6, Up = 28, Ragdoll = 1, Tumble = "Flip", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Reaction = "Flinch",
+	},
+	-- Earth + Laser Orb: a rock orb spinning beams, bursting at the end (LaserOrb + EndBlast).
+	EarthLaserOrb = {
+		DisplayName = "Spinning Rock Orb",
+		ShopDesc = "Throw a floating rock orb that fires short beams around it, then bursts. Adds Launch.",
+		Icon = "🪨",
+		Category = "Attack",
+		Form = "LaserOrb",
+		Source = "RightHand",
+		Pose = "LaserOrb",
+		Element = "Earth",
+		Effect = "Launch",
+		Cooldown = 9, -- PLACEHOLDER (W-029); counted from when the orb goes away
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 4, -- PLACEHOLDER: per jet that touches you
+		Speed = 40,
+		Range = 40,
+		Hover = 3,
+		Duration = 4, -- PLACEHOLDER
+		Every = 0.5, -- PLACEHOLDER
+		Beams = 3, -- PLACEHOLDER
+		Turn = 40,
+		BeamLength = 16, -- PLACEHOLDER
+		BeamRadius = 1.6,
+		EndBlast = {
+			Radius = 9,
+			Damage = 10,
+			EdgeForce = 0.5,
+			Knock = { Push = 45, Up = 35, Ragdoll = 1.25, Tumble = "Blast", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 14, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.12 },
+		Reaction = "Flinch",
+	},
+	-- Earth + Laser Gate: a gate of beams (Wall Solid=false + Gate).
+	EarthLaserGate = {
+		DisplayName = "Stone Gate",
+		ShopDesc = "Raise a gate of glowing beams. Anyone walking through is thrown back into the air. Adds Launch.",
+		Icon = "🪨",
+		Category = "Attack",
+		Form = "Wall",
+		Source = "Ground",
+		Pose = "LaserGate",
+		Element = "Earth",
+		Effect = "Launch", -- every beam bite throws the body up (HitService); touching gives nothing
+		TouchEffects = {},
+		TouchRange = 0,
+		EffectEvery = 1,
+		Solid = false,
+		Gate = { Damage = 5, Every = 0.5, Depth = 1.5, Push = 30, Up = 8 }, -- PLACEHOLDER
+		Advance = { Speed = 12, Time = 0.8, Shove = 1, Up = 4, Damage = 0 }, -- PLACEHOLDER (Q-W41)
+		Crash = { Fall = 0.3, Reach = 8, Damage = 10, Push = 40, Up = 20, Ragdoll = 1, Tumble = "Flip" }, -- PLACEHOLDER
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		Damage = 0,
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Duration = 4.5, -- PLACEHOLDER
+		Distance = 8,
+		Width = 14,
+		Height = 8,
+		Thickness = 0.6,
+		Reaction = "Flinch",
+	},
+	-- Earth + Sky Beam: a beam from the sky you steer (SkyBeam).
+	EarthSkyBeam = {
+		DisplayName = "Quake Beam",
+		ShopDesc = "Call down a shaking beam from the sky and steer it. The ground under it cracks and throws people up. Adds Launch.",
+		Icon = "🪨",
+		Category = "Attack",
+		Form = "SkyBeam",
+		Source = "RightHand",
+		Pose = "SkyBeam",
+		Element = "Earth",
+		Effect = "Launch",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		Damage = 4, -- PLACEHOLDER: per tick
+		Range = 60,
+		Warning = 0.6, -- PLACEHOLDER
+		BeamTime = 2.5, -- PLACEHOLDER
+		Tick = 0.3,
+		Radius = 4.5, -- PLACEHOLDER
+		SteerSpeed = 14,
+		Busy = 3.1, -- = Warning + BeamTime
+		Knockback = { Push = 10, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		Reaction = "Flinch",
+	},
+	-- Earth + Tractor Beam (TractorBeam).
+	EarthTractorBeam = {
+		DisplayName = "Stone Tether",
+		ShopDesc = "A beam that grabs your target and slowly drags them to you. Adds Launch.",
+		Icon = "🪨",
+		Category = "Attack",
+		Form = "TractorBeam",
+		Source = "BothHands",
+		Pose = "TractorBeam",
+		Element = "Earth",
+		Effect = "Launch",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 3, -- PLACEHOLDER: when caught, then every DamageEvery
+		Range = 50,
+		Radius = 1.6,
+		BeamTime = 2,
+		Busy = 2,
+		Tick = 0.1,
+		DragSpeed = 16,
+		StopAt = 6,
+		DamageEvery = 0.5,
+		MissTime = 0.35,
+		Knockback = { Push = 10, Up = 2, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		Reaction = "Yank",
+	},
+	-- Earth + Lance: dash with a stone lance ahead (Dash Lance).
+	EarthLance = {
+		DisplayName = "Stone Lance",
+		ShopDesc = "Dash forward with a lance of stone held out in front, throwing aside anyone in the way. Adds Launch.",
+		Icon = "🪨",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "RightHand",
+		Pose = "Lance",
+		Element = "Earth",
+		Effect = "Launch",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 14, -- PLACEHOLDER: anyone the lance or the body passes, once
+		Distance = 32, -- PLACEHOLDER
+		DashTime = 0.35, -- PLACEHOLDER
+		HitRadius = 4,
+		Lance = { Reach = 13, Width = 2.2 }, -- PLACEHOLDER
+		Knockback = { Push = 55, Up = 25, Ragdoll = 1.25, Tumble = "Roll", PushTime = 0 },
+		Reaction = "Flinch",
+	},
+	-- Earth + Dome: a stone shield (Dome). Launch has no shield form: no Crater (Launch is a hit shape, not a status).
+	EarthDome = {
+		DisplayName = "Stone Dome",
+		ShopDesc = "Raise a dome of stone around you that stops spells for a moment.",
+		Icon = "🪨",
+		Category = "Attack",
+		Form = "Dome",
+		Source = "Chest",
+		Pose = "Dome",
+		Element = "Earth",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 0,
+		Radius = 7,
+		Duration = 2.5, -- PLACEHOLDER
+	},
+	-- Earth + Giant Drop: a giant boulder falls (GiantDrop).
+	EarthGiantDrop = {
+		DisplayName = "Falling Boulder",
+		ShopDesc = "Drop a giant boulder from the sky. It smashes where it lands and throws everyone near into the air. Adds Launch.",
+		Icon = "🪨",
+		Category = "Attack",
+		Form = "GiantDrop",
+		Source = "BothHands",
+		Pose = "GiantDrop",
+		Element = "Earth",
+		Effect = "Launch",
+		Cooldown = 11, -- PLACEHOLDER (W-029)
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		Damage = 22, -- PLACEHOLDER
+		Range = 60,
+		Warning = 1, -- PLACEHOLDER
+		FallTime = 0.5, -- PLACEHOLDER
+		Radius = 14, -- PLACEHOLDER
+		EdgeForce = 0.45,
+		Knockback = { Push = 60, Up = 55, Ragdoll = 1.75, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Flinch",
+	},
+	-- Earth + Vortex: a whirl of rocks that pulls in (Vortex).
+	EarthVortex = {
+		DisplayName = "Rock Tornado",
+		ShopDesc = "Throw a whirling ball of rocks that pulls everyone in, then bursts and throws them up. Adds Launch.",
+		Icon = "🪨",
+		Category = "Attack",
+		Form = "Vortex",
+		Source = "RightHand",
+		Pose = "Vortex",
+		Element = "Earth",
+		Effect = "Launch",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 3, -- PLACEHOLDER: every DamageEvery s in the core
+		Speed = 35,
+		Range = 45,
+		HitRadius = 1.5,
+		Duration = 2.5, -- PLACEHOLDER
+		PullRadius = 16,
+		CoreRadius = 3.5,
+		PullSpeed = 18,
+		Swirl = 0.45,
+		DamageEvery = 0.5,
+		Knockback = { Push = 8, Up = 2, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		Reaction = "Flinch",
+	},
+	-- Earth + Cage: stone walls drop round the target (Cage).
+	EarthCage = {
+		DisplayName = "Stone Cage",
+		ShopDesc = "Stone walls drop from the sky around your target and trap them, then crash down. Adds Launch.",
+		Icon = "🪨",
+		Category = "Attack",
+		Form = "Cage",
+		Source = "RightHand",
+		Pose = "Cage",
+		Element = "Earth",
+		Effect = "Launch",
+		Cooldown = 10, -- PLACEHOLDER (W-029); counted from when the walls go away
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 10, -- PLACEHOLDER: when the walls land
+		Range = 60, -- PLACEHOLDER
+		Warning = 0.8, -- PLACEHOLDER
+		Height = 9, -- PLACEHOLDER
+		Duration = 3, -- PLACEHOLDER
+		Cage = {
+			Snap = 6, -- PLACEHOLDER
+			Half = 5, -- PLACEHOLDER
+			Thickness = 1.2,
+			Fall = 0.3, -- PLACEHOLDER
+			Crash = { Fall = 0.3, Damage = 12, Push = 30, Up = 40, Ragdoll = 1.25, Tumble = "Flip" }, -- PLACEHOLDER
+		},
+		Knockback = { Push = 40, Up = 18, Ragdoll = 0, Tumble = "Blast", PushTime = 0.2 },
+		Reaction = "Flinch",
+	},
+	-- ===== Epic batch 8 (2026-12-13): the last 4 Earth (Earth family done) + 16 Water. Water's effect Soaked is a status,
+	-- so its twists leave puddles (Forms/Crater TickEffect Soaked), like Frost's ice. Drawn with Fx/EarthEpic and the
+	-- new Fx/WaterEpic kit. Copied from the approved Frost / Fire twin; every number PLACEHOLDER. =====
+	-- Earth + Pin (Bolt Pin).
+	EarthPin = {
+		DisplayName = "Stone Wall Slam",
+		ShopDesc = "Hook your target and slam them into a wall of stone that bursts out of the ground. Adds Launch.",
+		Icon = "🪨",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Look = "Hook",
+		Pose = "Pin",
+		Element = "Earth",
+		Effect = "Launch",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 4, -- PLACEHOLDER: the hook's bite
+		Speed = 140,
+		Range = 55, -- PLACEHOLDER
+		HitRadius = 1.6,
+		Pull = { StopAt = 4 },
+		Pin = {
+			WallAt = 6, -- PLACEHOLDER
+			Width = 6, -- PLACEHOLDER
+			Height = 7, -- PLACEHOLDER
+			Thickness = 1.2,
+			WallTime = 1.6, -- PLACEHOLDER
+			Damage = 12, -- PLACEHOLDER
+			Bounce = 18, -- PLACEHOLDER
+			Up = 14, -- PLACEHOLDER
+			Ragdoll = 1.5, -- PLACEHOLDER
+		},
+		Knockback = { Push = 75, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.4 },
+		Reaction = "Yank",
+	},
+	-- Earth + Sky Lift (SkyLift).
+	EarthSkyLift = {
+		DisplayName = "Rising Rock",
+		ShopDesc = "A huge rock bursts up under your target and carries them high into the air. Adds Launch.",
+		Icon = "🪨",
+		Category = "Attack",
+		Form = "SkyLift",
+		Source = "RightHand",
+		Pose = "SkyLift",
+		Element = "Earth",
+		Effect = "Launch",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 10, -- PLACEHOLDER: the grab
+		Range = 60, -- PLACEHOLDER
+		Warning = 0.7, -- PLACEHOLDER
+		Radius = 5, -- PLACEHOLDER
+		Lift = {
+			Snap = 6, -- PLACEHOLDER
+			Height = 14, -- PLACEHOLDER
+			Time = 0.45, -- PLACEHOLDER
+			Hold = 0.5, -- PLACEHOLDER
+			Spin = 6,
+			Drop = 40, -- PLACEHOLDER
+		},
+		Knockback = { Push = 0, Up = 0, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Yank",
+	},
+	-- Earth + Bomber Run (Dash Bombs).
+	EarthBomberRun = {
+		DisplayName = "Rock Bomb Run",
+		ShopDesc = "Dash forward while rocks fall behind you and smash into the ground. Adds Launch.",
+		Icon = "🪨",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "BomberRun",
+		Element = "Earth",
+		Effect = "Launch",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 6, -- PLACEHOLDER: per bomb
+		Distance = 32,
+		DashTime = 0.5,
+		HitRadius = 4,
+		Bombs = {
+			Drops = 6,
+			Every = 0.08,
+			Delay = 0.05,
+			Behind = 3,
+			Spread = 3,
+			Fall = 0.35,
+			Radius = 4,
+			MaxHitsEach = 2,
+		}, -- PLACEHOLDER
+		Knockback = { Push = 20, Up = 30, Ragdoll = 0, Tumble = "Blast", PushTime = 0.15 },
+		Reaction = "Flinch",
+	},
+	-- Earth + Grapple (Grapple + ArriveBlast).
+	EarthGrapple = {
+		DisplayName = "Stone Grapple",
+		ShopDesc = "Throw a stone hook, pull yourself to it and land in a burst of rock. Adds Launch.",
+		Icon = "🪨",
+		Category = "Attack",
+		Form = "Grapple",
+		Source = "RightHand",
+		Pose = "Grapple",
+		Element = "Earth",
+		Effect = "Launch",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.25, -- PLACEHOLDER (W-037)
+		Damage = 8, -- PLACEHOLDER
+		Range = 50,
+		HitRadius = 3.5,
+		Busy = 1,
+		Grapple = {
+			HookSpeed = 160,
+			StopShort = 2.5,
+			StandHeight = 3,
+			PullSpeed = 70,
+			MinPullTime = 0.15,
+			MaxPullTime = 0.7,
+			Carry = 0.25,
+		},
+		ArriveBlast = {
+			Radius = 8,
+			Damage = 9,
+			EdgeForce = 0.5,
+			Knock = { Push = 40, Up = 35, Ragdoll = 1, Tumble = "Blast", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 40, Up = 20, Ragdoll = 0, Tumble = "Roll", PushTime = 0.2 },
+		Reaction = "Flinch",
+	},
+	-- Water + Mortar: lobbed, a splash and a soaking puddle (Lob + Crater).
+	WaterMortar = {
+		DisplayName = "Water Bomb",
+		ShopDesc = "Lob a heavy ball of water that splashes down and leaves a puddle that keeps you soaked. Adds Soaked.",
+		Icon = "💧",
+		Category = "Attack",
+		Form = "Lob",
+		Source = "BothHands",
+		Pose = "Mortar",
+		Element = "Water",
+		Effect = "Soaked",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		Damage = 16, -- PLACEHOLDER
+		Range = 70, -- PLACEHOLDER
+		FlightTime = 0.95, -- PLACEHOLDER
+		Apex = 15, -- PLACEHOLDER
+		HitRadius = 1.3,
+		Radius = 10, -- PLACEHOLDER
+		EdgeForce = 0.45,
+		Crater = { Radius = 7, Duration = 3.5, TickEvery = 0.5, TickEffect = "Soaked" }, -- PLACEHOLDER
+		Knockback = { Push = 45, Up = 55, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Soaked",
+	},
+	-- Water + Rapid Fire (Bolt Burst + Finisher).
+	WaterRapidFire = {
+		DisplayName = "Water Barrage",
+		ShopDesc = "Fire a quick stream of water shots, ending with one big blast of water. Adds Soaked.",
+		Icon = "💧",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "BothHands",
+		Pose = "RapidFire",
+		Element = "Water",
+		Effect = "Soaked",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 3, -- PLACEHOLDER: per small icicle
+		Speed = 170,
+		Range = 120,
+		HitRadius = 1.0,
+		Burst = {
+			Count = 8,
+			Gap = 0.09,
+			Spread = 3,
+			Finisher = {
+				Pause = 0.18,
+				Damage = 9,
+				HitRadius = 1.8,
+				Knock = { Push = 50, Up = 26, Ragdoll = 1.25, Tumble = "Blast", PushTime = 0 },
+			},
+		}, -- PLACEHOLDER
+		Busy = 0.81, -- = (Count - 1) * Gap + Finisher.Pause
+		Knockback = { Push = 10, Up = 3, Ragdoll = 0, Tumble = "Blast", PushTime = 0.08 },
+		Reaction = "Stagger",
+	},
+	-- Water + Cluster Bomb (Bolt Explode + Cluster).
+	WaterClusterBomb = {
+		DisplayName = "Splash Bomb",
+		ShopDesc = "Throw a ball of water that bursts into a spray of water shots flying outward. Adds Soaked.",
+		Icon = "💧",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Pose = "ClusterBomb",
+		Element = "Water",
+		Effect = "Soaked",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 11, -- PLACEHOLDER: the big blast (centre)
+		Speed = 55,
+		Range = 90,
+		HitRadius = 2.2,
+		Explode = { Radius = 8, EdgeForce = 0.5 }, -- PLACEHOLDER
+		Cluster = {
+			Count = 10,
+			Speed = 75,
+			Range = 24,
+			HitRadius = 0.9,
+			Rise = 0.12,
+			Damage = 4,
+			MaxHitsEach = 2,
+			Knock = { Push = 16, Up = 8, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 45, Up = 35, Ragdoll = 1.25, Tumble = "Blast", PushTime = 0 },
+		Reaction = "Soaked",
+	},
+	-- Water + Volley (Rain Volley).
+	WaterVolley = {
+		DisplayName = "Splash Shower",
+		ShopDesc = "Throw a fan of water balls that arc down and splash on the spot you aim at. Adds Soaked.",
+		Icon = "💧",
+		Category = "Attack",
+		Form = "Lob",
+		Source = "RightHand",
+		Pose = "Volley",
+		Element = "Water",
+		Effect = "Soaked",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 6, -- PLACEHOLDER: per icicle
+		Range = 75,
+		FlightTime = 0.8, -- PLACEHOLDER
+		Apex = 13, -- PLACEHOLDER
+		HitRadius = 0.8,
+		Radius = 4.5, -- PLACEHOLDER
+		EdgeForce = 0.6,
+		MaxHitsEach = 2,
+		Volley = { Count = 8, Stagger = 0.06, Width = 13, Depth = 3 }, -- PLACEHOLDER
+		Knockback = { Push = 14, Up = 10, Ragdoll = 0, Tumble = "Blast", PushTime = 0.12 },
+		Reaction = "Soaked",
+	},
+	-- Water + Harpoon (Bolt Pull).
+	WaterHarpoon = {
+		DisplayName = "Water Harpoon",
+		ShopDesc = "Throw a long harpoon of water that drags your target to you. Adds Soaked.",
+		Icon = "💧",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Pose = "Harpoon",
+		Element = "Water",
+		Effect = "Soaked",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 10, -- PLACEHOLDER (Harpoon 8)
+		Speed = 180,
+		Range = 120, -- "long-range" (Harpoon 120). PLACEHOLDER
+		HitRadius = 1.4,
+		Pull = { StopAt = 5 }, -- pulled until this many studs in front of the caster
+		Knockback = { Push = 100, Up = 6, Ragdoll = 0, Tumble = "Blast", PushTime = 0.7 }, -- pull speed; stays standing
+		Reaction = "Yank",
+	},
+	-- Water + Comet: fly as a wave, crash, puddles on the path (Dash Comet + Trail Water).
+	WaterComet = {
+		DisplayName = "Tidal Dash",
+		ShopDesc = "Fly forward as a rushing wave and crash in a big splash, leaving a trail of puddles. Adds Soaked.",
+		Icon = "💧",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "Comet",
+		Element = "Water",
+		Effect = "Soaked",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.35, -- PLACEHOLDER (W-037)
+		Damage = 14, -- PLACEHOLDER: the blast
+		Distance = 34, -- PLACEHOLDER
+		DashTime = 0.38, -- PLACEHOLDER
+		HitRadius = 4,
+		Comet = { Radius = 10, EdgeForce = 0.45 }, -- PLACEHOLDER
+		Trail = { Kind = "Water", Effect = "Soaked", Time = 3.5, Width = 5, Every = 1 }, -- PLACEHOLDER
+		Knockback = { Push = 55, Up = 50, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Soaked",
+	},
+	-- Water + Fissure: geysers along the crack, puddles (Fissure + Crater).
+	WaterFissure = {
+		DisplayName = "Geyser Crack",
+		ShopDesc = "A crack races along the ground, then water geysers burst up all along it and leave puddles. Adds Soaked.",
+		Icon = "💧",
+		Category = "Attack",
+		Form = "Fissure",
+		Source = "Ground",
+		Pose = "Fissure",
+		Element = "Water",
+		Effect = "Soaked",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 15, -- PLACEHOLDER
+		Length = 42,
+		Speed = 70,
+		BurstDelay = 0.15,
+		Width = 5,
+		Crater = { Radius = 3, Duration = 3.5, TickEvery = 0.5, TickEffect = "Soaked" }, -- PLACEHOLDER
+		Knockback = { Push = 22, Up = 70, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Soaked",
+	},
+	-- Water + Bounce Bomb (BounceBomb).
+	WaterBounceBomb = {
+		DisplayName = "Bouncing Water Ball",
+		ShopDesc = "Bowl a ball of water that bounces along the ground, splashing on every bounce and growing bigger each time. Adds Soaked.",
+		Icon = "💧",
+		Category = "Attack",
+		Form = "BounceBomb",
+		Source = "RightHand",
+		Pose = "BounceBomb",
+		Element = "Water",
+		Effect = "Soaked",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 8, -- PLACEHOLDER: per bounce
+		Bounces = 3,
+		FirstHop = 12,
+		HopLength = 13,
+		HopHeight = 6,
+		HopTime = 0.42,
+		Radius = 6, -- PLACEHOLDER: the first bounce
+		Grow = 0.3, -- PLACEHOLDER
+		EdgeForce = 0.5,
+		MaxHitsEach = 2,
+		Knockback = { Push = 35, Up = 45, Ragdoll = 1.25, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Soaked",
+	},
+	-- Water + Fortress: water walls that crash into a Cluster of shots (Fortress + Cluster).
+	WaterFortress = {
+		DisplayName = "Water Fortress",
+		ShopDesc = "Walls of water rise in a ring around you, then crash outward in a burst of water shots. Adds Soaked.",
+		Icon = "💧",
+		Category = "Attack",
+		Form = "Fortress",
+		Source = "Ground",
+		Pose = "Fortress",
+		Element = "Water",
+		Effect = "Soaked",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 0,
+		Count = 6,
+		StartRadius = 4,
+		Radius = 10,
+		Height = 8,
+		Thickness = 1.2,
+		Duration = 4, -- PLACEHOLDER
+		Advance = { Time = 0.35, Push = 45, Up = 10, Damage = 8 }, -- PLACEHOLDER
+		Crash = { Fall = 0.35, Reach = 8, Damage = 10, Push = 45, Up = 25, Ragdoll = 1, Tumble = "Flip" }, -- PLACEHOLDER
+		Cluster = {
+			Count = 12,
+			Speed = 80,
+			Range = 26,
+			HitRadius = 0.9,
+			Rise = 0.05,
+			Damage = 4,
+			MaxHitsEach = 2,
+			Knock = { Push = 16, Up = 8, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		}, -- PLACEHOLDER
+	},
+	-- Water + Leap Slam: the slam sends water spouts racing ahead (LeapSlam + Spikes).
+	WaterLeapSlam = {
+		DisplayName = "Splash Leap",
+		ShopDesc = "Jump high and crash down in a huge splash that sends a row of water spouts racing ahead. Adds Soaked.",
+		Icon = "💧",
+		Category = "Attack",
+		Form = "LeapSlam",
+		Source = "Ground",
+		Pose = "LeapSlam",
+		Element = "Water",
+		Effect = "Soaked",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 16, -- PLACEHOLDER
+		Range = 45, -- PLACEHOLDER
+		LeapTime = 0.8, -- PLACEHOLDER
+		LeapHeight = 17, -- PLACEHOLDER
+		Busy = 0.8, -- = LeapTime
+		Radius = 12, -- PLACEHOLDER
+		EdgeForce = 0.5,
+		Spikes = {
+			Start = 5,
+			Spacing = 4.5,
+			Count = 6,
+			Delay = 0.15,
+			Gap = 0.07,
+			Reach = 3,
+			Damage = 6,
+			Knock = { Push = 8, Up = 28, Ragdoll = 1, Tumble = "Flip", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 50, Up = 65, Ragdoll = 1.75, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Soaked",
+	},
+	-- Water + Crush: pull in, splash, a soaking puddle (Crush + Crater).
+	WaterCrush = {
+		DisplayName = "Water Crush",
+		ShopDesc = "Pull everyone nearby in, then slam the ground in a big splash that leaves a puddle. Adds Soaked.",
+		Icon = "💧",
+		Category = "Attack",
+		Form = "Crush",
+		Source = "BothHands",
+		Pose = "Crush",
+		Element = "Water",
+		Effect = "Soaked",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 15, -- PLACEHOLDER
+		Pull = { Radius = 20, Time = 0.45, StopAt = 3.5, Up = 6 },
+		Busy = 0.45,
+		Radius = 9,
+		EdgeForce = 0.6,
+		Crater = { Radius = 7, Duration = 3.5, TickEvery = 0.5, TickEffect = "Soaked" }, -- PLACEHOLDER
+		Knockback = { Push = 35, Up = 70, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Soaked",
+	},
+	-- Water + Ram: charge, slam, water spouts along the path (Dash EndSlam + Spikes).
+	WaterRam = {
+		DisplayName = "Wave Charge",
+		ShopDesc = "Charge forward and slam at the end, while water spouts burst up along the path behind you. Adds Soaked.",
+		Icon = "💧",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "Ram",
+		Element = "Water",
+		Effect = "Soaked",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 6, -- PLACEHOLDER
+		Distance = 30,
+		DashTime = 0.4,
+		HitRadius = 4,
+		Knockback = { Push = 45, Up = 14, Ragdoll = 0, Tumble = "Roll", PushTime = 0.2 },
+		EndSlam = { Radius = 10, Damage = 14, EdgeForce = 0.5, Push = 50, Up = 60, Ragdoll = 1.5, Tumble = "Flip" }, -- PLACEHOLDER
+		Spikes = {
+			Spacing = 4.5,
+			Count = 6,
+			StopShort = 6,
+			Delay = 0.1,
+			Gap = 0.05,
+			Reach = 3,
+			Damage = 6,
+			Knock = { Push = 6, Up = 28, Ragdoll = 1, Tumble = "Flip", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Reaction = "Soaked",
+	},
+	-- Water + Laser Orb (LaserOrb + EndBlast).
+	WaterLaserOrb = {
+		DisplayName = "Spinning Water Orb",
+		ShopDesc = "Throw a floating water orb that sprays jets of water around it, then bursts in a splash. Adds Soaked.",
+		Icon = "💧",
+		Category = "Attack",
+		Form = "LaserOrb",
+		Source = "RightHand",
+		Pose = "LaserOrb",
+		Element = "Water",
+		Effect = "Soaked",
+		Cooldown = 9, -- PLACEHOLDER (W-029); counted from when the orb goes away
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 4, -- PLACEHOLDER: per beam
+		Speed = 40,
+		Range = 40,
+		Hover = 3,
+		Duration = 4, -- PLACEHOLDER
+		Every = 0.5, -- PLACEHOLDER
+		Beams = 3, -- PLACEHOLDER
+		Turn = 40,
+		BeamLength = 17, -- PLACEHOLDER
+		BeamRadius = 1.5,
+		EndBlast = {
+			Radius = 9,
+			Damage = 10,
+			EdgeForce = 0.5,
+			Knock = { Push = 45, Up = 35, Ragdoll = 1.25, Tumble = "Blast", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 14, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.12 },
+		Reaction = "Stagger",
+	},
+	-- Water + Laser Gate (Wall Solid=false + Gate; touching soaks).
+	WaterLaserGate = {
+		DisplayName = "Water Gate",
+		ShopDesc = "Raise a gate of water jets. Anyone walking through is soaked and pushed back. Adds Soaked.",
+		Icon = "💧",
+		Category = "Attack",
+		Form = "Wall",
+		Source = "Ground",
+		Pose = "LaserGate",
+		Element = "Water",
+		Effect = "Soaked",
+		TouchRange = 2,
+		EffectEvery = 1,
+		Solid = false,
+		Gate = { Damage = 5, Every = 0.5, Depth = 1.5, Push = 30, Up = 8 }, -- PLACEHOLDER
+		Advance = { Speed = 12, Time = 0.8, Shove = 1, Up = 4, Damage = 0 }, -- PLACEHOLDER (Q-W41)
+		Crash = { Fall = 0.3, Reach = 8, Damage = 10, Push = 40, Up = 20, Ragdoll = 1, Tumble = "Flip" }, -- PLACEHOLDER
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		Damage = 0,
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Duration = 4.5, -- PLACEHOLDER
+		Distance = 8,
+		Width = 14,
+		Height = 8,
+		Thickness = 0.6,
+		Reaction = "Soaked",
+	},
+	-- Water + Sky Beam: a steerable waterfall leaving puddles (SkyBeam + Crater).
+	WaterSkyBeam = {
+		DisplayName = "Sky Waterfall",
+		ShopDesc = "Call down a waterfall from the sky and steer it. It leaves puddles that keep you soaked. Adds Soaked.",
+		Icon = "💧",
+		Category = "Attack",
+		Form = "SkyBeam",
+		Source = "RightHand",
+		Pose = "SkyBeam",
+		Element = "Water",
+		Effect = "Soaked",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		Damage = 4, -- PLACEHOLDER: per tick
+		Range = 60,
+		Warning = 0.6, -- PLACEHOLDER
+		BeamTime = 2.5, -- PLACEHOLDER
+		Tick = 0.3,
+		Radius = 4.5, -- PLACEHOLDER
+		SteerSpeed = 14,
+		Busy = 3.1, -- = Warning + BeamTime
+		Crater = { Radius = 3.5, Duration = 3, TickEvery = 0.5, TickEffect = "Soaked" }, -- PLACEHOLDER
+		Knockback = { Push = 10, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		Reaction = "Soaked",
+	},
+	-- Water + Tractor Beam (TractorBeam).
+	WaterTractorBeam = {
+		DisplayName = "Water Tether",
+		ShopDesc = "A stream of water grabs your target and slowly drags them to you. Adds Soaked.",
+		Icon = "💧",
+		Category = "Attack",
+		Form = "TractorBeam",
+		Source = "BothHands",
+		Pose = "TractorBeam",
+		Element = "Water",
+		Effect = "Soaked",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 3, -- PLACEHOLDER: when caught, then every DamageEvery
+		Range = 50,
+		Radius = 1.6,
+		BeamTime = 2,
+		Busy = 2,
+		Tick = 0.1,
+		DragSpeed = 16,
+		StopAt = 6,
+		DamageEvery = 0.5,
+		MissTime = 0.35,
+		Knockback = { Push = 10, Up = 2, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		Reaction = "Yank",
+	},
+	-- ===== Epic batch 9 (2026-12-13): the last 10 Water (Water family done) + the first 10 Wind (cheapest Element not
+	-- yet built). Wind's Knockback shapes the hit (StatusService.shapeHit), not a status, so Wind twists are copied from
+	-- the approved Earth twin (no Crater); Water from the Frost twin (puddles). Drawn with Fx/WaterEpic and the new
+	-- Fx/WindEpic kit. Every number PLACEHOLDER. =====
+	-- Water + Lance (Dash Lance + Trail Water).
+	WaterLance = {
+		DisplayName = "Water Lance",
+		ShopDesc = "Dash forward behind a spear of water, leaving a trail of puddles that keep you soaked. Adds Soaked.",
+		Icon = "💧",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "RightHand",
+		Pose = "Lance",
+		Element = "Water",
+		Effect = "Soaked",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 14, -- PLACEHOLDER
+		Distance = 32, -- PLACEHOLDER
+		DashTime = 0.35, -- PLACEHOLDER
+		HitRadius = 4,
+		Lance = { Reach = 13, Width = 2.2 }, -- PLACEHOLDER
+		Trail = { Kind = "Water", Effect = "Soaked", Time = 3, Width = 4, Every = 1 }, -- PLACEHOLDER
+		Knockback = { Push = 55, Up = 25, Ragdoll = 1.25, Tumble = "Roll", PushTime = 0 },
+		Reaction = "Soaked",
+	},
+	-- Water + Dome (Dome + Crater: the ground inside soaks, like Frost Dome's ice).
+	WaterDome = {
+		DisplayName = "Bubble Dome",
+		ShopDesc = "A big bubble of water forms around you and stops spells for a moment. The ground inside stays soaked. Adds Soaked.",
+		Icon = "💧",
+		Category = "Attack",
+		Form = "Dome",
+		Source = "Chest",
+		Pose = "Dome",
+		Element = "Water",
+		Effect = "Soaked",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 0,
+		Radius = 7,
+		Duration = 2.5, -- PLACEHOLDER
+		Crater = { Radius = 9, Duration = 2.5, TickEvery = 0.5, TickEffect = "Soaked" }, -- PLACEHOLDER
+	},
+	-- Water + Giant Drop (GiantDrop + Crater).
+	WaterGiantDrop = {
+		DisplayName = "Giant Water Drop",
+		ShopDesc = "One huge ball of water falls from the sky and bursts in a giant splash, leaving a puddle. Adds Soaked.",
+		Icon = "💧",
+		Category = "Attack",
+		Form = "GiantDrop",
+		Source = "BothHands",
+		Pose = "GiantDrop",
+		Element = "Water",
+		Effect = "Soaked",
+		Cooldown = 11, -- PLACEHOLDER (W-029)
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		Damage = 22, -- PLACEHOLDER
+		Range = 60,
+		Warning = 1, -- PLACEHOLDER
+		FallTime = 0.5, -- PLACEHOLDER
+		Radius = 14, -- PLACEHOLDER
+		EdgeForce = 0.45,
+		Crater = { Radius = 9, Duration = 4, TickEvery = 0.5, TickEffect = "Soaked" }, -- PLACEHOLDER
+		Knockback = { Push = 60, Up = 55, Ragdoll = 1.75, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Soaked",
+	},
+	-- Water + Rolling Orb (Dash RollingOrb).
+	WaterRollingOrb = {
+		DisplayName = "Rolling Bubble",
+		ShopDesc = "Roll forward inside a big bubble of water, knocking players aside. Adds Soaked.",
+		Icon = "💧",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Chest",
+		Pose = "RollingOrb",
+		Element = "Water",
+		Effect = "Soaked",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.35, -- PLACEHOLDER (W-037)
+		Damage = 12, -- PLACEHOLDER
+		Distance = 34,
+		DashTime = 0.55,
+		HitRadius = 4.5,
+		Trail = { Kind = "Water", Effect = "Soaked", Time = 3.5, Width = 5, Every = 1 }, -- PLACEHOLDER
+		Knockback = { Push = 65, Up = 35, Ragdoll = 1.25, Tumble = "Roll", PushTime = 0 },
+		Reaction = "Soaked",
+	},
+	-- Water + Cage (Cage).
+	WaterCage = {
+		DisplayName = "Water Cage",
+		ShopDesc = "Walls of water crash down from the sky around your target and trap them. Adds Soaked.",
+		Icon = "💧",
+		Category = "Attack",
+		Form = "Cage",
+		Source = "RightHand",
+		Pose = "Cage",
+		Element = "Water",
+		Effect = "Soaked",
+		Cooldown = 10, -- PLACEHOLDER (W-029); counted from when the walls go away
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 10, -- PLACEHOLDER: when the walls land
+		Range = 60, -- PLACEHOLDER
+		Warning = 0.8, -- PLACEHOLDER
+		Height = 9, -- PLACEHOLDER
+		Duration = 3, -- PLACEHOLDER
+		Cage = {
+			Snap = 6, -- PLACEHOLDER
+			Half = 5, -- PLACEHOLDER
+			Thickness = 1.2,
+			Fall = 0.3, -- PLACEHOLDER
+			Chill = { Every = 1 }, -- Soaked given again every second inside. PLACEHOLDER
+			Crash = { Fall = 0.3, Damage = 12, Push = 30, Up = 40, Ragdoll = 1.25, Tumble = "Flip" }, -- PLACEHOLDER
+		},
+		Knockback = { Push = 40, Up = 18, Ragdoll = 0, Tumble = "Blast", PushTime = 0.2 },
+		Reaction = "Stagger",
+	},
+	-- Water + Pin (Bolt Pin + Crater).
+	WaterPin = {
+		DisplayName = "Water Wall Slam",
+		ShopDesc = "Hook your target and slam them into a wall of water that bursts out of the ground. Adds Soaked.",
+		Icon = "💧",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Look = "Hook",
+		Pose = "Pin",
+		Element = "Water",
+		Effect = "Soaked",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 4, -- PLACEHOLDER: the hook's bite
+		Speed = 140,
+		Range = 55, -- PLACEHOLDER
+		HitRadius = 1.6,
+		Pull = { StopAt = 4 },
+		Pin = {
+			WallAt = 6, -- PLACEHOLDER
+			Width = 6, -- PLACEHOLDER
+			Height = 7, -- PLACEHOLDER
+			Thickness = 1.2,
+			WallTime = 1.6, -- PLACEHOLDER
+			Damage = 12, -- PLACEHOLDER
+			Bounce = 18, -- PLACEHOLDER
+			Up = 14, -- PLACEHOLDER
+			Ragdoll = 1.5, -- PLACEHOLDER
+		},
+		Crater = { Radius = 5, Duration = 3.5, TickEvery = 0.5, TickEffect = "Soaked" }, -- PLACEHOLDER
+		Knockback = { Push = 75, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.4 },
+		Reaction = "Yank",
+	},
+	-- Water + Bulldozer (WallMove).
+	WaterBulldozer = {
+		DisplayName = "Tidal Wave",
+		ShopDesc = "A huge wave rolls forward, pushing everyone in front of it. Adds Soaked.",
+		Icon = "💧",
+		Category = "Attack",
+		Form = "Wall",
+		Source = "Ground",
+		Pose = "Bulldozer",
+		Element = "Water",
+		Effect = "Soaked",
+		TouchRange = 2,
+		EffectEvery = 1,
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 0,
+		Distance = 5,
+		Width = 12,
+		Height = 7,
+		Thickness = 1.5,
+		Duration = 2.2,
+		Advance = { Speed = 22, Time = 1.6, Shove = 1.3, Up = 6, Damage = 10 }, -- PLACEHOLDER (Q-W41)
+		Crash = { Fall = 0.35, Reach = 8, Damage = 10, Push = 50, Up = 30, Ragdoll = 1.25, Tumble = "Flip" }, -- PLACEHOLDER
+	},
+	-- Water + Sky Lift (SkyLift + Crater).
+	WaterSkyLift = {
+		DisplayName = "Geyser Lift",
+		ShopDesc = "A geyser bursts up under your target and throws them high into the air. Adds Soaked.",
+		Icon = "💧",
+		Category = "Attack",
+		Form = "SkyLift",
+		Source = "RightHand",
+		Pose = "SkyLift",
+		Element = "Water",
+		Effect = "Soaked",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 10, -- PLACEHOLDER: the grab
+		Range = 60, -- PLACEHOLDER
+		Warning = 0.7, -- PLACEHOLDER
+		Radius = 5, -- PLACEHOLDER
+		Lift = {
+			Snap = 6, -- PLACEHOLDER
+			Height = 14, -- PLACEHOLDER
+			Time = 0.45, -- PLACEHOLDER
+			Hold = 0.5, -- PLACEHOLDER
+			Spin = 6,
+			Drop = 40, -- PLACEHOLDER
+		},
+		Crater = { Radius = 5, Duration = 3.5, TickEvery = 0.5, TickEffect = "Soaked" }, -- PLACEHOLDER
+		Knockback = { Push = 0, Up = 0, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Yank",
+	},
+	-- Water + Bomber Run (Dash Bombs + Crater).
+	WaterBomberRun = {
+		DisplayName = "Water Bomb Run",
+		ShopDesc = "Dash forward while water bombs fall behind you and splash into puddles. Adds Soaked.",
+		Icon = "💧",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "BomberRun",
+		Element = "Water",
+		Effect = "Soaked",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 6, -- PLACEHOLDER: per bomb
+		Distance = 32,
+		DashTime = 0.5,
+		HitRadius = 4,
+		Bombs = {
+			Drops = 6,
+			Every = 0.08,
+			Delay = 0.05,
+			Behind = 3,
+			Spread = 3,
+			Fall = 0.35,
+			Radius = 4,
+			MaxHitsEach = 2,
+		}, -- PLACEHOLDER
+		Crater = { Radius = 3, Duration = 2.5, TickEvery = 0.5, TickEffect = "Soaked" }, -- PLACEHOLDER
+		Knockback = { Push = 20, Up = 30, Ragdoll = 0, Tumble = "Blast", PushTime = 0.15 },
+		Reaction = "Soaked",
+	},
+	-- Water + Grapple (Grapple + ArriveBlast).
+	WaterGrapple = {
+		DisplayName = "Water Grapple",
+		ShopDesc = "Throw a water hook, pull yourself to it and land in a big splash. Adds Soaked.",
+		Icon = "💧",
+		Category = "Attack",
+		Form = "Grapple",
+		Source = "RightHand",
+		Pose = "Grapple",
+		Element = "Water",
+		Effect = "Soaked",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.25, -- PLACEHOLDER (W-037)
+		Damage = 8, -- PLACEHOLDER
+		Range = 50,
+		HitRadius = 3.5,
+		Busy = 1,
+		Grapple = {
+			HookSpeed = 160,
+			StopShort = 2.5,
+			StandHeight = 3,
+			PullSpeed = 70,
+			MinPullTime = 0.15,
+			MaxPullTime = 0.7,
+			Carry = 0.25,
+		},
+		ArriveBlast = {
+			Radius = 8,
+			Damage = 9,
+			EdgeForce = 0.5,
+			Knock = { Push = 40, Up = 35, Ragdoll = 1, Tumble = "Blast", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 40, Up = 20, Ragdoll = 0, Tumble = "Roll", PushTime = 0.2 },
+		Reaction = "Soaked",
+	},
+	-- Wind + Mortar (Lob).
+	WindMortar = {
+		DisplayName = "Wind Bomb",
+		ShopDesc = "Lob a ball of wind that bursts where it lands, blowing everyone away and leaving a whirlwind. Adds Knockback.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "Lob",
+		Source = "BothHands",
+		Pose = "Mortar",
+		Element = "Wind",
+		Effect = "Knockback",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		Damage = 16, -- PLACEHOLDER
+		Range = 70, -- PLACEHOLDER
+		FlightTime = 0.95, -- PLACEHOLDER
+		Apex = 15, -- PLACEHOLDER
+		HitRadius = 1.3,
+		Radius = 10, -- PLACEHOLDER
+		EdgeForce = 0.45,
+		Knockback = { Push = 45, Up = 55, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Wind + Rapid Fire (Bolt Burst + Finisher).
+	WindRapidFire = {
+		DisplayName = "Air Barrage",
+		ShopDesc = "Fire a quick stream of air blasts, ending with one big gust that blows players away. Adds Knockback.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "BothHands",
+		Pose = "RapidFire",
+		Element = "Wind",
+		Effect = "Knockback",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 3, -- PLACEHOLDER: per small icicle
+		Speed = 170,
+		Range = 120,
+		HitRadius = 1.0,
+		Burst = {
+			Count = 8,
+			Gap = 0.09,
+			Spread = 3,
+			Finisher = {
+				Pause = 0.18,
+				Damage = 9,
+				HitRadius = 1.8,
+				Knock = { Push = 50, Up = 26, Ragdoll = 1.25, Tumble = "Blast", PushTime = 0 },
+			},
+		}, -- PLACEHOLDER
+		Busy = 0.81, -- = (Count - 1) * Gap + Finisher.Pause
+		Knockback = { Push = 10, Up = 3, Ragdoll = 0, Tumble = "Blast", PushTime = 0.08 },
+		Reaction = "Stagger",
+	},
+	-- Wind + Cluster Bomb (Bolt Explode + Cluster).
+	WindClusterBomb = {
+		DisplayName = "Gust Bomb",
+		ShopDesc = "Throw a ball of wind that bursts into wind blades flying outward. Adds Knockback.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Pose = "ClusterBomb",
+		Element = "Wind",
+		Effect = "Knockback",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 11, -- PLACEHOLDER: the big blast (centre)
+		Speed = 55,
+		Range = 90,
+		HitRadius = 2.2,
+		Explode = { Radius = 8, EdgeForce = 0.5 }, -- PLACEHOLDER
+		Cluster = {
+			Count = 10,
+			Speed = 75,
+			Range = 24,
+			HitRadius = 0.9,
+			Rise = 0.12,
+			Damage = 4,
+			MaxHitsEach = 2,
+			Knock = { Push = 16, Up = 8, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 45, Up = 35, Ragdoll = 1.25, Tumble = "Blast", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Wind + Turret (Turret + Collapse).
+	WindTurret = {
+		DisplayName = "Whirlwind Tower",
+		ShopDesc = "Build a spinning whirlwind that shoots wind blades at nearby players. Adds Knockback.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "Turret",
+		Source = "Ground",
+		Pose = "Turret",
+		Element = "Wind",
+		Effect = "Knockback",
+		Cooldown = 9, -- PLACEHOLDER (W-029); counted from when the tower goes away
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 4, -- PLACEHOLDER: per icicle
+		Distance = 6,
+		Duration = 5.5, -- PLACEHOLDER
+		Turret = { Height = 3.9, Range = 38, Every = 0.55, FirstShot = 0.5, Speed = 110, HitRadius = 1.0, Lead = 0.6 }, -- PLACEHOLDER
+		Collapse = {
+			Radius = 9,
+			Damage = 8,
+			Knock = { Push = 34, Up = 22, Ragdoll = 1, Tumble = "Flip", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 12, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		Reaction = "Stagger",
+	},
+	-- Wind + Volley (Rain Volley).
+	WindVolley = {
+		DisplayName = "Gust Shower",
+		ShopDesc = "Throw a fan of wind balls that arc down and burst on the spot you aim at. Adds Knockback.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "Lob",
+		Source = "RightHand",
+		Pose = "Volley",
+		Element = "Wind",
+		Effect = "Knockback",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 6, -- PLACEHOLDER: per icicle
+		Range = 75,
+		FlightTime = 0.8, -- PLACEHOLDER
+		Apex = 13, -- PLACEHOLDER
+		HitRadius = 0.8,
+		Radius = 4.5, -- PLACEHOLDER
+		EdgeForce = 0.6,
+		MaxHitsEach = 2,
+		Volley = { Count = 8, Stagger = 0.06, Width = 13, Depth = 3 }, -- PLACEHOLDER
+		Knockback = { Push = 14, Up = 10, Ragdoll = 0, Tumble = "Blast", PushTime = 0.12 },
+		Reaction = "Stagger",
+	},
+	-- Wind + Harpoon (Bolt Pull).
+	WindHarpoon = {
+		DisplayName = "Wind Harpoon",
+		ShopDesc = "Throw a long harpoon of wind that drags your target to you. Adds Knockback.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Pose = "Harpoon",
+		Element = "Wind",
+		Effect = "Knockback",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 8, -- PLACEHOLDER
+		Speed = 190,
+		Range = 110, -- PLACEHOLDER
+		HitRadius = 1.4,
+		Pull = { StopAt = 5 },
+		Knockback = { Push = 100, Up = 6, Ragdoll = 0, Tumble = "Blast", PushTime = 0.7 }, -- pull speed
+		Reaction = "Yank",
+	},
+	-- Wind + Comet (Dash Comet).
+	WindComet = {
+		DisplayName = "Storm Dash",
+		ShopDesc = "Fly forward as a rushing gust and burst at the end, blowing everyone away. Adds Knockback.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "Comet",
+		Element = "Wind",
+		Effect = "Knockback",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.35, -- PLACEHOLDER (W-037)
+		Damage = 14, -- PLACEHOLDER: the blast
+		Distance = 34, -- PLACEHOLDER
+		DashTime = 0.38, -- PLACEHOLDER
+		HitRadius = 4,
+		Comet = { Radius = 10, EdgeForce = 0.45 }, -- PLACEHOLDER
+		Knockback = { Push = 55, Up = 50, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Wind + Fissure (Fissure).
+	WindFissure = {
+		DisplayName = "Gust Crack",
+		ShopDesc = "A crack races along the ground, then gusts of wind burst up all along it. Adds Knockback.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "Fissure",
+		Source = "Ground",
+		Pose = "Fissure",
+		Element = "Wind",
+		Effect = "Knockback",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 16, -- PLACEHOLDER
+		Length = 42,
+		Speed = 70,
+		BurstDelay = 0.15,
+		Width = 5,
+		Knockback = { Push = 22, Up = 75, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Wind + Bounce Bomb (BounceBomb).
+	WindBounceBomb = {
+		DisplayName = "Bouncing Gust Ball",
+		ShopDesc = "Bowl a ball of wind that bounces along, bursting on every bounce and growing bigger each time. Adds Knockback.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "BounceBomb",
+		Source = "RightHand",
+		Pose = "BounceBomb",
+		Element = "Wind",
+		Effect = "Knockback",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 8, -- PLACEHOLDER: per bounce
+		Bounces = 3,
+		FirstHop = 12,
+		HopLength = 13,
+		HopHeight = 6,
+		HopTime = 0.42,
+		Radius = 6, -- PLACEHOLDER: the first bounce
+		Grow = 0.3, -- PLACEHOLDER
+		EdgeForce = 0.5,
+		MaxHitsEach = 2,
+		Knockback = { Push = 35, Up = 45, Ragdoll = 1.25, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Wind + Fortress (Fortress + Cluster).
+	WindFortress = {
+		DisplayName = "Wind Fortress",
+		ShopDesc = "Walls of wind rise in a ring around you, then burst outward in a spray of wind blades. Adds Knockback.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "Fortress",
+		Source = "Ground",
+		Pose = "Fortress",
+		Element = "Wind",
+		Effect = "Knockback",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 0,
+		Count = 6,
+		StartRadius = 4,
+		Radius = 10,
+		Height = 8,
+		Thickness = 1.2,
+		Duration = 4, -- PLACEHOLDER
+		Advance = { Time = 0.35, Push = 45, Up = 10, Damage = 8 }, -- PLACEHOLDER
+		Crash = { Fall = 0.35, Reach = 8, Damage = 10, Push = 45, Up = 25, Ragdoll = 1, Tumble = "Flip" }, -- PLACEHOLDER
+		Cluster = {
+			Count = 12,
+			Speed = 80,
+			Range = 26,
+			HitRadius = 0.9,
+			Rise = 0.05,
+			Damage = 4,
+			MaxHitsEach = 2,
+			Knock = { Push = 16, Up = 8, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		}, -- PLACEHOLDER
+	},
+	-- ===== Epic batch 10 (2026-12-13): the last 17 Wind (Wind family done) + the first 3 Lightning. Both copy the
+	-- approved Earth twin (no Crater): Knockback only shapes hits, and Shock has an immunity window (no stun-lock), so
+	-- neither may stay on the ground. Drawn with Fx/WindEpic and the new Fx/LightningEpic. Every number PLACEHOLDER. =====
+	-- Wind + Leap Slam (LeapSlam + Spikes).
+	WindLeapSlam = {
+		DisplayName = "Tornado Leap",
+		ShopDesc = "Jump high and crash down in a blast of wind that sends a row of gusts racing ahead. Adds Knockback.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "LeapSlam",
+		Source = "Ground",
+		Pose = "LeapSlam",
+		Element = "Wind",
+		Effect = "Knockback",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 16, -- PLACEHOLDER
+		Range = 45, -- PLACEHOLDER
+		LeapTime = 0.8, -- PLACEHOLDER
+		LeapHeight = 17, -- PLACEHOLDER
+		Busy = 0.8, -- = LeapTime
+		Radius = 12, -- PLACEHOLDER
+		EdgeForce = 0.5,
+		Spikes = {
+			Start = 5,
+			Spacing = 4.5,
+			Count = 6,
+			Delay = 0.15,
+			Gap = 0.07,
+			Reach = 3,
+			Damage = 6,
+			Knock = { Push = 8, Up = 28, Ragdoll = 1, Tumble = "Flip", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 50, Up = 65, Ragdoll = 1.75, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Wind + Crush (Crush).
+	WindCrush = {
+		DisplayName = "Wind Crush",
+		ShopDesc = "Pull everyone nearby in with a whirlwind, then blast them away. Adds Knockback.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "Crush",
+		Source = "BothHands",
+		Pose = "Crush",
+		Element = "Wind",
+		Effect = "Knockback",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 15, -- PLACEHOLDER
+		Pull = { Radius = 20, Time = 0.45, StopAt = 3.5, Up = 6 },
+		Busy = 0.45,
+		Radius = 9,
+		EdgeForce = 0.6,
+		Knockback = { Push = 35, Up = 70, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Wind + Ram (Dash EndSlam + Spikes).
+	WindRam = {
+		DisplayName = "Gale Charge",
+		ShopDesc = "Charge forward and slam at the end, while gusts burst up along the path behind you. Adds Knockback.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "Ram",
+		Element = "Wind",
+		Effect = "Knockback",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 6, -- PLACEHOLDER
+		Distance = 30,
+		DashTime = 0.4,
+		HitRadius = 4,
+		Knockback = { Push = 45, Up = 14, Ragdoll = 0, Tumble = "Roll", PushTime = 0.2 },
+		EndSlam = { Radius = 10, Damage = 14, EdgeForce = 0.5, Push = 50, Up = 60, Ragdoll = 1.5, Tumble = "Flip" }, -- PLACEHOLDER
+		Spikes = {
+			Spacing = 4.5,
+			Count = 6,
+			StopShort = 6,
+			Delay = 0.1,
+			Gap = 0.05,
+			Reach = 3,
+			Damage = 6,
+			Knock = { Push = 6, Up = 28, Ragdoll = 1, Tumble = "Flip", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Reaction = "Stagger",
+	},
+	-- Wind + Laser Orb (LaserOrb + EndBlast).
+	WindLaserOrb = {
+		DisplayName = "Spinning Wind Orb",
+		ShopDesc = "Throw a floating whirlwind that fires blasts of wind around it, then bursts. Adds Knockback.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "LaserOrb",
+		Source = "RightHand",
+		Pose = "LaserOrb",
+		Element = "Wind",
+		Effect = "Knockback",
+		Cooldown = 9, -- PLACEHOLDER (W-029); counted from when the orb goes away
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 4, -- PLACEHOLDER: per jet that touches you
+		Speed = 40,
+		Range = 40,
+		Hover = 3,
+		Duration = 4, -- PLACEHOLDER
+		Every = 0.5, -- PLACEHOLDER
+		Beams = 3, -- PLACEHOLDER
+		Turn = 40,
+		BeamLength = 16, -- PLACEHOLDER
+		BeamRadius = 1.6,
+		EndBlast = {
+			Radius = 9,
+			Damage = 10,
+			EdgeForce = 0.5,
+			Knock = { Push = 45, Up = 35, Ragdoll = 1.25, Tumble = "Blast", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 14, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.12 },
+		Reaction = "Stagger",
+	},
+	-- Wind + Laser Gate (Wall Solid=false + Gate).
+	WindLaserGate = {
+		DisplayName = "Wind Gate",
+		ShopDesc = "Raise a gate of roaring wind. Anyone walking through is blown back. Adds Knockback.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "Wall",
+		Source = "Ground",
+		Pose = "LaserGate",
+		Element = "Wind",
+		Effect = "Knockback",
+		TouchEffects = {},
+		TouchRange = 0,
+		EffectEvery = 1,
+		Solid = false,
+		Gate = { Damage = 5, Every = 0.5, Depth = 1.5, Push = 30, Up = 8 }, -- PLACEHOLDER
+		Advance = { Speed = 12, Time = 0.8, Shove = 1, Up = 4, Damage = 0 }, -- PLACEHOLDER (Q-W41)
+		Crash = { Fall = 0.3, Reach = 8, Damage = 10, Push = 40, Up = 20, Ragdoll = 1, Tumble = "Flip" }, -- PLACEHOLDER
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		Damage = 0,
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Duration = 4.5, -- PLACEHOLDER
+		Distance = 8,
+		Width = 14,
+		Height = 8,
+		Thickness = 0.6,
+		Reaction = "Stagger",
+	},
+	-- Wind + Sky Beam (SkyBeam).
+	WindSkyBeam = {
+		DisplayName = "Sky Tornado",
+		ShopDesc = "Call down a beam of wind from the sky and steer it, blowing everyone away. Adds Knockback.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "SkyBeam",
+		Source = "RightHand",
+		Pose = "SkyBeam",
+		Element = "Wind",
+		Effect = "Knockback",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		Damage = 4, -- PLACEHOLDER: per tick
+		Range = 60,
+		Warning = 0.6, -- PLACEHOLDER
+		BeamTime = 2.5, -- PLACEHOLDER
+		Tick = 0.3,
+		Radius = 4.5, -- PLACEHOLDER
+		SteerSpeed = 14,
+		Busy = 3.1, -- = Warning + BeamTime
+		Knockback = { Push = 10, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		Reaction = "Stagger",
+	},
+	-- Wind + Tractor Beam (TractorBeam).
+	WindTractorBeam = {
+		DisplayName = "Wind Tether",
+		ShopDesc = "A stream of wind grabs your target and slowly drags them to you. Adds Knockback.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "TractorBeam",
+		Source = "BothHands",
+		Pose = "TractorBeam",
+		Element = "Wind",
+		Effect = "Knockback",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 3, -- PLACEHOLDER: when caught, then every DamageEvery
+		Range = 50,
+		Radius = 1.6,
+		BeamTime = 2,
+		Busy = 2,
+		Tick = 0.1,
+		DragSpeed = 16,
+		StopAt = 6,
+		DamageEvery = 0.5,
+		MissTime = 0.35,
+		Knockback = { Push = 10, Up = 2, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		Reaction = "Yank",
+	},
+	-- Wind + Lance (Dash Lance).
+	WindLance = {
+		DisplayName = "Wind Lance",
+		ShopDesc = "Dash forward behind a spear of wind, blasting anyone in your path. Adds Knockback.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "RightHand",
+		Pose = "Lance",
+		Element = "Wind",
+		Effect = "Knockback",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 14, -- PLACEHOLDER: anyone the lance or the body passes, once
+		Distance = 32, -- PLACEHOLDER
+		DashTime = 0.35, -- PLACEHOLDER
+		HitRadius = 4,
+		Lance = { Reach = 13, Width = 2.2 }, -- PLACEHOLDER
+		Knockback = { Push = 55, Up = 25, Ragdoll = 1.25, Tumble = "Roll", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Wind + Dome (Dome; a shield deals no hits, so no Knockback).
+	WindDome = {
+		DisplayName = "Wind Dome",
+		ShopDesc = "A spinning dome of wind forms around you and stops spells for a moment.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "Dome",
+		Source = "Chest",
+		Pose = "Dome",
+		Element = "Wind",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 0,
+		Radius = 7,
+		Duration = 2.5, -- PLACEHOLDER
+	},
+	-- Wind + Giant Drop (GiantDrop).
+	WindGiantDrop = {
+		DisplayName = "Falling Cyclone",
+		ShopDesc = "One huge ball of wind falls from the sky and bursts, blowing everyone away. Adds Knockback.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "GiantDrop",
+		Source = "BothHands",
+		Pose = "GiantDrop",
+		Element = "Wind",
+		Effect = "Knockback",
+		Cooldown = 11, -- PLACEHOLDER (W-029)
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		Damage = 22, -- PLACEHOLDER
+		Range = 60,
+		Warning = 1, -- PLACEHOLDER
+		FallTime = 0.5, -- PLACEHOLDER
+		Radius = 14, -- PLACEHOLDER
+		EdgeForce = 0.45,
+		Knockback = { Push = 60, Up = 55, Ragdoll = 1.75, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Wind + Rolling Orb (Dash RollingOrb).
+	WindRollingOrb = {
+		DisplayName = "Rolling Whirlwind",
+		ShopDesc = "Roll forward inside a spinning whirlwind, knocking players aside. Adds Knockback.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Chest",
+		Pose = "RollingOrb",
+		Element = "Wind",
+		Effect = "Knockback",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.35, -- PLACEHOLDER (W-037)
+		Damage = 10, -- PLACEHOLDER
+		Distance = 34,
+		DashTime = 0.55,
+		HitRadius = 4.5,
+		EndSlam = { Radius = 10, Damage = 12, EdgeForce = 0.5, Push = 35, Up = 55, Ragdoll = 1.5, Tumble = "Flip" }, -- PLACEHOLDER
+		Knockback = { Push = 60, Up = 30, Ragdoll = 1.25, Tumble = "Roll", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Wind + Cage (Cage).
+	WindCage = {
+		DisplayName = "Wind Cage",
+		ShopDesc = "Walls of wind crash down from the sky around your target and trap them. Adds Knockback.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "Cage",
+		Source = "RightHand",
+		Pose = "Cage",
+		Element = "Wind",
+		Effect = "Knockback",
+		Cooldown = 10, -- PLACEHOLDER (W-029); counted from when the walls go away
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 10, -- PLACEHOLDER: when the walls land
+		Range = 60, -- PLACEHOLDER
+		Warning = 0.8, -- PLACEHOLDER
+		Height = 9, -- PLACEHOLDER
+		Duration = 3, -- PLACEHOLDER
+		Cage = {
+			Snap = 6, -- PLACEHOLDER
+			Half = 5, -- PLACEHOLDER
+			Thickness = 1.2,
+			Fall = 0.3, -- PLACEHOLDER
+			Crash = { Fall = 0.3, Damage = 12, Push = 30, Up = 40, Ragdoll = 1.25, Tumble = "Flip" }, -- PLACEHOLDER
+		},
+		Knockback = { Push = 40, Up = 18, Ragdoll = 0, Tumble = "Blast", PushTime = 0.2 },
+		Reaction = "Stagger",
+	},
+	-- Wind + Pin (Bolt Pin).
+	WindPin = {
+		DisplayName = "Wind Wall Slam",
+		ShopDesc = "Hook your target and slam them into a wall of wind. Adds Knockback.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Look = "Hook",
+		Pose = "Pin",
+		Element = "Wind",
+		Effect = "Knockback",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 4, -- PLACEHOLDER: the hook's bite
+		Speed = 140,
+		Range = 55, -- PLACEHOLDER
+		HitRadius = 1.6,
+		Pull = { StopAt = 4 },
+		Pin = {
+			WallAt = 6, -- PLACEHOLDER
+			Width = 6, -- PLACEHOLDER
+			Height = 7, -- PLACEHOLDER
+			Thickness = 1.2,
+			WallTime = 1.6, -- PLACEHOLDER
+			Damage = 12, -- PLACEHOLDER
+			Bounce = 18, -- PLACEHOLDER
+			Up = 14, -- PLACEHOLDER
+			Ragdoll = 1.5, -- PLACEHOLDER
+		},
+		Knockback = { Push = 75, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.4 },
+		Reaction = "Yank",
+	},
+	-- Wind + Bulldozer (WallMove; no touch effect: Knockback only shapes hits).
+	WindBulldozer = {
+		DisplayName = "Gale Wall",
+		ShopDesc = "A wall of wind rolls forward, pushing everyone in front of it. Adds Knockback.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "Wall",
+		Source = "Ground",
+		Pose = "Bulldozer",
+		Element = "Wind",
+		Effect = "Knockback",
+		TouchEffects = {},
+		TouchRange = 0,
+		EffectEvery = 1,
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 0,
+		Distance = 5,
+		Width = 12,
+		Height = 7,
+		Thickness = 1.5,
+		Duration = 2.2,
+		Advance = { Speed = 22, Time = 1.6, Shove = 1.3, Up = 6, Damage = 10 }, -- PLACEHOLDER (Q-W41)
+		Crash = { Fall = 0.35, Reach = 8, Damage = 10, Push = 50, Up = 30, Ragdoll = 1.25, Tumble = "Flip" }, -- PLACEHOLDER
+	},
+	-- Wind + Sky Lift (SkyLift).
+	WindSkyLift = {
+		DisplayName = "Tornado Lift",
+		ShopDesc = "A tornado grabs your target and throws them high into the air. Adds Knockback.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "SkyLift",
+		Source = "RightHand",
+		Pose = "SkyLift",
+		Element = "Wind",
+		Effect = "Knockback",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 10, -- PLACEHOLDER: the grab
+		Range = 60, -- PLACEHOLDER
+		Warning = 0.7, -- PLACEHOLDER
+		Radius = 5, -- PLACEHOLDER
+		Lift = {
+			Snap = 6, -- PLACEHOLDER
+			Height = 14, -- PLACEHOLDER
+			Time = 0.45, -- PLACEHOLDER
+			Hold = 0.5, -- PLACEHOLDER
+			Spin = 6,
+			Drop = 40, -- PLACEHOLDER
+		},
+		Knockback = { Push = 0, Up = 0, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Yank",
+	},
+	-- Wind + Bomber Run (Dash Bombs).
+	WindBomberRun = {
+		DisplayName = "Gust Bomb Run",
+		ShopDesc = "Dash forward while wind bombs fall behind you and burst. Adds Knockback.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "BomberRun",
+		Element = "Wind",
+		Effect = "Knockback",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 6, -- PLACEHOLDER: per bomb
+		Distance = 32,
+		DashTime = 0.5,
+		HitRadius = 4,
+		Bombs = {
+			Drops = 6,
+			Every = 0.08,
+			Delay = 0.05,
+			Behind = 3,
+			Spread = 3,
+			Fall = 0.35,
+			Radius = 4,
+			MaxHitsEach = 2,
+		}, -- PLACEHOLDER
+		Knockback = { Push = 20, Up = 30, Ragdoll = 0, Tumble = "Blast", PushTime = 0.15 },
+		Reaction = "Stagger",
+	},
+	-- Wind + Grapple (Grapple + ArriveBlast).
+	WindGrapple = {
+		DisplayName = "Wind Grapple",
+		ShopDesc = "Throw a hook of wind, pull yourself to it and land in a blast of wind. Adds Knockback.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "Grapple",
+		Source = "RightHand",
+		Pose = "Grapple",
+		Element = "Wind",
+		Effect = "Knockback",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.25, -- PLACEHOLDER (W-037)
+		Damage = 8, -- PLACEHOLDER
+		Range = 50,
+		HitRadius = 3.5,
+		Busy = 1,
+		Grapple = {
+			HookSpeed = 160,
+			StopShort = 2.5,
+			StandHeight = 3,
+			PullSpeed = 70,
+			MinPullTime = 0.15,
+			MaxPullTime = 0.7,
+			Carry = 0.25,
+		},
+		ArriveBlast = {
+			Radius = 8,
+			Damage = 9,
+			EdgeForce = 0.5,
+			Knock = { Push = 40, Up = 35, Ragdoll = 1, Tumble = "Blast", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 40, Up = 20, Ragdoll = 0, Tumble = "Roll", PushTime = 0.2 },
+		Reaction = "Stagger",
+	},
+	-- Lightning + Mortar (Lob).
+	LightningMortar = {
+		DisplayName = "Thunder Bomb",
+		ShopDesc = "Lob a ball of lightning that strikes where it lands. Adds Shock.",
+		Icon = "⚡",
+		Category = "Attack",
+		Form = "Lob",
+		Source = "BothHands",
+		Pose = "Mortar",
+		Element = "Lightning",
+		Effect = "Shock",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		Damage = 16, -- PLACEHOLDER
+		Range = 70, -- PLACEHOLDER
+		FlightTime = 0.95, -- PLACEHOLDER
+		Apex = 15, -- PLACEHOLDER
+		HitRadius = 1.3,
+		Radius = 10, -- PLACEHOLDER
+		EdgeForce = 0.45,
+		Knockback = { Push = 45, Up = 55, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Shock",
+	},
+	-- Lightning + Turret (Turret + Collapse).
+	LightningTurret = {
+		DisplayName = "Tesla Tower",
+		ShopDesc = "Build a crackling tower that zaps nearby players with sparks. Adds Shock.",
+		Icon = "⚡",
+		Category = "Attack",
+		Form = "Turret",
+		Source = "Ground",
+		Pose = "Turret",
+		Element = "Lightning",
+		Effect = "Shock",
+		Cooldown = 9, -- PLACEHOLDER (W-029); counted from when the tower goes away
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 4, -- PLACEHOLDER: per icicle
+		Distance = 6,
+		Duration = 5.5, -- PLACEHOLDER
+		Turret = { Height = 3.9, Range = 38, Every = 0.55, FirstShot = 0.5, Speed = 110, HitRadius = 1.0, Lead = 0.6 }, -- PLACEHOLDER
+		Collapse = {
+			Radius = 9,
+			Damage = 8,
+			Knock = { Push = 34, Up = 22, Ragdoll = 1, Tumble = "Flip", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 12, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		Reaction = "Stagger",
+	},
+	-- Lightning + Volley (Rain Volley).
+	LightningVolley = {
+		DisplayName = "Spark Shower",
+		ShopDesc = "Throw a fan of lightning balls that arc down and strike the spot you aim at. Adds Shock.",
+		Icon = "⚡",
+		Category = "Attack",
+		Form = "Lob",
+		Source = "RightHand",
+		Pose = "Volley",
+		Element = "Lightning",
+		Effect = "Shock",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 6, -- PLACEHOLDER: per icicle
+		Range = 75,
+		FlightTime = 0.8, -- PLACEHOLDER
+		Apex = 13, -- PLACEHOLDER
+		HitRadius = 0.8,
+		Radius = 4.5, -- PLACEHOLDER
+		EdgeForce = 0.6,
+		MaxHitsEach = 2,
+		Volley = { Count = 8, Stagger = 0.06, Width = 13, Depth = 3 }, -- PLACEHOLDER
+		Knockback = { Push = 14, Up = 10, Ragdoll = 0, Tumble = "Blast", PushTime = 0.12 },
+		Reaction = "Shock",
+	},
+	-- ===== Epic batch 11 (2026-12-13, owner: 40 per batch): the last 23 Lightning (Lightning family done) + the first 17
+	-- Light. Both copy the approved Earth twin where there is one (no Crater: Shock has an immunity window, Heal goes to the
+	-- caster), the Frost twin minus its Crater otherwise. Drawn with Fx/LightningEpic and the new Fx/LightEpic. Every
+	-- number PLACEHOLDER. =====
+	-- Lightning + Harpoon.
+	LightningHarpoon = {
+		DisplayName = "Thunder Harpoon",
+		ShopDesc = "Throw a crackling harpoon of lightning that drags your target to you. Adds Shock.",
+		Icon = "⚡",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Pose = "Harpoon",
+		Element = "Lightning",
+		Effect = "Shock",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 8, -- PLACEHOLDER
+		Speed = 190,
+		Range = 110, -- PLACEHOLDER
+		HitRadius = 1.4,
+		Pull = { StopAt = 5 },
+		Knockback = { Push = 100, Up = 6, Ragdoll = 0, Tumble = "Blast", PushTime = 0.7 }, -- pull speed
+		Reaction = "Yank",
+	},
+	-- Lightning + Comet.
+	LightningComet = {
+		DisplayName = "Thunder Dash",
+		ShopDesc = "Fly forward as a bolt of lightning and strike down at the end. Adds Shock.",
+		Icon = "⚡",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "Comet",
+		Element = "Lightning",
+		Effect = "Shock",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.35, -- PLACEHOLDER (W-037)
+		Damage = 14, -- PLACEHOLDER: the blast
+		Distance = 34, -- PLACEHOLDER
+		DashTime = 0.38, -- PLACEHOLDER
+		HitRadius = 4,
+		Comet = { Radius = 10, EdgeForce = 0.45 }, -- PLACEHOLDER
+		Knockback = { Push = 55, Up = 50, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Shock",
+	},
+	-- Lightning + Fissure.
+	LightningFissure = {
+		DisplayName = "Thunder Crack",
+		ShopDesc = "A crack races along the ground, then lightning strikes all along it. Adds Shock.",
+		Icon = "⚡",
+		Category = "Attack",
+		Form = "Fissure",
+		Source = "Ground",
+		Pose = "Fissure",
+		Element = "Lightning",
+		Effect = "Shock",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 16, -- PLACEHOLDER
+		Length = 42,
+		Speed = 70,
+		BurstDelay = 0.15,
+		Width = 5,
+		Knockback = { Push = 22, Up = 75, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Shock",
+	},
+	-- Lightning + BounceBomb.
+	LightningBounceBomb = {
+		DisplayName = "Bouncing Thunder Ball",
+		ShopDesc = "Bowl a ball of lightning that bounces along, striking on every bounce and growing bigger. Adds Shock.",
+		Icon = "⚡",
+		Category = "Attack",
+		Form = "BounceBomb",
+		Source = "RightHand",
+		Pose = "BounceBomb",
+		Element = "Lightning",
+		Effect = "Shock",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 8, -- PLACEHOLDER: per bounce
+		Bounces = 3,
+		FirstHop = 12,
+		HopLength = 13,
+		HopHeight = 6,
+		HopTime = 0.42,
+		Radius = 6, -- PLACEHOLDER: the first bounce
+		Grow = 0.3, -- PLACEHOLDER
+		EdgeForce = 0.5,
+		MaxHitsEach = 2,
+		Knockback = { Push = 35, Up = 45, Ragdoll = 1.25, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Shock",
+	},
+	-- Lightning + Fortress.
+	LightningFortress = {
+		DisplayName = "Thunder Fortress",
+		ShopDesc = "Walls of lightning rise in a ring around you, then burst outward in a spray of sparks. Adds Shock.",
+		Icon = "⚡",
+		Category = "Attack",
+		Form = "Fortress",
+		Source = "Ground",
+		Pose = "Fortress",
+		Element = "Lightning",
+		Effect = "Shock",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 0,
+		Count = 6,
+		StartRadius = 4,
+		Radius = 10,
+		Height = 8,
+		Thickness = 1.2,
+		Duration = 4, -- PLACEHOLDER
+		Advance = { Time = 0.35, Push = 45, Up = 10, Damage = 8 }, -- PLACEHOLDER
+		Crash = { Fall = 0.35, Reach = 8, Damage = 10, Push = 45, Up = 25, Ragdoll = 1, Tumble = "Flip" }, -- PLACEHOLDER
+		Cluster = {
+			Count = 12,
+			Speed = 80,
+			Range = 26,
+			HitRadius = 0.9,
+			Rise = 0.05,
+			Damage = 4,
+			MaxHitsEach = 2,
+			Knock = { Push = 16, Up = 8, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		}, -- PLACEHOLDER
+	},
+	-- Lightning + LeapSlam.
+	LightningLeapSlam = {
+		DisplayName = "Thunder Leap",
+		ShopDesc = "Jump high and crash down like a lightning bolt, sending a row of strikes racing ahead. Adds Shock.",
+		Icon = "⚡",
+		Category = "Attack",
+		Form = "LeapSlam",
+		Source = "Ground",
+		Pose = "LeapSlam",
+		Element = "Lightning",
+		Effect = "Shock",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 16, -- PLACEHOLDER
+		Range = 45, -- PLACEHOLDER
+		LeapTime = 0.8, -- PLACEHOLDER
+		LeapHeight = 17, -- PLACEHOLDER
+		Busy = 0.8, -- = LeapTime
+		Radius = 12, -- PLACEHOLDER
+		EdgeForce = 0.5,
+		Spikes = {
+			Start = 5,
+			Spacing = 4.5,
+			Count = 6,
+			Delay = 0.15,
+			Gap = 0.07,
+			Reach = 3,
+			Damage = 6,
+			Knock = { Push = 8, Up = 28, Ragdoll = 1, Tumble = "Flip", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 50, Up = 65, Ragdoll = 1.75, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Shock",
+	},
+	-- Lightning + Crush.
+	LightningCrush = {
+		DisplayName = "Thunder Crush",
+		ShopDesc = "Pull everyone nearby in, then call down a huge lightning strike. Adds Shock.",
+		Icon = "⚡",
+		Category = "Attack",
+		Form = "Crush",
+		Source = "BothHands",
+		Pose = "Crush",
+		Element = "Lightning",
+		Effect = "Shock",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 15, -- PLACEHOLDER
+		Pull = { Radius = 20, Time = 0.45, StopAt = 3.5, Up = 6 },
+		Busy = 0.45,
+		Radius = 9,
+		EdgeForce = 0.6,
+		Knockback = { Push = 35, Up = 70, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Shock",
+	},
+	-- Lightning + Ram.
+	LightningRam = {
+		DisplayName = "Thunder Charge",
+		ShopDesc = "Charge forward and slam at the end, while lightning strikes along the path behind you. Adds Shock.",
+		Icon = "⚡",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "Ram",
+		Element = "Lightning",
+		Effect = "Shock",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 6, -- PLACEHOLDER
+		Distance = 30,
+		DashTime = 0.4,
+		HitRadius = 4,
+		Knockback = { Push = 45, Up = 14, Ragdoll = 0, Tumble = "Roll", PushTime = 0.2 },
+		EndSlam = { Radius = 10, Damage = 14, EdgeForce = 0.5, Push = 50, Up = 60, Ragdoll = 1.5, Tumble = "Flip" }, -- PLACEHOLDER
+		Spikes = {
+			Spacing = 4.5,
+			Count = 6,
+			StopShort = 6,
+			Delay = 0.1,
+			Gap = 0.05,
+			Reach = 3,
+			Damage = 6,
+			Knock = { Push = 6, Up = 28, Ragdoll = 1, Tumble = "Flip", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Reaction = "Shock",
+	},
+	-- Lightning + LaserOrb.
+	LightningLaserOrb = {
+		DisplayName = "Spinning Thunder Orb",
+		ShopDesc = "Throw a floating ball of lightning that zaps everyone around it, then explodes. Adds Shock.",
+		Icon = "⚡",
+		Category = "Attack",
+		Form = "LaserOrb",
+		Source = "RightHand",
+		Pose = "LaserOrb",
+		Element = "Lightning",
+		Effect = "Shock",
+		Cooldown = 9, -- PLACEHOLDER (W-029); counted from when the orb goes away
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 4, -- PLACEHOLDER: per jet that touches you
+		Speed = 40,
+		Range = 40,
+		Hover = 3,
+		Duration = 4, -- PLACEHOLDER
+		Every = 0.5, -- PLACEHOLDER
+		Beams = 3, -- PLACEHOLDER
+		Turn = 40,
+		BeamLength = 16, -- PLACEHOLDER
+		BeamRadius = 1.6,
+		EndBlast = {
+			Radius = 9,
+			Damage = 10,
+			EdgeForce = 0.5,
+			Knock = { Push = 45, Up = 35, Ragdoll = 1.25, Tumble = "Blast", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 14, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.12 },
+		Reaction = "Shock",
+	},
+	-- Lightning + LaserGate.
+	LightningLaserGate = {
+		DisplayName = "Thunder Gate",
+		ShopDesc = "Raise a gate of crackling lightning. Anyone walking through gets zapped. Adds Shock.",
+		Icon = "⚡",
+		Category = "Attack",
+		Form = "Wall",
+		Source = "Ground",
+		Pose = "LaserGate",
+		Element = "Lightning",
+		Effect = "Shock",
+		TouchRange = 2,
+		EffectEvery = 1,
+		Solid = false,
+		Gate = { Damage = 5, Every = 0.5, Depth = 1.5, Push = 30, Up = 8 }, -- PLACEHOLDER
+		Advance = { Speed = 12, Time = 0.8, Shove = 1, Up = 4, Damage = 0 }, -- PLACEHOLDER (Q-W41)
+		Crash = { Fall = 0.3, Reach = 8, Damage = 10, Push = 40, Up = 20, Ragdoll = 1, Tumble = "Flip" }, -- PLACEHOLDER
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		Damage = 0,
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Duration = 4.5, -- PLACEHOLDER
+		Distance = 8,
+		Width = 14,
+		Height = 8,
+		Thickness = 0.6,
+		Reaction = "Shock",
+	},
+	-- Lightning + SkyBeam.
+	LightningSkyBeam = {
+		DisplayName = "Storm Beam",
+		ShopDesc = "Call down a beam of lightning from the sky and steer it. Adds Shock.",
+		Icon = "⚡",
+		Category = "Attack",
+		Form = "SkyBeam",
+		Source = "RightHand",
+		Pose = "SkyBeam",
+		Element = "Lightning",
+		Effect = "Shock",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		Damage = 4, -- PLACEHOLDER: per tick
+		Range = 60,
+		Warning = 0.6, -- PLACEHOLDER
+		BeamTime = 2.5, -- PLACEHOLDER
+		Tick = 0.3,
+		Radius = 4.5, -- PLACEHOLDER
+		SteerSpeed = 14,
+		Busy = 3.1, -- = Warning + BeamTime
+		Knockback = { Push = 10, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		Reaction = "Shock",
+	},
+	-- Lightning + TractorBeam.
+	LightningTractorBeam = {
+		DisplayName = "Thunder Tether",
+		ShopDesc = "A crackling beam of lightning grabs your target and slowly drags them to you. Adds Shock.",
+		Icon = "⚡",
+		Category = "Attack",
+		Form = "TractorBeam",
+		Source = "BothHands",
+		Pose = "TractorBeam",
+		Element = "Lightning",
+		Effect = "Shock",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 3, -- PLACEHOLDER: when caught, then every DamageEvery
+		Range = 50,
+		Radius = 1.6,
+		BeamTime = 2,
+		Busy = 2,
+		Tick = 0.1,
+		DragSpeed = 16,
+		StopAt = 6,
+		DamageEvery = 0.5,
+		MissTime = 0.35,
+		Knockback = { Push = 10, Up = 2, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		Reaction = "Yank",
+	},
+	-- Lightning + Lance.
+	LightningLance = {
+		DisplayName = "Thunder Lance",
+		ShopDesc = "Dash forward behind a spear of lightning, zapping anyone in your path. Adds Shock.",
+		Icon = "⚡",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "RightHand",
+		Pose = "Lance",
+		Element = "Lightning",
+		Effect = "Shock",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 14, -- PLACEHOLDER: anyone the lance or the body passes, once
+		Distance = 32, -- PLACEHOLDER
+		DashTime = 0.35, -- PLACEHOLDER
+		HitRadius = 4,
+		Lance = { Reach = 13, Width = 2.2 }, -- PLACEHOLDER
+		Knockback = { Push = 55, Up = 25, Ragdoll = 1.25, Tumble = "Roll", PushTime = 0 },
+		Reaction = "Shock",
+	},
+	-- Lightning + Dome.
+	LightningDome = {
+		DisplayName = "Thunder Dome",
+		ShopDesc = "A crackling dome of lightning forms around you and stops spells for a moment.",
+		Icon = "⚡",
+		Category = "Attack",
+		Form = "Dome",
+		Source = "Chest",
+		Pose = "Dome",
+		Element = "Lightning",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 0,
+		Radius = 7,
+		Duration = 2.5, -- PLACEHOLDER
+	},
+	-- Lightning + GiantDrop.
+	LightningGiantDrop = {
+		DisplayName = "Falling Thunderball",
+		ShopDesc = "One huge ball of lightning falls from the sky and explodes in a storm of strikes. Adds Shock.",
+		Icon = "⚡",
+		Category = "Attack",
+		Form = "GiantDrop",
+		Source = "BothHands",
+		Pose = "GiantDrop",
+		Element = "Lightning",
+		Effect = "Shock",
+		Cooldown = 11, -- PLACEHOLDER (W-029)
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		Damage = 22, -- PLACEHOLDER
+		Range = 60,
+		Warning = 1, -- PLACEHOLDER
+		FallTime = 0.5, -- PLACEHOLDER
+		Radius = 14, -- PLACEHOLDER
+		EdgeForce = 0.45,
+		Knockback = { Push = 60, Up = 55, Ragdoll = 1.75, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Shock",
+	},
+	-- Lightning + Vortex.
+	LightningVortex = {
+		DisplayName = "Thunder Vortex",
+		ShopDesc = "Throw a crackling storm that pulls everyone in and zaps them, then explodes. Adds Shock.",
+		Icon = "⚡",
+		Category = "Attack",
+		Form = "Vortex",
+		Source = "RightHand",
+		Pose = "Vortex",
+		Element = "Lightning",
+		Effect = "Shock",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 3, -- PLACEHOLDER: every DamageEvery s in the core
+		Speed = 35,
+		Range = 45,
+		HitRadius = 1.5,
+		Duration = 2.5, -- PLACEHOLDER
+		PullRadius = 16,
+		CoreRadius = 3.5,
+		PullSpeed = 18,
+		Swirl = 0.45,
+		DamageEvery = 0.5,
+		Knockback = { Push = 8, Up = 2, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		Reaction = "Shock",
+	},
+	-- Lightning + RollingOrb.
+	LightningRollingOrb = {
+		DisplayName = "Rolling Thunderball",
+		ShopDesc = "Roll forward inside a ball of lightning, zapping players aside. Adds Shock.",
+		Icon = "⚡",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Chest",
+		Pose = "RollingOrb",
+		Element = "Lightning",
+		Effect = "Shock",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.35, -- PLACEHOLDER (W-037)
+		Damage = 10, -- PLACEHOLDER
+		Distance = 34,
+		DashTime = 0.55,
+		HitRadius = 4.5,
+		EndSlam = { Radius = 10, Damage = 12, EdgeForce = 0.5, Push = 35, Up = 55, Ragdoll = 1.5, Tumble = "Flip" }, -- PLACEHOLDER
+		Knockback = { Push = 60, Up = 30, Ragdoll = 1.25, Tumble = "Roll", PushTime = 0 },
+		Reaction = "Shock",
+	},
+	-- Lightning + Cage.
+	LightningCage = {
+		DisplayName = "Thunder Cage",
+		ShopDesc = "Walls of lightning crash down from the sky around your target and trap them. Adds Shock.",
+		Icon = "⚡",
+		Category = "Attack",
+		Form = "Cage",
+		Source = "RightHand",
+		Pose = "Cage",
+		Element = "Lightning",
+		Effect = "Shock",
+		Cooldown = 10, -- PLACEHOLDER (W-029); counted from when the walls go away
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 10, -- PLACEHOLDER: when the walls land
+		Range = 60, -- PLACEHOLDER
+		Warning = 0.8, -- PLACEHOLDER
+		Height = 9, -- PLACEHOLDER
+		Duration = 3, -- PLACEHOLDER
+		Cage = {
+			Snap = 6, -- PLACEHOLDER
+			Half = 5, -- PLACEHOLDER
+			Thickness = 1.2,
+			Fall = 0.3, -- PLACEHOLDER
+			Crash = { Fall = 0.3, Damage = 12, Push = 30, Up = 40, Ragdoll = 1.25, Tumble = "Flip" }, -- PLACEHOLDER
+		},
+		Knockback = { Push = 40, Up = 18, Ragdoll = 0, Tumble = "Blast", PushTime = 0.2 },
+		Reaction = "Shock",
+	},
+	-- Lightning + Pin.
+	LightningPin = {
+		DisplayName = "Thunder Wall Slam",
+		ShopDesc = "Hook your target and slam them into a wall of lightning. Adds Shock.",
+		Icon = "⚡",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Look = "Hook",
+		Pose = "Pin",
+		Element = "Lightning",
+		Effect = "Shock",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 4, -- PLACEHOLDER: the hook's bite
+		Speed = 140,
+		Range = 55, -- PLACEHOLDER
+		HitRadius = 1.6,
+		Pull = { StopAt = 4 },
+		Pin = {
+			WallAt = 6, -- PLACEHOLDER
+			Width = 6, -- PLACEHOLDER
+			Height = 7, -- PLACEHOLDER
+			Thickness = 1.2,
+			WallTime = 1.6, -- PLACEHOLDER
+			Damage = 12, -- PLACEHOLDER
+			Bounce = 18, -- PLACEHOLDER
+			Up = 14, -- PLACEHOLDER
+			Ragdoll = 1.5, -- PLACEHOLDER
+		},
+		Knockback = { Push = 75, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.4 },
+		Reaction = "Yank",
+	},
+	-- Lightning + Bulldozer.
+	LightningBulldozer = {
+		DisplayName = "Thunder Wall",
+		ShopDesc = "A crackling wall of lightning rolls forward, pushing and zapping everyone in front of it. Adds Shock.",
+		Icon = "⚡",
+		Category = "Attack",
+		Form = "Wall",
+		Source = "Ground",
+		Pose = "Bulldozer",
+		Element = "Lightning",
+		Effect = "Shock",
+		TouchRange = 2,
+		EffectEvery = 1,
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 0,
+		Distance = 5,
+		Width = 12,
+		Height = 7,
+		Thickness = 1.5,
+		Duration = 2.2,
+		Advance = { Speed = 22, Time = 1.6, Shove = 1.3, Up = 6, Damage = 10 }, -- PLACEHOLDER (Q-W41)
+		Crash = { Fall = 0.35, Reach = 8, Damage = 10, Push = 50, Up = 30, Ragdoll = 1.25, Tumble = "Flip" }, -- PLACEHOLDER
+	},
+	-- Lightning + SkyLift.
+	LightningSkyLift = {
+		DisplayName = "Thunder Lift",
+		ShopDesc = "A bolt of lightning grabs your target and throws them high into the air. Adds Shock.",
+		Icon = "⚡",
+		Category = "Attack",
+		Form = "SkyLift",
+		Source = "RightHand",
+		Pose = "SkyLift",
+		Element = "Lightning",
+		Effect = "Shock",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 10, -- PLACEHOLDER: the grab
+		Range = 60, -- PLACEHOLDER
+		Warning = 0.7, -- PLACEHOLDER
+		Radius = 5, -- PLACEHOLDER
+		Lift = {
+			Snap = 6, -- PLACEHOLDER
+			Height = 14, -- PLACEHOLDER
+			Time = 0.45, -- PLACEHOLDER
+			Hold = 0.5, -- PLACEHOLDER
+			Spin = 6,
+			Drop = 40, -- PLACEHOLDER
+		},
+		Knockback = { Push = 0, Up = 0, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Yank",
+	},
+	-- Lightning + BomberRun.
+	LightningBomberRun = {
+		DisplayName = "Thunder Bomb Run",
+		ShopDesc = "Dash forward while lightning strikes down behind you. Adds Shock.",
+		Icon = "⚡",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "BomberRun",
+		Element = "Lightning",
+		Effect = "Shock",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 6, -- PLACEHOLDER: per bomb
+		Distance = 32,
+		DashTime = 0.5,
+		HitRadius = 4,
+		Bombs = {
+			Drops = 6,
+			Every = 0.08,
+			Delay = 0.05,
+			Behind = 3,
+			Spread = 3,
+			Fall = 0.35,
+			Radius = 4,
+			MaxHitsEach = 2,
+		}, -- PLACEHOLDER
+		Knockback = { Push = 20, Up = 30, Ragdoll = 0, Tumble = "Blast", PushTime = 0.15 },
+		Reaction = "Shock",
+	},
+	-- Lightning + Grapple.
+	LightningGrapple = {
+		DisplayName = "Thunder Grapple",
+		ShopDesc = "Throw a lightning hook, pull yourself to it and land in a lightning strike. Adds Shock.",
+		Icon = "⚡",
+		Category = "Attack",
+		Form = "Grapple",
+		Source = "RightHand",
+		Pose = "Grapple",
+		Element = "Lightning",
+		Effect = "Shock",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.25, -- PLACEHOLDER (W-037)
+		Damage = 8, -- PLACEHOLDER
+		Range = 50,
+		HitRadius = 3.5,
+		Busy = 1,
+		Grapple = {
+			HookSpeed = 160,
+			StopShort = 2.5,
+			StandHeight = 3,
+			PullSpeed = 70,
+			MinPullTime = 0.15,
+			MaxPullTime = 0.7,
+			Carry = 0.25,
+		},
+		ArriveBlast = {
+			Radius = 8,
+			Damage = 9,
+			EdgeForce = 0.5,
+			Knock = { Push = 40, Up = 35, Ragdoll = 1, Tumble = "Blast", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 40, Up = 20, Ragdoll = 0, Tumble = "Roll", PushTime = 0.2 },
+		Reaction = "Shock",
+	},
+	-- Light + Mortar.
+	LightMortar = {
+		DisplayName = "Holy Bomb",
+		ShopDesc = "Lob a ball of holy light that bursts where it lands. Every hit heals you a little.",
+		Icon = "✨",
+		Category = "Attack",
+		Form = "Lob",
+		Source = "BothHands",
+		Pose = "Mortar",
+		Element = "Light",
+		Effect = "Heal",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		Damage = 16, -- PLACEHOLDER
+		Range = 70, -- PLACEHOLDER
+		FlightTime = 0.95, -- PLACEHOLDER
+		Apex = 15, -- PLACEHOLDER
+		HitRadius = 1.3,
+		Radius = 10, -- PLACEHOLDER
+		EdgeForce = 0.45,
+		Knockback = { Push = 45, Up = 55, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Light + RapidFire.
+	LightRapidFire = {
+		DisplayName = "Light Barrage",
+		ShopDesc = "Fire a quick stream of light arrows, ending with one huge arrow. Every hit heals you a little.",
+		Icon = "✨",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "BothHands",
+		Pose = "RapidFire",
+		Element = "Light",
+		Effect = "Heal",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 3, -- PLACEHOLDER: per small icicle
+		Speed = 170,
+		Range = 120,
+		HitRadius = 1.0,
+		Burst = {
+			Count = 8,
+			Gap = 0.09,
+			Spread = 3,
+			Finisher = {
+				Pause = 0.18,
+				Damage = 9,
+				HitRadius = 1.8,
+				Knock = { Push = 50, Up = 26, Ragdoll = 1.25, Tumble = "Blast", PushTime = 0 },
+			},
+		}, -- PLACEHOLDER
+		Busy = 0.81, -- = (Count - 1) * Gap + Finisher.Pause
+		Knockback = { Push = 10, Up = 3, Ragdoll = 0, Tumble = "Blast", PushTime = 0.08 },
+		Reaction = "Stagger",
+	},
+	-- Light + ClusterBomb.
+	LightClusterBomb = {
+		DisplayName = "Starburst Bomb",
+		ShopDesc = "Throw a ball of light that bursts into golden stars flying outward. Every hit heals you a little.",
+		Icon = "✨",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Pose = "ClusterBomb",
+		Element = "Light",
+		Effect = "Heal",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 11, -- PLACEHOLDER: the big blast (centre)
+		Speed = 55,
+		Range = 90,
+		HitRadius = 2.2,
+		Explode = { Radius = 8, EdgeForce = 0.5 }, -- PLACEHOLDER
+		Cluster = {
+			Count = 10,
+			Speed = 75,
+			Range = 24,
+			HitRadius = 0.9,
+			Rise = 0.12,
+			Damage = 4,
+			MaxHitsEach = 2,
+			Knock = { Push = 16, Up = 8, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 45, Up = 35, Ragdoll = 1.25, Tumble = "Blast", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Light + Turret.
+	LightTurret = {
+		DisplayName = "Holy Tower",
+		ShopDesc = "Build a glowing tower of light that shoots golden stars at nearby players. Every hit heals you a little.",
+		Icon = "✨",
+		Category = "Attack",
+		Form = "Turret",
+		Source = "Ground",
+		Pose = "Turret",
+		Element = "Light",
+		Effect = "Heal",
+		Cooldown = 9, -- PLACEHOLDER (W-029); counted from when the tower goes away
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 4, -- PLACEHOLDER: per icicle
+		Distance = 6,
+		Duration = 5.5, -- PLACEHOLDER
+		Turret = { Height = 3.9, Range = 38, Every = 0.55, FirstShot = 0.5, Speed = 110, HitRadius = 1.0, Lead = 0.6 }, -- PLACEHOLDER
+		Collapse = {
+			Radius = 9,
+			Damage = 8,
+			Knock = { Push = 34, Up = 22, Ragdoll = 1, Tumble = "Flip", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 12, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		Reaction = "Stagger",
+	},
+	-- Light + Volley.
+	LightVolley = {
+		DisplayName = "Star Shower",
+		ShopDesc = "Throw a fan of light balls that arc down on the spot you aim at. Every hit heals you a little.",
+		Icon = "✨",
+		Category = "Attack",
+		Form = "Lob",
+		Source = "RightHand",
+		Pose = "Volley",
+		Element = "Light",
+		Effect = "Heal",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 6, -- PLACEHOLDER: per icicle
+		Range = 75,
+		FlightTime = 0.8, -- PLACEHOLDER
+		Apex = 13, -- PLACEHOLDER
+		HitRadius = 0.8,
+		Radius = 4.5, -- PLACEHOLDER
+		EdgeForce = 0.6,
+		MaxHitsEach = 2,
+		Volley = { Count = 8, Stagger = 0.06, Width = 13, Depth = 3 }, -- PLACEHOLDER
+		Knockback = { Push = 14, Up = 10, Ragdoll = 0, Tumble = "Blast", PushTime = 0.12 },
+		Reaction = "Stagger",
+	},
+	-- Light + Harpoon.
+	LightHarpoon = {
+		DisplayName = "Light Harpoon",
+		ShopDesc = "Throw a long harpoon of light that drags your target to you. Every hit heals you a little.",
+		Icon = "✨",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Pose = "Harpoon",
+		Element = "Light",
+		Effect = "Heal",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 8, -- PLACEHOLDER
+		Speed = 190,
+		Range = 110, -- PLACEHOLDER
+		HitRadius = 1.4,
+		Pull = { StopAt = 5 },
+		Knockback = { Push = 100, Up = 6, Ragdoll = 0, Tumble = "Blast", PushTime = 0.7 }, -- pull speed
+		Reaction = "Yank",
+	},
+	-- Light + Comet.
+	LightComet = {
+		DisplayName = "Holy Dash",
+		ShopDesc = "Fly forward as a beam of light and burst at the end. Every hit heals you a little.",
+		Icon = "✨",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "Comet",
+		Element = "Light",
+		Effect = "Heal",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.35, -- PLACEHOLDER (W-037)
+		Damage = 14, -- PLACEHOLDER: the blast
+		Distance = 34, -- PLACEHOLDER
+		DashTime = 0.38, -- PLACEHOLDER
+		HitRadius = 4,
+		Comet = { Radius = 10, EdgeForce = 0.45 }, -- PLACEHOLDER
+		Knockback = { Push = 55, Up = 50, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Light + Fissure.
+	LightFissure = {
+		DisplayName = "Holy Crack",
+		ShopDesc = "A crack races along the ground, then pillars of light burst up all along it. Every hit heals you a little.",
+		Icon = "✨",
+		Category = "Attack",
+		Form = "Fissure",
+		Source = "Ground",
+		Pose = "Fissure",
+		Element = "Light",
+		Effect = "Heal",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 16, -- PLACEHOLDER
+		Length = 42,
+		Speed = 70,
+		BurstDelay = 0.15,
+		Width = 5,
+		Knockback = { Push = 22, Up = 75, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Light + BounceBomb.
+	LightBounceBomb = {
+		DisplayName = "Bouncing Sun",
+		ShopDesc = "Bowl a ball of light that bounces along, bursting on every bounce and growing bigger. Every hit heals you a little.",
+		Icon = "✨",
+		Category = "Attack",
+		Form = "BounceBomb",
+		Source = "RightHand",
+		Pose = "BounceBomb",
+		Element = "Light",
+		Effect = "Heal",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 8, -- PLACEHOLDER: per bounce
+		Bounces = 3,
+		FirstHop = 12,
+		HopLength = 13,
+		HopHeight = 6,
+		HopTime = 0.42,
+		Radius = 6, -- PLACEHOLDER: the first bounce
+		Grow = 0.3, -- PLACEHOLDER
+		EdgeForce = 0.5,
+		MaxHitsEach = 2,
+		Knockback = { Push = 35, Up = 45, Ragdoll = 1.25, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Light + Fortress.
+	LightFortress = {
+		DisplayName = "Holy Fortress",
+		ShopDesc = "Walls of light rise in a ring around you, then burst outward in a spray of golden stars. Every hit heals you a little.",
+		Icon = "✨",
+		Category = "Attack",
+		Form = "Fortress",
+		Source = "Ground",
+		Pose = "Fortress",
+		Element = "Light",
+		Effect = "Heal",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 0,
+		Count = 6,
+		StartRadius = 4,
+		Radius = 10,
+		Height = 8,
+		Thickness = 1.2,
+		Duration = 4, -- PLACEHOLDER
+		Advance = { Time = 0.35, Push = 45, Up = 10, Damage = 8 }, -- PLACEHOLDER
+		Crash = { Fall = 0.35, Reach = 8, Damage = 10, Push = 45, Up = 25, Ragdoll = 1, Tumble = "Flip" }, -- PLACEHOLDER
+		Cluster = {
+			Count = 12,
+			Speed = 80,
+			Range = 26,
+			HitRadius = 0.9,
+			Rise = 0.05,
+			Damage = 4,
+			MaxHitsEach = 2,
+			Knock = { Push = 16, Up = 8, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		}, -- PLACEHOLDER
+	},
+	-- Light + LeapSlam.
+	LightLeapSlam = {
+		DisplayName = "Angel Leap",
+		ShopDesc = "Jump high and crash down in a burst of holy light that sends pillars of light racing ahead. Every hit heals you a little.",
+		Icon = "✨",
+		Category = "Attack",
+		Form = "LeapSlam",
+		Source = "Ground",
+		Pose = "LeapSlam",
+		Element = "Light",
+		Effect = "Heal",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 16, -- PLACEHOLDER
+		Range = 45, -- PLACEHOLDER
+		LeapTime = 0.8, -- PLACEHOLDER
+		LeapHeight = 17, -- PLACEHOLDER
+		Busy = 0.8, -- = LeapTime
+		Radius = 12, -- PLACEHOLDER
+		EdgeForce = 0.5,
+		Spikes = {
+			Start = 5,
+			Spacing = 4.5,
+			Count = 6,
+			Delay = 0.15,
+			Gap = 0.07,
+			Reach = 3,
+			Damage = 6,
+			Knock = { Push = 8, Up = 28, Ragdoll = 1, Tumble = "Flip", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 50, Up = 65, Ragdoll = 1.75, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Light + Ram.
+	LightRam = {
+		DisplayName = "Holy Charge",
+		ShopDesc = "Charge forward and slam at the end, while pillars of light strike along the path behind you. Every hit heals you a little.",
+		Icon = "✨",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "Ram",
+		Element = "Light",
+		Effect = "Heal",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 6, -- PLACEHOLDER
+		Distance = 30,
+		DashTime = 0.4,
+		HitRadius = 4,
+		Knockback = { Push = 45, Up = 14, Ragdoll = 0, Tumble = "Roll", PushTime = 0.2 },
+		EndSlam = { Radius = 10, Damage = 14, EdgeForce = 0.5, Push = 50, Up = 60, Ragdoll = 1.5, Tumble = "Flip" }, -- PLACEHOLDER
+		Spikes = {
+			Spacing = 4.5,
+			Count = 6,
+			StopShort = 6,
+			Delay = 0.1,
+			Gap = 0.05,
+			Reach = 3,
+			Damage = 6,
+			Knock = { Push = 6, Up = 28, Ragdoll = 1, Tumble = "Flip", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Reaction = "Stagger",
+	},
+	-- Light + LaserOrb.
+	LightLaserOrb = {
+		DisplayName = "Spinning Sun Orb",
+		ShopDesc = "Throw a floating sun that fires beams of light around it, then bursts. Every hit heals you a little.",
+		Icon = "✨",
+		Category = "Attack",
+		Form = "LaserOrb",
+		Source = "RightHand",
+		Pose = "LaserOrb",
+		Element = "Light",
+		Effect = "Heal",
+		Cooldown = 9, -- PLACEHOLDER (W-029); counted from when the orb goes away
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 4, -- PLACEHOLDER: per jet that touches you
+		Speed = 40,
+		Range = 40,
+		Hover = 3,
+		Duration = 4, -- PLACEHOLDER
+		Every = 0.5, -- PLACEHOLDER
+		Beams = 3, -- PLACEHOLDER
+		Turn = 40,
+		BeamLength = 16, -- PLACEHOLDER
+		BeamRadius = 1.6,
+		EndBlast = {
+			Radius = 9,
+			Damage = 10,
+			EdgeForce = 0.5,
+			Knock = { Push = 45, Up = 35, Ragdoll = 1.25, Tumble = "Blast", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 14, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.12 },
+		Reaction = "Stagger",
+	},
+	-- Light + LaserGate.
+	LightLaserGate = {
+		DisplayName = "Light Gate",
+		ShopDesc = "Raise a gate of holy light. Anyone walking through is blasted back. Every hit heals you a little.",
+		Icon = "✨",
+		Category = "Attack",
+		Form = "Wall",
+		Source = "Ground",
+		Pose = "LaserGate",
+		Element = "Light",
+		Effect = "Heal",
+		TouchEffects = {},
+		TouchRange = 0,
+		EffectEvery = 1,
+		Solid = false,
+		Gate = { Damage = 5, Every = 0.5, Depth = 1.5, Push = 30, Up = 8 }, -- PLACEHOLDER
+		Advance = { Speed = 12, Time = 0.8, Shove = 1, Up = 4, Damage = 0 }, -- PLACEHOLDER (Q-W41)
+		Crash = { Fall = 0.3, Reach = 8, Damage = 10, Push = 40, Up = 20, Ragdoll = 1, Tumble = "Flip" }, -- PLACEHOLDER
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		Damage = 0,
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Duration = 4.5, -- PLACEHOLDER
+		Distance = 8,
+		Width = 14,
+		Height = 8,
+		Thickness = 0.6,
+		Reaction = "Stagger",
+	},
+	-- Light + TractorBeam.
+	LightTractorBeam = {
+		DisplayName = "Light Tether",
+		ShopDesc = "A beam of light grabs your target and slowly drags them to you. Every hit heals you a little.",
+		Icon = "✨",
+		Category = "Attack",
+		Form = "TractorBeam",
+		Source = "BothHands",
+		Pose = "TractorBeam",
+		Element = "Light",
+		Effect = "Heal",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 3, -- PLACEHOLDER: when caught, then every DamageEvery
+		Range = 50,
+		Radius = 1.6,
+		BeamTime = 2,
+		Busy = 2,
+		Tick = 0.1,
+		DragSpeed = 16,
+		StopAt = 6,
+		DamageEvery = 0.5,
+		MissTime = 0.35,
+		Knockback = { Push = 10, Up = 2, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		Reaction = "Yank",
+	},
+	-- Light + Lance.
+	LightLance = {
+		DisplayName = "Holy Lance",
+		ShopDesc = "Dash forward behind a spear of light, blasting anyone in your path. Every hit heals you a little.",
+		Icon = "✨",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "RightHand",
+		Pose = "Lance",
+		Element = "Light",
+		Effect = "Heal",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 14, -- PLACEHOLDER: anyone the lance or the body passes, once
+		Distance = 32, -- PLACEHOLDER
+		DashTime = 0.35, -- PLACEHOLDER
+		HitRadius = 4,
+		Lance = { Reach = 13, Width = 2.2 }, -- PLACEHOLDER
+		Knockback = { Push = 55, Up = 25, Ragdoll = 1.25, Tumble = "Roll", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Light + GiantDrop.
+	LightGiantDrop = {
+		DisplayName = "Falling Sun",
+		ShopDesc = "One huge sun falls from the sky and bursts in a blinding blast. Every hit heals you a little.",
+		Icon = "✨",
+		Category = "Attack",
+		Form = "GiantDrop",
+		Source = "BothHands",
+		Pose = "GiantDrop",
+		Element = "Light",
+		Effect = "Heal",
+		Cooldown = 11, -- PLACEHOLDER (W-029)
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		Damage = 22, -- PLACEHOLDER
+		Range = 60,
+		Warning = 1, -- PLACEHOLDER
+		FallTime = 0.5, -- PLACEHOLDER
+		Radius = 14, -- PLACEHOLDER
+		EdgeForce = 0.45,
+		Knockback = { Push = 60, Up = 55, Ragdoll = 1.75, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- ===== Epic batch 12 (2026-12-13): the last 8 Light (Light done) + all 25 Shadow (Shadow done) + the Black Thunder
+	-- family (Lightning + Shadow, 8). Light copies the Earth twin (Frost minus Crater for Vortex / Bulldozer); Shadow
+	-- copies the finished Water family (Blind is a status like Soaked: puddles become pools of darkness); Black Thunder
+	-- copies the Lightning Element spell of each move (Element BlackThunder, Effect Shock + ExtraEffects Blind).
+	-- Every number PLACEHOLDER. =====
+	-- Light + Vortex.
+	LightVortex = {
+		DisplayName = "Holy Vortex",
+		ShopDesc = "Throw a swirling sun that pulls everyone in, then bursts in holy light. Every hit heals you a little.",
+		Icon = "✨",
+		Category = "Attack",
+		Form = "Vortex",
+		Source = "RightHand",
+		Pose = "Vortex",
+		Element = "Light",
+		Effect = "Heal",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 3, -- PLACEHOLDER: every DamageEvery s in the core
+		Speed = 35,
+		Range = 45,
+		HitRadius = 1.5,
+		Duration = 2.5, -- PLACEHOLDER
+		PullRadius = 16,
+		CoreRadius = 3.5,
+		PullSpeed = 18,
+		Swirl = 0.45,
+		DamageEvery = 0.5,
+		Knockback = { Push = 8, Up = 2, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		Reaction = "Stagger",
+	},
+	-- Light + RollingOrb.
+	LightRollingOrb = {
+		DisplayName = "Rolling Sun",
+		ShopDesc = "Roll forward inside a ball of light, knocking players aside. Every hit heals you a little.",
+		Icon = "✨",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Chest",
+		Pose = "RollingOrb",
+		Element = "Light",
+		Effect = "Heal",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.35, -- PLACEHOLDER (W-037)
+		Damage = 10, -- PLACEHOLDER
+		Distance = 34,
+		DashTime = 0.55,
+		HitRadius = 4.5,
+		EndSlam = { Radius = 10, Damage = 12, EdgeForce = 0.5, Push = 35, Up = 55, Ragdoll = 1.5, Tumble = "Flip" }, -- PLACEHOLDER
+		Knockback = { Push = 60, Up = 30, Ragdoll = 1.25, Tumble = "Roll", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Light + Cage.
+	LightCage = {
+		DisplayName = "Light Cage",
+		ShopDesc = "Walls of light crash down from the sky around your target and trap them. Every hit heals you a little.",
+		Icon = "✨",
+		Category = "Attack",
+		Form = "Cage",
+		Source = "RightHand",
+		Pose = "Cage",
+		Element = "Light",
+		Effect = "Heal",
+		Cooldown = 10, -- PLACEHOLDER (W-029); counted from when the walls go away
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 10, -- PLACEHOLDER: when the walls land
+		Range = 60, -- PLACEHOLDER
+		Warning = 0.8, -- PLACEHOLDER
+		Height = 9, -- PLACEHOLDER
+		Duration = 3, -- PLACEHOLDER
+		Cage = {
+			Snap = 6, -- PLACEHOLDER
+			Half = 5, -- PLACEHOLDER
+			Thickness = 1.2,
+			Fall = 0.3, -- PLACEHOLDER
+			Crash = { Fall = 0.3, Damage = 12, Push = 30, Up = 40, Ragdoll = 1.25, Tumble = "Flip" }, -- PLACEHOLDER
+		},
+		Knockback = { Push = 40, Up = 18, Ragdoll = 0, Tumble = "Blast", PushTime = 0.2 },
+		Reaction = "Stagger",
+	},
+	-- Light + Pin.
+	LightPin = {
+		DisplayName = "Light Wall Slam",
+		ShopDesc = "Hook your target and slam them into a wall of light. Every hit heals you a little.",
+		Icon = "✨",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Look = "Hook",
+		Pose = "Pin",
+		Element = "Light",
+		Effect = "Heal",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 4, -- PLACEHOLDER: the hook's bite
+		Speed = 140,
+		Range = 55, -- PLACEHOLDER
+		HitRadius = 1.6,
+		Pull = { StopAt = 4 },
+		Pin = {
+			WallAt = 6, -- PLACEHOLDER
+			Width = 6, -- PLACEHOLDER
+			Height = 7, -- PLACEHOLDER
+			Thickness = 1.2,
+			WallTime = 1.6, -- PLACEHOLDER
+			Damage = 12, -- PLACEHOLDER
+			Bounce = 18, -- PLACEHOLDER
+			Up = 14, -- PLACEHOLDER
+			Ragdoll = 1.5, -- PLACEHOLDER
+		},
+		Knockback = { Push = 75, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.4 },
+		Reaction = "Yank",
+	},
+	-- Light + Bulldozer.
+	LightBulldozer = {
+		DisplayName = "Wall of Light",
+		ShopDesc = "A wall of light rolls forward, pushing everyone in front of it. Every hit heals you a little.",
+		Icon = "✨",
+		Category = "Attack",
+		Form = "Wall",
+		Source = "Ground",
+		Pose = "Bulldozer",
+		Element = "Light",
+		Effect = "Heal",
+		TouchEffects = {},
+		TouchRange = 0,
+		EffectEvery = 1,
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 0,
+		Distance = 5,
+		Width = 12,
+		Height = 7,
+		Thickness = 1.5,
+		Duration = 2.2,
+		Advance = { Speed = 22, Time = 1.6, Shove = 1.3, Up = 6, Damage = 10 }, -- PLACEHOLDER (Q-W41)
+		Crash = { Fall = 0.35, Reach = 8, Damage = 10, Push = 50, Up = 30, Ragdoll = 1.25, Tumble = "Flip" }, -- PLACEHOLDER
+	},
+	-- Light + SkyLift.
+	LightSkyLift = {
+		DisplayName = "Heaven Lift",
+		ShopDesc = "A pillar of light grabs your target and throws them high into the air. Every hit heals you a little.",
+		Icon = "✨",
+		Category = "Attack",
+		Form = "SkyLift",
+		Source = "RightHand",
+		Pose = "SkyLift",
+		Element = "Light",
+		Effect = "Heal",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 10, -- PLACEHOLDER: the grab
+		Range = 60, -- PLACEHOLDER
+		Warning = 0.7, -- PLACEHOLDER
+		Radius = 5, -- PLACEHOLDER
+		Lift = {
+			Snap = 6, -- PLACEHOLDER
+			Height = 14, -- PLACEHOLDER
+			Time = 0.45, -- PLACEHOLDER
+			Hold = 0.5, -- PLACEHOLDER
+			Spin = 6,
+			Drop = 40, -- PLACEHOLDER
+		},
+		Knockback = { Push = 0, Up = 0, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Yank",
+	},
+	-- Light + BomberRun.
+	LightBomberRun = {
+		DisplayName = "Holy Bomb Run",
+		ShopDesc = "Dash forward while pillars of light strike down behind you. Every hit heals you a little.",
+		Icon = "✨",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "BomberRun",
+		Element = "Light",
+		Effect = "Heal",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 6, -- PLACEHOLDER: per bomb
+		Distance = 32,
+		DashTime = 0.5,
+		HitRadius = 4,
+		Bombs = {
+			Drops = 6,
+			Every = 0.08,
+			Delay = 0.05,
+			Behind = 3,
+			Spread = 3,
+			Fall = 0.35,
+			Radius = 4,
+			MaxHitsEach = 2,
+		}, -- PLACEHOLDER
+		Knockback = { Push = 20, Up = 30, Ragdoll = 0, Tumble = "Blast", PushTime = 0.15 },
+		Reaction = "Stagger",
+	},
+	-- Light + Grapple.
+	LightGrapple = {
+		DisplayName = "Light Grapple",
+		ShopDesc = "Throw a hook of light, pull yourself to it and land in a burst of holy light. Every hit heals you a little.",
+		Icon = "✨",
+		Category = "Attack",
+		Form = "Grapple",
+		Source = "RightHand",
+		Pose = "Grapple",
+		Element = "Light",
+		Effect = "Heal",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.25, -- PLACEHOLDER (W-037)
+		Damage = 8, -- PLACEHOLDER
+		Range = 50,
+		HitRadius = 3.5,
+		Busy = 1,
+		Grapple = {
+			HookSpeed = 160,
+			StopShort = 2.5,
+			StandHeight = 3,
+			PullSpeed = 70,
+			MinPullTime = 0.15,
+			MaxPullTime = 0.7,
+			Carry = 0.25,
+		},
+		ArriveBlast = {
+			Radius = 8,
+			Damage = 9,
+			EdgeForce = 0.5,
+			Knock = { Push = 40, Up = 35, Ragdoll = 1, Tumble = "Blast", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 40, Up = 20, Ragdoll = 0, Tumble = "Roll", PushTime = 0.2 },
+		Reaction = "Stagger",
+	},
+	-- Shadow + Mortar.
+	ShadowMortar = {
+		DisplayName = "Shadow Bomb",
+		ShopDesc = "Lob a ball of darkness that bursts where it lands and leaves a pool of shadow that keeps you blind. Adds Blind.",
+		Icon = "🌑",
+		Category = "Attack",
+		Form = "Lob",
+		Source = "BothHands",
+		Pose = "Mortar",
+		Element = "Shadow",
+		Effect = "Blind",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		Damage = 16, -- PLACEHOLDER
+		Range = 70, -- PLACEHOLDER
+		FlightTime = 0.95, -- PLACEHOLDER
+		Apex = 15, -- PLACEHOLDER
+		HitRadius = 1.3,
+		Radius = 10, -- PLACEHOLDER
+		EdgeForce = 0.45,
+		Crater = { Radius = 7, Duration = 3.5, TickEvery = 0.5, TickEffect = "Blind" }, -- PLACEHOLDER
+		Knockback = { Push = 45, Up = 55, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Shadow + ClusterBomb.
+	ShadowClusterBomb = {
+		DisplayName = "Void Bomb",
+		ShopDesc = "Throw a ball of darkness that bursts into shadow shots flying outward. Adds Blind.",
+		Icon = "🌑",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Pose = "ClusterBomb",
+		Element = "Shadow",
+		Effect = "Blind",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 11, -- PLACEHOLDER: the big blast (centre)
+		Speed = 55,
+		Range = 90,
+		HitRadius = 2.2,
+		Explode = { Radius = 8, EdgeForce = 0.5 }, -- PLACEHOLDER
+		Cluster = {
+			Count = 10,
+			Speed = 75,
+			Range = 24,
+			HitRadius = 0.9,
+			Rise = 0.12,
+			Damage = 4,
+			MaxHitsEach = 2,
+			Knock = { Push = 16, Up = 8, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 45, Up = 35, Ragdoll = 1.25, Tumble = "Blast", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Shadow + Turret.
+	ShadowTurret = {
+		DisplayName = "Shadow Tower",
+		ShopDesc = "Build a dark tower that shoots balls of shadow at nearby players. Adds Blind.",
+		Icon = "🌑",
+		Category = "Attack",
+		Form = "Turret",
+		Source = "Ground",
+		Pose = "Turret",
+		Element = "Shadow",
+		Effect = "Blind",
+		Cooldown = 9, -- PLACEHOLDER (W-029); counted from when the tower goes away
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 4, -- PLACEHOLDER: per icicle
+		Distance = 6,
+		Duration = 5.5, -- PLACEHOLDER
+		Turret = { Height = 3.9, Range = 38, Every = 0.55, FirstShot = 0.5, Speed = 110, HitRadius = 1.0, Lead = 0.6 }, -- PLACEHOLDER
+		Collapse = {
+			Radius = 9,
+			Damage = 8,
+			Knock = { Push = 34, Up = 22, Ragdoll = 1, Tumble = "Flip", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 12, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		Reaction = "Stagger",
+	},
+	-- Shadow + Volley.
+	ShadowVolley = {
+		DisplayName = "Shadow Shower",
+		ShopDesc = "Throw a fan of shadow balls that arc down and burst on the spot you aim at. Adds Blind.",
+		Icon = "🌑",
+		Category = "Attack",
+		Form = "Lob",
+		Source = "RightHand",
+		Pose = "Volley",
+		Element = "Shadow",
+		Effect = "Blind",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 6, -- PLACEHOLDER: per icicle
+		Range = 75,
+		FlightTime = 0.8, -- PLACEHOLDER
+		Apex = 13, -- PLACEHOLDER
+		HitRadius = 0.8,
+		Radius = 4.5, -- PLACEHOLDER
+		EdgeForce = 0.6,
+		MaxHitsEach = 2,
+		Volley = { Count = 8, Stagger = 0.06, Width = 13, Depth = 3 }, -- PLACEHOLDER
+		Knockback = { Push = 14, Up = 10, Ragdoll = 0, Tumble = "Blast", PushTime = 0.12 },
+		Reaction = "Stagger",
+	},
+	-- Shadow + Harpoon.
+	ShadowHarpoon = {
+		DisplayName = "Shadow Harpoon",
+		ShopDesc = "Throw a long harpoon of darkness that drags your target to you. Adds Blind.",
+		Icon = "🌑",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Pose = "Harpoon",
+		Element = "Shadow",
+		Effect = "Blind",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 10, -- PLACEHOLDER (Harpoon 8)
+		Speed = 180,
+		Range = 120, -- "long-range" (Harpoon 120). PLACEHOLDER
+		HitRadius = 1.4,
+		Pull = { StopAt = 5 }, -- pulled until this many studs in front of the caster
+		Knockback = { Push = 100, Up = 6, Ragdoll = 0, Tumble = "Blast", PushTime = 0.7 }, -- pull speed; stays standing
+		Reaction = "Yank",
+	},
+	-- Shadow + Comet.
+	ShadowComet = {
+		DisplayName = "Void Dash",
+		ShopDesc = "Fly forward as a streak of darkness and burst at the end, leaving a trail of shadow that blinds. Adds Blind.",
+		Icon = "🌑",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "Comet",
+		Element = "Shadow",
+		Effect = "Blind",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.35, -- PLACEHOLDER (W-037)
+		Damage = 14, -- PLACEHOLDER: the blast
+		Distance = 34, -- PLACEHOLDER
+		DashTime = 0.38, -- PLACEHOLDER
+		HitRadius = 4,
+		Comet = { Radius = 10, EdgeForce = 0.45 }, -- PLACEHOLDER
+		Trail = { Kind = "Shadow", Effect = "Blind", Time = 3.5, Width = 5, Every = 1 }, -- PLACEHOLDER
+		Knockback = { Push = 55, Up = 50, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Shadow + Fissure.
+	ShadowFissure = {
+		DisplayName = "Shadow Crack",
+		ShopDesc = "A crack races along the ground, then darkness erupts all along it and leaves pools of shadow. Adds Blind.",
+		Icon = "🌑",
+		Category = "Attack",
+		Form = "Fissure",
+		Source = "Ground",
+		Pose = "Fissure",
+		Element = "Shadow",
+		Effect = "Blind",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 15, -- PLACEHOLDER
+		Length = 42,
+		Speed = 70,
+		BurstDelay = 0.15,
+		Width = 5,
+		Crater = { Radius = 3, Duration = 3.5, TickEvery = 0.5, TickEffect = "Blind" }, -- PLACEHOLDER
+		Knockback = { Push = 22, Up = 70, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Shadow + BounceBomb.
+	ShadowBounceBomb = {
+		DisplayName = "Bouncing Void Ball",
+		ShopDesc = "Bowl a ball of darkness that bounces along, bursting on every bounce and growing bigger. Adds Blind.",
+		Icon = "🌑",
+		Category = "Attack",
+		Form = "BounceBomb",
+		Source = "RightHand",
+		Pose = "BounceBomb",
+		Element = "Shadow",
+		Effect = "Blind",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 8, -- PLACEHOLDER: per bounce
+		Bounces = 3,
+		FirstHop = 12,
+		HopLength = 13,
+		HopHeight = 6,
+		HopTime = 0.42,
+		Radius = 6, -- PLACEHOLDER: the first bounce
+		Grow = 0.3, -- PLACEHOLDER
+		EdgeForce = 0.5,
+		MaxHitsEach = 2,
+		Knockback = { Push = 35, Up = 45, Ragdoll = 1.25, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Shadow + Fortress.
+	ShadowFortress = {
+		DisplayName = "Shadow Fortress",
+		ShopDesc = "Walls of darkness rise in a ring around you, then burst outward in a spray of shadow shots. Adds Blind.",
+		Icon = "🌑",
+		Category = "Attack",
+		Form = "Fortress",
+		Source = "Ground",
+		Pose = "Fortress",
+		Element = "Shadow",
+		Effect = "Blind",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 0,
+		Count = 6,
+		StartRadius = 4,
+		Radius = 10,
+		Height = 8,
+		Thickness = 1.2,
+		Duration = 4, -- PLACEHOLDER
+		Advance = { Time = 0.35, Push = 45, Up = 10, Damage = 8 }, -- PLACEHOLDER
+		Crash = { Fall = 0.35, Reach = 8, Damage = 10, Push = 45, Up = 25, Ragdoll = 1, Tumble = "Flip" }, -- PLACEHOLDER
+		Cluster = {
+			Count = 12,
+			Speed = 80,
+			Range = 26,
+			HitRadius = 0.9,
+			Rise = 0.05,
+			Damage = 4,
+			MaxHitsEach = 2,
+			Knock = { Push = 16, Up = 8, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		}, -- PLACEHOLDER
+	},
+	-- Shadow + LeapSlam.
+	ShadowLeapSlam = {
+		DisplayName = "Void Leap",
+		ShopDesc = "Jump high and crash down in a burst of darkness that sends eruptions of shadow racing ahead. Adds Blind.",
+		Icon = "🌑",
+		Category = "Attack",
+		Form = "LeapSlam",
+		Source = "Ground",
+		Pose = "LeapSlam",
+		Element = "Shadow",
+		Effect = "Blind",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 16, -- PLACEHOLDER
+		Range = 45, -- PLACEHOLDER
+		LeapTime = 0.8, -- PLACEHOLDER
+		LeapHeight = 17, -- PLACEHOLDER
+		Busy = 0.8, -- = LeapTime
+		Radius = 12, -- PLACEHOLDER
+		EdgeForce = 0.5,
+		Spikes = {
+			Start = 5,
+			Spacing = 4.5,
+			Count = 6,
+			Delay = 0.15,
+			Gap = 0.07,
+			Reach = 3,
+			Damage = 6,
+			Knock = { Push = 8, Up = 28, Ragdoll = 1, Tumble = "Flip", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 50, Up = 65, Ragdoll = 1.75, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Shadow + Crush.
+	ShadowCrush = {
+		DisplayName = "Void Crush",
+		ShopDesc = "Pull everyone nearby in, then slam the ground in a burst of darkness that leaves a pool of shadow. Adds Blind.",
+		Icon = "🌑",
+		Category = "Attack",
+		Form = "Crush",
+		Source = "BothHands",
+		Pose = "Crush",
+		Element = "Shadow",
+		Effect = "Blind",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 15, -- PLACEHOLDER
+		Pull = { Radius = 20, Time = 0.45, StopAt = 3.5, Up = 6 },
+		Busy = 0.45,
+		Radius = 9,
+		EdgeForce = 0.6,
+		Crater = { Radius = 7, Duration = 3.5, TickEvery = 0.5, TickEffect = "Blind" }, -- PLACEHOLDER
+		Knockback = { Push = 35, Up = 70, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Shadow + Ram.
+	ShadowRam = {
+		DisplayName = "Shadow Charge",
+		ShopDesc = "Charge forward and slam at the end, while darkness erupts along the path behind you. Adds Blind.",
+		Icon = "🌑",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "Ram",
+		Element = "Shadow",
+		Effect = "Blind",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 6, -- PLACEHOLDER
+		Distance = 30,
+		DashTime = 0.4,
+		HitRadius = 4,
+		Knockback = { Push = 45, Up = 14, Ragdoll = 0, Tumble = "Roll", PushTime = 0.2 },
+		EndSlam = { Radius = 10, Damage = 14, EdgeForce = 0.5, Push = 50, Up = 60, Ragdoll = 1.5, Tumble = "Flip" }, -- PLACEHOLDER
+		Spikes = {
+			Spacing = 4.5,
+			Count = 6,
+			StopShort = 6,
+			Delay = 0.1,
+			Gap = 0.05,
+			Reach = 3,
+			Damage = 6,
+			Knock = { Push = 6, Up = 28, Ragdoll = 1, Tumble = "Flip", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Reaction = "Stagger",
+	},
+	-- Shadow + LaserOrb.
+	ShadowLaserOrb = {
+		DisplayName = "Spinning Void Orb",
+		ShopDesc = "Throw a floating ball of darkness that fires beams of shadow around it, then bursts. Adds Blind.",
+		Icon = "🌑",
+		Category = "Attack",
+		Form = "LaserOrb",
+		Source = "RightHand",
+		Pose = "LaserOrb",
+		Element = "Shadow",
+		Effect = "Blind",
+		Cooldown = 9, -- PLACEHOLDER (W-029); counted from when the orb goes away
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 4, -- PLACEHOLDER: per beam
+		Speed = 40,
+		Range = 40,
+		Hover = 3,
+		Duration = 4, -- PLACEHOLDER
+		Every = 0.5, -- PLACEHOLDER
+		Beams = 3, -- PLACEHOLDER
+		Turn = 40,
+		BeamLength = 17, -- PLACEHOLDER
+		BeamRadius = 1.5,
+		EndBlast = {
+			Radius = 9,
+			Damage = 10,
+			EdgeForce = 0.5,
+			Knock = { Push = 45, Up = 35, Ragdoll = 1.25, Tumble = "Blast", PushTime = 0 },
+		}, -- PLACEHOLDER
+		Knockback = { Push = 14, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.12 },
+		Reaction = "Stagger",
+	},
+	-- Shadow + LaserGate.
+	ShadowLaserGate = {
+		DisplayName = "Shadow Gate",
+		ShopDesc = "Raise a gate of darkness. Anyone walking through is blinded and pushed back. Adds Blind.",
+		Icon = "🌑",
+		Category = "Attack",
+		Form = "Wall",
+		Source = "Ground",
+		Pose = "LaserGate",
+		Element = "Shadow",
+		Effect = "Blind",
+		TouchRange = 2,
+		EffectEvery = 1,
+		Solid = false,
+		Gate = { Damage = 5, Every = 0.5, Depth = 1.5, Push = 30, Up = 8 }, -- PLACEHOLDER
+		Advance = { Speed = 12, Time = 0.8, Shove = 1, Up = 4, Damage = 0 }, -- PLACEHOLDER (Q-W41)
+		Crash = { Fall = 0.3, Reach = 8, Damage = 10, Push = 40, Up = 20, Ragdoll = 1, Tumble = "Flip" }, -- PLACEHOLDER
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		Damage = 0,
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Duration = 4.5, -- PLACEHOLDER
+		Distance = 8,
+		Width = 14,
+		Height = 8,
+		Thickness = 0.6,
+		Reaction = "Stagger",
+	},
+	-- Shadow + SkyBeam.
+	ShadowSkyBeam = {
+		DisplayName = "Void Beam Strike",
+		ShopDesc = "Call down a beam of darkness from the sky and steer it. It leaves pools of shadow that keep you blind. Adds Blind.",
+		Icon = "🌑",
+		Category = "Attack",
+		Form = "SkyBeam",
+		Source = "RightHand",
+		Pose = "SkyBeam",
+		Element = "Shadow",
+		Effect = "Blind",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		Damage = 4, -- PLACEHOLDER: per tick
+		Range = 60,
+		Warning = 0.6, -- PLACEHOLDER
+		BeamTime = 2.5, -- PLACEHOLDER
+		Tick = 0.3,
+		Radius = 4.5, -- PLACEHOLDER
+		SteerSpeed = 14,
+		Busy = 3.1, -- = Warning + BeamTime
+		Crater = { Radius = 3.5, Duration = 3, TickEvery = 0.5, TickEffect = "Blind" }, -- PLACEHOLDER
+		Knockback = { Push = 10, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		Reaction = "Stagger",
+	},
+	-- Shadow + TractorBeam.
+	ShadowTractorBeam = {
+		DisplayName = "Shadow Tether",
+		ShopDesc = "A beam of darkness grabs your target and slowly drags them to you. Adds Blind.",
+		Icon = "🌑",
+		Category = "Attack",
+		Form = "TractorBeam",
+		Source = "BothHands",
+		Pose = "TractorBeam",
+		Element = "Shadow",
+		Effect = "Blind",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 3, -- PLACEHOLDER: when caught, then every DamageEvery
+		Range = 50,
+		Radius = 1.6,
+		BeamTime = 2,
+		Busy = 2,
+		Tick = 0.1,
+		DragSpeed = 16,
+		StopAt = 6,
+		DamageEvery = 0.5,
+		MissTime = 0.35,
+		Knockback = { Push = 10, Up = 2, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		Reaction = "Yank",
+	},
+	-- Shadow + Lance.
+	ShadowLance = {
+		DisplayName = "Shadow Lance",
+		ShopDesc = "Dash forward behind a spear of darkness, leaving a trail of shadow that blinds. Adds Blind.",
+		Icon = "🌑",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "RightHand",
+		Pose = "Lance",
+		Element = "Shadow",
+		Effect = "Blind",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 14, -- PLACEHOLDER
+		Distance = 32, -- PLACEHOLDER
+		DashTime = 0.35, -- PLACEHOLDER
+		HitRadius = 4,
+		Lance = { Reach = 13, Width = 2.2 }, -- PLACEHOLDER
+		Trail = { Kind = "Shadow", Effect = "Blind", Time = 3, Width = 4, Every = 1 }, -- PLACEHOLDER
+		Knockback = { Push = 55, Up = 25, Ragdoll = 1.25, Tumble = "Roll", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Shadow + Dome.
+	ShadowDome = {
+		DisplayName = "Shadow Dome",
+		ShopDesc = "A dome of darkness forms around you and stops spells for a moment. The ground inside blinds anyone on it. Adds Blind.",
+		Icon = "🌑",
+		Category = "Attack",
+		Form = "Dome",
+		Source = "Chest",
+		Pose = "Dome",
+		Element = "Shadow",
+		Effect = "Blind",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 0,
+		Radius = 7,
+		Duration = 2.5, -- PLACEHOLDER
+		Crater = { Radius = 9, Duration = 2.5, TickEvery = 0.5, TickEffect = "Blind" }, -- PLACEHOLDER
+	},
+	-- Shadow + GiantDrop.
+	ShadowGiantDrop = {
+		DisplayName = "Falling Void",
+		ShopDesc = "One huge ball of darkness falls from the sky and bursts, leaving a pool of shadow. Adds Blind.",
+		Icon = "🌑",
+		Category = "Attack",
+		Form = "GiantDrop",
+		Source = "BothHands",
+		Pose = "GiantDrop",
+		Element = "Shadow",
+		Effect = "Blind",
+		Cooldown = 11, -- PLACEHOLDER (W-029)
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		Damage = 22, -- PLACEHOLDER
+		Range = 60,
+		Warning = 1, -- PLACEHOLDER
+		FallTime = 0.5, -- PLACEHOLDER
+		Radius = 14, -- PLACEHOLDER
+		EdgeForce = 0.45,
+		Crater = { Radius = 9, Duration = 4, TickEvery = 0.5, TickEffect = "Blind" }, -- PLACEHOLDER
+		Knockback = { Push = 60, Up = 55, Ragdoll = 1.75, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Shadow + RollingOrb.
+	ShadowRollingOrb = {
+		DisplayName = "Rolling Void",
+		ShopDesc = "Roll forward inside a ball of darkness, knocking players aside and leaving a trail of shadow. Adds Blind.",
+		Icon = "🌑",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Chest",
+		Pose = "RollingOrb",
+		Element = "Shadow",
+		Effect = "Blind",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		WindUp = 0.35, -- PLACEHOLDER (W-037)
+		Damage = 12, -- PLACEHOLDER
+		Distance = 34,
+		DashTime = 0.55,
+		HitRadius = 4.5,
+		Trail = { Kind = "Shadow", Effect = "Blind", Time = 3.5, Width = 5, Every = 1 }, -- PLACEHOLDER
+		Knockback = { Push = 65, Up = 35, Ragdoll = 1.25, Tumble = "Roll", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Shadow + Cage.
+	ShadowCage = {
+		DisplayName = "Shadow Cage",
+		ShopDesc = "Walls of darkness crash down from the sky around your target and trap them. Anyone inside stays blind. Adds Blind.",
+		Icon = "🌑",
+		Category = "Attack",
+		Form = "Cage",
+		Source = "RightHand",
+		Pose = "Cage",
+		Element = "Shadow",
+		Effect = "Blind",
+		Cooldown = 10, -- PLACEHOLDER (W-029); counted from when the walls go away
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Damage = 10, -- PLACEHOLDER: when the walls land
+		Range = 60, -- PLACEHOLDER
+		Warning = 0.8, -- PLACEHOLDER
+		Height = 9, -- PLACEHOLDER
+		Duration = 3, -- PLACEHOLDER
+		Cage = {
+			Snap = 6, -- PLACEHOLDER
+			Half = 5, -- PLACEHOLDER
+			Thickness = 1.2,
+			Fall = 0.3, -- PLACEHOLDER
+			Chill = { Every = 1 }, -- Blind given again every second inside. PLACEHOLDER
+			Crash = { Fall = 0.3, Damage = 12, Push = 30, Up = 40, Ragdoll = 1.25, Tumble = "Flip" }, -- PLACEHOLDER
+		},
+		Knockback = { Push = 40, Up = 18, Ragdoll = 0, Tumble = "Blast", PushTime = 0.2 },
+		Reaction = "Stagger",
+	},
+	-- Shadow + Pin.
+	ShadowPin = {
+		DisplayName = "Shadow Wall Slam",
+		ShopDesc = "Hook your target and slam them into a wall of darkness that leaves a pool of shadow. Adds Blind.",
+		Icon = "🌑",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Look = "Hook",
+		Pose = "Pin",
+		Element = "Shadow",
+		Effect = "Blind",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 4, -- PLACEHOLDER: the hook's bite
+		Speed = 140,
+		Range = 55, -- PLACEHOLDER
+		HitRadius = 1.6,
+		Pull = { StopAt = 4 },
+		Pin = {
+			WallAt = 6, -- PLACEHOLDER
+			Width = 6, -- PLACEHOLDER
+			Height = 7, -- PLACEHOLDER
+			Thickness = 1.2,
+			WallTime = 1.6, -- PLACEHOLDER
+			Damage = 12, -- PLACEHOLDER
+			Bounce = 18, -- PLACEHOLDER
+			Up = 14, -- PLACEHOLDER
+			Ragdoll = 1.5, -- PLACEHOLDER
+		},
+		Crater = { Radius = 5, Duration = 3.5, TickEvery = 0.5, TickEffect = "Blind" }, -- PLACEHOLDER
+		Knockback = { Push = 75, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.4 },
+		Reaction = "Yank",
+	},
+	-- Shadow + Bulldozer.
+	ShadowBulldozer = {
+		DisplayName = "Wave of Darkness",
+		ShopDesc = "A huge wave of darkness rolls forward, pushing everyone in front of it. Adds Blind.",
+		Icon = "🌑",
+		Category = "Attack",
+		Form = "Wall",
+		Source = "Ground",
+		Pose = "Bulldozer",
+		Element = "Shadow",
+		Effect = "Blind",
+		TouchRange = 2,
+		EffectEvery = 1,
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 0,
+		Distance = 5,
+		Width = 12,
+		Height = 7,
+		Thickness = 1.5,
+		Duration = 2.2,
+		Advance = { Speed = 22, Time = 1.6, Shove = 1.3, Up = 6, Damage = 10 }, -- PLACEHOLDER (Q-W41)
+		Crash = { Fall = 0.35, Reach = 8, Damage = 10, Push = 50, Up = 30, Ragdoll = 1.25, Tumble = "Flip" }, -- PLACEHOLDER
+	},
+	-- Shadow + SkyLift.
+	ShadowSkyLift = {
+		DisplayName = "Shadow Lift",
+		ShopDesc = "Darkness erupts under your target and throws them high into the air, leaving a pool of shadow. Adds Blind.",
+		Icon = "🌑",
+		Category = "Attack",
+		Form = "SkyLift",
+		Source = "RightHand",
+		Pose = "SkyLift",
+		Element = "Shadow",
+		Effect = "Blind",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.4, -- PLACEHOLDER (W-037)
+		Damage = 10, -- PLACEHOLDER: the grab
+		Range = 60, -- PLACEHOLDER
+		Warning = 0.7, -- PLACEHOLDER
+		Radius = 5, -- PLACEHOLDER
+		Lift = {
+			Snap = 6, -- PLACEHOLDER
+			Height = 14, -- PLACEHOLDER
+			Time = 0.45, -- PLACEHOLDER
+			Hold = 0.5, -- PLACEHOLDER
+			Spin = 6,
+			Drop = 40, -- PLACEHOLDER
+		},
+		Crater = { Radius = 5, Duration = 3.5, TickEvery = 0.5, TickEffect = "Blind" }, -- PLACEHOLDER
+		Knockback = { Push = 0, Up = 0, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Yank",
+	},
+	-- Shadow + BomberRun.
+	ShadowBomberRun = {
+		DisplayName = "Shadow Bomb Run",
+		ShopDesc = "Dash forward while shadow bombs fall behind you and leave pools of darkness. Adds Blind.",
+		Icon = "🌑",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "BomberRun",
+		Element = "Shadow",
+		Effect = "Blind",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Damage = 6, -- PLACEHOLDER: per bomb
+		Distance = 32,
+		DashTime = 0.5,
+		HitRadius = 4,
+		Bombs = {
+			Drops = 6,
+			Every = 0.08,
+			Delay = 0.05,
+			Behind = 3,
+			Spread = 3,
+			Fall = 0.35,
+			Radius = 4,
+			MaxHitsEach = 2,
+		}, -- PLACEHOLDER
+		Crater = { Radius = 3, Duration = 2.5, TickEvery = 0.5, TickEffect = "Blind" }, -- PLACEHOLDER
+		Knockback = { Push = 20, Up = 30, Ragdoll = 0, Tumble = "Blast", PushTime = 0.15 },
+		Reaction = "Stagger",
+	},
+	-- Black Thunder + Bolt (copied from Thunderbolt).
+	BlackThunderBolt = {
+		DisplayName = "Black Thunder Bolt",
+		ShopDesc = "Fire a fast bolt of black lightning. Adds Shock and Blind.",
+		Icon = "🌩️",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Element = "BlackThunder",
+		Effect = "Shock",
+		ExtraEffects = { "Blind" },
+		Cooldown = 6, -- PLACEHOLDER (W-029)
+		Damage = 10, -- + Shock. PLACEHOLDER
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Speed = 190, -- the fastest bolt: lightning
+		Range = 170,
+		HitRadius = 2,
+		Knockback = { Push = 35, Up = 12, Ragdoll = 0, Tumble = "Blast", PushTime = 0.15 }, -- a jolt, stays standing
+		Reaction = "Shock",
+	},
+	-- Black Thunder + Slam (copied from ThunderSlam).
+	BlackThunderSlam = {
+		DisplayName = "Black Thunder Slam",
+		ShopDesc = "Slam the ground and call down black lightning all around you. Adds Shock and Blind.",
+		Icon = "🌩️",
+		Category = "Attack",
+		Form = "Slam",
+		Source = "RightFist",
+		Element = "BlackThunder",
+		Effect = "Shock",
+		ExtraEffects = { "Blind" },
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		Damage = 11, -- + Shock. PLACEHOLDER
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		HopSpeed = 38,
+		Radius = 17,
+		Knockback = { Push = 45, Up = 35, Ragdoll = 1, Tumble = "Blast", PushTime = 0 },
+		Reaction = "Shock",
+		EdgeForce = 0.5,
+	},
+	-- Black Thunder + Beam (copied from LightningBeam).
+	BlackThunderBeam = {
+		DisplayName = "Black Thunder Beam",
+		ShopDesc = "Fire a beam of black lightning, held for a moment. Adds Shock and Blind.",
+		Icon = "🌩️",
+		Category = "Attack",
+		Form = "Beam",
+		Source = "RightHand",
+		Pose = "Beam",
+		Element = "BlackThunder",
+		Effect = "Shock",
+		ExtraEffects = { "Blind" },
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		Damage = 3, -- per tick, + Shock (once per Shock.Immune). PLACEHOLDER
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		BeamTime = 1.5,
+		Ticks = 6,
+		Range = 60,
+		Radius = 1.4,
+		Knockback = { Push = 14, Up = 2, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		Reaction = "Shock",
+	},
+	-- Black Thunder + Orb (copied from BallLightning).
+	BlackThunderOrb = {
+		DisplayName = "Black Thunder Orb",
+		ShopDesc = "Throw a slow, big ball of black lightning that explodes where it hits. Adds Shock and Blind.",
+		Icon = "🌩️",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Look = "Orb",
+		Pose = "Orb",
+		Element = "BlackThunder",
+		Effect = "Shock",
+		ExtraEffects = { "Blind" },
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		Damage = 12, -- at the centre of the blast, + Shock. PLACEHOLDER
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Speed = 32, -- slow, so it has time to zap people on the way
+		Range = 100,
+		HitRadius = 2.6,
+		Explode = { Radius = 10, EdgeForce = 0.45 },
+		Knockback = { Push = 50, Up = 30, Ragdoll = 1.25, Tumble = "Blast", PushTime = 0 },
+		Reaction = "Shock",
+		-- Combo Spells twist: "zaps players it passes near": a bolt leaps to the nearest body within Reach every
+		-- Every s (each body at most every Again s), for Damage + Shock. PLACEHOLDER
+		Zap = {
+			Every = 0.35,
+			Reach = 12,
+			Again = 0.9,
+			Damage = 4,
+			Knock = { Push = 12, Up = 6, Ragdoll = 0, Tumble = "Blast", PushTime = 0.1 },
+		},
+	},
+	-- Black Thunder + Wall (copied from ElectricFence).
+	BlackThunderWall = {
+		DisplayName = "Black Thunder Wall",
+		ShopDesc = "Raise a wall of black lightning that stops spells and players. Adds Shock and Blind.",
+		Icon = "🌩️",
+		Category = "Attack",
+		Form = "Wall",
+		Source = "Ground",
+		Advance = { Speed = 16, Time = 1.2, Shove = 1.5, Up = 6, Damage = 6 }, -- W-039/W-040, like every wall. PLACEHOLDER (Q-W41)
+		Crash = { Fall = 0.35, Reach = 9, Damage = 10, Push = 45, Up = 25, Ragdoll = 1, Tumble = "Flip" }, -- W-040: falls forward at the end. PLACEHOLDER
+		Pose = "Wall",
+		Element = "BlackThunder",
+		Effect = "Shock",
+		ExtraEffects = { "Blind" },
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		Damage = 0,
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Duration = 4,
+		Distance = 7,
+		Width = 14,
+		Height = 9,
+		Thickness = 1,
+		TouchRange = 2,
+		EffectEvery = 1,
+	},
+	-- Black Thunder + Rain (copied from LightningStrikes).
+	BlackThunderRain = {
+		DisplayName = "Black Thunder Rain",
+		ShopDesc = "Black lightning strikes the spot you aim at after a warning. Adds Shock and Blind.",
+		Icon = "🌩️",
+		Category = "Attack",
+		Form = "Rain",
+		Source = "RightHand", -- the open hand raised to the storm, then chopped down (CastPose "LightningStrikes")
+		Element = "BlackThunder",
+		Effect = "Shock",
+		ExtraEffects = { "Blind" },
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		Damage = 7, -- per strike, + Shock. PLACEHOLDER
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		Range = 75,
+		Warning = 0.8,
+		Radius = 9,
+		Drops = 5, -- strikes
+		DropGap = 0.18,
+		FallTime = 0.05, -- lightning: near instant
+		DropRadius = 3.5,
+		MaxHitsEach = 2,
+		Knockback = { Push = 20, Up = 10, Ragdoll = 0, Tumble = "Blast", PushTime = 0.12 },
+		Reaction = "Shock",
+	},
+	-- Black Thunder + Hook (copied from ShockWhip).
+	BlackThunderHook = {
+		DisplayName = "Black Thunder Hook",
+		ShopDesc = "A whip of black lightning grabs your target and pulls them to you. Adds Shock and Blind.",
+		Icon = "🌩️",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Look = "Hook",
+		Pose = "Hook",
+		Element = "BlackThunder",
+		Effect = "Shock",
+		ExtraEffects = { "Blind" },
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.25, -- PLACEHOLDER (W-037)
+		Damage = 6, -- PLACEHOLDER
+		Speed = 160,
+		Range = 60,
+		HitRadius = 1.6,
+		Pull = { StopAt = 5 },
+		Knockback = { Push = 75, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.4 },
+		Reaction = "Shock",
+	},
+	-- Black Thunder + Dash (copied from LightningDash).
+	BlackThunderDash = {
+		DisplayName = "Black Thunder Dash",
+		ShopDesc = "Zip forward as black lightning, hitting anyone in your path. Adds Shock and Blind.",
+		Icon = "🌩️",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "Dash",
+		Element = "BlackThunder",
+		Effect = "Shock",
+		ExtraEffects = { "Blind" },
+		Cooldown = 7, -- PLACEHOLDER (W-029)
+		Damage = 10, -- + Shock. PLACEHOLDER
+		WindUp = 0.15, -- PLACEHOLDER (W-037)
+		Distance = 30, -- a little further and faster than the other dashes: a lightning zip
+		DashTime = 0.18,
+		HitRadius = 4,
+		Knockback = { Push = 40, Up = 18, Ragdoll = 0, Tumble = "Blast", PushTime = 0.15 },
+		Reaction = "Shock",
+	},
+	-- ===== Epic batch 13 (2026-12-13): five two-Element mix families: Laser (Lightning + Light), Sandstorm (Earth +
+	-- Wind), Hurricane (Water + Wind), Smoke (Shadow + Wind), Aurora (Light + Wind). Each spell copies the Element spell
+	-- of its move (Laser: Light; Hurricane: Water; the rest: Wind) and takes the family's effect from its Rare. Every
+	-- number PLACEHOLDER. =====
+	-- Laser + Bolt (copied from LightArrow).
+	LaserBolt = {
+		DisplayName = "Laser Bolt",
+		ShopDesc = "Fire a fast bolt of red laser light. Hits extra hard.",
+		Icon = "🔆",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand", -- loosed off the open right palm from a bow of light (CastPose "LightArrow")
+		Element = "Laser",
+		Cooldown = 6, -- PLACEHOLDER (W-029)
+		Damage = 10, -- Laser: "extra damage" (Rare Laser: high damage, no effect); how much more is not decided. PLACEHOLDER
+		WindUp = 0.35, -- PLACEHOLDER (W-037)
+		Speed = 185, -- an arrow: one of the fastest bolts. PLACEHOLDER
+		Range = 180,
+		HitRadius = 1.8,
+		Knockback = { Push = 35, Up = 10, Ragdoll = 0, Tumble = "Blast", PushTime = 0.15 }, -- a jolt, stays standing
+		Reaction = "Stagger",
+	},
+	-- Laser + Slam (copied from RadiantSlam).
+	LaserSlam = {
+		DisplayName = "Laser Slam",
+		ShopDesc = "Slam the ground and blast red laser light all around you. Hits extra hard.",
+		Icon = "🔆",
+		Category = "Attack",
+		Form = "Slam",
+		Source = "Ground",
+		Element = "Laser",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		Damage = 11, -- Laser: "extra damage" (Rare Laser: high damage, no effect); how much more is not decided. PLACEHOLDER
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		HopSpeed = 38,
+		Radius = 17,
+		Knockback = { Push = 45, Up = 40, Ragdoll = 1.25, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Stagger",
+		EdgeForce = 0.5,
+	},
+	-- Laser + Beam (copied from Sunray).
+	LaserBeam = {
+		DisplayName = "Laser Beam",
+		ShopDesc = "Fire a beam of red laser light, held for a moment. Hits extra hard.",
+		Icon = "🔆",
+		Category = "Attack",
+		Form = "Beam",
+		Source = "BothHands", -- a shaft of sunlight focused between both palms
+		Pose = "Beam",
+		Element = "Laser",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		Damage = 3, -- Laser: "extra damage" (Rare Laser: high damage, no effect); how much more is not decided. PLACEHOLDER
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		BeamTime = 1.5,
+		Ticks = 6,
+		Range = 60,
+		Radius = 1.4,
+		Knockback = { Push = 16, Up = 2, Ragdoll = 0, Tumble = "Blast", PushTime = 0.12 },
+		Reaction = "Stagger",
+	},
+	-- Laser + Orb (copied from StarOrb).
+	LaserOrbEpic = {
+		DisplayName = "Laser Ball",
+		ShopDesc = "Throw a slow, big ball of red laser light that explodes where it hits. Hits extra hard.",
+		Icon = "🔆",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "BothHands", -- a small star cupped between both palms, then pushed off
+		Pose = "Orb",
+		Element = "Laser",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		Damage = 12, -- Laser: "extra damage" (Rare Laser: high damage, no effect); how much more is not decided. PLACEHOLDER
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Speed = 45,
+		Range = 110,
+		HitRadius = 2.6,
+		Explode = { Radius = 10, EdgeForce = 0.45 },
+		Knockback = { Push = 55, Up = 35, Ragdoll = 1.25, Tumble = "Blast", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Laser + Wall (copied from LightBarrier).
+	LaserWall = {
+		DisplayName = "Laser Wall",
+		ShopDesc = "Raise a wall of red laser light that stops spells and players. Hits extra hard.",
+		Icon = "🔆",
+		Category = "Attack",
+		Form = "Wall",
+		Source = "Ground",
+		Advance = { Speed = 16, Time = 1.2, Shove = 1.5, Up = 6, Damage = 6 }, -- W-039/W-040, like every wall. PLACEHOLDER (Q-W41)
+		Crash = { Fall = 0.35, Reach = 9, Damage = 10, Push = 45, Up = 25, Ragdoll = 1, Tumble = "Flip" }, -- W-040: falls forward at the end. PLACEHOLDER
+		Pose = "Wall",
+		Element = "Laser",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		Damage = 0, -- Laser: "extra damage" (Rare Laser: high damage, no effect); how much more is not decided. PLACEHOLDER
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Duration = 4,
+		Distance = 7,
+		Width = 14,
+		Height = 9,
+		Thickness = 1.2,
+		TouchEffects = {}, -- Laser has no effect to give on touch
+		TouchRange = 0,
+		EffectEvery = 1,
+	},
+	-- Laser + Rain (copied from Starfall).
+	LaserRain = {
+		DisplayName = "Laser Rain",
+		ShopDesc = "Red laser light rains down on the spot you aim at after a warning. Hits extra hard.",
+		Icon = "🔆",
+		Category = "Attack",
+		Form = "Rain",
+		Source = "RightHand", -- the open palm raised to the sky (CastPose "Starfall")
+		Element = "Laser",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		Damage = 5, -- Laser: "extra damage" (Rare Laser: high damage, no effect); how much more is not decided. PLACEHOLDER
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Range = 75,
+		Warning = 0.8, -- seconds the area glows before the first star lands (so it can be dodged)
+		Radius = 9,
+		Drops = 8,
+		DropGap = 0.09,
+		FallTime = 0.25,
+		DropRadius = 3.5,
+		MaxHitsEach = 3,
+		Knockback = { Push = 10, Up = 8, Ragdoll = 0, Tumble = "Blast", PushTime = 0.12 },
+		Reaction = "Stagger",
+	},
+	-- Laser + Hook (copied from LightTether).
+	LaserHook = {
+		DisplayName = "Laser Hook",
+		ShopDesc = "A whip of red laser light grabs your target and pulls them to you. Hits extra hard.",
+		Icon = "🔆",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Pose = "Hook",
+		Element = "Laser",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.25, -- PLACEHOLDER (W-037)
+		Damage = 6, -- Laser: "extra damage" (Rare Laser: high damage, no effect); how much more is not decided. PLACEHOLDER
+		Speed = 150,
+		Range = 60,
+		HitRadius = 1.6,
+		Pull = { StopAt = 5 },
+		Knockback = { Push = 75, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.4 }, -- pull speed; stays standing
+		Reaction = "Stagger",
+	},
+	-- Laser + Dash (copied from Blink).
+	LaserDash = {
+		DisplayName = "Laser Dash",
+		ShopDesc = "Zip forward in a rush of red laser light, hitting anyone in your path. Hits extra hard.",
+		Icon = "🔆",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "Dash",
+		Element = "Laser",
+		Cooldown = 7, -- PLACEHOLDER (W-029)
+		Damage = 9, -- Laser: "extra damage" (Rare Laser: high damage, no effect); how much more is not decided. PLACEHOLDER
+		WindUp = 0.15, -- PLACEHOLDER (W-037)
+		-- a plain dash (the notes give Blink no twist), only very fast: the body flashes into light at the start and
+		-- reappears at the end. PLACEHOLDER
+		Distance = 28,
+		DashTime = 0.14,
+		HitRadius = 4,
+		Knockback = { Push = 40, Up = 16, Ragdoll = 0, Tumble = "Blast", PushTime = 0.15 },
+		Reaction = "Stagger",
+	},
+	-- Sandstorm + Bolt (copied from AirBlast).
+	SandstormBolt = {
+		DisplayName = "Sandstorm Bolt",
+		ShopDesc = "Fire a fast bolt of whirling sand. Adds Blind and knockback.",
+		Icon = "🏜️",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Element = "Sandstorm",
+		Effect = "Knockback",
+		ExtraEffects = { "Blind" },
+		Cooldown = 6, -- PLACEHOLDER (W-029)
+		Damage = 10, -- PLACEHOLDER
+		WindUp = 0.3, -- charge time: seconds from the key to the release; a hit during it cancels the cast (W-037). PLACEHOLDER
+		Speed = 165, -- studs/s
+		Range = 170,
+		HitRadius = 2.2,
+		Knockback = { Push = 50, Up = 22, Ragdoll = 1.25, Tumble = "Spin", PushTime = 0 }, -- x Knockback effect
+		Reaction = "Stagger",
+	},
+	-- Sandstorm + Slam (copied from CycloneSlam).
+	SandstormSlam = {
+		DisplayName = "Sandstorm Slam",
+		ShopDesc = "Slam the ground and blast whirling sand all around you. Adds Blind and knockback.",
+		Icon = "🏜️",
+		Category = "Attack",
+		Form = "Slam",
+		Source = "Ground",
+		Element = "Sandstorm",
+		Effect = "Knockback",
+		ExtraEffects = { "Blind" },
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		Damage = 13, -- PLACEHOLDER
+		WindUp = 0.5, -- charge time: seconds from the key to the release; a hit during it cancels the cast (W-037). PLACEHOLDER
+		HopSpeed = 38,
+		Radius = 18,
+		Knockback = { Push = 55, Up = 45, Ragdoll = 1.75, Tumble = "Spin", PushTime = 0 }, -- x Knockback effect
+		Reaction = "Stagger",
+		EdgeForce = 0.5,
+	},
+	-- Sandstorm + Beam (copied from JetStream).
+	SandstormBeam = {
+		DisplayName = "Sandstorm Beam",
+		ShopDesc = "Fire a beam of whirling sand, held for a moment. Adds Blind and knockback.",
+		Icon = "🏜️",
+		Category = "Attack",
+		Form = "Beam",
+		Source = "BothHands",
+		Pose = "Beam",
+		Element = "Sandstorm",
+		Effect = "Knockback",
+		ExtraEffects = { "Blind" },
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		Damage = 3, -- per tick, + Knockback. PLACEHOLDER
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		BeamTime = 1.5, -- seconds the beam fires
+		Ticks = 6, -- hits spread over BeamTime
+		Range = 60,
+		Radius = 1.4,
+		Knockback = { Push = 18, Up = 2, Ragdoll = 0, Tumble = "Spin", PushTime = 0.12 },
+		Reaction = "Stagger",
+	},
+	-- Sandstorm + Orb (copied from WindOrb).
+	SandstormOrb = {
+		DisplayName = "Sandstorm Orb",
+		ShopDesc = "Throw a slow, big ball of whirling sand that explodes where it hits. Adds Blind and knockback.",
+		Icon = "🏜️",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Pose = "Orb",
+		Element = "Sandstorm",
+		Effect = "Knockback",
+		ExtraEffects = { "Blind" },
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER
+		Damage = 6, -- once, when it catches you. PLACEHOLDER
+		Speed = 28, -- slow: a small tornado drifting across the ground
+		Range = 50,
+		HitRadius = 2.6, -- (only walls and the ground stop it)
+		-- catches everyone it touches and carries them along, W-040: limp (ragdolled) and spinning round the funnel
+		Carry = { Radius = 4.5, Pull = 6, Lift = 6, Orbit = 2.5, Spin = 14, Rise = 5 },
+		Knockback = { Push = 40, Up = 30, Ragdoll = 1, Tumble = "Spin", PushTime = 0 }, -- thrown out at the end
+		Reaction = "Stagger",
+	},
+	-- Sandstorm + Wall (copied from WindWall).
+	SandstormWall = {
+		DisplayName = "Sandstorm Wall",
+		ShopDesc = "Raise a wall of whirling sand that stops spells and players. Adds Blind and knockback.",
+		Icon = "🏜️",
+		Category = "Attack",
+		Form = "Wall",
+		Source = "Ground",
+		Advance = { Speed = 16, Time = 1.2, Shove = 1.5, Up = 6, Damage = 6 }, -- W-039: slides forward, shoving people; W-040: hurts whoever it hits (once per cast). PLACEHOLDER (Q-W41)
+		Crash = { Fall = 0.35, Reach = 9, Damage = 10, Push = 45, Up = 25, Ragdoll = 1, Tumble = "Flip" }, -- W-040: at the end it rears up and falls forward onto whoever is in front. PLACEHOLDER
+		Pose = "Wall",
+		Element = "Sandstorm",
+		Effect = "Knockback",
+		ExtraEffects = { "Blind" },
+		Solid = false, -- a wall of wind: no solid part
+		Repel = { Push = 45, Up = 10, PushTime = 0.25 }, -- pushes away anyone who comes near it
+		Bend = 55, -- degrees an enemy projectile is bent aside when it flies through
+		Cooldown = 8, -- PLACEHOLDER (W-029); counted from when the wall goes away
+		Damage = 0,
+		WindUp = 0.3, -- PLACEHOLDER
+		Duration = 4,
+		Distance = 7,
+		Width = 14,
+		Height = 9,
+		Thickness = 2,
+		TouchRange = 1.5,
+		EffectEvery = 0.4,
+	},
+	-- Sandstorm + Rain (copied from Downdraft).
+	SandstormRain = {
+		DisplayName = "Sandstorm Rain",
+		ShopDesc = "Whirling sand rains down on the spot you aim at after a warning. Adds Blind and knockback.",
+		Icon = "🏜️",
+		Category = "Attack",
+		Form = "Rain",
+		Source = "BothHands", -- both palms raised, then pressed down hard (CastPose "Downdraft")
+		Element = "Sandstorm",
+		Effect = "Knockback",
+		ExtraEffects = { "Blind" },
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		Damage = 6, -- per column. PLACEHOLDER
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		Range = 70,
+		Warning = 0.75,
+		Radius = 9,
+		Drops = 5, -- columns of air
+		DropGap = 0.14,
+		FallTime = 0.18,
+		DropRadius = 4.5,
+		MaxHitsEach = 1, -- once flat, the down-shield covers the body anyway
+		Knockback = { Push = 4, Up = -45, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 }, -- slammed flat. PLACEHOLDER
+		Reaction = "Stagger",
+	},
+	-- Sandstorm + Hook (copied from GaleLasso).
+	SandstormHook = {
+		DisplayName = "Sandstorm Hook",
+		ShopDesc = "A whip of whirling sand grabs your target and pulls them to you. Adds Blind and knockback.",
+		Icon = "🏜️",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Pose = "Hook",
+		Element = "Sandstorm",
+		Effect = "Knockback",
+		ExtraEffects = { "Blind" },
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.25, -- charge time: seconds from the key to the release; a hit during it cancels the cast (W-037). PLACEHOLDER
+		Damage = 5, -- PLACEHOLDER
+		Speed = 140,
+		Range = 60,
+		HitRadius = 1.6,
+		Pull = { StopAt = 5 }, -- pulled until this many studs in front of the caster
+		Knockback = { Push = 110, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.3 }, -- pull speed; stays standing
+		Reaction = "Stagger",
+	},
+	-- Hurricane + Bolt (copied from WaterBullet).
+	HurricaneBolt = {
+		DisplayName = "Hurricane Bolt",
+		ShopDesc = "Fire a fast bolt of storm water. Adds Soaked and knockback.",
+		Icon = "🌀",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Element = "Hurricane",
+		Effect = "Knockback",
+		ExtraEffects = { "Soaked" },
+		Cooldown = 5, -- PLACEHOLDER (W-029)
+		Damage = 10, -- PLACEHOLDER
+		WindUp = 0.3, -- charge time: seconds from the key to the release; a hit during it cancels the cast (W-037). PLACEHOLDER
+		Speed = 160,
+		Range = 170,
+		HitRadius = 2.2,
+		Knockback = { Push = 35, Up = 3, Ragdoll = 0, Tumble = "Spin", PushTime = 0.2 }, -- a shove, stays up
+		Reaction = "Soaked",
+	},
+	-- Hurricane + Slam (copied from WaveSlam).
+	HurricaneSlam = {
+		DisplayName = "Hurricane Slam",
+		ShopDesc = "Slam the ground and blast storm water all around you. Adds Soaked and knockback.",
+		Icon = "🌀",
+		Category = "Attack",
+		Form = "Slam",
+		Source = "Ground",
+		Element = "Hurricane",
+		Effect = "Knockback",
+		ExtraEffects = { "Soaked" },
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		Damage = 11, -- PLACEHOLDER
+		WindUp = 0.5, -- PLACEHOLDER
+		HopSpeed = 38,
+		Radius = 17,
+		Knockback = { Push = 60, Up = 35, Ragdoll = 1.5, Tumble = "Spin", PushTime = 0 },
+		Reaction = "Soaked",
+		EdgeForce = 0.5,
+	},
+	-- Hurricane + Beam (copied from WaterJet).
+	HurricaneBeam = {
+		DisplayName = "Hurricane Beam",
+		ShopDesc = "Fire a beam of storm water, held for a moment. Adds Soaked and knockback.",
+		Icon = "🌀",
+		Category = "Attack",
+		Form = "Beam",
+		Source = "BothHands",
+		Pose = "Beam",
+		Element = "Hurricane",
+		Effect = "Knockback",
+		ExtraEffects = { "Soaked" },
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		Damage = 3, -- per tick, + Soaked. PLACEHOLDER
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		BeamTime = 1.5, -- seconds the beam fires
+		Ticks = 6, -- hits spread over BeamTime
+		Range = 60,
+		Radius = 1.4,
+		Knockback = { Push = 22, Up = 2, Ragdoll = 0, Tumble = "Spin", PushTime = 0.12 },
+		Reaction = "Soaked",
+	},
+	-- Hurricane + Wall (copied from Waterfall).
+	HurricaneWall = {
+		DisplayName = "Hurricane Wall",
+		ShopDesc = "Raise a wall of storm water that stops spells and players. Adds Soaked and knockback.",
+		Icon = "🌀",
+		Category = "Attack",
+		Form = "Wall",
+		Source = "Ground",
+		Advance = { Speed = 16, Time = 1.2, Shove = 1.5, Up = 6, Damage = 6 }, -- W-039: slides forward, shoving people; W-040: hurts whoever it hits (once per cast). PLACEHOLDER (Q-W41)
+		Crash = { Fall = 0.35, Reach = 9, Damage = 10, Push = 45, Up = 25, Ragdoll = 1, Tumble = "Flip" }, -- W-040: at the end it rears up and falls forward onto whoever is in front. PLACEHOLDER
+		Pose = "Wall",
+		Element = "Hurricane",
+		Effect = "Knockback",
+		ExtraEffects = { "Soaked" },
+		Solid = false, -- you can walk through it...
+		TouchEffects = { "Soaked" }, -- ...but get Soaked
+		Douse = true, -- puts out Fire projectiles flying through it
+		Cooldown = 9, -- PLACEHOLDER (W-029); counted from when the wall goes away
+		Damage = 0,
+		WindUp = 0.3, -- PLACEHOLDER
+		Duration = 5,
+		Distance = 7,
+		Width = 14,
+		Height = 10,
+		Thickness = 2,
+		TouchRange = 0.5,
+		EffectEvery = 1,
+	},
+	-- Hurricane + Rain (copied from Downpour).
+	HurricaneRain = {
+		DisplayName = "Hurricane Rain",
+		ShopDesc = "Storm water rains down on the spot you aim at after a warning. Adds Soaked and knockback.",
+		Icon = "🌀",
+		Category = "Attack",
+		Form = "Rain",
+		Source = "BothHands", -- both arms raised to the cloud, then swept down (CastPose "Downpour")
+		Element = "Hurricane",
+		Effect = "Knockback",
+		ExtraEffects = { "Soaked" },
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		Damage = 2, -- per heavy drop, + Soaked. PLACEHOLDER
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Range = 75,
+		Warning = 0.7,
+		Radius = 9,
+		Drops = 18, -- heavy bursts of rain
+		DropGap = 0.06,
+		FallTime = 0.25,
+		DropRadius = 3,
+		MaxHitsEach = 4,
+		Knockback = { Push = 4, Up = 0, Ragdoll = 0, Tumble = "Spin", PushTime = 0.08 },
+		Reaction = "Soaked",
+	},
+	-- Hurricane + Hook (copied from WaterWhip).
+	HurricaneHook = {
+		DisplayName = "Hurricane Hook",
+		ShopDesc = "A whip of storm water grabs your target and pulls them to you. Adds Soaked and knockback.",
+		Icon = "🌀",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Pose = "Hook",
+		Element = "Hurricane",
+		Effect = "Knockback",
+		ExtraEffects = { "Soaked" },
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.25, -- PLACEHOLDER
+		Damage = 6, -- PLACEHOLDER
+		Speed = 140,
+		Range = 60,
+		HitRadius = 1.6,
+		Pull = { StopAt = 5 },
+		Knockback = { Push = 75, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.4 },
+		Reaction = "Soaked",
+	},
+	-- Hurricane + Dash (copied from WaveRide).
+	HurricaneDash = {
+		DisplayName = "Hurricane Dash",
+		ShopDesc = "Zip forward in a rush of storm water, hitting anyone in your path. Adds Soaked and knockback.",
+		Icon = "🌀",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "Dash",
+		Element = "Hurricane",
+		Effect = "Knockback",
+		ExtraEffects = { "Soaked" },
+		Cooldown = 7, -- PLACEHOLDER (W-029)
+		Damage = 10, -- + Soaked. PLACEHOLDER
+		WindUp = 0.2, -- PLACEHOLDER (W-037)
+		Distance = 26,
+		DashTime = 0.28,
+		HitRadius = 4,
+		Knockback = { Push = 50, Up = 25, Ragdoll = 1.25, Tumble = "Spin", PushTime = 0 },
+		Reaction = "Soaked",
+	},
+	-- Smoke + Bolt (copied from AirBlast).
+	SmokeBolt = {
+		DisplayName = "Smoke Bolt",
+		ShopDesc = "Fire a fast bolt of thick smoke. Adds Blind.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Element = "Smoke",
+		Effect = "Blind",
+		Cooldown = 6, -- PLACEHOLDER (W-029)
+		Damage = 10, -- PLACEHOLDER
+		WindUp = 0.3, -- charge time: seconds from the key to the release; a hit during it cancels the cast (W-037). PLACEHOLDER
+		Speed = 165, -- studs/s
+		Range = 170,
+		HitRadius = 2.2,
+		Knockback = { Push = 50, Up = 22, Ragdoll = 1.25, Tumble = "Spin", PushTime = 0 }, -- x Knockback effect
+		Reaction = "Flinch",
+	},
+	-- Smoke + Slam (copied from CycloneSlam).
+	SmokeSlam = {
+		DisplayName = "Smoke Slam",
+		ShopDesc = "Slam the ground and blast thick smoke all around you. Adds Blind.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "Slam",
+		Source = "Ground",
+		Element = "Smoke",
+		Effect = "Blind",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		Damage = 13, -- PLACEHOLDER
+		WindUp = 0.5, -- charge time: seconds from the key to the release; a hit during it cancels the cast (W-037). PLACEHOLDER
+		HopSpeed = 38,
+		Radius = 18,
+		Knockback = { Push = 55, Up = 45, Ragdoll = 1.75, Tumble = "Spin", PushTime = 0 }, -- x Knockback effect
+		Reaction = "Flinch",
+		EdgeForce = 0.5,
+	},
+	-- Smoke + Beam (copied from JetStream).
+	SmokeBeam = {
+		DisplayName = "Smoke Beam",
+		ShopDesc = "Fire a beam of thick smoke, held for a moment. Adds Blind.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "Beam",
+		Source = "BothHands",
+		Pose = "Beam",
+		Element = "Smoke",
+		Effect = "Blind",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		Damage = 3, -- per tick, + Knockback. PLACEHOLDER
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		BeamTime = 1.5, -- seconds the beam fires
+		Ticks = 6, -- hits spread over BeamTime
+		Range = 60,
+		Radius = 1.4,
+		Knockback = { Push = 18, Up = 2, Ragdoll = 0, Tumble = "Spin", PushTime = 0.12 },
+		Reaction = "Flinch",
+	},
+	-- Smoke + Orb (copied from WindOrb).
+	SmokeOrb = {
+		DisplayName = "Smoke Orb",
+		ShopDesc = "Throw a slow, big ball of thick smoke that explodes where it hits. Adds Blind.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Pose = "Orb",
+		Element = "Smoke",
+		Effect = "Blind",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER
+		Damage = 6, -- once, when it catches you. PLACEHOLDER
+		Speed = 28, -- slow: a small tornado drifting across the ground
+		Range = 50,
+		HitRadius = 2.6, -- (only walls and the ground stop it)
+		-- catches everyone it touches and carries them along, W-040: limp (ragdolled) and spinning round the funnel
+		Carry = { Radius = 4.5, Pull = 6, Lift = 6, Orbit = 2.5, Spin = 14, Rise = 5 },
+		Knockback = { Push = 40, Up = 30, Ragdoll = 1, Tumble = "Spin", PushTime = 0 }, -- thrown out at the end
+		Reaction = "Flinch",
+	},
+	-- Smoke + Wall (copied from WindWall).
+	SmokeWall = {
+		DisplayName = "Smoke Wall",
+		ShopDesc = "Raise a wall of thick smoke that stops spells and players. Adds Blind.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "Wall",
+		Source = "Ground",
+		Advance = { Speed = 16, Time = 1.2, Shove = 1.5, Up = 6, Damage = 6 }, -- W-039: slides forward, shoving people; W-040: hurts whoever it hits (once per cast). PLACEHOLDER (Q-W41)
+		Crash = { Fall = 0.35, Reach = 9, Damage = 10, Push = 45, Up = 25, Ragdoll = 1, Tumble = "Flip" }, -- W-040: at the end it rears up and falls forward onto whoever is in front. PLACEHOLDER
+		Pose = "Wall",
+		Element = "Smoke",
+		Effect = "Blind",
+		Solid = false, -- a wall of wind: no solid part
+		Repel = { Push = 45, Up = 10, PushTime = 0.25 }, -- pushes away anyone who comes near it
+		Bend = 55, -- degrees an enemy projectile is bent aside when it flies through
+		Cooldown = 8, -- PLACEHOLDER (W-029); counted from when the wall goes away
+		Damage = 0,
+		WindUp = 0.3, -- PLACEHOLDER
+		Duration = 4,
+		Distance = 7,
+		Width = 14,
+		Height = 9,
+		Thickness = 2,
+		TouchRange = 1.5,
+		EffectEvery = 0.4,
+	},
+	-- Smoke + Rain (copied from Downdraft).
+	SmokeRain = {
+		DisplayName = "Smoke Rain",
+		ShopDesc = "Thick smoke rains down on the spot you aim at after a warning. Adds Blind.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "Rain",
+		Source = "BothHands", -- both palms raised, then pressed down hard (CastPose "Downdraft")
+		Element = "Smoke",
+		Effect = "Blind",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		Damage = 6, -- per column. PLACEHOLDER
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		Range = 70,
+		Warning = 0.75,
+		Radius = 9,
+		Drops = 5, -- columns of air
+		DropGap = 0.14,
+		FallTime = 0.18,
+		DropRadius = 4.5,
+		MaxHitsEach = 1, -- once flat, the down-shield covers the body anyway
+		Knockback = { Push = 4, Up = -45, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 }, -- slammed flat. PLACEHOLDER
+		Reaction = "Flinch",
+	},
+	-- Smoke + Hook (copied from GaleLasso).
+	SmokeHook = {
+		DisplayName = "Smoke Hook",
+		ShopDesc = "A whip of thick smoke grabs your target and pulls them to you. Adds Blind.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Pose = "Hook",
+		Element = "Smoke",
+		Effect = "Blind",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.25, -- charge time: seconds from the key to the release; a hit during it cancels the cast (W-037). PLACEHOLDER
+		Damage = 5, -- PLACEHOLDER
+		Speed = 140,
+		Range = 60,
+		HitRadius = 1.6,
+		Pull = { StopAt = 5 }, -- pulled until this many studs in front of the caster
+		Knockback = { Push = 110, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.3 }, -- pull speed; stays standing
+		Reaction = "Flinch",
+	},
+	-- Smoke + Dash (copied from GaleDash).
+	SmokeDash = {
+		DisplayName = "Smoke Dash",
+		ShopDesc = "Zip forward in a rush of thick smoke, hitting anyone in your path. Adds Blind.",
+		Icon = "💨",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "Dash",
+		Element = "Smoke",
+		Effect = "Blind",
+		Cooldown = 7, -- PLACEHOLDER (W-029)
+		Damage = 9, -- + Knockback. PLACEHOLDER
+		WindUp = 0.2, -- PLACEHOLDER (W-037)
+		Distance = 26,
+		DashTime = 0.28,
+		HitRadius = 4,
+		Knockback = { Push = 55, Up = 30, Ragdoll = 1.25, Tumble = "Spin", PushTime = 0 },
+		Reaction = "Flinch",
+	},
+	-- Aurora + Bolt (copied from AirBlast).
+	AuroraBolt = {
+		DisplayName = "Aurora Bolt",
+		ShopDesc = "Fire a fast bolt of glowing aurora light. Every hit makes you run faster.",
+		Icon = "🌌",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Element = "Aurora",
+		Effect = "Speed",
+		Cooldown = 6, -- PLACEHOLDER (W-029)
+		Damage = 10, -- PLACEHOLDER
+		WindUp = 0.3, -- charge time: seconds from the key to the release; a hit during it cancels the cast (W-037). PLACEHOLDER
+		Speed = 165, -- studs/s
+		Range = 170,
+		HitRadius = 2.2,
+		Knockback = { Push = 50, Up = 22, Ragdoll = 1.25, Tumble = "Spin", PushTime = 0 }, -- x Knockback effect
+		Reaction = "Flinch",
+	},
+	-- Aurora + Slam (copied from CycloneSlam).
+	AuroraSlam = {
+		DisplayName = "Aurora Slam",
+		ShopDesc = "Slam the ground and blast glowing aurora light all around you. Every hit makes you run faster.",
+		Icon = "🌌",
+		Category = "Attack",
+		Form = "Slam",
+		Source = "Ground",
+		Element = "Aurora",
+		Effect = "Speed",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		Damage = 13, -- PLACEHOLDER
+		WindUp = 0.5, -- charge time: seconds from the key to the release; a hit during it cancels the cast (W-037). PLACEHOLDER
+		HopSpeed = 38,
+		Radius = 18,
+		Knockback = { Push = 55, Up = 45, Ragdoll = 1.75, Tumble = "Spin", PushTime = 0 }, -- x Knockback effect
+		Reaction = "Flinch",
+		EdgeForce = 0.5,
+	},
+	-- Aurora + Beam (copied from JetStream).
+	AuroraBeam = {
+		DisplayName = "Aurora Beam",
+		ShopDesc = "Fire a beam of glowing aurora light, held for a moment. Every hit makes you run faster.",
+		Icon = "🌌",
+		Category = "Attack",
+		Form = "Beam",
+		Source = "BothHands",
+		Pose = "Beam",
+		Element = "Aurora",
+		Effect = "Speed",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		Damage = 3, -- per tick, + Knockback. PLACEHOLDER
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		BeamTime = 1.5, -- seconds the beam fires
+		Ticks = 6, -- hits spread over BeamTime
+		Range = 60,
+		Radius = 1.4,
+		Knockback = { Push = 18, Up = 2, Ragdoll = 0, Tumble = "Spin", PushTime = 0.12 },
+		Reaction = "Flinch",
+	},
+	-- Aurora + Orb (copied from WindOrb).
+	AuroraOrb = {
+		DisplayName = "Aurora Orb",
+		ShopDesc = "Throw a slow, big ball of glowing aurora light that explodes where it hits. Every hit makes you run faster.",
+		Icon = "🌌",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Pose = "Orb",
+		Element = "Aurora",
+		Effect = "Speed",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.45, -- PLACEHOLDER
+		Damage = 6, -- once, when it catches you. PLACEHOLDER
+		Speed = 28, -- slow: a small tornado drifting across the ground
+		Range = 50,
+		HitRadius = 2.6, -- (only walls and the ground stop it)
+		-- catches everyone it touches and carries them along, W-040: limp (ragdolled) and spinning round the funnel
+		Carry = { Radius = 4.5, Pull = 6, Lift = 6, Orbit = 2.5, Spin = 14, Rise = 5 },
+		Knockback = { Push = 40, Up = 30, Ragdoll = 1, Tumble = "Spin", PushTime = 0 }, -- thrown out at the end
+		Reaction = "Flinch",
+	},
+	-- Aurora + Wall (copied from WindWall).
+	AuroraWall = {
+		DisplayName = "Aurora Wall",
+		ShopDesc = "Raise a wall of glowing aurora light that stops spells and players. Every hit makes you run faster.",
+		Icon = "🌌",
+		Category = "Attack",
+		Form = "Wall",
+		Source = "Ground",
+		Advance = { Speed = 16, Time = 1.2, Shove = 1.5, Up = 6, Damage = 6 }, -- W-039: slides forward, shoving people; W-040: hurts whoever it hits (once per cast). PLACEHOLDER (Q-W41)
+		Crash = { Fall = 0.35, Reach = 9, Damage = 10, Push = 45, Up = 25, Ragdoll = 1, Tumble = "Flip" }, -- W-040: at the end it rears up and falls forward onto whoever is in front. PLACEHOLDER
+		Pose = "Wall",
+		Element = "Aurora",
+		Effect = "Speed",
+		Solid = false, -- a wall of wind: no solid part
+		Repel = { Push = 45, Up = 10, PushTime = 0.25 }, -- pushes away anyone who comes near it
+		Bend = 55, -- degrees an enemy projectile is bent aside when it flies through
+		Cooldown = 8, -- PLACEHOLDER (W-029); counted from when the wall goes away
+		Damage = 0,
+		WindUp = 0.3, -- PLACEHOLDER
+		Duration = 4,
+		Distance = 7,
+		Width = 14,
+		Height = 9,
+		Thickness = 2,
+		TouchEffects = {}, -- (Speed is for the caster: nobody touching it gets it)
+		TouchRange = 1.5,
+		EffectEvery = 0.4,
+	},
+	-- Aurora + Rain (copied from Downdraft).
+	AuroraRain = {
+		DisplayName = "Aurora Rain",
+		ShopDesc = "Glowing aurora light rains down on the spot you aim at after a warning. Every hit makes you run faster.",
+		Icon = "🌌",
+		Category = "Attack",
+		Form = "Rain",
+		Source = "BothHands", -- both palms raised, then pressed down hard (CastPose "Downdraft")
+		Element = "Aurora",
+		Effect = "Speed",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		Damage = 6, -- per column. PLACEHOLDER
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		Range = 70,
+		Warning = 0.75,
+		Radius = 9,
+		Drops = 5, -- columns of air
+		DropGap = 0.14,
+		FallTime = 0.18,
+		DropRadius = 4.5,
+		MaxHitsEach = 1, -- once flat, the down-shield covers the body anyway
+		Knockback = { Push = 4, Up = -45, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 }, -- slammed flat. PLACEHOLDER
+		Reaction = "Flinch",
+	},
+	-- Aurora + Hook (copied from GaleLasso).
+	AuroraHook = {
+		DisplayName = "Aurora Hook",
+		ShopDesc = "A whip of glowing aurora light grabs your target and pulls them to you. Every hit makes you run faster.",
+		Icon = "🌌",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Pose = "Hook",
+		Element = "Aurora",
+		Effect = "Speed",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.25, -- charge time: seconds from the key to the release; a hit during it cancels the cast (W-037). PLACEHOLDER
+		Damage = 5, -- PLACEHOLDER
+		Speed = 140,
+		Range = 60,
+		HitRadius = 1.6,
+		Pull = { StopAt = 5 }, -- pulled until this many studs in front of the caster
+		Knockback = { Push = 110, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.3 }, -- pull speed; stays standing
+		Reaction = "Flinch",
+	},
+	-- Aurora + Dash (copied from GaleDash).
+	AuroraDash = {
+		DisplayName = "Aurora Dash",
+		ShopDesc = "Zip forward in a rush of glowing aurora light, hitting anyone in your path. Every hit makes you run faster.",
+		Icon = "🌌",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "Dash",
+		Element = "Aurora",
+		Effect = "Speed",
+		Cooldown = 7, -- PLACEHOLDER (W-029)
+		Damage = 9, -- + Knockback. PLACEHOLDER
+		WindUp = 0.2, -- PLACEHOLDER (W-037)
+		Distance = 26,
+		DashTime = 0.28,
+		HitRadius = 4,
+		Knockback = { Push = 55, Up = 30, Ragdoll = 1.25, Tumble = "Spin", PushTime = 0 },
+		Reaction = "Flinch",
+	},
+	-- ===== Epic batch 14 (2026-12-13): the last six two-Element mix families: Mud (Earth + Water), Sinkhole (Earth +
+	-- Shadow), Crystal (Earth + Light), Ink (Shadow + Water), Healing Spring (Light + Water), Eclipse (Light + Shadow).
+	-- Each spell copies the Element spell of its move (Mud / Ink / Healing Spring: Water, Orb from Boulder Roll / Dark Orb /
+	-- Star Orb; Sinkhole / Crystal: Earth; Eclipse: Shadow) and takes the family's effect from its Rare. Every number
+	-- PLACEHOLDER. =====
+	-- Mud + Bolt (copied from WaterBullet).
+	MudBolt = {
+		DisplayName = "Mud Bolt",
+		ShopDesc = "Fire a fast bolt of sticky mud. Slows a lot and adds Soaked.",
+		Icon = "🟤",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Element = "Mud",
+		Effect = "StrongSlow",
+		ExtraEffects = { "Soaked" },
+		Cooldown = 5, -- PLACEHOLDER (W-029)
+		Damage = 10, -- PLACEHOLDER
+		WindUp = 0.3, -- charge time: seconds from the key to the release; a hit during it cancels the cast (W-037). PLACEHOLDER
+		Speed = 160,
+		Range = 170,
+		HitRadius = 2.2,
+		Knockback = { Push = 35, Up = 3, Ragdoll = 0, Tumble = "Spin", PushTime = 0.2 }, -- a shove, stays up
+		Reaction = "Soaked",
+	},
+	-- Mud + Slam (copied from WaveSlam).
+	MudSlam = {
+		DisplayName = "Mud Slam",
+		ShopDesc = "Slam the ground and blast sticky mud all around you. Slows a lot and adds Soaked.",
+		Icon = "🟤",
+		Category = "Attack",
+		Form = "Slam",
+		Source = "Ground",
+		Element = "Mud",
+		Effect = "StrongSlow",
+		ExtraEffects = { "Soaked" },
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		Damage = 11, -- PLACEHOLDER
+		WindUp = 0.5, -- PLACEHOLDER
+		HopSpeed = 38,
+		Radius = 17,
+		Knockback = { Push = 60, Up = 35, Ragdoll = 1.5, Tumble = "Spin", PushTime = 0 },
+		Reaction = "Soaked",
+		EdgeForce = 0.5,
+	},
+	-- Mud + Beam (copied from WaterJet).
+	MudBeam = {
+		DisplayName = "Mud Beam",
+		ShopDesc = "Fire a beam of sticky mud, held for a moment. Slows a lot and adds Soaked.",
+		Icon = "🟤",
+		Category = "Attack",
+		Form = "Beam",
+		Source = "BothHands",
+		Pose = "Beam",
+		Element = "Mud",
+		Effect = "StrongSlow",
+		ExtraEffects = { "Soaked" },
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		Damage = 3, -- per tick,. PLACEHOLDER
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		BeamTime = 1.5, -- seconds the beam fires
+		Ticks = 6, -- hits spread over BeamTime
+		Range = 60,
+		Radius = 1.4,
+		Knockback = { Push = 22, Up = 2, Ragdoll = 0, Tumble = "Spin", PushTime = 0.12 },
+		Reaction = "Soaked",
+	},
+	-- Mud + Orb (copied from BoulderRoll).
+	MudOrb = {
+		DisplayName = "Mud Orb",
+		ShopDesc = "Throw a slow, big ball of sticky mud that explodes where it hits. Slows a lot and adds Soaked.",
+		Icon = "🟤",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "BothHands",
+		Pose = "Orb",
+		Element = "Mud",
+		Effect = "StrongSlow",
+		ExtraEffects = { "Soaked" },
+		Roll = true, -- rolls along the ground instead of flying (its name). PLACEHOLDER (Q-W43)
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		Damage = 13, -- at the centre of the blast,. PLACEHOLDER
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Speed = 45,
+		Range = 110,
+		HitRadius = 2.6,
+		Explode = { Radius = 10, EdgeForce = 0.45 },
+		Knockback = { Push = 55, Up = 35, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Soaked",
+	},
+	-- Mud + Wall (copied from Waterfall).
+	MudWall = {
+		DisplayName = "Mud Wall",
+		ShopDesc = "Raise a wall of sticky mud that stops spells and players. Slows a lot and adds Soaked.",
+		Icon = "🟤",
+		Category = "Attack",
+		Form = "Wall",
+		Source = "Ground",
+		Advance = { Speed = 16, Time = 1.2, Shove = 1.5, Up = 6, Damage = 6 }, -- W-039: slides forward, shoving people; W-040: hurts whoever it hits (once per cast). PLACEHOLDER (Q-W41)
+		Crash = { Fall = 0.35, Reach = 9, Damage = 10, Push = 45, Up = 25, Ragdoll = 1, Tumble = "Flip" }, -- W-040: at the end it rears up and falls forward onto whoever is in front. PLACEHOLDER
+		Pose = "Wall",
+		Element = "Mud",
+		Effect = "StrongSlow",
+		ExtraEffects = { "Soaked" },
+		Solid = false, -- you can walk through it...
+		TouchEffects = { "Soaked", "Slow" }, -- ...but get Soaked and slowed
+		Douse = true, -- puts out Fire projectiles flying through it
+		Cooldown = 9, -- PLACEHOLDER (W-029); counted from when the wall goes away
+		Damage = 0,
+		WindUp = 0.3, -- PLACEHOLDER
+		Duration = 5,
+		Distance = 7,
+		Width = 14,
+		Height = 10,
+		Thickness = 2,
+		TouchRange = 0.5,
+		EffectEvery = 1,
+	},
+	-- Mud + Rain (copied from Downpour).
+	MudRain = {
+		DisplayName = "Mud Rain",
+		ShopDesc = "Sticky mud rains down on the spot you aim at after a warning. Slows a lot and adds Soaked.",
+		Icon = "🟤",
+		Category = "Attack",
+		Form = "Rain",
+		Source = "BothHands", -- both arms raised to the cloud, then swept down (CastPose "Downpour")
+		Element = "Mud",
+		Effect = "StrongSlow",
+		ExtraEffects = { "Soaked" },
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		Damage = 2, -- per heavy drop,. PLACEHOLDER
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Range = 75,
+		Warning = 0.7,
+		Radius = 9,
+		Drops = 18, -- heavy bursts of rain
+		DropGap = 0.06,
+		FallTime = 0.25,
+		DropRadius = 3,
+		MaxHitsEach = 4,
+		Knockback = { Push = 4, Up = 0, Ragdoll = 0, Tumble = "Spin", PushTime = 0.08 },
+		Reaction = "Soaked",
+	},
+	-- Mud + Dash (copied from WaveRide).
+	MudDash = {
+		DisplayName = "Mud Dash",
+		ShopDesc = "Zip forward in a rush of sticky mud, hitting anyone in your path. Slows a lot and adds Soaked.",
+		Icon = "🟤",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "Dash",
+		Element = "Mud",
+		Effect = "StrongSlow",
+		ExtraEffects = { "Soaked" },
+		Cooldown = 7, -- PLACEHOLDER (W-029)
+		Damage = 10, --. PLACEHOLDER
+		WindUp = 0.2, -- PLACEHOLDER (W-037)
+		Distance = 26,
+		DashTime = 0.28,
+		HitRadius = 4,
+		Knockback = { Push = 50, Up = 25, Ragdoll = 1.25, Tumble = "Spin", PushTime = 0 },
+		Reaction = "Soaked",
+	},
+	-- Sinkhole + Bolt (copied from StoneBullet).
+	SinkholeBolt = {
+		DisplayName = "Sinkhole Bolt",
+		ShopDesc = "Fire a fast bolt of dark sinking earth. Roots your target in place.",
+		Icon = "🕳️",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Element = "Sinkhole",
+		Effect = "Root",
+		Cooldown = 7, -- PLACEHOLDER (W-029)
+		Damage = 11, -- PLACEHOLDER
+		WindUp = 0.35, -- charge time: seconds from the key to the release; a hit during it cancels the cast (W-037). PLACEHOLDER
+		Speed = 135, -- heavy: a little slower than a bolt
+		Range = 160,
+		HitRadius = 2.2,
+		Knockback = { Push = 30, Up = 10, Ragdoll = 1, Tumble = "Flip", PushTime = 0 }, -- effect
+		Reaction = "Flinch",
+	},
+	-- Sinkhole + Slam (copied from Earthquake).
+	SinkholeSlam = {
+		DisplayName = "Sinkhole Slam",
+		ShopDesc = "Slam the ground and blast dark sinking earth all around you. Roots your target in place.",
+		Icon = "🕳️",
+		Category = "Attack",
+		Form = "Slam",
+		Source = "Ground",
+		Element = "Sinkhole",
+		Effect = "Root",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		Damage = 12, -- PLACEHOLDER
+		WindUp = 0.5, -- PLACEHOLDER
+		HopSpeed = 38,
+		Radius = 17,
+		Knockback = { Push = 30, Up = 45, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Flinch",
+		EdgeForce = 0.5,
+	},
+	-- Sinkhole + Beam (copied from SpikeLine).
+	SinkholeBeam = {
+		DisplayName = "Sinkhole Beam",
+		ShopDesc = "Fire a beam of dark sinking earth, held for a moment. Roots your target in place.",
+		Icon = "🕳️",
+		Category = "Attack",
+		Form = "Beam",
+		Source = "RightHand", -- a Beam: its hit line starts at the hand. Ground once its hit check follows the floor
+		Pose = "Beam",
+		Element = "Sinkhole",
+		Effect = "Root",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		Damage = 3, -- per tick,. PLACEHOLDER
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		BeamTime = 1.5, -- seconds the beam fires
+		Ticks = 6, -- hits spread over BeamTime
+		Range = 60,
+		Radius = 1.4,
+		Knockback = { Push = 18, Up = 2, Ragdoll = 0, Tumble = "Flip", PushTime = 0.12 },
+		Reaction = "Flinch",
+		-- the beam is a line of stone spikes bursting out of the ground along it (look only)
+	},
+	-- Sinkhole + Orb (copied from BoulderRoll).
+	SinkholeOrb = {
+		DisplayName = "Sinkhole Orb",
+		ShopDesc = "Throw a slow, big ball of dark sinking earth that explodes where it hits. Roots your target in place.",
+		Icon = "🕳️",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "BothHands",
+		Pose = "Orb",
+		Element = "Sinkhole",
+		Effect = "Root",
+		Roll = true, -- rolls along the ground instead of flying (its name). PLACEHOLDER (Q-W43)
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		Damage = 13, -- at the centre of the blast,. PLACEHOLDER
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Speed = 45,
+		Range = 110,
+		HitRadius = 2.6,
+		Explode = { Radius = 10, EdgeForce = 0.45 },
+		Knockback = { Push = 55, Up = 35, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Flinch",
+	},
+	-- Sinkhole + Wall (copied from StoneWall).
+	SinkholeWall = {
+		DisplayName = "Sinkhole Wall",
+		ShopDesc = "Raise a wall of dark sinking earth that stops spells and players. Roots your target in place.",
+		Icon = "🕳️",
+		Category = "Attack",
+		Form = "Wall",
+		Source = "Ground",
+		Advance = { Speed = 16, Time = 1.2, Shove = 1.5, Up = 6, Damage = 6 }, -- W-039: slides forward, shoving people; W-040: hurts whoever it hits (once per cast). PLACEHOLDER (Q-W41)
+		Crash = { Fall = 0.35, Reach = 9, Damage = 10, Push = 45, Up = 25, Ragdoll = 1, Tumble = "Flip" }, -- W-040: at the end it rears up and falls forward onto whoever is in front. PLACEHOLDER
+		Pose = "Wall",
+		Element = "Sinkhole",
+		Effect = "Root",
+		RiseHit = true,
+		Cooldown = 9, -- PLACEHOLDER (W-029); counted from when the wall goes away
+		Damage = 6, -- only on the rise. PLACEHOLDER
+		WindUp = 0.35, -- PLACEHOLDER
+		Duration = 5,
+		Distance = 7,
+		Width = 14,
+		Height = 9,
+		Thickness = 2,
+		TouchRange = 1,
+		EffectEvery = 1,
+		Knockback = { Push = 20, Up = 20, Ragdoll = 1.2, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Flinch",
+	},
+	-- Sinkhole + Rain (copied from Rockfall).
+	SinkholeRain = {
+		DisplayName = "Sinkhole Rain",
+		ShopDesc = "Dark sinking earth rains down on the spot you aim at after a warning. Roots your target in place.",
+		Icon = "🕳️",
+		Category = "Attack",
+		Form = "Rain",
+		Source = "RightFist", -- the fist raised, then hammered down (CastPose "Rockfall")
+		Element = "Sinkhole",
+		Effect = "Root",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		Damage = 8, -- per rock,. PLACEHOLDER
+		WindUp = 0.55, -- PLACEHOLDER (W-037)
+		Range = 75,
+		Warning = 0.9,
+		Radius = 9,
+		Drops = 5, -- big rocks
+		DropGap = 0.2,
+		FallTime = 0.5,
+		DropRadius = 3.5,
+		MaxHitsEach = 1, -- Launch knocks you down: the down-shield covers the rest
+		Knockback = { Push = 20, Up = 10, Ragdoll = 1, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Flinch",
+	},
+	-- Sinkhole + Hook (copied from StoneFist).
+	SinkholeHook = {
+		DisplayName = "Sinkhole Hook",
+		ShopDesc = "A whip of dark sinking earth grabs your target and pulls them to you. Roots your target in place.",
+		Icon = "🕳️",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightFist",
+		Pose = "Hook",
+		Element = "Sinkhole",
+		Effect = "Root",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.25, -- charge time: seconds from the key to the release; a hit during it cancels the cast (W-037). PLACEHOLDER
+		Damage = 7, -- PLACEHOLDER
+		Speed = 140,
+		Range = 60,
+		HitRadius = 1.6,
+		Pull = { StopAt = 5 }, -- pulled until this many studs in front of the caster
+		Knockback = { Push = 75, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.4 }, -- pull speed; stays standing
+		Reaction = "Flinch",
+	},
+	-- Sinkhole + Dash (copied from Burrow).
+	SinkholeDash = {
+		DisplayName = "Sinkhole Dash",
+		ShopDesc = "Zip forward in a rush of dark sinking earth, hitting anyone in your path. Roots your target in place.",
+		Icon = "🕳️",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "Dash",
+		Element = "Sinkhole",
+		Effect = "Root",
+		-- Combo Spells twist: you go underground and pop up under the aimed spot, launching anyone there.
+		-- While underground you can't be hit. PLACEHOLDER numbers
+		Burrow = { Range = 40, Time = 0.7, Radius = 6 },
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		Damage = 12, --. PLACEHOLDER
+		WindUp = 0.25, -- PLACEHOLDER (W-037)
+		Distance = 0,
+		DashTime = 0.7,
+		HitRadius = 0,
+		Knockback = { Push = 15, Up = 30, Ragdoll = 1.25, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Flinch",
+	},
+	-- Crystal + Bolt (copied from StoneBullet).
+	CrystalBolt = {
+		DisplayName = "Crystal Bolt",
+		ShopDesc = "Fire a fast bolt of glowing crystal. Every hit heals you a little.",
+		Icon = "💎",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Element = "Crystal",
+		Effect = "Heal",
+		Cooldown = 7, -- PLACEHOLDER (W-029)
+		Damage = 11, -- PLACEHOLDER
+		WindUp = 0.35, -- charge time: seconds from the key to the release; a hit during it cancels the cast (W-037). PLACEHOLDER
+		Speed = 135, -- heavy: a little slower than a bolt
+		Range = 160,
+		HitRadius = 2.2,
+		Knockback = { Push = 30, Up = 10, Ragdoll = 1, Tumble = "Flip", PushTime = 0 }, -- effect
+		Reaction = "Flinch",
+	},
+	-- Crystal + Beam (copied from SpikeLine).
+	CrystalBeam = {
+		DisplayName = "Crystal Beam",
+		ShopDesc = "Fire a beam of glowing crystal, held for a moment. Every hit heals you a little.",
+		Icon = "💎",
+		Category = "Attack",
+		Form = "Beam",
+		Source = "RightHand", -- a Beam: its hit line starts at the hand. Ground once its hit check follows the floor
+		Pose = "Beam",
+		Element = "Crystal",
+		Effect = "Heal",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		Damage = 3, -- per tick,. PLACEHOLDER
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		BeamTime = 1.5, -- seconds the beam fires
+		Ticks = 6, -- hits spread over BeamTime
+		Range = 60,
+		Radius = 1.4,
+		Knockback = { Push = 18, Up = 2, Ragdoll = 0, Tumble = "Flip", PushTime = 0.12 },
+		Reaction = "Flinch",
+		-- the beam is a line of stone spikes bursting out of the ground along it (look only)
+	},
+	-- Crystal + Orb (copied from BoulderRoll).
+	CrystalOrb = {
+		DisplayName = "Crystal Orb",
+		ShopDesc = "Throw a slow, big ball of glowing crystal that explodes where it hits. Every hit heals you a little.",
+		Icon = "💎",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "BothHands",
+		Pose = "Orb",
+		Element = "Crystal",
+		Effect = "Heal",
+		Roll = true, -- rolls along the ground instead of flying (its name). PLACEHOLDER (Q-W43)
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		Damage = 13, -- at the centre of the blast,. PLACEHOLDER
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Speed = 45,
+		Range = 110,
+		HitRadius = 2.6,
+		Explode = { Radius = 10, EdgeForce = 0.45 },
+		Knockback = { Push = 55, Up = 35, Ragdoll = 1.5, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Flinch",
+	},
+	-- Crystal + Wall (copied from StoneWall).
+	CrystalWall = {
+		DisplayName = "Crystal Wall",
+		ShopDesc = "Raise a wall of glowing crystal that stops spells and players. Every hit heals you a little.",
+		Icon = "💎",
+		Category = "Attack",
+		Form = "Wall",
+		Source = "Ground",
+		Advance = { Speed = 16, Time = 1.2, Shove = 1.5, Up = 6, Damage = 6 }, -- W-039: slides forward, shoving people; W-040: hurts whoever it hits (once per cast). PLACEHOLDER (Q-W41)
+		Crash = { Fall = 0.35, Reach = 9, Damage = 10, Push = 45, Up = 25, Ragdoll = 1, Tumble = "Flip" }, -- W-040: at the end it rears up and falls forward onto whoever is in front. PLACEHOLDER
+		Pose = "Wall",
+		Element = "Crystal",
+		Effect = "Heal",
+		RiseHit = true,
+		Cooldown = 9, -- PLACEHOLDER (W-029); counted from when the wall goes away
+		Damage = 6, -- only on the rise. PLACEHOLDER
+		WindUp = 0.35, -- PLACEHOLDER
+		Duration = 5,
+		Distance = 7,
+		Width = 14,
+		Height = 9,
+		Thickness = 2,
+		TouchEffects = {}, -- (Heal is for the caster: touching gives nothing)
+		TouchRange = 0,
+		EffectEvery = 1,
+		Knockback = { Push = 20, Up = 20, Ragdoll = 1.2, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Flinch",
+	},
+	-- Crystal + Rain (copied from Rockfall).
+	CrystalRain = {
+		DisplayName = "Crystal Rain",
+		ShopDesc = "Glowing crystal rains down on the spot you aim at after a warning. Every hit heals you a little.",
+		Icon = "💎",
+		Category = "Attack",
+		Form = "Rain",
+		Source = "RightFist", -- the fist raised, then hammered down (CastPose "Rockfall")
+		Element = "Crystal",
+		Effect = "Heal",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		Damage = 8, -- per rock,. PLACEHOLDER
+		WindUp = 0.55, -- PLACEHOLDER (W-037)
+		Range = 75,
+		Warning = 0.9,
+		Radius = 9,
+		Drops = 5, -- big rocks
+		DropGap = 0.2,
+		FallTime = 0.5,
+		DropRadius = 3.5,
+		MaxHitsEach = 1, -- Launch knocks you down: the down-shield covers the rest
+		Knockback = { Push = 20, Up = 10, Ragdoll = 1, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Flinch",
+	},
+	-- Crystal + Hook (copied from StoneFist).
+	CrystalHook = {
+		DisplayName = "Crystal Hook",
+		ShopDesc = "A whip of glowing crystal grabs your target and pulls them to you. Every hit heals you a little.",
+		Icon = "💎",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightFist",
+		Pose = "Hook",
+		Element = "Crystal",
+		Effect = "Heal",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.25, -- charge time: seconds from the key to the release; a hit during it cancels the cast (W-037). PLACEHOLDER
+		Damage = 7, -- PLACEHOLDER
+		Speed = 140,
+		Range = 60,
+		HitRadius = 1.6,
+		Pull = { StopAt = 5 }, -- pulled until this many studs in front of the caster
+		Knockback = { Push = 75, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.4 }, -- pull speed; stays standing
+		Reaction = "Flinch",
+	},
+	-- Crystal + Dash (copied from Burrow).
+	CrystalDash = {
+		DisplayName = "Crystal Dash",
+		ShopDesc = "Zip forward in a rush of glowing crystal, hitting anyone in your path. Every hit heals you a little.",
+		Icon = "💎",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "Dash",
+		Element = "Crystal",
+		Effect = "Heal",
+		-- Combo Spells twist: you go underground and pop up under the aimed spot, launching anyone there.
+		-- While underground you can't be hit. PLACEHOLDER numbers
+		Burrow = { Range = 40, Time = 0.7, Radius = 6 },
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		Damage = 12, --. PLACEHOLDER
+		WindUp = 0.25, -- PLACEHOLDER (W-037)
+		Distance = 0,
+		DashTime = 0.7,
+		HitRadius = 0,
+		Knockback = { Push = 15, Up = 30, Ragdoll = 1.25, Tumble = "Flip", PushTime = 0 },
+		Reaction = "Flinch",
+	},
+	-- Ink + Bolt (copied from WaterBullet).
+	InkBolt = {
+		DisplayName = "Ink Bolt",
+		ShopDesc = "Fire a fast bolt of black ink. Adds Blind and Slow.",
+		Icon = "🖋️",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Element = "Ink",
+		Effect = "Blind",
+		ExtraEffects = { "Slow" },
+		Cooldown = 5, -- PLACEHOLDER (W-029)
+		Damage = 10, -- PLACEHOLDER
+		WindUp = 0.3, -- charge time: seconds from the key to the release; a hit during it cancels the cast (W-037). PLACEHOLDER
+		Speed = 160,
+		Range = 170,
+		HitRadius = 2.2,
+		Knockback = { Push = 35, Up = 3, Ragdoll = 0, Tumble = "Spin", PushTime = 0.2 }, -- a shove, stays up
+		Reaction = "Stagger",
+	},
+	-- Ink + Slam (copied from WaveSlam).
+	InkSlam = {
+		DisplayName = "Ink Slam",
+		ShopDesc = "Slam the ground and blast black ink all around you. Adds Blind and Slow.",
+		Icon = "🖋️",
+		Category = "Attack",
+		Form = "Slam",
+		Source = "Ground",
+		Element = "Ink",
+		Effect = "Blind",
+		ExtraEffects = { "Slow" },
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		Damage = 11, -- PLACEHOLDER
+		WindUp = 0.5, -- PLACEHOLDER
+		HopSpeed = 38,
+		Radius = 17,
+		Knockback = { Push = 60, Up = 35, Ragdoll = 1.5, Tumble = "Spin", PushTime = 0 },
+		Reaction = "Stagger",
+		EdgeForce = 0.5,
+	},
+	-- Ink + Beam (copied from WaterJet).
+	InkBeam = {
+		DisplayName = "Ink Beam",
+		ShopDesc = "Fire a beam of black ink, held for a moment. Adds Blind and Slow.",
+		Icon = "🖋️",
+		Category = "Attack",
+		Form = "Beam",
+		Source = "BothHands",
+		Pose = "Beam",
+		Element = "Ink",
+		Effect = "Blind",
+		ExtraEffects = { "Slow" },
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		Damage = 3, -- per tick,. PLACEHOLDER
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		BeamTime = 1.5, -- seconds the beam fires
+		Ticks = 6, -- hits spread over BeamTime
+		Range = 60,
+		Radius = 1.4,
+		Knockback = { Push = 22, Up = 2, Ragdoll = 0, Tumble = "Spin", PushTime = 0.12 },
+		Reaction = "Stagger",
+	},
+	-- Ink + Orb (copied from DarkOrb).
+	InkOrb = {
+		DisplayName = "Ink Orb",
+		ShopDesc = "Throw a slow, big ball of black ink that explodes where it hits. Adds Blind and Slow.",
+		Icon = "🖋️",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Pose = "Orb",
+		Element = "Ink",
+		Effect = "Blind",
+		ExtraEffects = { "Slow" },
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		Damage = 12, -- at the centre of the blast,. PLACEHOLDER
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Speed = 45,
+		Range = 110,
+		HitRadius = 2.6,
+		Explode = { Radius = 10, EdgeForce = 0.45 },
+		Knockback = { Push = 55, Up = 35, Ragdoll = 1.5, Tumble = "Blast", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- Ink + Wall (copied from Waterfall).
+	InkWall = {
+		DisplayName = "Ink Wall",
+		ShopDesc = "Raise a wall of black ink that stops spells and players. Adds Blind and Slow.",
+		Icon = "🖋️",
+		Category = "Attack",
+		Form = "Wall",
+		Source = "Ground",
+		Advance = { Speed = 16, Time = 1.2, Shove = 1.5, Up = 6, Damage = 6 }, -- W-039: slides forward, shoving people; W-040: hurts whoever it hits (once per cast). PLACEHOLDER (Q-W41)
+		Crash = { Fall = 0.35, Reach = 9, Damage = 10, Push = 45, Up = 25, Ragdoll = 1, Tumble = "Flip" }, -- W-040: at the end it rears up and falls forward onto whoever is in front. PLACEHOLDER
+		Pose = "Wall",
+		Element = "Ink",
+		Effect = "Blind",
+		ExtraEffects = { "Slow" },
+		Solid = false, -- you can walk through it...
+		TouchEffects = { "Blind", "Slow" }, -- ...but get blinded and slowed in the ink
+		Douse = true, -- puts out Fire projectiles flying through it
+		Cooldown = 9, -- PLACEHOLDER (W-029); counted from when the wall goes away
+		Damage = 0,
+		WindUp = 0.3, -- PLACEHOLDER
+		Duration = 5,
+		Distance = 7,
+		Width = 14,
+		Height = 10,
+		Thickness = 2,
+		TouchRange = 0.5,
+		EffectEvery = 1,
+	},
+	-- Ink + Rain (copied from Downpour).
+	InkRain = {
+		DisplayName = "Ink Rain",
+		ShopDesc = "Black ink rains down on the spot you aim at after a warning. Adds Blind and Slow.",
+		Icon = "🖋️",
+		Category = "Attack",
+		Form = "Rain",
+		Source = "BothHands", -- both arms raised to the cloud, then swept down (CastPose "Downpour")
+		Element = "Ink",
+		Effect = "Blind",
+		ExtraEffects = { "Slow" },
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		Damage = 2, -- per heavy drop,. PLACEHOLDER
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Range = 75,
+		Warning = 0.7,
+		Radius = 9,
+		Drops = 18, -- heavy bursts of rain
+		DropGap = 0.06,
+		FallTime = 0.25,
+		DropRadius = 3,
+		MaxHitsEach = 4,
+		Knockback = { Push = 4, Up = 0, Ragdoll = 0, Tumble = "Spin", PushTime = 0.08 },
+		Reaction = "Stagger",
+	},
+	-- Ink + Hook (copied from WaterWhip).
+	InkHook = {
+		DisplayName = "Ink Hook",
+		ShopDesc = "A whip of black ink grabs your target and pulls them to you. Adds Blind and Slow.",
+		Icon = "🖋️",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Pose = "Hook",
+		Element = "Ink",
+		Effect = "Blind",
+		ExtraEffects = { "Slow" },
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.25, -- PLACEHOLDER
+		Damage = 6, -- PLACEHOLDER
+		Speed = 140,
+		Range = 60,
+		HitRadius = 1.6,
+		Pull = { StopAt = 5 },
+		Knockback = { Push = 75, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.4 },
+		Reaction = "Stagger",
+	},
+	-- Ink + Dash (copied from WaveRide).
+	InkDash = {
+		DisplayName = "Ink Dash",
+		ShopDesc = "Zip forward in a rush of black ink, hitting anyone in your path. Adds Blind and Slow.",
+		Icon = "🖋️",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "Dash",
+		Element = "Ink",
+		Effect = "Blind",
+		ExtraEffects = { "Slow" },
+		Cooldown = 7, -- PLACEHOLDER (W-029)
+		Damage = 10, --. PLACEHOLDER
+		WindUp = 0.2, -- PLACEHOLDER (W-037)
+		Distance = 26,
+		DashTime = 0.28,
+		HitRadius = 4,
+		Knockback = { Push = 50, Up = 25, Ragdoll = 1.25, Tumble = "Spin", PushTime = 0 },
+		Reaction = "Stagger",
+	},
+	-- HealingSpring + Bolt (copied from WaterBullet).
+	HealingSpringBolt = {
+		DisplayName = "Healing Spring Bolt",
+		ShopDesc = "Fire a fast bolt of healing spring water. Every hit heals you a little.",
+		Icon = "⛲",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Element = "HealingSpring",
+		Effect = "Heal",
+		Cooldown = 5, -- PLACEHOLDER (W-029)
+		Damage = 10, -- PLACEHOLDER
+		WindUp = 0.3, -- charge time: seconds from the key to the release; a hit during it cancels the cast (W-037). PLACEHOLDER
+		Speed = 160,
+		Range = 170,
+		HitRadius = 2.2,
+		Knockback = { Push = 35, Up = 3, Ragdoll = 0, Tumble = "Spin", PushTime = 0.2 }, -- a shove, stays up
+		Reaction = "Soaked",
+	},
+	-- HealingSpring + Slam (copied from WaveSlam).
+	HealingSpringSlam = {
+		DisplayName = "Healing Spring Slam",
+		ShopDesc = "Slam the ground and blast healing spring water all around you. Every hit heals you a little.",
+		Icon = "⛲",
+		Category = "Attack",
+		Form = "Slam",
+		Source = "Ground",
+		Element = "HealingSpring",
+		Effect = "Heal",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		Damage = 11, -- PLACEHOLDER
+		WindUp = 0.5, -- PLACEHOLDER
+		HopSpeed = 38,
+		Radius = 17,
+		Knockback = { Push = 60, Up = 35, Ragdoll = 1.5, Tumble = "Spin", PushTime = 0 },
+		Reaction = "Soaked",
+		EdgeForce = 0.5,
+	},
+	-- HealingSpring + Beam (copied from WaterJet).
+	HealingSpringBeam = {
+		DisplayName = "Healing Spring Beam",
+		ShopDesc = "Fire a beam of healing spring water, held for a moment. Every hit heals you a little.",
+		Icon = "⛲",
+		Category = "Attack",
+		Form = "Beam",
+		Source = "BothHands",
+		Pose = "Beam",
+		Element = "HealingSpring",
+		Effect = "Heal",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		Damage = 3, -- per tick,. PLACEHOLDER
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		BeamTime = 1.5, -- seconds the beam fires
+		Ticks = 6, -- hits spread over BeamTime
+		Range = 60,
+		Radius = 1.4,
+		Knockback = { Push = 22, Up = 2, Ragdoll = 0, Tumble = "Spin", PushTime = 0.12 },
+		Reaction = "Soaked",
+	},
+	-- HealingSpring + Orb (copied from StarOrb).
+	HealingSpringOrb = {
+		DisplayName = "Healing Spring Orb",
+		ShopDesc = "Throw a slow, big ball of healing spring water that explodes where it hits. Every hit heals you a little.",
+		Icon = "⛲",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "BothHands", -- a small star cupped between both palms, then pushed off
+		Pose = "Orb",
+		Element = "HealingSpring",
+		Effect = "Heal",
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		Damage = 12, -- at the centre of the blast,. PLACEHOLDER
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Speed = 45,
+		Range = 110,
+		HitRadius = 2.6,
+		Explode = { Radius = 10, EdgeForce = 0.45 },
+		Knockback = { Push = 55, Up = 35, Ragdoll = 1.25, Tumble = "Blast", PushTime = 0 },
+		Reaction = "Soaked",
+	},
+	-- HealingSpring + Wall (copied from Waterfall).
+	HealingSpringWall = {
+		DisplayName = "Healing Spring Wall",
+		ShopDesc = "Raise a wall of healing spring water that stops spells and players. Every hit heals you a little.",
+		Icon = "⛲",
+		Category = "Attack",
+		Form = "Wall",
+		Source = "Ground",
+		Advance = { Speed = 16, Time = 1.2, Shove = 1.5, Up = 6, Damage = 6 }, -- W-039: slides forward, shoving people; W-040: hurts whoever it hits (once per cast). PLACEHOLDER (Q-W41)
+		Crash = { Fall = 0.35, Reach = 9, Damage = 10, Push = 45, Up = 25, Ragdoll = 1, Tumble = "Flip" }, -- W-040: at the end it rears up and falls forward onto whoever is in front. PLACEHOLDER
+		Pose = "Wall",
+		Element = "HealingSpring",
+		Effect = "Heal",
+		Solid = false, -- you can walk through it...
+		TouchEffects = {}, -- (Heal is for the caster: touching gives nothing)
+		Douse = true, -- puts out Fire projectiles flying through it
+		Cooldown = 9, -- PLACEHOLDER (W-029); counted from when the wall goes away
+		Damage = 0,
+		WindUp = 0.3, -- PLACEHOLDER
+		Duration = 5,
+		Distance = 7,
+		Width = 14,
+		Height = 10,
+		Thickness = 2,
+		TouchRange = 0.5,
+		EffectEvery = 1,
+	},
+	-- HealingSpring + Rain (copied from Downpour).
+	HealingSpringRain = {
+		DisplayName = "Healing Spring Rain",
+		ShopDesc = "Healing spring water rains down on the spot you aim at after a warning. Every hit heals you a little.",
+		Icon = "⛲",
+		Category = "Attack",
+		Form = "Rain",
+		Source = "BothHands", -- both arms raised to the cloud, then swept down (CastPose "Downpour")
+		Element = "HealingSpring",
+		Effect = "Heal",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		Damage = 2, -- per heavy drop,. PLACEHOLDER
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Range = 75,
+		Warning = 0.7,
+		Radius = 9,
+		Drops = 18, -- heavy bursts of rain
+		DropGap = 0.06,
+		FallTime = 0.25,
+		DropRadius = 3,
+		MaxHitsEach = 4,
+		Knockback = { Push = 4, Up = 0, Ragdoll = 0, Tumble = "Spin", PushTime = 0.08 },
+		Reaction = "Soaked",
+	},
+	-- HealingSpring + Hook (copied from WaterWhip).
+	HealingSpringHook = {
+		DisplayName = "Healing Spring Hook",
+		ShopDesc = "A whip of healing spring water grabs your target and pulls them to you. Every hit heals you a little.",
+		Icon = "⛲",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Pose = "Hook",
+		Element = "HealingSpring",
+		Effect = "Heal",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.25, -- PLACEHOLDER
+		Damage = 6, -- PLACEHOLDER
+		Speed = 140,
+		Range = 60,
+		HitRadius = 1.6,
+		Pull = { StopAt = 5 },
+		Knockback = { Push = 75, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.4 },
+		Reaction = "Soaked",
+	},
+	-- HealingSpring + Dash (copied from WaveRide).
+	HealingSpringDash = {
+		DisplayName = "Healing Spring Dash",
+		ShopDesc = "Zip forward in a rush of healing spring water, hitting anyone in your path. Every hit heals you a little.",
+		Icon = "⛲",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "Dash",
+		Element = "HealingSpring",
+		Effect = "Heal",
+		Cooldown = 7, -- PLACEHOLDER (W-029)
+		Damage = 10, --. PLACEHOLDER
+		WindUp = 0.2, -- PLACEHOLDER (W-037)
+		Distance = 26,
+		DashTime = 0.28,
+		HitRadius = 4,
+		Knockback = { Push = 50, Up = 25, Ragdoll = 1.25, Tumble = "Spin", PushTime = 0 },
+		Reaction = "Soaked",
+	},
+	-- Eclipse + Slam (copied from ShadowBurst).
+	EclipseSlam = {
+		DisplayName = "Eclipse Slam",
+		ShopDesc = "Slam the ground and blast eclipse light and darkness all around you. Hits extra hard and adds Blind.",
+		Icon = "🌘",
+		Category = "Attack",
+		Form = "Slam",
+		Source = "Ground",
+		Element = "Eclipse",
+		Effect = "Blind",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		Damage = 11, -- Eclipse: "big damage" (Rare Eclipse); how much more is not decided. PLACEHOLDER
+		WindUp = 0.5, -- PLACEHOLDER (W-037)
+		HopSpeed = 38,
+		Radius = 17,
+		Knockback = { Push = 50, Up = 35, Ragdoll = 1.25, Tumble = "Blast", PushTime = 0 },
+		Reaction = "Stagger",
+		EdgeForce = 0.5,
+	},
+	-- Eclipse + Beam (copied from VoidBeam).
+	EclipseBeam = {
+		DisplayName = "Eclipse Beam",
+		ShopDesc = "Fire a beam of eclipse light and darkness, held for a moment. Hits extra hard and adds Blind.",
+		Icon = "🌘",
+		Category = "Attack",
+		Form = "Beam",
+		Source = "BothHands",
+		Pose = "Beam",
+		Element = "Eclipse",
+		Effect = "Blind",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		Damage = 3, -- Eclipse: "big damage" (Rare Eclipse); how much more is not decided. PLACEHOLDER
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		BeamTime = 1.5,
+		Ticks = 6,
+		Range = 60,
+		Radius = 1.4,
+		Knockback = { Push = 16, Up = 2, Ragdoll = 0, Tumble = "Blast", PushTime = 0.12 },
+		Reaction = "Stagger",
+	},
+	-- Eclipse + Wall (copied from ShadowVeil).
+	EclipseWall = {
+		DisplayName = "Eclipse Wall",
+		ShopDesc = "Raise a wall of eclipse light and darkness that stops spells and players. Hits extra hard and adds Blind.",
+		Icon = "🌘",
+		Category = "Attack",
+		Form = "Wall",
+		Source = "Ground",
+		Advance = { Speed = 16, Time = 1.2, Shove = 1.5, Up = 6, Damage = 6 }, -- W-039/W-040, like every wall. PLACEHOLDER (Q-W41)
+		Crash = { Fall = 0.35, Reach = 9, Damage = 10, Push = 45, Up = 25, Ragdoll = 1, Tumble = "Flip" }, -- W-040: falls forward at the end. PLACEHOLDER
+		Pose = "Wall",
+		Element = "Eclipse",
+		Effect = "Blind",
+		Cooldown = 9, -- PLACEHOLDER (W-029); counted from when the wall goes away
+		Damage = 0, -- Eclipse: "big damage" (Rare Eclipse); how much more is not decided. PLACEHOLDER
+		WindUp = 0.3, -- PLACEHOLDER (W-037)
+		Duration = 4,
+		Distance = 7,
+		Width = 14,
+		Height = 9,
+		Thickness = 1.2,
+		TouchRange = 2,
+		EffectEvery = 1,
+	},
+	-- Eclipse + Rain (copied from Nightfall).
+	EclipseRain = {
+		DisplayName = "Eclipse Rain",
+		ShopDesc = "Eclipse light and darkness rains down on the spot you aim at after a warning. Hits extra hard and adds Blind.",
+		Icon = "🌘",
+		Category = "Attack",
+		Form = "Rain",
+		Source = "RightHand",
+		Element = "Eclipse",
+		Effect = "Blind",
+		Cooldown = 10, -- PLACEHOLDER (W-029)
+		Damage = 5, -- Eclipse: "big damage" (Rare Eclipse); how much more is not decided. PLACEHOLDER
+		WindUp = 0.45, -- PLACEHOLDER (W-037)
+		Range = 75,
+		Warning = 0.8, -- seconds the spot darkens before the first shard lands (so it can be dodged)
+		Radius = 9,
+		Drops = 8,
+		DropGap = 0.09,
+		FallTime = 0.25,
+		DropRadius = 3.5,
+		MaxHitsEach = 3,
+		Knockback = { Push = 10, Up = 8, Ragdoll = 0, Tumble = "Blast", PushTime = 0.12 },
+		Reaction = "Stagger",
+	},
+	-- Eclipse + Hook (copied from ShadowGrab).
+	EclipseHook = {
+		DisplayName = "Eclipse Hook",
+		ShopDesc = "A whip of eclipse light and darkness grabs your target and pulls them to you. Hits extra hard and adds Blind.",
+		Icon = "🌘",
+		Category = "Attack",
+		Form = "Bolt",
+		Source = "RightHand",
+		Pose = "Hook",
+		Element = "Eclipse",
+		Effect = "Blind",
+		Cooldown = 9, -- PLACEHOLDER (W-029)
+		WindUp = 0.25, -- PLACEHOLDER (W-037)
+		Damage = 6, -- Eclipse: "big damage" (Rare Eclipse); how much more is not decided. PLACEHOLDER
+		Speed = 140,
+		Range = 60,
+		HitRadius = 1.6,
+		Pull = { StopAt = 5 },
+		Knockback = { Push = 75, Up = 4, Ragdoll = 0, Tumble = "Blast", PushTime = 0.4 },
+		Reaction = "Stagger",
+	},
+	-- Eclipse + Dash (copied from ShadowStep).
+	EclipseDash = {
+		DisplayName = "Eclipse Dash",
+		ShopDesc = "Zip forward in a rush of eclipse light and darkness, hitting anyone in your path. Hits extra hard and adds Blind.",
+		Icon = "🌘",
+		Category = "Attack",
+		Form = "Dash",
+		Source = "Feet",
+		Pose = "Dash",
+		Element = "Eclipse",
+		Effect = "Blind",
+		-- Combo Spells twist: "teleport forward and turn invisible for a moment". The caster sinks into shadow, is
+		-- moved Step.Distance studs ahead at once (stopped short of walls), and stays invisible to everyone else for
+		-- Step.Invisible s. Anyone within HitRadius of the line jumped over is hit (+ Blind), like any dash.
+		-- Invisible = can't be seen, NOT can't be hit (the notes don't say; open question). PLACEHOLDER numbers
+		Step = { Distance = 28, Invisible = 1.5 },
+		Cooldown = 8, -- PLACEHOLDER (W-029)
+		Damage = 8, -- Eclipse: "big damage" (Rare Eclipse); how much more is not decided. PLACEHOLDER
+		WindUp = 0.2, -- PLACEHOLDER (W-037)
+		Distance = 0, -- the body isn't pushed (it is moved at once by the server: Step)
+		DashTime = 0.15, -- seconds the caster is gone between the two points
+		HitRadius = 4,
+		Knockback = { Push = 35, Up = 12, Ragdoll = 0, Tumble = "Roll", PushTime = 0.15 },
+		Reaction = "Stagger",
+	},
 }
 
 -- Where a spell is fired from, per Source, relative to the caster's root turned toward the aim: right, up,

@@ -369,4 +369,8 @@ function SpikeLine.cast(data)
 	})
 end
 
+-- (Epic batch 7) the Earth Epics build their rows of stone spikes from these (Fx/EarthEpic.luau)
+SpikeLine.spike = spike
+SpikeLine.erupt = erupt
+
 return SpikeLine

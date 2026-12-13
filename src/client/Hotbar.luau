@@ -54,11 +54,13 @@ local function makeSlot(parent: Instance, order: number, slot, spellId: string, 
 	icon.Text = spell.Icon or "?"
 	icon.TextScaled = true
 	icon.Parent = button
-	if AbilityIcon.make(button, spellId, {
-		AnchorPoint = Vector2.new(0.5, 0.5),
-		Position = UDim2.fromScale(0.5, 0.5),
-		Size = UDim2.new(1, -6, 1, -6),
-	}) then
+	if
+		AbilityIcon.make(button, spellId, {
+			AnchorPoint = Vector2.new(0.5, 0.5),
+			Position = UDim2.fromScale(0.5, 0.5),
+			Size = UDim2.new(1, -6, 1, -6),
+		})
+	then
 		icon.Visible = false -- the picture replaces the emoji; the name stays on top of it
 		button.Text = ""
 	end

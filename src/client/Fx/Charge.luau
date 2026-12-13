@@ -453,6 +453,11 @@ function Charge.start(data)
 		active[char].stop(false)
 	end
 	local own = OWN[data.spell]
+	if not own then -- an Epic module with OwnSteps draws its own charge too (Fx/init.luau)
+		local m = script.Parent:FindFirstChild(data.spell)
+		local mod = m and m:IsA("ModuleScript") and (require(m) :: any)
+		own = if type(mod) == "table" and mod.OwnSteps and mod.charge then mod else nil
+	end
 	if own then
 		local handle = own.charge(data, windUp)
 		if handle then

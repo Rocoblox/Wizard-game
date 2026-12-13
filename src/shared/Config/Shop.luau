@@ -21,6 +21,8 @@ return {
 	-- Element prices in Coins (W-052): cheap early ones up to a very expensive last one (~10 000 hits).
 	-- The starters are free and owned from the start.
 	StarterElements = { "Strike", "Push", "Wind" },
+	-- Order set by the owner 2026-12-12 (same price steps): Light and Shadow are the most expensive, so their
+	-- crafts may be a bit stronger and look bigger.
 	ElementPrices = { -- PLACEHOLDER
 		Strike = 0,
 		Push = 0,
@@ -29,15 +31,15 @@ return {
 		Frost = 200,
 		Earth = 350,
 		Water = 500,
-		Orb = 750,
+		Dash = 750,
 		Wall = 1000,
 		Hook = 1500,
-		Lightning = 2000,
-		Beam = 3000,
-		Dash = 4000,
-		Rain = 5500,
-		Shadow = 7500,
-		Light = 10000,
+		Rain = 2000,
+		Orb = 3000,
+		Lightning = 4000,
+		Beam = 5500,
+		Light = 7500,
+		Shadow = 10000,
 	},
 
 	-- Craft fee by the tier of the ability made (Common .. Mythic). PLACEHOLDER; the 3-Element specials

@@ -13,6 +13,7 @@ local Targets = require(Shared.Modules.Targets)
 local CastCharge = require(script.Parent.Parent.CastCharge)
 local Remotes = require(script.Parent.Parent.Remotes)
 local DeflectService = require(script.Parent.Parent.DeflectService)
+local Crater = require(script.Parent.Crater)
 
 local Dome = {}
 
@@ -25,6 +26,13 @@ function Dome.cast(ctx)
 		return
 	end
 	DeflectService.addDome(ctx.caster, ctx.spellId, spell.Radius, spell.Duration)
+	if spell.Crater then -- (Epic Fire Dome) anyone inside or touching the dome keeps getting Crater.TickEffect
+		local caster = ctx.caster
+		Crater.start(ctx, function()
+			local r = Targets.isAlive(caster) and Targets.root(caster)
+			return if r then r.Position - Vector3.new(0, 3, 0) else nil
+		end)
+	end
 	Remotes.SpellFx:FireAllClients("SpellStep", {
 		fx = "Dome",
 		step = "up",

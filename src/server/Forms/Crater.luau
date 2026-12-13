@@ -4,6 +4,8 @@
 -- (within Crater.Radius, feet in it; never the caster, never a knocked-down body) gets Crater.TickEffect again, so
 -- walking through the crater keeps you burning (like Lava's pool, Forms/Pool.luau). The crater is only drawn
 -- (client Fx/<spell id>.luau draws it from the "land" message); it isn't solid. Numbers: Config, PLACEHOLDER.
+-- `point` may also be a function returning the centre each tick (nil = stop): a burning patch that moves with
+-- something (Epic Fire Dome: the dome round the caster).
 
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
@@ -18,12 +20,16 @@ local function inside(point: Vector3, radius: number, pos: Vector3): boolean
 	return Vector3.new(o.X, 0, o.Z).Magnitude <= radius and o.Y > -2 and o.Y < 5.5
 end
 
-function Crater.start(ctx, point: Vector3)
+function Crater.start(ctx, point: Vector3 | () -> Vector3?)
 	local c = ctx.spell.Crater
 	task.spawn(function()
 		local untilT = os.clock() + c.Duration
 		while os.clock() < untilT do
 			task.wait(c.TickEvery)
+			local at: Vector3? = if typeof(point) == "function" then point() else point :: Vector3
+			if not at then
+				return
+			end
 			for _, victim in ipairs(Targets.all()) do
 				local vRoot = victim ~= ctx.caster and Targets.root(victim)
 				if
@@ -31,7 +37,7 @@ function Crater.start(ctx, point: Vector3)
 					and Targets.isAlive(victim)
 					and not victim:GetAttribute("Burrowed")
 					and not victim:GetAttribute("Ragdolled")
-					and inside(point, c.Radius, vRoot.Position)
+					and inside(at :: Vector3, c.Radius, vRoot.Position)
 				then
 					StatusService.apply(victim, c.TickEffect, ctx.caster)
 				end

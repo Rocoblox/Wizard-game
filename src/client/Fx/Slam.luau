@@ -34,6 +34,17 @@ local Own = {
 	BlizzardSlam = require(script.Parent.BlizzardSlam), -- Epic wave 3, Blizzard: a whirl of snow bursting out; a snow devil on each body
 	FreezeSlam = require(script.Parent.FreezeSlam), -- Epic wave 3, Freeze: a sheet of water racing out, freezing behind its edge
 	FrostbiteSlam = require(script.Parent.FrostbiteSlam), -- Epic wave 3, Frostbite: a low wave of cold dark mist rolling out; the cold stays round the caster by SpellStep
+	BlackThunderSlam = require(script.Parent.BlackThunderSlam), -- Epic batch 12, Black Thunder: Thunder Slam + black strikes round the ring
+	LaserSlam = require(script.Parent.LaserSlam), -- Epic batch 13
+	SandstormSlam = require(script.Parent.SandstormSlam), -- Epic batch 13
+	HurricaneSlam = require(script.Parent.HurricaneSlam), -- Epic batch 13
+	SmokeSlam = require(script.Parent.SmokeSlam), -- Epic batch 13
+	AuroraSlam = require(script.Parent.AuroraSlam), -- Epic batch 13
+	MudSlam = require(script.Parent.MudSlam), -- Epic batch 14
+	SinkholeSlam = require(script.Parent.SinkholeSlam), -- Epic batch 14
+	InkSlam = require(script.Parent.InkSlam), -- Epic batch 14
+	HealingSpringSlam = require(script.Parent.HealingSpringSlam), -- Epic batch 14
+	EclipseSlam = require(script.Parent.EclipseSlam), -- Epic batch 14
 }
 
 function Slam.charge(data)

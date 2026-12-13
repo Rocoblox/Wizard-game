@@ -28,6 +28,10 @@ local function sizes(s, along, across, h)
 	end
 end
 
+local BRICK = 0.45 -- breakable stone bricks on top of each step
+local BASE_H = 1 -- the solid concrete step underneath
+local CONCRETE = Color3.fromRGB(150, 148, 146)
+
 local function buildStair(parent, s)
 	local m = Lib.model(s.name, parent, { Breakable = true, PieceMode = "parts" }) -- only the steps break
 	local width = s.w1 - s.w0
@@ -37,18 +41,40 @@ local function buildStair(parent, s)
 		local t = (k - 0.5) * TREAD
 		-- each step is split into blocks about 4 studs wide, so a small hit knocks out one block, not the
 		-- whole step (Phase 2 breaking); the darker nosing sits inside its block and breaks with it
+		-- solid concrete step under the bricks (never breaks): a broken brick only leaves a shallow dip, so
+		-- people can always still climb (owner 2026-12-12)
+		do
+			local x, n = place(s, t, mid)
+			local sx, sy, sn = sizes(s, TREAD + 0.02, width, BASE_H)
+			Lib.at(m, "StepBase", x, top - BRICK - BASE_H / 2, n, sx, sy, sn, shade(CONCRETE, 0.02), M.Concrete)
+		end
 		local segs = math.max(1, math.ceil(width / 4))
 		local sw = width / segs
 		local color = shade(pick(C.StoneWarm), 0.03)
 		for q = 1, segs do
 			local wc = s.w0 + (q - 0.5) * sw
 			local x, n = place(s, t, wc)
-			local sx, sy, sn = sizes(s, TREAD + 0.02, sw + 0.02, 1)
-			local step = Lib.at(m, "Step" .. k, x, top - 0.5, n, sx, sy, sn, shade(color, 0.015), M.Slate)
+			local sx, sy, sn = sizes(s, TREAD + 0.02, sw - 0.06, BRICK)
+			local step = Lib.at(m, "Step" .. k, x, top - BRICK / 2, n, sx, sy, sn, shade(color, 0.015), M.Slate)
 			step:SetAttribute("Toughness", 1)
 			local fx, fn = place(s, (k - 1) * TREAD + 0.15, wc)
 			local nx, ny, nn = sizes(s, 0.3, sw - 0.1, 0.14)
-			Lib.at(step, "Nosing", fx, top + 0.02, fn, nx, ny, nn, shade(C.Stone[4], 0.03), M.Slate, 0, 0, 0, { Collide = false, Shadow = false })
+			Lib.at(
+				step,
+				"Nosing",
+				fx,
+				top + 0.02,
+				fn,
+				nx,
+				ny,
+				nn,
+				shade(C.Stone[4], 0.03),
+				M.Slate,
+				0,
+				0,
+				0,
+				{ Collide = false, Shadow = false }
+			)
 		end
 		-- stepped cheek walls on both sides
 		for _, wv in { s.w0 - 1, s.w1 + 1 } do
@@ -65,7 +91,12 @@ local function buildStair(parent, s)
 		end
 	end
 	-- pedestals at the foot (not on the Meadow stairs: the fight floor's pillars stand there instead)
-	for _, wv in ((s.name == "GrandStairs" or s.name == "WestStairs" or s.name == "EastStairs") and {} or { s.w0 - 1.3, s.w1 + 1.3 }) do
+	for _, wv in
+		((s.name == "GrandStairs" or s.name == "WestStairs" or s.name == "EastStairs") and {} or {
+			s.w0 - 1.3,
+			s.w1 + 1.3,
+		})
+	do
 		local x, n = place(s, -1, wv)
 		Lib.at(m, "Pedestal", x, s.low + 1, n, 3.2, 2, 3.2, shade(C.StoneDark, 0.03), M.Slate)
 		Lib.at(m, "PedestalCap", x, s.low + 2.3, n, 3.8, 0.6, 3.8, shade(pick(C.Stone), 0.03), M.Slate)

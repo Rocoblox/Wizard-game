@@ -16,6 +16,7 @@ local CastCharge = require(script.Parent.Parent.CastCharge)
 local Remotes = require(script.Parent.Parent.Remotes)
 local HitService = require(script.Parent.Parent.HitService)
 local RagdollService = require(script.Parent.Parent.RagdollService)
+local TechniqueKit = require(script.Parent.TechniqueKit)
 
 local Grapple = {}
 
@@ -128,6 +129,15 @@ function Grapple.cast(ctx)
 		-- brake: a short slow shove so the body doesn't fly on past the spot
 		RagdollService.knock(ctx.caster, velocity * g.Carry, 0, 0.08, nil, true)
 	end
+	-- (Epic option ArriveBlast {Radius, Damage, EdgeForce, Knock}) landing bursts round the caster
+	local ab = ctx.spell.ArriveBlast
+	local victims, blast = nil, nil
+	if ab and root.Parent and Targets.isAlive(ctx.caster) and not ctx.caster:GetAttribute("Ragdolled") then
+		local feet = root.Position - Vector3.new(0, 3, 0)
+		victims =
+			TechniqueKit.slamArea(ctx, feet, ab.Radius, ab.EdgeForce or 0.5, { damage = ab.Damage, knock = ab.Knock })
+		blast = ab.Radius
+	end
 	Remotes.SpellFx:FireAllClients("SpellStep", {
 		fx = "Grapple",
 		step = "arrive",
@@ -137,6 +147,8 @@ function Grapple.cast(ctx)
 		point = root.Position,
 		anchor = anchor,
 		normal = normal,
+		blast = blast,
+		victims = victims,
 	})
 end
 

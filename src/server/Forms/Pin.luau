@@ -7,6 +7,8 @@
 --      crumple at its foot, knocked down (W-030: they stay down Pin.Ragdoll s after landing)
 --   3. the wall shatters Pin.WallTime seconds after it rose
 -- Every screen draws it from "SpellStep" (fx "Pin": wall, slam, shatter). Numbers: Config Spells.List.Pin.
+-- Option Crater (Epic Fire Wall Slam): the ground at the wall's foot, where the victim crumples, keeps giving the
+-- spell's effect for Crater.Duration s (Forms/Crater.luau), starting at the slam.
 
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
@@ -113,6 +115,12 @@ function Pin.slam(ctx, victim: Model)
 			point = hitPoint,
 			outcome = outcome,
 		})
+		if spell.Crater then
+			require(script.Parent.Crater).start(
+				ctx,
+				Vector3.new(cf.Position.X, groundY, cf.Position.Z) + cf.LookVector * 2
+			)
+		end
 	end
 	task.wait(math.max(p.WallTime - slamAt, 0))
 	part:Destroy()

@@ -423,6 +423,23 @@ local function muzzle(origin: Vector3, dir: Vector3, el)
 	Common.sound("BoltCast", origin)
 end
 
+-- An Epic module that says OwnSteps = true and has a bolt look (make) draws its bolts too (EPIC_BUILD_GUIDE)
+local ownCache: { [string]: any } = {}
+local function ownLook(spellId: string): any
+	local c = ownCache[spellId]
+	if c == nil then
+		local m = Own[spellId]
+		if not m then
+			local s = script.Parent:FindFirstChild(spellId)
+			local mod = s and s:IsA("ModuleScript") and (require(s) :: any)
+			m = if type(mod) == "table" and mod.OwnSteps and mod.make then mod else nil
+		end
+		c = m or false
+		ownCache[spellId] = c
+	end
+	return c or nil
+end
+
 -- Start drawing a bolt. data = {caster, spell, origin, dir, seq}
 function Bolt.fire(data)
 	local el, spell = Common.element(data.spell)
@@ -430,7 +447,7 @@ function Bolt.fire(data)
 		return
 	end
 	local origin, dir = data.origin, data.dir
-	local own = Own[data.spell]
+	local own = ownLook(data.spell)
 	local look = own or Looks[spell.Look or ""]
 	local core, shell
 	if look then
@@ -536,7 +553,7 @@ end
 function Bolt.finish(data)
 	local entry = getEntry(data.caster, data.seq)
 	local el, spell = Common.element(data.spell)
-	local own = Own[data.spell]
+	local own = ownLook(data.spell)
 	local look = own or Looks[spell.Look or ""]
 	if entry and entry.done then
 		if entry.look and entry.look.late then

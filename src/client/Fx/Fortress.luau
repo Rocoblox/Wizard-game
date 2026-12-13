@@ -411,4 +411,7 @@ function Fortress.crashHit(data)
 	TechniqueFx.flashVictims(data.victims, el, { dir = Vector3.yAxis, size = 5 })
 end
 
+-- (Epic Ice Fortress restyles the standing panels: Fx/FrostFortress.luau)
+Fortress.forts = forts
+
 return Fortress

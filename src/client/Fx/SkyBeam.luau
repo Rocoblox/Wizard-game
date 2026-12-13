@@ -419,4 +419,7 @@ function SkyBeam.hit(point: Vector3, el, data)
 	TechniqueFx.bodyHit(point, el, data, 1)
 end
 
+-- (Element versions, e.g. Fx/LightSkyBeam.luau, steer the same way: steer({ alive = true }, seconds))
+SkyBeam.steer = steer :: any
+
 return SkyBeam

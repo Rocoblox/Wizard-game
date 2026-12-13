@@ -7,6 +7,8 @@
 -- segment rears and falls outward (W-040), hitting whoever is within Crash.Reach studs outside it.
 -- Anyone standing inside StartRadius when it rises stays inside with the caster.
 -- Every screen draws it (client Fx/Fortress.luau, "SpellStep" rise / crash).
+-- Option Cluster (Epic Ice Fortress): as the walls fall, Cluster.Count shards fly out from the middle over them
+-- (Forms/Cluster.burst; steps "shots" / "shotEnd" go to Fx/<spell id>.luau).
 
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local RunService = game:GetService("RunService")
@@ -181,6 +183,9 @@ function Fortress.cast(ctx)
 		fall = c.Fall,
 		reach = c.Reach,
 	})
+	if spell.Cluster then
+		require(script.Parent.Cluster).burst(ctx, floor + Vector3.new(0, 3, 0), Vector3.yAxis)
+	end
 	task.wait(c.Fall)
 	local knock = { Push = c.Push, Up = c.Up, Ragdoll = c.Ragdoll, Tumble = c.Tumble, PushTime = 0.2 }
 	local victims: { Model } = {}

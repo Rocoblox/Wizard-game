@@ -14,6 +14,7 @@ local Targets = require(Shared.Modules.Targets)
 local Remotes = require(script.Parent.Parent.Remotes)
 local HitService = require(script.Parent.Parent.HitService)
 
+local Crater = require(script.Parent.Crater)
 local BomberRun = {}
 
 local function groundAt(p: Vector3): Vector3?
@@ -56,6 +57,9 @@ function BomberRun.run(ctx, dir: Vector3)
 			fall = b.Fall,
 		})
 		task.delay(b.Fall, function()
+			if spell.Crater then -- (Epic Firebomb Run: each bomb leaves a small fire)
+				Crater.start(ctx, at)
+			end
 			for _, victim in ipairs(Targets.all()) do
 				local vRoot = victim ~= ctx.caster and Targets.root(victim)
 				if vRoot and (hits[victim] or 0) < b.MaxHitsEach then

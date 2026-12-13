@@ -16,6 +16,7 @@ local HitService = require(script.Parent.Parent.HitService)
 local RagdollService = require(script.Parent.Parent.RagdollService)
 local DeflectService = require(script.Parent.Parent.DeflectService)
 local Kit = require(script.Parent.TechniqueKit)
+local Crater = require(script.Parent.Crater)
 
 local Crush = {}
 
@@ -74,6 +75,9 @@ function Crush.cast(ctx)
 	local g, n = Kit.ground(root.Position, params, 1, 14)
 	local point = g or (root.Position - Vector3.new(0, 3, 0))
 	local victims = Kit.slamArea(ctx, point, spell.Radius, spell.EdgeForce)
+	if spell.Crater then -- (Epic) a burning crater where it slammed
+		Crater.start(ctx, point)
+	end
 	Kit.send("Crush", "slam", {
 		caster = ctx.caster,
 		spell = ctx.spellId,

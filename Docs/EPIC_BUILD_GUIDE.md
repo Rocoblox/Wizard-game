@@ -17,6 +17,30 @@ The owner's direction for the next round:
   darker copy under bright strokes; one shape word per spell; real objects are real meshes (Blender), particles only
   for dust, sparks and glow; impact frames only for ultimates; particle Size is half the width.
 
+## Update 2026-12-12 (night): building resumed, 3 test Epics built
+
+The owner restarted the Epics: **3 test spells first, then 10 at a time**. Element prices were re-ordered
+(cheapest → priciest): Strike, Push, Wind, Fire, Frost, Earth, Water, Dash, Wall, Hook, Rain, Orb, Lightning, Beam,
+**Light, Shadow** (same price steps, `Config/Shop.luau` + `Pieces.Order`). Because Light and Shadow cost the most,
+**their crafts may be stronger and look bigger** (owner).
+
+Built (awaiting the owner's OK): `FireLeapSlam` "Meteor Leap", `ShadowVortex` "Void Vortex", `LightSkyBeam`
+"Heaven's Ray". Screens: `Docs/Screens/epic_test_*.jpg`.
+
+The cheaper recipe now in place (use it for every next batch):
+- **Name and shop text**: Config `DisplayName` + `ShopDesc`; `PlayerSpells.nameOf` shows them in the shop/tree.
+- **Look routing**: a module `Fx/<SpellId>.luau` with `OwnSteps = true` gets every SpellStep step, its charge
+  (`Charge.luau` fallback) and body hits (`Fx/init.luau` fallback) automatically: no routing sets to edit.
+- **Reuse the base Technique's mechanics**: `LeapSlam.moveOwnBody` (body movement), `SkyBeam.steer` (steering),
+  `FireMortar.land` (a fire impact + burning crater), the Wind carry (`Carry` option) for anything that grabs.
+- **New server options this batch**: LeapSlam `Crater`; SkyBeam `FinalBlast` (Radius, Damage, Knock, Effect);
+  Vortex `Carry.ThrowEffect`.
+- Look lessons: a full Neon ball over a black core reads as a solid coloured ball: use a Highlight outline for a
+  glowing edge. Kit.beam's white core washes out against the sky: give big beams `core = el.Secondary` and a
+  thin separate white core.
+- Playtest: Showcase remote `Cast`, a `BindToRenderStep` camera after `Camera` priority to frame the stage, listen to
+  `SpellFx` on the client to confirm server steps.
+
 ## What is left (296)
 
 | Family | Count | Kind |
@@ -109,3 +133,405 @@ The 136 built Epics each have a hand-written look module, which is what made the
 | FireCage | Flame Cage | fire walls drop around the target | inside keeps burning every second (Cage Chill) | Burn + Knockback |
 
 Avoid names already used by other tiers (Meteor, Fire Tornado, Ice Prison are Legendary ids; Fireball is Uncommon).
+
+
+## Update 2026-12-12 (late): batch 2 built — the Fire family (10)
+
+| Spell id | Name | Form | Reuses |
+|---|---|---|---|
+| FireRapidFire | Fireball Barrage | Bolt + Burst.Finisher | Fireball (big last bolt drawn 1.6x) |
+| FireHarpoon | Flame Harpoon | Bolt + Pull + Splatter | Fire Whip + flame burst on the catch |
+| FireVolley | Fire Rain | Lob + Volley | Fire Mortar shells, small landings (no dim) |
+| FireGiantDrop | Giant Fireball | GiantDrop + Crater | giant Fire Mortar shell in the sky, Fire Mortar land |
+| FireSkyBeam | Pillar of Flame | SkyBeam + Crater | Heaven's Ray (look options: coreColor, brightness, alpha, ringColor) + foot flames + scorch patches |
+| FireVortex | Inferno Vortex | Vortex + Crater | Fire Mortar shell in FireVortex ribbons, Fire Mortar crater |
+| FireRam | Blazing Charge | Dash + Trail + EndSlam | Blaze Dash + fire slam |
+| FireBomberRun | Firebomb Run | Dash + Bombs + Crater | Blaze Dash, falling Fire Mortar shells + crater |
+| FireBounceBomb | Bouncing Fireball | BounceBomb + Grow | Fire Mortar shell, Fire Mortar land on the last bounce |
+| FireFortress | Ring of Fire | Fortress | Fire Wall curtain pieces (FlameBlade + Flame.fire) per wall |
+
+New generic server options: Crater on GiantDrop, SkyBeam (a patch every Radius*1.2 studs), Vortex (at the end),
+BomberRun (per bomb); Grow on BounceBomb. Client: Bolt and Dash looks fall back to OwnSteps modules;
+FireMortar exports makeShell, crater, finishShot.
+
+Lessons: stacked additive beams wash out to white against the sky — fire needs a dimmer, see-through beam plus real
+flame particles; loose flame emitters on a moving box read as streaks — reuse the Fire Wall curtain pieces.
+
+
+## Update 2026-12-13: batch 3 built — 10 more Fire (4 Fire left: LaserOrb, Cage, Pin, SkyLift)
+
+| Spell id | Name | Form | Look |
+|---|---|---|---|
+| FireClusterBomb | Cluster Fireball | Bolt + Explode + Cluster | Fireball; small fireballs = FireEpic.shotMaker |
+| FireTurret | Flame Tower | Turret | Turret look in fire colours + burning eye, foot flames; fireball shots |
+| FireFissure | Lava Crack | Fissure + Crater | Fissure crack; own fire eruption + burning patches |
+| FireCrush | Inferno Crush | Crush + Crater | Crush pull (bodies burn) + Blazing Charge slam + Fire Mortar crater |
+| FireLaserGate | Gate of Fire | Wall (Solid=false, Gate) | Fire Wall curtain; zap = flame burst |
+| FireTractorBeam | Flame Tether | TractorBeam | Tractor Beam in fire colours + held body burns |
+| FireDome | Fire Dome | Dome + Crater (follows caster) | Dome ribs in fire colours + flames over it, fire ring at its foot |
+| FireRollingOrb | Rolling Fireball | Dash + Trail | Rolling Orb + ball of flame + Blaze Dash trail |
+| FireBulldozer | Fire Wave | Wall (long Advance) | Fire Wall curtain |
+| FireGrapple | Flame Grapple | Grapple + ArriveBlast | Grapple + caster burns while pulled + fire slam on landing |
+
+New server options: Crater on Fissure (patches along the line), Crush, Dome (Crater.start takes a function = moving
+centre); Grapple ArriveBlast {Radius, Damage, EdgeForce, Knock}. Client: Wall.luau falls back to OwnSteps modules;
+new shared `Fx/FireEpic.luau` (shotMaker, patch, onBody, flash, hit).
+
+Lessons: a Wall spell with an Effect needs TouchRange + EffectEvery (else Forms/Wall errors and the wall ends
+at once). Moving flames: use Flame.fire (FireBurstHD), not FR.flame (FireLoop) — FireLoop reads as thin streaks
+when the particles have speed.
+
+## Update 2026-12-13 (later): batch 4 built — last 4 Fire + first 6 Frost (Fire family done)
+
+| Spell id | Name | Form | Look |
+|---|---|---|---|
+| FireLaserOrb | Spinning Fire Orb | LaserOrb + EndBlast | Laser Orb in fire colours + flame ball, fire jets per pulse, Blazing Charge slam at the end |
+| FireCage | Flame Cage | Cage + Chill (Burn) | Cage in fire colours + flame sheets on each wall, burning floor |
+| FirePin | Fire Wall Slam | Bolt Pull + Pin + Crater | Pin in fire colours + burning slab, burning patch at its foot |
+| FireSkyLift | Flame Geyser | SkyLift + Crater | own look: magma warning, fire column from the ground (no claw), victims burn |
+| FrostMortar | Ice Mortar | Lob + Crater (Slow) | Mortar in frost colours + ice burst + frozen patch |
+| FrostRapidFire | Icicle Barrage | Bolt Burst + Finisher | Ice Shards shards, the big last one = Ice Spear |
+| FrostVolley | Icicle Rain | Lob Volley | Volley in frost colours + small ice bursts |
+| FrostComet | Ice Comet | Dash Comet + Trail (Snow, Slow) | Comet in frost colours + frost mist off the body + ice burst |
+| FrostFortress | Ice Fortress | Fortress + Cluster | Fortress panels restyled as clear ice, frosted floor, icicle shards on the crash |
+| FrostLeapSlam | Frozen Leap | LeapSlam + Spikes | Leap Slam in frost colours + ice burst; Glacier spike row racing ahead |
+
+New server options: LaserOrb EndBlast {Radius, Damage, EdgeForce, Knock}; Pin Crater; SkyLift Crater; Fortress
+Cluster (burst from the middle at the crash); LeapSlam Spikes (GlacierSpikes.row from the landing, ahead). Client:
+new shared `Fx/FrostEpic.luau` (shotMaker, patch, burst, flash, hit); `Fx/Fortress.luau` exports `forts` so an
+Element version can restyle the panels. 19 Frost left.
+
+Lessons: the Arcane Fortress panels are dark stone, so an Element version must restyle them (colours alone don't
+read as that Element). Studio captures land ~0.5-1 s after the execute call returns: wait less than the moment you
+want to see.
+
+## Update 2026-12-13 (night): batch 5 built — 10 more Frost (9 Frost left: BounceBomb, Ram, SkyBeam, Lance, GiantDrop, Vortex, Pin, SkyLift, BomberRun)
+
+| Spell id | Name | Form | Look |
+|---|---|---|---|
+| FrostTurret | Ice Tower | Turret + Collapse | Turret sheathed in a tall ice crystal, icicle shots, ice burst when it falls |
+| FrostFissure | Ice Crack | Fissure + Crater (Slow) | Fissure crack; own burst: ice shards jutting up along the line + frozen patches |
+| FrostCrush | Ice Crush | Crush + Crater (Slow) | Crush in frost colours, pulled bodies frost over, ice burst + frozen patch |
+| FrostLaserGate | Frozen Gate | Wall (Solid=false, Gate) | Laser Gate in frost colours; bites = mist puff + ice chips |
+| FrostTractorBeam | Ice Tether | TractorBeam | Tractor Beam in frost colours, held body frosts over |
+| FrostDome | Ice Dome | Dome + Crater (follows caster) | Dome in frost colours + glints, mist rolling off its foot, frost sheet |
+| FrostRollingOrb | Giant Snowball | Dash + Trail (Snow, Slow) | Rolling Orb inside a rolling snow ball; Blizzard Dash snow lane |
+| FrostBulldozer | Ice Wave | Wall (long Advance) | the approved Ice Wall |
+| FrostGrapple | Ice Grapple | Grapple + ArriveBlast | Grapple, caster frosts over, ice burst on landing |
+| FrostLaserOrb | Spinning Ice Orb | LaserOrb + EndBlast | Laser Orb in frost colours + mist/glints, ice chips at beam ends, ice burst at the end |
+
+No new server options (all reused). `FrostEpic.onBody` added. Fix: Ice Comet (batch 4) now draws its frozen path
+(`trail = BlizzardDash.trail`).
+
+Lessons: Fx/Dash draws a DashTrail only through the module's own `trail` function — every Dash spell with a Trail
+needs one. The base Fissure burst is white light slabs: in pale Element colours it reads as a white wall, so give
+the Element its own burst. Gates (and every Advance wall) fall as soon as they stop sliding (owner rule 2026-12-10),
+so they only live Advance.Time — not a bug.
+
+## Update 2026-12-13 (night, later): batch 6 built — the last 9 Frost (Frost family DONE) + the first Earth
+
+| Spell id | Name | Form | Look |
+|---|---|---|---|
+| FrostBounceBomb | Bouncing Ice Bomb | BounceBomb | Bounce Bomb in frost colours + an ice burst per bounce that grows with it |
+| FrostRam | Ice Charge | Dash + EndSlam + Spikes | Ram charge, frost mist on the body, ice burst at the slam, Glacier spikes along the path |
+| FrostSkyBeam | Frozen Sky Beam | SkyBeam + Crater (Slow) | Sky Beam in frost colours, mist at its foot, frozen patch + small burst per Crater |
+| FrostLance | Ice Lance | Dash + Lance + Trail (Snow, Slow) | Lance in frost colours, mist on the body, Blizzard snow lane |
+| FrostGiantDrop | Falling Iceberg | GiantDrop + Crater (Slow) | Giant Drop + big ice burst + a cluster of huge ice crystals where it smashes (shatter after 1.4 s) + frozen patch |
+| FrostVortex | Freezing Whirlwind | Vortex + Crater (Slow) | Vortex in frost colours + snow and glints whirling inward; end = ice burst + frozen patch |
+| FrostPin | Ice Wall Slam | Bolt (Pin) + Crater (Slow) | Pin, ice shards and mist along the wall's foot, ice burst at the slam, shards shatter with the wall |
+| FrostSkyLift | Ice Pillar | SkyLift + Crater (Slow) | Sky Lift + a tall ice crystal bursting up under the victim (shatters when they drop) + frozen patch |
+| FrostBomberRun | Ice Bomb Run | Dash + Bombs + Crater (Slow) | Bomber Run, mist on the body, ice burst + frozen patch where each bomb lands |
+| EarthRollingOrb | Boulder Rush | Dash + EndSlam (Launch) | Rolling Orb in Earth colours around a rolling granite boulder with dust and grit; crash = Earthquake impact |
+
+No new server options. Next: the other 24 Earth spells (EPIC_TODO.json order), 10 at a time.
+Lesson: a Dash look that builds things in `cast` only starts after the WindUp — check the world after DashCast,
+not right after the cast is sent.
+
+## Update 2026-12-13 (night, latest): batch 7 built — 20 Earth (owner: from now on 20 per batch)
+
+Remaining Earth after this: Pin, SkyLift, BomberRun, Grapple (start of batch 8, then the next family).
+
+New shared kit **Fx/EarthEpic.luau** (same shape as FrostEpic): `burst`, `spikes` (Spike Line's stone spikes,
+x1.8 size), `row` (SpellStep "spikes" in stone), `shotMaker` (tumbling rock), `onBody` (dust + grit), `flash`,
+`hit`. Fx/SpikeLine now exports `spike` / `erupt`. Configs were generated from the approved Fire / Frost twin
+(Crater / Trail / Splatter / Chill removed: Launch is a hit shape, not a status, so it cannot ride a Crater).
+
+| Spell id | Name | Twist / look |
+|---|---|---|
+| EarthMortar | Boulder Mortar | Mortar + rock burst + stone spikes |
+| EarthRapidFire | Rock Barrage | Stone Bullet rocks; finisher x1.8 + rock burst |
+| EarthClusterBomb | Cluster Boulder | Stone Bullet + Cluster of tumbling rocks |
+| EarthTurret | Stone Tower | Turret ringed by stone spikes, Collapse = rock burst |
+| EarthVolley | Rock Shower | Volley + small rock bursts |
+| EarthHarpoon | Stone Harpoon | Harpoon + rock burst, dust on the dragged body |
+| EarthComet | Meteor Dash | Comet, dust off the body, big burst + spikes |
+| EarthFissure | Earth Crack | Fissure; own burst = row of stone spikes + rock bursts |
+| EarthBounceBomb | Bouncing Boulder | Bounce Bomb + growing rock bursts, spikes on the last |
+| EarthCrush | Earth Crush | Crush, dust on pulled bodies, burst + spike ring |
+| EarthRam | Rock Charge | Ram + EndSlam + Spikes (stone row) |
+| EarthLaserOrb | Spinning Rock Orb | Laser Orb inside a tumbling boulder; EndBlast burst + spikes |
+| EarthLaserGate | Stone Gate | Laser Gate with stone posts; bites throw grit (TouchEffects = {}) |
+| EarthSkyBeam | Quake Beam | Sky Beam, dust + grit at the foot, burst + spikes every 5 studs |
+| EarthTractorBeam | Stone Tether | Tractor Beam, dust on the held body |
+| EarthLance | Stone Lance | Lance, dust off the body, burst where it stops |
+| EarthDome | Stone Dome | Dome ringed by stone spikes (no Launch: a shield deals no hits) |
+| EarthGiantDrop | Falling Boulder | Giant Drop + a huge boulder half-buried (sinks), burst, spike ring, shake |
+| EarthVortex | Rock Tornado | Vortex + dust/grit whirling in; end = burst + spikes |
+| EarthCage | Stone Cage | Cage + rock bursts under the walls, spikes at the corners |
+
+Lessons: the kit stone spikes are ~3 studs and vanish at 1x — scale them up. Run a whole batch's casts in one
+execute (record each spell's step kinds) to catch routing errors fast, then capture only the new pieces.
+
+## Update 2026-12-13 (night, final): batch 8 built — last 4 Earth (Earth family DONE) + 16 Water
+
+Water's effect Soaked is a status (`Config.Spells.Effects.Soaked`), so Water twists can leave puddles (Crater
+TickEffect "Soaked") exactly like Frost's ice. New kit `Fx/WaterEpic.luau` (same shape as FrostEpic: burst,
+patch = puddle, row = water spouts for the Spikes step, trail = puddle line, shotMaker, onBody, flash, hit), built
+from the approved `Fx/Water` pieces. Configs copied from the Frost twin (Cluster Bomb from Fire); Reaction
+Burn/Frozen/Flinch → Soaked for Water. All numbers PLACEHOLDER.
+
+| Id | Name | Look |
+|---|---|---|
+| EarthPin | Stone Wall Slam | Pin, stone spikes along the wall foot, burst on the slam |
+| EarthSkyLift | Rising Rock | Sky Lift, a boulder rises under the victim + spike cluster |
+| EarthBomberRun | Rock Bomb Run | Bomber Run, dust off the body, each bomb = burst + spike |
+| EarthGrapple | Stone Grapple | Grapple, dust while pulled, ArriveBlast burst + spikes |
+| WaterMortar | Water Bomb | Mortar + big splash + puddle (Crater) |
+| WaterRapidFire | Water Barrage | Water Bullet stream, finisher ×1.8 with a big splash |
+| WaterClusterBomb | Splash Bomb | Water Bullet, splash, water-drop shots |
+| WaterVolley | Splash Shower | Volley + splashes |
+| WaterHarpoon | Water Harpoon | Harpoon (plain base setup, not FrostHarpoon's reel), splash + dripping victim |
+| WaterComet | Tidal Dash | Comet, water off the body, big splash, puddle trail (Trail Kind Water) |
+| WaterFissure | Geyser Crack | Fissure crack, water spouts all along it + puddles |
+| WaterBounceBomb | Bouncing Water Ball | Bounce Bomb + growing splashes |
+| WaterFortress | Water Fortress | Fortress with clear water panels, wet ground; crash = splashes + drop shots |
+| WaterLeapSlam | Splash Leap | Leap Slam, water streaming in the air, big splash, spout row |
+| WaterCrush | Water Crush | Crush, dripping bodies, splash + puddle |
+| WaterRam | Wave Charge | Ram + slam splash + spout row |
+| WaterLaserOrb | Spinning Water Orb | Laser Orb inside a wobbling water ball; EndBlast splash |
+| WaterLaserGate | Water Gate | Laser Gate with a water spray along the foot; bites splash |
+| WaterSkyBeam | Sky Waterfall | Sky Beam, spray + mist at the foot, puddles along the path |
+| WaterTractorBeam | Water Tether | Tractor Beam, dripping held body |
+
+Lesson: a copied twin can carry a twin-only mechanic (FrostHarpoon's Reel) — compare the copy with the base Form's
+config, not just the twin.
+
+## Update 2026-12-13 (night, last): batch 9 built — last 10 Water (Water family DONE) + first 10 Wind
+
+Family order: Wind was never started; it is the cheapest Element left, so it comes next (17 Wind left after this:
+LeapSlam, Crush, Ram, LaserOrb, LaserGate, SkyBeam, TractorBeam, Lance, Dome, GiantDrop, RollingOrb, Cage, Pin,
+Bulldozer, SkyLift, BomberRun, Grapple). Then Lightning, Light, Shadow, then the two-Element Reaction families.
+
+Wind's Knockback shapes the hit (StatusService.shapeHit), it is not a status, so Wind configs copy the approved
+**Earth** twin (no Crater; Reaction Flinch → Stagger), Wind Fortress the Frost one. New kit `Fx/WindEpic.luau`
+with EarthEpic's exact API (burst = gust, spikes = a whirlwind standing for `hold` s, whirl, row, shotMaker = wind
+blade, onBody = ribbons whirling round the body, flash, hit), so Earth modules translate to Wind by renaming.
+`WaterEpic.spikes` (a water spout + fountain + puddle) was added for the same reason: 14 of this batch's 20 modules
+are renamed Earth modules (plus puddles added where the Water config has a Crater or Trail).
+
+| Id | Name | Look |
+|---|---|---|
+| WaterLance | Water Lance | Lance, water off the body, splash, puddle trail |
+| WaterDome | Bubble Dome | Dome inside a wobbling clear water shell, puddle (Crater Soaked); pops in a splash |
+| WaterGiantDrop | Giant Water Drop | giant splash, ring of water spouts, puddle |
+| WaterRollingOrb | Rolling Bubble | rolling wobbling water ball throwing drops, puddle trail |
+| WaterCage | Water Cage | splashes under the walls, fountains at the corners, puddle inside (Chill = Soaked) |
+| WaterPin | Water Wall Slam | fountains along the wall, splash + puddle on the slam |
+| WaterBulldozer | Tidal Wave | the approved Waterfall wall reused whole (it already draws the advance) |
+| WaterSkyLift | Geyser Lift | a clear water column shoots up under the victim, rains back, puddle |
+| WaterBomberRun | Water Bomb Run | each bomb = splash + spout + puddle |
+| WaterGrapple | Water Grapple | water off you while pulled, splash + spouts on landing |
+| WindMortar | Wind Bomb | gust + whirlwind on landing |
+| WindRapidFire | Air Barrage | Air Blast stream, finisher ×1.8 with a big gust |
+| WindClusterBomb | Gust Bomb | Air Blast, gust, wind-blade shots |
+| WindTurret | Whirlwind Tower | Turret wrapped in a whirlwind, wind-blade shots, gust on collapse |
+| WindVolley | Gust Shower | Volley + gusts |
+| WindHarpoon | Wind Harpoon | Harpoon, gust, wind whirling round the caught body |
+| WindComet | Storm Dash | Comet, ribbons round the body, big gust + whirlwind |
+| WindFissure | Gust Crack | gusts and whirlwinds along the crack |
+| WindBounceBomb | Bouncing Gust Ball | growing gusts per bounce |
+| WindFortress | Wind Fortress | see-through air panels, a whirlwind inside, gusts + wind blades on the crash |
+
+Lesson: give every Element kit the same API (burst / spikes / row / shotMaker / onBody / flash / hit); then a
+new Element's modules are mostly renames of an approved family. A Pin "miss" in a batch run was the dummies not
+reset yet: re-cast alone before calling it a bug.
+
+## Update 2026-12-13 (night, batch 10): last 17 Wind (Wind family DONE) + first 3 Lightning
+
+Lightning's Shock has an immunity window (no stun-lock rule), so Lightning twists never leave ground that keeps
+shocking: configs copy the approved **Earth** twin (no Crater; Reaction → Shock), like Wind. New kit
+`Fx/LightningEpic.luau` (EarthEpic's API, built from `Fx/Shock`): burst = a strike (spark, ElectricSplash, jagged
+shock ring, forks over the ground, scorch), spikes = a bolt from the sky + the ground crackling for `hold` s, row,
+shotMaker = a spark ball leaving short bolts, onBody = current crawling over the body, flash, hit. 12 of 20 modules
+are renames (Earth → Wind / Lightning, Water Leap Slam → Wind). Wind Bulldozer and Wind Laser Gate have no touch
+effect (`TouchEffects = {}`): Knockback only shapes hits. 23 Lightning left after this.
+
+| Id | Name | Look |
+|---|---|---|
+| WindLeapSlam | Tornado Leap | ribbons round the body in the air, big gust, gust row |
+| WindCrush | Wind Crush | wind round pulled bodies, gust + whirlwind slam |
+| WindRam | Gale Charge | Ram + gust slam + gust row |
+| WindLaserOrb | Spinning Wind Orb | whirlwind round the parked orb, crescents at beam ends, EndBlast gust |
+| WindLaserGate | Wind Gate | dust and leaves blowing up the gate, ground streaks; bites wrap the body in wind |
+| WindSkyBeam | Sky Tornado | a whirlwind following the beam's foot, a gust every 6 studs |
+| WindTractorBeam | Wind Tether | wind round the held body |
+| WindLance | Wind Lance | wind round the body, gust where it stops |
+| WindDome | Wind Dome | whirlwind round the dome + ribbons round the caster, gust on end |
+| WindGiantDrop | Falling Cyclone | huge gust, central whirlwind, ring of whirlwinds, shake |
+| WindRollingOrb | Rolling Whirlwind | ribbons round the body, streaks + leaves behind, EndSlam gust + whirlwind |
+| WindCage | Wind Cage | gusts under the walls, whirlwinds at the corners |
+| WindPin | Wind Wall Slam | whirlwinds along the wall, gust slam |
+| WindBulldozer | Gale Wall | the approved Wind Wall reused whole (it draws the advance) |
+| WindSkyLift | Tornado Lift | a tornado of ribbons stretching from the ground to the held victim |
+| WindBomberRun | Gust Bomb Run | each bomb = gust + small whirlwind |
+| WindGrapple | Wind Grapple | wind round you while pulled, gust + whirlwind landing |
+| LightningMortar | Thunder Bomb | landing = strike + bolt from the sky, ground crackles |
+| LightningTurret | Tesla Tower | struck as it rises, arcs round its foot, spark-ball shots |
+| LightningVolley | Spark Shower | each landing a small strike |
+
+Lesson: translated modules inherit the twin's step list, but check the twin's config options too (Earth Rolling
+Orb has EndSlam: the Wind version needed its own `slam`).
+
+## Update 2026-12-13 (night, batch 11; owner: 40 per batch): last 23 Lightning (Lightning DONE) + first 17 Light
+
+Light's effect Heal goes to the **caster** (a share of the damage dealt), so it is not a status on the victim:
+Light configs copy the approved Earth twin (no Crater; Reaction → Stagger), like Lightning (Frost twin minus its
+Crater for LeapSlam, Fortress, Vortex, Bulldozer). Thunder Gate got Frost Gate's touch (TouchRange 2: touching
+shocks); Light Gate has none. New kit `Fx/LightEpic.luau` built on the approved Heaven's Ray blast (Light is
+premium: big looks): burst = white-hot star + column of light + white/gold rings + flat LightRays flare + gold
+sparkle fountain + gold floor light; spikes = a pillar of light from the sky standing `hold` s; row, shotMaker =
+gold star with a trail, onBody = gold sparkles rising, flash, hit.
+
+How the 40 modules were made (cheapest first):
+- 26 renamed from approved Earth / Wind modules (Wind RapidFire / ClusterBomb with AirBlast → Thunderbolt /
+  LightArrow shots).
+- 4 shared templates written once against the common kit API and filled in for both Elements: Fortress,
+  LaserOrb, LaserGate, GiantDrop (`<El><Form>.luau`, each header says "shared template").
+- 6 Lightning-only by hand: SkyBeam (arcs at the foot, strike every 6 studs), Dome (arcs over the shell, ground
+  crackling), Vortex (arcs leaping inward), RollingOrb (current + ground arcs, EndSlam strike), SkyLift (a
+  channel of lightning from the ground to the victim), Bulldozer (the approved Electric Fence reused whole).
+
+Light left (8): Vortex, RollingOrb, Cage, Pin, Bulldozer, SkyLift, BomberRun, Grapple. Then Shadow (25), then
+the two-Element Reaction families (90).
+
+## Update 2026-12-13 (night, batch 12): last 8 Light (Light DONE) + all 25 Shadow (Shadow DONE) + Black Thunder (8)
+
+41 spells (40 plus one, so the Black Thunder family stays whole). Config header "Epic batch 12".
+
+- **Light (8):** copied from the Earth twin (Frost minus its Crater for Vortex and Bulldozer); Heal goes to the
+  caster. Light Bulldozer ("Wall of Light") reuses the approved Light Barrier, which already slides with WallMove;
+  no touch effect (TouchEffects {}, TouchRange 0).
+- **Shadow (25):** new kit `Fx/ShadowEpic.luau`, built on Fx/Void. It has the same API as WaterEpic, plus spikes:
+  - burst: a void burst, shards and a torn rift
+  - patch: a pool of darkness while the Crater lasts
+  - spikes: a column of darkness erupting from a rift
+  - trail: dark stains
+  - shotMaker: void knots
+  - onBody: dark wisps
+
+  Configs are copied from the finished Water family, because Blind is a status like Soaked, so puddles become
+  pools of shadow that keep blinding (Crater TickEffect Blind; Trail Kind Shadow). Turret and Fissure come from
+  Earth.
+
+  The modules:
+  - 20 renamed from Water or Earth, or from the Lightning shared templates for Fortress, LaserOrb and LaserGate
+    (ClusterBomb shots: WaterBullet → ShadowBolt).
+  - 5 new shared templates (`XEpic` placeholder, also used by Light): Vortex, RollingOrb (with an EndSlam slam),
+    SkyLift, Dome and SkyBeam.
+  - Shadow Bulldozer ("Wave of Darkness") reuses the approved Shadow Veil.
+- **Black Thunder (Lightning + Shadow, 8):** each config is the Lightning Element spell of that move:
+  - Thunderbolt, Thunder Slam, Lightning Beam, Ball Lightning, Electric Fence, Lightning Strikes, Shock Whip and
+    Lightning Dash
+  - Element BlackThunder, Effect Shock + `ExtraEffects { "Blind" }`
+
+  New kit `Fx/BlackThunderKit.luau`:
+  - strike: calls the approved Rare's `BlackThunder.strike`
+  - zap: a short black bolt from above with a void burst
+  - hit
+
+  Each module wraps its Lightning module, which takes on the black and violet palette automatically through
+  `Common.element`, and adds black strikes on top. Routing:
+  - Bolt, Orb and Hook go through Fx/Bolt (OwnSteps + make), Wall through Fx/Wall (OwnSteps + up), and Dash
+    through Fx/Dash.
+  - Slam, Rain and Beam need entries in the Own tables of `Slam.luau`, `Rain.luau` and `Beam.luau`.
+- Icons: `Tools/AbilityIcons/mixes.py` gained a Lightning+Shadow ("BlackThunder") palette. Every later Reaction
+  family needs its own row there (KeyError otherwise).
+
+Left: 82 two-Element mix spells. In order: Light+Lightning 8, Earth+Wind 7, Water+Wind 7, Shadow+Wind 8,
+Light+Wind 8, Earth+Water 7, Earth+Shadow 8, Earth+Light 7, Shadow+Water 8, Light+Water 8, Light+Shadow 6.
+
+## Update 2026-12-13 (night, batch 13): five mix families — Laser, Sandstorm, Hurricane, Smoke, Aurora (38)
+
+38 spells: the five families kept whole (8 + 7 + 7 + 8 + 8). Config header "Epic batch 13".
+
+- **Pattern:** each spell copies the Element spell of its move from one base Element:
+  - Laser: Light (LightArrow, RadiantSlam, Sunray, StarOrb, LightBarrier, Starfall, LightTether, Blink)
+  - Hurricane: Water (WaterBullet, WaveSlam, WaterJet, Waterfall, Downpour, WaterWhip, WaveRide)
+  - Sandstorm, Smoke and Aurora: Wind (AirBlast, CycloneSlam, JetStream, WindOrb, WindWall, Downdraft, GaleLasso,
+    GaleDash)
+
+  Element = the mix, and the effect comes from the family's Rare. The module (`<Mix><Form>.luau`, OwnSteps) wraps the
+  base module, which takes on the mix palette through `Common.element`, and adds the family kit's flourishes:
+  - `K.big` at slam, orb blast, rain, wall crash and dash end
+  - `K.small` at bolt hits, along a beam, at wall ends and at dash start
+  - `K.hit` for body hits
+
+  All 38 were generated from one template per move type. Slam, Rain and Beam need Own-table entries; the rest route
+  generically.
+- **Kits:**
+  - `LaserKit`: red plasma star, sparks, scorch
+  - `SandstormKit`: the Rare's `Sandstorm.gust` plus sand clouds
+  - `HurricaneKit`: the Rare's `Hurricane.burst` plus foam spray
+  - `SmokeKit`: heavy rolling smoke
+  - `AuroraKit`: green-cyan star, rising motes
+- **Effects:**
+  - Laser: no effect. Its "extra damage" amount is not decided, so damage is the Light twin's (PLACEHOLDER comment),
+    and Laser Wall has no Shelter heal and no touch effect.
+  - Sandstorm: Knockback + Blind.
+  - Hurricane: Knockback + Soaked (wall touch: Soaked only).
+  - Smoke: Blind.
+  - Aurora: Speed. **Server change** (`StatusService.apply`): Speed from an attack goes to the attacker, like Heal.
+    "Aurora speeds YOU up" (Wizard Combo Spells row 22). Aurora Wall: TouchEffects {}.
+- **Known look gap:** the Wind and Water base modules keep some of their own white-blue (seen on Sandstorm Slam's
+  tornado), because they don't take every colour from the palette. Smoke and Aurora likely show the same. Fix per
+  module in the Spell Lab if the owner wants it.
+- Icons: `mixes.py` gained Laser, Hurricane, Smoke and Aurora rows.
+
+Left: 44 mix spells. Earth+Water 7 (Mud), Earth+Shadow 8, Earth+Light 7 (Crystal), Shadow+Water 8, Light+Water 8,
+Light+Shadow 6 (Eclipse).
+
+## Update 2026-12-13 (night, batch 14): the last six mix families — ALL 296 EPICS BUILT (44)
+
+Mud 7, Sinkhole 8, Crystal 7, Ink 8, Healing Spring 8, Eclipse 6. Config header "Epic batch 14". Same pattern as
+batch 13, with these differences:
+
+- **Bases:**
+  - Mud, Ink and Healing Spring: Water. The Orb comes from an exploding base instead of Bubble: Boulder Roll for Mud,
+    Dark Orb for Ink, Star Orb for Healing Spring.
+  - Sinkhole and Crystal: Earth (StoneBullet, Earthquake, SpikeLine, BoulderRoll, StoneWall, Rockfall, StoneFist,
+    Burrow).
+  - Eclipse: Shadow (ShadowBurst, VoidBeam, ShadowVeil, Nightfall, ShadowGrab, ShadowStep).
+- **Generator:** it now copies every function of the base module except the ones it overrides, so Burrow's
+  burrowDown/burrowUp, BoulderRoll's missing `late` and similar cases are covered. Burrow dashes send no DashCast,
+  so Sinkhole Dash and Crystal Dash draw their big flourish in `burrowUp`.
+- **Kits:**
+  - `MudKit`, `InkKit` and `HealingSpringKit` use Fx/Water's palette-driven pieces (crown, foam ring, puddle, drop
+    meshes, overlay). Ink adds a Void burst; Healing Spring adds rising gold sparkles and a glow.
+  - `SinkholeKit`, `CrystalKit` and `EclipseKit` call the approved Rare's `rise` with `spell = "<Rare id>"`, so it
+    draws at the Rare's own size and colours.
+- **Effects:**
+  - Mud: StrongSlow + Soaked.
+  - Sinkhole: Root.
+  - Crystal: Heal (wall: no touch effect).
+  - Ink: Blind + Slow (wall touch Blind + Slow).
+  - Healing Spring: Heal (wall: no touch effect).
+  - Eclipse: Blind. Its "big damage" amount is not decided, so damage is the Shadow twin's (PLACEHOLDER comment).
+- **Bug found and fixed:** walls copied from Stone Wall need `EffectEvery` once they have a touch effect
+  (server/Forms/Wall.luau:300 compares it). Added to Sinkhole Wall and Crystal Wall.
+- Icons: `mixes.py` gained Sinkhole, Ink and Healing Spring rows.
+
+**Status:** all 296 Epics in `Docs/EPIC_TODO.json` have a Config entry, a look module and an icon. Not done yet:
+- screenshot review of most spells
+- tuning in the Spell Lab (base-module colours that ignore the palette)
+- every number is still PLACEHOLDER
+- recording the renames and prices in the vault

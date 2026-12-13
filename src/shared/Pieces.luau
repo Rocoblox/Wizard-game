@@ -48,6 +48,7 @@ Pieces.List = {
 	Shadow = { Alone = "ShadowCloud", Effect = "Blind", Color = Color3.fromHex("#8b6ad8") },
 	Light = { Alone = "Flash", Effect = "Heal", Color = Color3.fromHex("#fff3b8") },
 }
+-- buying order, cheapest first (owner 2026-12-12: Light and Shadow last, they get the coolest crafts)
 Pieces.Order = {
 	"Strike",
 	"Push",
@@ -56,15 +57,15 @@ Pieces.Order = {
 	"Frost",
 	"Earth",
 	"Water",
-	"Orb",
+	"Dash",
 	"Wall",
 	"Hook",
+	"Rain",
+	"Orb",
 	"Lightning",
 	"Beam",
-	"Dash",
-	"Rain",
-	"Shadow",
 	"Light",
+	"Shadow",
 }
 
 return Pieces

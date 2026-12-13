@@ -313,8 +313,19 @@ local function arcaneUp(data)
 	return state
 end
 
+-- a wall's own look: the Own table, else an Epic module that draws itself (OwnSteps, with up)
+local function ownWall(spellId: any): any
+	local own = Own[spellId]
+	if own or typeof(spellId) ~= "string" then
+		return own
+	end
+	local m = script.Parent:FindFirstChild(spellId)
+	local mod = m and m:IsA("ModuleScript") and (require(m) :: any)
+	return if type(mod) == "table" and mod.OwnSteps and mod.up then mod else nil
+end
+
 function Wall.up(data)
-	local own = Own[data.spell]
+	local own = ownWall(data.spell)
 	local state
 	if own then
 		state = own.up(data)
@@ -346,7 +357,7 @@ end
 function Wall.crash(data)
 	local list = data.caster and states[data.caster]
 	local state = list and list[data.seq]
-	local own = Own[data.spell]
+	local own = ownWall(data.spell)
 	if own then
 		if own.crash then
 			own.crash(data, state)

@@ -181,8 +181,14 @@ local function breakPiece(pc, from: Vector3?)
 		return
 	end
 	pc.broken = true
-	-- tell players first, so their computers still see the piece's colour and shape for the chunks
-	Remotes.ArenaBreak:FireAllClients("break", pc.parts, from or pc.center)
+	-- tell players which of its parts were visible, so their computers can smash exactly those
+	local shown = {}
+	for _, p in pc.parts do
+		if pc.saved[p][1] < 1 then
+			table.insert(shown, p)
+		end
+	end
+	Remotes.ArenaBreak:FireAllClients("break", shown, from or pc.center)
 	for p in pc.saved do
 		p.Transparency, p.CanCollide, p.CanQuery = 1, false, false
 		for _, d in p:GetChildren() do
@@ -257,8 +263,13 @@ end
 local origin = Config.Arena.Origin
 local bMin, bMax = origin + Config.Arena.Bounds.Min, origin + Config.Arena.Bounds.Max
 local function inArena(v: Vector3?): boolean
-	return typeof(v) == "Vector3" and v.X >= bMin.X and v.X <= bMax.X and v.Y >= bMin.Y and v.Y <= bMax.Y
-		and v.Z >= bMin.Z and v.Z <= bMax.Z
+	return typeof(v) == "Vector3"
+		and v.X >= bMin.X
+		and v.X <= bMax.X
+		and v.Y >= bMin.Y
+		and v.Y <= bMax.Y
+		and v.Z >= bMin.Z
+		and v.Z <= bMax.Z
 end
 
 local function spellRadius(spellId): number
@@ -292,7 +303,11 @@ local function onFx(kind, data)
 		end
 	elseif typeof(data.from) == "Vector3" and typeof(data.to) == "Vector3" then
 		if inArena(data.from) or inArena(data.to) then
-			ArenaBreak.line(data.from, data.to, if type(data.width) == "number" then data.width / 2 + 1 else CFG.LineRadius)
+			ArenaBreak.line(
+				data.from,
+				data.to,
+				if type(data.width) == "number" then data.width / 2 + 1 else CFG.LineRadius
+			)
 		end
 	end
 end

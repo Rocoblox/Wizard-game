@@ -195,15 +195,45 @@ return {
 		Pitch = 1.3,
 		Length = 0.9,
 	},
-	-- arena prop / step breaking (same rock-shatter sounds as WallBreak, quieter and closer; PLACEHOLDER:
-	-- wood and leaf versions later)
+	-- arena breaking, stone (rocks, steps, pillars, walls, cliff chips): Rock Drop On Concrete Drops Breaks 10 / 6
+	-- and Rock Cracks Big Boulder Hits 4 (SFX): real rock cracking apart (owner: "a proper stone breaking sound";
+	-- was the WallBreak ice-shatter sounds). PLACEHOLDER volume and pitch
 	PropBreak = {
-		Id = { id(9114856304), id(9114855870), { Id = id(9119050031), Pitch = 1.0 } },
-		Volume = 0.4,
+		Id = { id(9118588165), id(9118587973), { Id = id(9118585250), Volume = 0.5 } },
+		Volume = 0.6,
+		MinRange = 6,
+		Range = 80,
+		Pitch = 1.0,
+		Length = 1.4,
+	},
+	-- big stone pieces also rumble as the rubble falls: Rocks Tumble 2 / Loose Rocks 1 (SFX). PLACEHOLDER
+	PropBreakRubble = {
+		Id = { id(9118693443), id(9116327457) },
+		Volume = 0.35,
+		MinRange = 8,
+		Range = 70,
+		Pitch = 1.0,
+		Length = 2.2,
+	},
+	-- arena breaking, wood (trunks, roots, bridge, drums): Wood Break 1 / Branch Snap Wood Stick Crack 7 and 5 /
+	-- Wood Splinter 1 (SFX). PLACEHOLDER volume and pitch: owner to listen in play
+	PropBreakWood = {
+		Id = { id(9120801590), id(9113582284), id(9113582134), id(9120965080) },
+		Volume = 0.45,
 		MinRange = 6,
 		Range = 70,
-		Pitch = 1.4,
-		Length = 0.7,
+		Pitch = 1.05,
+		Length = 1.2,
+	},
+	-- arena breaking, leaves (bushes, tree crowns, grass lips): Foliage Movement 1 / 2 / 3, bursting through a
+	-- thick hedge, branches snapping, leaves crunch (SFX). PLACEHOLDER volume and pitch
+	PropBreakLeaf = {
+		Id = { id(9114518077), id(9114518070), id(9114518245) },
+		Volume = 0.5,
+		MinRange = 6,
+		Range = 60,
+		Pitch = 1.1,
+		Length = 1.3,
 	},
 	-- ===== Batch 1c =====
 	-- Electric Zaps 4 / 6 / Electric Arcing 6 (SFX), high and short: electricity gathering in the hand

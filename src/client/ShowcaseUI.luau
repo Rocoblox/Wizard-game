@@ -120,7 +120,12 @@ function ShowcaseUI.start()
 		TextColor3 = Color3.fromRGB(240, 205, 130),
 		Parent = bar,
 	})
-	for i, where in ipairs({ { "Hub", "Hub" }, { "Lab", "Spell Lab" }, { "Showcase", "Showcase" }, { "Arena", "Arena" } }) do
+	for i, where in ipairs({
+		{ "Hub", "Hub" },
+		{ "Lab", "Spell Lab" },
+		{ "Showcase", "Showcase" },
+		{ "Arena", "Arena" },
+	}) do
 		btn(
 			bar,
 			where[2],

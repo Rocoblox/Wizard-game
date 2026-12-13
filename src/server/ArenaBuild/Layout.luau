@@ -17,14 +17,70 @@ Layout.Plaza = { x = 0, n = -27, r = 32 } -- r = distance from centre to each fl
 local TREAD = 2
 Layout.TREAD = TREAD
 Layout.Stairs = {
-	{ name = "GrandStairs", low = Y.Meadow, rise = Y.L2 - Y.Meadow, dir = "N", a0 = 54 - (Y.L2 - Y.Meadow) * TREAD, w0 = -12, w1 = 12 },
-	{ name = "WestStairs", low = Y.Meadow, rise = Y.L1 - Y.Meadow, dir = "W", a0 = -54 + (Y.L1 - Y.Meadow) * TREAD, w0 = -34, w1 = -20 },
-	{ name = "EastStairs", low = Y.Meadow, rise = Y.L1 - Y.Meadow, dir = "E", a0 = 54 - (Y.L1 - Y.Meadow) * TREAD, w0 = -34, w1 = -20 },
-	{ name = "GardenTempleStairs", low = Y.L1, rise = Y.L2 - Y.L1, dir = "N", a0 = 54 - (Y.L2 - Y.L1) * TREAD, w0 = -84, w1 = -70 },
-	{ name = "BambooTempleStairs", low = Y.L1, rise = Y.L2 - Y.L1, dir = "N", a0 = 54 - (Y.L2 - Y.L1) * TREAD, w0 = 70, w1 = 84 },
+	{
+		name = "GrandStairs",
+		low = Y.Meadow,
+		rise = Y.L2 - Y.Meadow,
+		dir = "N",
+		a0 = 54 - (Y.L2 - Y.Meadow) * TREAD,
+		w0 = -12,
+		w1 = 12,
+	},
+	{
+		name = "WestStairs",
+		low = Y.Meadow,
+		rise = Y.L1 - Y.Meadow,
+		dir = "W",
+		a0 = -54 + (Y.L1 - Y.Meadow) * TREAD,
+		w0 = -34,
+		w1 = -20,
+	},
+	{
+		name = "EastStairs",
+		low = Y.Meadow,
+		rise = Y.L1 - Y.Meadow,
+		dir = "E",
+		a0 = 54 - (Y.L1 - Y.Meadow) * TREAD,
+		w0 = -34,
+		w1 = -20,
+	},
+	{
+		name = "GardenTempleStairs",
+		low = Y.L1,
+		rise = Y.L2 - Y.L1,
+		dir = "N",
+		a0 = 54 - (Y.L2 - Y.L1) * TREAD,
+		w0 = -84,
+		w1 = -70,
+	},
+	{
+		name = "BambooTempleStairs",
+		low = Y.L1,
+		rise = Y.L2 - Y.L1,
+		dir = "N",
+		a0 = 54 - (Y.L2 - Y.L1) * TREAD,
+		w0 = 70,
+		w1 = 84,
+	},
 	-- the two former grass ramps, now stone stairs (owner 2026-12-12)
-	{ name = "WestSouthStairs", low = Y.Meadow, rise = Y.L1 - Y.Meadow, dir = "N", a0 = -48 - (Y.L1 - Y.Meadow) * TREAD, w0 = -104, w1 = -82 },
-	{ name = "EastSouthStairs", low = Y.Meadow, rise = Y.L1 - Y.Meadow, dir = "N", a0 = -54 - (Y.L1 - Y.Meadow) * TREAD, w0 = 82, w1 = 104 },
+	{
+		name = "WestSouthStairs",
+		low = Y.Meadow,
+		rise = Y.L1 - Y.Meadow,
+		dir = "N",
+		a0 = -48 - (Y.L1 - Y.Meadow) * TREAD,
+		w0 = -104,
+		w1 = -82,
+	},
+	{
+		name = "EastSouthStairs",
+		low = Y.Meadow,
+		rise = Y.L1 - Y.Meadow,
+		dir = "N",
+		a0 = -54 - (Y.L1 - Y.Meadow) * TREAD,
+		w0 = 82,
+		w1 = 104,
+	},
 }
 -- ramps: earth slopes, low end south
 Layout.Ramps = {} -- none: both ramps became stairs
@@ -115,7 +171,8 @@ for j = 0, N - 1 do
 			local inner = math.clamp(R - r, 0, 70)
 			local depth = 10 + inner * 0.7 + hash(i * 2.3, j * 0.9) * 10
 			depth = math.ceil(depth / 8) * 8
-			cells[j][i] = { top = top, bottom = Y.Meadow - depth, region = region, x = x, n = n, i = i, j = j, edgeDist = R - r }
+			cells[j][i] =
+				{ top = top, bottom = Y.Meadow - depth, region = region, x = x, n = n, i = i, j = j, edgeDist = R - r }
 		end
 	end
 end

@@ -72,8 +72,9 @@ function BounceBomb.cast(ctx)
 	local hits: { [Model]: number } = {}
 	for i, at in ipairs(landings) do
 		task.wait(spell.HopTime) -- (the bomb keeps bouncing even if its caster falls: it is already thrown)
-		local victims =
-			Kit.slamArea(ctx, at, spell.Radius, spell.EdgeForce, { hits = hits, maxHits = spell.MaxHitsEach })
+		-- option Grow (Epic Bouncing Fireball): each bounce is bigger than the last
+		local radius = spell.Radius * (1 + (spell.Grow or 0) * (i - 1))
+		local victims = Kit.slamArea(ctx, at, radius, spell.EdgeForce, { hits = hits, maxHits = spell.MaxHitsEach })
 		Kit.send("BounceBomb", "bounce", {
 			caster = ctx.caster,
 			spell = ctx.spellId,
@@ -82,7 +83,7 @@ function BounceBomb.cast(ctx)
 			last = i == #landings,
 			point = at,
 			normal = normals[i],
-			radius = spell.Radius,
+			radius = radius,
 			victims = victims,
 		})
 	end

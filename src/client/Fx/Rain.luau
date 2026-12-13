@@ -251,6 +251,18 @@ local Own: { [string]: string } = {
 	GlacierRain = "GlacierRain", -- Epic wave 3, Glacier: giant icicles out of a freezing haze (by SpellStep)
 	FreezeRain = "FreezeRain", -- Epic wave 3, Freeze: a thin freezing cloud spearing icicles down (by SpellStep)
 	FrostbiteRain = "FrostbiteRain", -- Epic wave 3, Frostbite: a ring of cold dark mist dropping black ice (its bites by SpellStep)
+	BlackThunderRain = "BlackThunderRain", -- Epic batch 12, Black Thunder: Lightning Strikes + the Rare's black strike
+	LaserRain = "LaserRain", -- Epic batch 13
+	SandstormRain = "SandstormRain", -- Epic batch 13
+	HurricaneRain = "HurricaneRain", -- Epic batch 13
+	SmokeRain = "SmokeRain", -- Epic batch 13
+	AuroraRain = "AuroraRain", -- Epic batch 13
+	MudRain = "MudRain", -- Epic batch 14
+	SinkholeRain = "SinkholeRain", -- Epic batch 14
+	CrystalRain = "CrystalRain", -- Epic batch 14
+	InkRain = "InkRain", -- Epic batch 14
+	HealingSpringRain = "HealingSpringRain", -- Epic batch 14
+	EclipseRain = "EclipseRain", -- Epic batch 14
 }
 
 function Rain.cast(data)

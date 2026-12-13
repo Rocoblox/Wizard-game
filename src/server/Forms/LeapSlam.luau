@@ -6,6 +6,9 @@
 -- dodged. A player's own computer moves their body (it owns it, like a dash: client Fx/LeapSlam.luau); the server
 -- moves dummies. If a wall stops the leap the slam lands where the body really is; knocked down in the air = no
 -- slam. Busy (Config) keeps the caster from casting anything else mid-air.
+-- Option Crater (Epic Meteor Leap = Fire Leap Slam): the landing leaves a burning crater (Forms/Crater.luau).
+-- Option Spikes (Epic Frozen Leap): the crash sends a row of ice spikes racing on ahead along the leap's direction
+-- (Forms/GlacierSpikes.row from the landing; step "spikes" goes to Fx/<spell id>.luau).
 
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
@@ -13,6 +16,7 @@ local Shared = ReplicatedStorage:WaitForChild("Shared")
 local Targets = require(Shared.Modules.Targets)
 local CastCharge = require(script.Parent.Parent.CastCharge)
 local Kit = require(script.Parent.TechniqueKit)
+local Crater = require(script.Parent.Crater)
 
 local LeapSlam = {}
 
@@ -88,6 +92,23 @@ function LeapSlam.cast(ctx)
 		radius = spell.Radius,
 		victims = victims,
 	})
+	if spell.Crater then
+		Crater.start(ctx, point)
+	end
+	local sp = spell.Spikes
+	if sp then
+		local flatDir = Kit.flat(dir)
+		if flatDir.Magnitude > 0.1 then
+			local a = point + flatDir.Unit * (sp.Start or 4)
+			task.spawn(
+				require(script.Parent.GlacierSpikes).row,
+				ctx,
+				a,
+				a + flatDir.Unit * sp.Spacing * sp.Count,
+				"beam"
+			)
+		end
+	end
 end
 
 return LeapSlam

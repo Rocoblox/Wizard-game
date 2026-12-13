@@ -26,8 +26,32 @@
 > (owner request). Power 1-3 from area size or body speed vs Toughness; pieces turn invisible and non-solid, then grow
 > back after 10-20 s (waiting while someone stands there). The client throws chunks in the piece's colour with dust
 > and a break sound. Stair steps are split into ~4-stud blocks (`PieceMode = "parts"`). Tested in play: a punch breaks
-> a bush and 2 step blocks; a body flung at 65 studs/s breaks boulders; pieces grow back. Not yet: cliff-edge chips,
-> wood/leaf break sounds, tuning per spell, a 20-player performance check (part count is now above the ~12k target).Play-tested: every path walks
+> a bush and 2 step blocks; a body flung at 65 studs/s breaks boulders; pieces grow back. Not yet: tuning per spell, a 20-player performance check (part count is now above the ~12k target).
+>
+> **Smash v2 (2026-12-12):** a broken piece now cracks into fragments that exactly fill its own shape (same colour and
+> material, thin cracks, uneven cut lines), then bursts away from the hit: near fragments fly and spin, the far side
+> crumbles and drops; coloured dust, grit, sound, small shake for big pieces; fragments settle then sink away
+> (`Config.Arena.Break.FragmentsPerBreak` 40, `MaxDebris` 260, `DebrisLife` 3). **Edge chips:** each cliff's grass
+> lip, grass drips and top row of stone blocks break one by one (1 308 chips); the rock behind and the floor never
+> break. **Stairs:** each step is a solid concrete step with a thin breakable brick layer on top, so a broken brick
+> leaves a shallow dip; tested walking up the Grand Stairs with 80 bricks broken.
+>
+> **Break sounds by material (2026-12-12):** stone keeps the rock shatter (`Sounds.PropBreak`); wood plays wood
+> break / branch snap / splinter (`PropBreakWood`); leaves play a hedge-burst crunch (`PropBreakLeaf`), all
+> ProSoundEffects library sounds. The client picks the main kind by size (leaf crowns count 15 %, bamboo stalks count
+> as wood) and adds a second kind when it is a real part of the piece, so a tree = wood snap + leaf crunch. At most
+> 2 sounds of each kind play per 0.3 s, so a slam is one crash and not 30. Tested: bamboo punch = wood, bush punch =
+> leaves, pine slam = 2 stone + wood + leaf. Volumes and pitches are PLACEHOLDER until the owner listens.
+>
+> **Smash v3 (2026-12-12, owner: "a wall just disappears"):** causes were a 40-fragment budget per piece (a 24-block
+> wall only cracked its first blocks, the rest vanished) and the 260 cap clearing a big slam's own rubble at once.
+> Now every part of a broken piece gets at least one fragment (budget shared by size), fragments younger than 0.6 s
+> are never cleared, and in a big blast each break makes fewer, bigger chunks (`MaxDebris` 300, `FragmentMinAge`,
+> `MinBurstShare`, `MaxFragmentsPerPart`). Round parts (pillars) and wedges fracture inside their real shape. The
+> ruin wall breaks block by block. Stone now has real rock sounds (Rock Drop On Concrete Breaks 10/6, Big Boulder
+> Hits 4) plus a falling-rubble rumble for big stone pieces (`Sounds.PropBreakRubble`); torii parts sound like wood
+> (`BreakSound` attribute). Checked in play: wall, pillar, torii, sacred rock, trees by the pond. A slam that hits a
+> pillar or several trees makes ~450-500 fragments for ~4 s: check on a phone before launch.Play-tested: every path walks
 > without jumping; falling off kills. Portal: later, in Blender (owner).
 
 ## Owner brief (2026-12-12)

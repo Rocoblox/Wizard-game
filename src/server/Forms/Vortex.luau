@@ -6,6 +6,8 @@
 -- not to Vortex. A Block wave or a Dome in its way stops the orb (no pull); a Dome's owner is not pulled.
 -- Every screen draws it from "SpellStep" (client Fx/Vortex.luau): "fire", "hold" (where it stopped), "end".
 -- Option Carry (Epic Wind Vortex): anyone hit in the core is swept up and whirled round the orb ("carry" step).
+-- Carry.ThrowEffect (Epic Void Vortex = Shadow Vortex): the effect given again when the carried body is thrown out
+-- (Blind: swallowed by the void, then spat out still blinded).
 
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local RunService = game:GetService("RunService")
@@ -19,6 +21,7 @@ local HitService = require(script.Parent.Parent.HitService)
 local DeflectService = require(script.Parent.Parent.DeflectService)
 local StatusService = require(script.Parent.Parent.StatusService)
 local WindCarry = require(script.Parent.WindCarry) -- option Carry (Epic Wind Vortex)
+local Crater = require(script.Parent.Crater) -- option Crater (Epic Inferno Vortex: a pool of fire where it ends)
 local Config = require(Shared.Config)
 
 local Vortex = {}
@@ -73,6 +76,13 @@ local function hold(ctx, center: Vector3, send)
 							end
 							if WindCarry.carry(victim, center, c) then
 								send("carry", { victim = victim, point = center, time = left })
+								if c.ThrowEffect then
+									task.delay(left, function()
+										if victim.Parent then
+											StatusService.apply(victim, c.ThrowEffect, ctx.caster, nil, true)
+										end
+									end)
+								end
 							end
 						end
 					end
@@ -81,6 +91,13 @@ local function hold(ctx, center: Vector3, send)
 		end
 	end
 	send("end", { point = center })
+	if spell.Crater then
+		local params = RaycastParams.new()
+		params.FilterType = Enum.RaycastFilterType.Exclude
+		params.FilterDescendantsInstances = Targets.all()
+		local g = workspace:Raycast(center, Vector3.new(0, -30, 0), params)
+		Crater.start(ctx, if g then g.Position else center - Vector3.new(0, 3, 0))
+	end
 end
 
 function Vortex.cast(ctx)

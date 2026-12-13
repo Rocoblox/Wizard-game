@@ -84,15 +84,23 @@ local function isPlayable(spellId: string): boolean
 	return s ~= nil and s.Category == "Attack"
 end
 
+-- The name players see: the Config DisplayName once a spell is built (so Epics can get a plain name, owner
+-- 2026-12-12), else the SpellBook name.
+local function nameOf(id: string): string
+	local cfg = spellCfg.List[id]
+	local book = SpellBook.Spells[id]
+	return if cfg and cfg.DisplayName then cfg.DisplayName elseif book then book.Name else id
+end
+
 local function spellInfo(id: string)
 	local book = SpellBook.Spells[id]
 	local cfg = spellCfg.List[id]
 	return {
 		Id = id,
-		Name = if book then book.Name elseif cfg then cfg.DisplayName else id,
+		Name = nameOf(id),
 		Tier = if book then book.Tier else 1,
 		Pieces = if book then book.Pieces else {},
-		Desc = if book then book.Desc else "",
+		Desc = if cfg and cfg.ShopDesc then cfg.ShopDesc elseif book then book.Desc else "",
 		Icon = cfg and cfg.Icon,
 		Element = cfg and cfg.Element,
 		Ready = isPlayable(id),
@@ -350,7 +358,7 @@ function actions.Craft(_player: Player, d: Data, list: any)
 	end
 	local book = SpellBook.Spells[spellId]
 	if d.known[spellId] then
-		return true, "You already know " .. book.Name .. ".", { spell = spellInfo(spellId), new = false }
+		return true, "You already know " .. nameOf(spellId) .. ".", { spell = spellInfo(spellId), new = false }
 	end
 	local fee = if shop.TestMode then 0 else shop.CraftFee[book.Tier] or 0
 	if d.coins < fee then
@@ -358,7 +366,7 @@ function actions.Craft(_player: Player, d: Data, list: any)
 	end
 	d.coins -= fee
 	learn(d, spellId)
-	return true, "You crafted " .. book.Name .. "!", { spell = spellInfo(spellId), new = true }
+	return true, "You crafted " .. nameOf(spellId) .. "!", { spell = spellInfo(spellId), new = true }
 end
 
 function actions.BuySlot(_player: Player, d: Data)
@@ -496,10 +504,10 @@ function PlayerSpells.start()
 			local cfg = spellCfg.List[id]
 			table.insert(tree, {
 				Id = id,
-				Name = s.Name,
+				Name = nameOf(id),
 				Tier = s.Tier,
 				Pieces = s.Pieces,
-				Desc = s.Desc,
+				Desc = if cfg and cfg.ShopDesc then cfg.ShopDesc else s.Desc,
 				Icon = cfg and cfg.Icon,
 				Fee = shop.CraftFee[s.Tier] or 0,
 				Ready = cfg ~= nil,

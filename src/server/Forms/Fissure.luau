@@ -13,6 +13,7 @@ local Targets = require(Shared.Modules.Targets)
 local CastCharge = require(script.Parent.Parent.CastCharge)
 local HitService = require(script.Parent.Parent.HitService)
 local Kit = require(script.Parent.TechniqueKit)
+local Crater = require(script.Parent.Crater)
 
 local Fissure = {}
 
@@ -105,6 +106,16 @@ function Fissure.cast(ctx)
 				if outcome == "hit" then
 					table.insert(victims, victim)
 				end
+			end
+		end
+	end
+	if spell.Crater then -- (Epic Lava Crack) the line keeps burning: a patch every Crater.Radius * 1.8 studs
+		local gap = math.max(spell.Crater.Radius * 1.8, 2)
+		local lastAt: Vector3? = nil
+		for _, p in ipairs(points) do
+			if not lastAt or (p - lastAt).Magnitude >= gap then
+				lastAt = p
+				Crater.start(ctx, p)
 			end
 		end
 	end

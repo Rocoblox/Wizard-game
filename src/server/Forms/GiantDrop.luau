@@ -15,6 +15,8 @@ local Pillar = require(script.Parent.Pillar)
 
 local GiantDrop = {}
 
+local Crater = require(script.Parent.Crater) -- option Crater (Epic Giant Fireball = Fire Giant Drop)
+
 local function flat(v: Vector3): Vector3
 	local f = Vector3.new(v.X, 0, v.Z)
 	return if f.Magnitude > 1e-3 then f.Unit else Vector3.zero
@@ -49,6 +51,9 @@ function GiantDrop.cast(ctx)
 		normal = normal,
 		radius = spell.Radius,
 	})
+	if spell.Crater then
+		Crater.start(ctx, point)
+	end
 	local center = point + Vector3.new(0, 2, 0)
 	local params = RaycastParams.new()
 	params.FilterType = Enum.RaycastFilterType.Exclude

@@ -57,7 +57,15 @@ local function line(name, ax, an, bx, bn, w, color, mat, lift)
 	if len < 0.05 then
 		return
 	end
-	return Lib.part(f, name, V(w, 0.05, len + w * 0.3), CFrame.lookAt((wa + wb) / 2, wb), color, mat, { Collide = false, Shadow = false })
+	return Lib.part(
+		f,
+		name,
+		V(w, 0.05, len + w * 0.3),
+		CFrame.lookAt((wa + wb) / 2, wb),
+		color,
+		mat,
+		{ Collide = false, Shadow = false }
+	)
 end
 local function polar(rad, deg)
 	local a = math.rad(deg)
@@ -73,14 +81,29 @@ end
 local function octagon(name, rr, top, thick, color, mat)
 	local a = rr * math.tan(math.rad(22.5))
 	for k = 0, 3 do
-		Lib.part(f, name, V(rr * 2, thick, a * 2), CFrame.new(W(0, top - thick / 2, 0)) * CFrame.Angles(0, math.rad(k * 45), 0), color, mat)
+		Lib.part(
+			f,
+			name,
+			V(rr * 2, thick, a * 2),
+			CFrame.new(W(0, top - thick / 2, 0)) * CFrame.Angles(0, math.rad(k * 45), 0),
+			color,
+			mat
+		)
 	end
 end
 
 -- one tomoe (comma): round head plus a tail that sweeps round and thins out
 local function tomoe(baseDeg, top)
 	local hx, hn = polar(2.7, baseDeg)
-	local head = Lib.part(f, "TomoeHead", V(0.06, 3.6, 3.6), CFrame.new(W(hx, top + 0.03, hn)) * CFrame.Angles(0, 0, math.rad(90)), GLOW, M.Neon, { Shape = Enum.PartType.Cylinder, Collide = false, Shadow = false })
+	local head = Lib.part(
+		f,
+		"TomoeHead",
+		V(0.06, 3.6, 3.6),
+		CFrame.new(W(hx, top + 0.03, hn)) * CFrame.Angles(0, 0, math.rad(90)),
+		GLOW,
+		M.Neon,
+		{ Shape = Enum.PartType.Cylinder, Collide = false, Shadow = false }
+	)
 	local steps = 12
 	local prevx, prevn = hx, hn
 	for k = 1, steps do
@@ -97,11 +120,21 @@ end
 
 -- a kanji-like glyph carved into a cell of the glyph band (strokes from a small fixed set)
 local STROKES = {
-	{ { -1, 1 }, { 1, 1 } }, { { -1, 0 }, { 1, 0 } }, { { -1, -1 }, { 1, -1 } },
-	{ { -1, 1 }, { -1, -1 } }, { { 0, 1.2 }, { 0, -1.2 } }, { { 1, 1 }, { 1, -1 } },
-	{ { -1, 1 }, { 0.2, -0.2 } }, { { 1, 1 }, { -0.4, -1.1 } }, { { 0, 0 }, { 1, -1.2 } },
-	{ { -0.6, 0.4 }, { 0.6, 0.4 } }, { { -0.3, 1.3 }, { 0.1, 0.9 } }, { { 0.5, -0.4 }, { 0.9, -0.8 } },
-	{ { -1.1, -0.5 }, { -0.5, -0.5 } }, { { 0.4, 0.6 }, { 0.4, -0.4 } }, { { -0.8, -0.2 }, { -0.2, -1.2 } },
+	{ { -1, 1 }, { 1, 1 } },
+	{ { -1, 0 }, { 1, 0 } },
+	{ { -1, -1 }, { 1, -1 } },
+	{ { -1, 1 }, { -1, -1 } },
+	{ { 0, 1.2 }, { 0, -1.2 } },
+	{ { 1, 1 }, { 1, -1 } },
+	{ { -1, 1 }, { 0.2, -0.2 } },
+	{ { 1, 1 }, { -0.4, -1.1 } },
+	{ { 0, 0 }, { 1, -1.2 } },
+	{ { -0.6, 0.4 }, { 0.6, 0.4 } },
+	{ { -0.3, 1.3 }, { 0.1, 0.9 } },
+	{ { 0.5, -0.4 }, { 0.9, -0.8 } },
+	{ { -1.1, -0.5 }, { -0.5, -0.5 } },
+	{ { 0.4, 0.6 }, { 0.4, -0.4 } },
+	{ { -0.8, -0.2 }, { -0.2, -1.2 } },
 }
 local function glyph(centerDeg, rad, seed)
 	local rng = Random.new(seed)
@@ -197,29 +230,93 @@ local function pillar(parent, px, pn, faceDeg)
 		-- one line per drum (lower drum radius 1.5, upper 1.4)
 		for _, d in { { 5.6, 4.4, 1.5 }, { 10.2, 3.6, 1.4 } } do
 			local yy, h, rr = d[1], d[2], d[3]
-			Lib.part(m, "InlayGroove", V(0.42, h, 0.1), cfL * CFrame.new(0, yy, -(rr + 0.02)), GROOVE, M.SmoothPlastic, deco)
+			Lib.part(
+				m,
+				"InlayGroove",
+				V(0.42, h, 0.1),
+				cfL * CFrame.new(0, yy, -(rr + 0.02)),
+				GROOVE,
+				M.SmoothPlastic,
+				deco
+			)
 			Lib.part(m, "Inlay", V(0.16, h - 0.4, 0.1), cfL * CFrame.new(0, yy, -(rr + 0.05)), GLOW, M.Neon, deco)
 		end
 		ball("InlayDot", math.sin(math.rad(a)) * -1.42, 12.15, math.cos(math.rad(a)) * -1.42, 0.34, GLOW, M.Neon, deco)
 	end
 	-- front seal: glowing disc with a dark ring, facing the fight floor
 	local sealCF = base * CFrame.new(0, 5.2, 1.5)
-	Lib.part(m, "SealRing", V(0.08, 1.5, 1.5), sealCF * CFrame.Angles(0, math.rad(90), 0), GROOVE, M.SmoothPlastic, { Shape = Enum.PartType.Cylinder, Collide = false })
-	Lib.part(m, "Seal", V(0.1, 1.0, 1.0), sealCF * CFrame.new(0, 0, 0.02) * CFrame.Angles(0, math.rad(90), 0), GLOW, M.Neon, { Shape = Enum.PartType.Cylinder, Collide = false })
+	Lib.part(
+		m,
+		"SealRing",
+		V(0.08, 1.5, 1.5),
+		sealCF * CFrame.Angles(0, math.rad(90), 0),
+		GROOVE,
+		M.SmoothPlastic,
+		{ Shape = Enum.PartType.Cylinder, Collide = false }
+	)
+	Lib.part(
+		m,
+		"Seal",
+		V(0.1, 1.0, 1.0),
+		sealCF * CFrame.new(0, 0, 0.02) * CFrame.Angles(0, math.rad(90), 0),
+		GLOW,
+		M.Neon,
+		{ Shape = Enum.PartType.Cylinder, Collide = false }
+	)
 
 	-- shimenawa: thick round straw rope, a twist band, tassels and paper zigzags at the front
 	local ropeY = 9.6
 	cyl("Rope", ropeY - 0.45, 0.9, 3.5, C.Straw, M.Fabric, { Collide = false })
-	cyl("RopeTwist", ropeY - 0.12, 0.24, 3.62, C.Straw:Lerp(Color3.new(0.55, 0.45, 0.25), 0.35), M.Fabric, { Collide = false })
+	cyl(
+		"RopeTwist",
+		ropeY - 0.12,
+		0.24,
+		3.62,
+		C.Straw:Lerp(Color3.new(0.55, 0.45, 0.25), 0.35),
+		M.Fabric,
+		{ Collide = false }
+	)
 	for _, ox in { -0.75, 0, 0.75 } do
 		local len = 1.1 + math.abs(ox) * 0.5
-		Lib.part(m, "Tassel", V(len, 0.32, 0.32), base * CFrame.new(ox, ropeY - 0.45 - len / 2, 1.72) * Y90, C.Straw, M.Fabric, { Shape = Enum.PartType.Cylinder, Collide = false })
+		Lib.part(
+			m,
+			"Tassel",
+			V(len, 0.32, 0.32),
+			base * CFrame.new(ox, ropeY - 0.45 - len / 2, 1.72) * Y90,
+			C.Straw,
+			M.Fabric,
+			{ Shape = Enum.PartType.Cylinder, Collide = false }
+		)
 	end
 	for _, ox in { -1.25, 1.25 } do
 		local sx = ox > 0 and 1 or -1
-		Lib.part(m, "Shide", V(0.45, 0.55, 0.05), base * CFrame.new(ox, ropeY - 0.8, 1.7), C.Paper, M.SmoothPlastic, deco)
-		Lib.part(m, "Shide", V(0.45, 0.55, 0.05), base * CFrame.new(ox + sx * 0.2, ropeY - 1.3, 1.7), C.Paper, M.SmoothPlastic, deco)
-		Lib.part(m, "Shide", V(0.45, 0.55, 0.05), base * CFrame.new(ox, ropeY - 1.8, 1.7), C.Paper, M.SmoothPlastic, deco)
+		Lib.part(
+			m,
+			"Shide",
+			V(0.45, 0.55, 0.05),
+			base * CFrame.new(ox, ropeY - 0.8, 1.7),
+			C.Paper,
+			M.SmoothPlastic,
+			deco
+		)
+		Lib.part(
+			m,
+			"Shide",
+			V(0.45, 0.55, 0.05),
+			base * CFrame.new(ox + sx * 0.2, ropeY - 1.3, 1.7),
+			C.Paper,
+			M.SmoothPlastic,
+			deco
+		)
+		Lib.part(
+			m,
+			"Shide",
+			V(0.45, 0.55, 0.05),
+			base * CFrame.new(ox, ropeY - 1.8, 1.7),
+			C.Paper,
+			M.SmoothPlastic,
+			deco
+		)
 	end
 
 	-- upper collar and flared capital
@@ -234,9 +331,33 @@ local function pillar(parent, px, pn, faceDeg)
 	for k = 0, 3 do
 		local a = math.rad(k * 90 + 45)
 		local x, z = math.cos(a) * 1.75, math.sin(a) * 1.75
-		Lib.part(m, "Post", V(3.2, 0.42, 0.42), base * CFrame.new(x, 15.8, z) * Y90, MARBLE, M.Marble, { Shape = Enum.PartType.Cylinder })
-		Lib.part(m, "PostRing", V(0.16, 0.56, 0.56), base * CFrame.new(x, 14.5, z) * Y90, GOLD, M.Metal, { Shape = Enum.PartType.Cylinder, Collide = false })
-		Lib.part(m, "PostRing", V(0.16, 0.56, 0.56), base * CFrame.new(x, 17.1, z) * Y90, GOLD, M.Metal, { Shape = Enum.PartType.Cylinder, Collide = false })
+		Lib.part(
+			m,
+			"Post",
+			V(3.2, 0.42, 0.42),
+			base * CFrame.new(x, 15.8, z) * Y90,
+			MARBLE,
+			M.Marble,
+			{ Shape = Enum.PartType.Cylinder }
+		)
+		Lib.part(
+			m,
+			"PostRing",
+			V(0.16, 0.56, 0.56),
+			base * CFrame.new(x, 14.5, z) * Y90,
+			GOLD,
+			M.Metal,
+			{ Shape = Enum.PartType.Cylinder, Collide = false }
+		)
+		Lib.part(
+			m,
+			"PostRing",
+			V(0.16, 0.56, 0.56),
+			base * CFrame.new(x, 17.1, z) * Y90,
+			GOLD,
+			M.Metal,
+			{ Shape = Enum.PartType.Cylinder, Collide = false }
+		)
 	end
 	ball("Orb", 0, 15.8, 0, 1.3, GLOW, M.Neon, deco)
 	ball("OrbShell", 0, 15.8, 0, 2.1, Color3.fromRGB(180, 236, 255), M.Glass, { Collide = false, Transparency = 0.55 })
@@ -244,7 +365,15 @@ local function pillar(parent, px, pn, faceDeg)
 	local tilt = base * CFrame.new(0, 15.8, 0) * CFrame.Angles(math.rad(18), 0, math.rad(12))
 	for k = 0, 13 do
 		local a = math.rad(k * (360 / 14))
-		Lib.part(m, "Bead", V(0.22, 0.22, 0.22), tilt * CFrame.new(math.cos(a) * 1.35, 0, math.sin(a) * 1.35), GLOW, M.Neon, { Shape = Enum.PartType.Ball, Collide = false })
+		Lib.part(
+			m,
+			"Bead",
+			V(0.22, 0.22, 0.22),
+			tilt * CFrame.new(math.cos(a) * 1.35, 0, math.sin(a) * 1.35),
+			GLOW,
+			M.Neon,
+			{ Shape = Enum.PartType.Ball, Collide = false }
+		)
 	end
 	local light = Instance.new("PointLight")
 	light.Color = GLOW
@@ -265,7 +394,15 @@ local function pillar(parent, px, pn, faceDeg)
 	end
 	cyl("FinialBase", 18.57, 0.3, 1.2, GOLD, M.Metal)
 	ball("Finial", 0, 19.3, 0, 1.2, GOLD, M.Metal)
-	Lib.part(m, "FinialTip", V(0.8, 0.3, 0.3), base * CFrame.new(0, 20.1, 0) * Y90, GOLD, M.Metal, { Shape = Enum.PartType.Cylinder, Collide = false })
+	Lib.part(
+		m,
+		"FinialTip",
+		V(0.8, 0.3, 0.3),
+		base * CFrame.new(0, 20.1, 0) * Y90,
+		GOLD,
+		M.Metal,
+		{ Shape = Enum.PartType.Cylinder, Collide = false }
+	)
 	return m
 end
 
@@ -332,7 +469,15 @@ function Plaza.build(arena)
 		local x, n = polar(27.7, deg)
 		local cf = CFrame.new(W(x, topAt(27.7) + 0.03, n)) * CFrame.Angles(0, math.rad(-deg) + math.rad(45), 0)
 		Lib.part(f, "Notch", V(1.3, 0.05, 1.3), cf, GLOW, M.Neon, { Collide = false, Shadow = false })
-		Lib.part(f, "NotchGroove", V(2.1, 0.04, 2.1), cf - V(0, 0.01, 0), GROOVE, M.SmoothPlastic, { Collide = false, Shadow = false })
+		Lib.part(
+			f,
+			"NotchGroove",
+			V(2.1, 0.04, 2.1),
+			cf - V(0, 0.01, 0),
+			GROOVE,
+			M.SmoothPlastic,
+			{ Collide = false, Shadow = false }
+		)
 	end
 
 	-- 5. glyph band: 12 cells split by radial cuts, one carved glyph per cell
@@ -373,14 +518,30 @@ function Plaza.build(arena)
 		local dx, dn = polar(16.6, deg + 30)
 		local cf = CFrame.new(W(dx, topAt(16.6) + 0.03, dn)) * CFrame.Angles(0, math.rad(-(deg + 30)) + math.rad(45), 0)
 		Lib.part(f, "Diamond", V(1.2, 0.05, 1.2), cf, GLOW, M.Neon, { Collide = false, Shadow = false })
-		Lib.part(f, "DiamondGroove", V(2, 0.04, 2), cf - V(0, 0.01, 0), GROOVE, M.SmoothPlastic, { Collide = false, Shadow = false })
+		Lib.part(
+			f,
+			"DiamondGroove",
+			V(2, 0.04, 2),
+			cf - V(0, 0.01, 0),
+			GROOVE,
+			M.SmoothPlastic,
+			{ Collide = false, Shadow = false }
+		)
 	end
 
 	-- 7. medallion: mitsudomoe
 	for k = 0, 2 do
 		tomoe(90 + k * 120, centreTop)
 	end
-	Lib.part(f, "Pupil", V(0.06, 1.2, 1.2), CFrame.new(W(0, centreTop + 0.04, 0)) * CFrame.Angles(0, 0, math.rad(90)), INLAY, M.Basalt, { Shape = Enum.PartType.Cylinder, Collide = false, Shadow = false })
+	Lib.part(
+		f,
+		"Pupil",
+		V(0.06, 1.2, 1.2),
+		CFrame.new(W(0, centreTop + 0.04, 0)) * CFrame.Angles(0, 0, math.rad(90)),
+		INLAY,
+		M.Basalt,
+		{ Shape = Enum.PartType.Cylinder, Collide = false, Shadow = false }
+	)
 
 	-- 8. cracks and a few chips
 	for _ = 1, 9 do
@@ -394,9 +555,24 @@ function Plaza.build(arena)
 		local a = math.rad(k * 45)
 		local cx, cn = math.cos(a) * (P.r - 1), math.sin(a) * (P.r - 1)
 		local yaw = math.deg(a)
-		Lib.part(f, "Curb", V(2, 0.9, side + 1.2), CFrame.new(W(cx, 0.35, cn)) * CFrame.Angles(0, math.rad(yaw), 0), shade(C.StoneDark, 0.03), M.Slate)
+		Lib.part(
+			f,
+			"Curb",
+			V(2, 0.9, side + 1.2),
+			CFrame.new(W(cx, 0.35, cn)) * CFrame.Angles(0, math.rad(yaw), 0),
+			shade(C.StoneDark, 0.03),
+			M.Slate
+		)
 		local ax, an = math.cos(a) * (P.r + 1.2), math.sin(a) * (P.r + 1.2)
-		Lib.part(f, "Apron", V(2.6, 0.3, side + 2.2), CFrame.new(W(ax, 0.05, an)) * CFrame.Angles(0, math.rad(yaw), 0), shade(pick(C.Stone), 0.03), M.Slate, { Collide = false })
+		Lib.part(
+			f,
+			"Apron",
+			V(2.6, 0.3, side + 2.2),
+			CFrame.new(W(ax, 0.05, an)) * CFrame.Angles(0, math.rad(yaw), 0),
+			shade(pick(C.Stone), 0.03),
+			M.Slate,
+			{ Collide = false }
+		)
 	end
 
 	-- 10. eight pillars at the corners, facing the centre

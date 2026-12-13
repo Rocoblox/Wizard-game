@@ -5,6 +5,8 @@
 -- Beams short beams (BeamLength studs) out around it, evenly spread and turning Turn degrees each pulse, like a
 -- lighthouse. A beam stops at walls; everyone it touches (within BeamRadius) is hit once per pulse.
 -- Every screen draws it (client Fx/LaserOrb.luau, "SpellStep" launch / pulse / fade).
+-- Option EndBlast {Radius, Damage, EdgeForce, Knock} (Epic Spinning Fire Orb): when its time is up the orb bursts,
+-- hitting everyone within Radius (TechniqueKit.slamArea); "fade" then carries blast = Radius and victims.
 
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
@@ -98,11 +100,18 @@ function LaserOrb.cast(ctx)
 		task.wait(spell.Every)
 	end
 
+	local eb = spell.EndBlast
+	local blasted = nil
+	if eb then
+		blasted = Kit.slamArea(ctx, park, eb.Radius, eb.EdgeForce or 0.5, { damage = eb.Damage, knock = eb.Knock })
+	end
 	Kit.send("LaserOrb", "fade", {
 		caster = ctx.caster,
 		spell = ctx.spellId,
 		seq = ctx.seq,
 		park = park,
+		blast = if eb then eb.Radius else nil,
+		victims = blasted,
 	})
 end
 

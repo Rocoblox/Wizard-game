@@ -53,6 +53,11 @@ end
 
 local function own(spellId: string, fn: string)
 	local m = Own[spellId]
+	if not m then -- an Epic module with OwnSteps (EPIC_BUILD_GUIDE)
+		local s = script.Parent:FindFirstChild(spellId)
+		local mod = s and s:IsA("ModuleScript") and (require(s) :: any)
+		m = if type(mod) == "table" and mod.OwnSteps then mod else nil
+	end
 	return m and m[fn]
 end
 

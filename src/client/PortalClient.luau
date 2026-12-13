@@ -90,7 +90,10 @@ local function setup(fxModel: Instance)
 	local centre = Vector3.zero
 	for _, p in fxModel:GetDescendants() do
 		if p:IsA("BasePart") and CollectionService:HasTag(p, "PortalFX") then
-			table.insert(layers, { part = p, base = p.CFrame, size = p.Size, spin = p:GetAttribute("spin_deg_per_s") or 0 })
+			table.insert(
+				layers,
+				{ part = p, base = p.CFrame, size = p.Size, spin = p:GetAttribute("spin_deg_per_s") or 0 }
+			)
 			centre += p.Position
 		end
 	end
@@ -152,19 +155,22 @@ local function setup(fxModel: Instance)
 				Rate = 5,
 			})
 		elseif kind == "portal_spark" then
-			table.insert(portal.sparks, emitter(mk, {
-				Enabled = false,
-				Texture = TEX.ElectricSplash,
-				FlipbookLayout = Enum.ParticleFlipbookLayout.Grid4x4,
-				FlipbookMode = Enum.ParticleFlipbookMode.OneShot,
-				Color = ColorSequence.new(PALE),
-				LightEmission = 1,
-				Size = seq(0, 2.2, 1, 2.6),
-				Lifetime = NumberRange.new(0.3, 0.4),
-				Speed = NumberRange.new(0),
-				Rotation = NumberRange.new(0, 360),
-				ZOffset = 1,
-			}))
+			table.insert(
+				portal.sparks,
+				emitter(mk, {
+					Enabled = false,
+					Texture = TEX.ElectricSplash,
+					FlipbookLayout = Enum.ParticleFlipbookLayout.Grid4x4,
+					FlipbookMode = Enum.ParticleFlipbookMode.OneShot,
+					Color = ColorSequence.new(PALE),
+					LightEmission = 1,
+					Size = seq(0, 2.2, 1, 2.6),
+					Lifetime = NumberRange.new(0.3, 0.4),
+					Speed = NumberRange.new(0),
+					Rotation = NumberRange.new(0, 360),
+					ZOffset = 1,
+				})
+			)
 		end
 	end
 	table.insert(portals, portal)
@@ -196,7 +202,11 @@ local function flash()
 	end
 	local fill = (flashGui :: ScreenGui).Fill :: Frame
 	fill.BackgroundTransparency = 0.15
-	TweenService:Create(fill, TweenInfo.new(cfg.FadeTime * 2, Enum.EasingStyle.Quad, Enum.EasingDirection.In), { BackgroundTransparency = 1 }):Play()
+	TweenService:Create(
+		fill,
+		TweenInfo.new(cfg.FadeTime * 2, Enum.EasingStyle.Quad, Enum.EasingDirection.In),
+		{ BackgroundTransparency = 1 }
+	):Play()
 	local s = sound(cfg.Sounds.Enter, SoundService, false)
 	s:Play()
 	s.Ended:Once(function()

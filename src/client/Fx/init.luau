@@ -41,6 +41,22 @@ local function fireReaction(spellId: string): any
 	return if FIRE_REACTIONS[spellId] then require(script:FindFirstChild(spellId) :: ModuleScript) :: any else nil
 end
 
+-- Epic modules that say `OwnSteps = true` draw their spell's SpellStep steps, charge and body hits themselves
+local ownCache: { [string]: any } = {}
+local function ownModule(spellId: any): any
+	if typeof(spellId) ~= "string" then
+		return nil
+	end
+	local cached = ownCache[spellId]
+	if cached == nil then
+		local m = script:FindFirstChild(spellId)
+		local mod = m and m:IsA("ModuleScript") and (require(m) :: any)
+		cached = if type(mod) == "table" and mod.OwnSteps then mod else false
+		ownCache[spellId] = cached
+	end
+	return cached or nil
+end
+
 -- the module that draws a Push spell (Wind Gust, or Splash)
 local function pushLook(spellId: string)
 	local spell = Config.Spells.List[spellId]
@@ -341,7 +357,16 @@ local handlers = {
 		require(script.BallLightning).zap(data)
 	end,
 	-- a step of a Rare spell drawn by its own module (server Forms/TechniqueKit.send): Fx/<fx>.luau's <step>(data)
+	-- An Epic module that sets `OwnSteps = true` (Fx/<spell id>.luau) draws every step of its spell itself, whatever
+	-- the Form's fx name is (EPIC_BUILD_GUIDE: one generic rule instead of a hand-kept set per wave).
 	SpellStep = function(data)
+		local own = ownModule(data.spell)
+		if own and type(own[data.step]) == "function" then
+			own[data.step](data)
+			return
+		elseif own then
+			return
+		end
 		local m = typeof(data.fx) == "string" and script:FindFirstChild(data.fx)
 		local f = m and m:IsA("ModuleScript") and (require(m) :: any)[data.step]
 		if type(f) == "function" then
@@ -401,6 +426,8 @@ local handlers = {
 			or EPIC_W3_FROSTBITE[data.spell]
 		then
 			(require(script:FindFirstChild(data.spell) :: ModuleScript) :: any).hit(data.point, el, data)
+		elseif ownModule(data.spell) and ownModule(data.spell).hit then
+			ownModule(data.spell).hit(data.point, el, data)
 		end
 		-- the body's reaction (a knocked-down body flies instead: RagdollService.spin)
 		local spellCfg = Config.Spells.List[data.spell]

@@ -5,6 +5,8 @@
 -- Lift.Time seconds, held there for Lift.Hold, and let go to fall (knocked down: they stay down Knockback.Ragdoll s
 -- after landing, W-030). A body that can't be knocked down right now is shoved up standing instead.
 -- Every screen draws it from "SpellStep" (fx "SkyLift": cast, grab, drop). Numbers: Config Spells.List.SkyLift.
+-- Option Crater (Epic Flame Geyser): the spot keeps giving the spell's effect for Crater.Duration s from the grab,
+-- so the victims land back in it (Forms/Crater.luau).
 
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
@@ -121,6 +123,9 @@ function SkyLift.cast(ctx)
 	})
 	for _, victim in ipairs(caught) do
 		task.spawn(haul, ctx, victim, top)
+	end
+	if spell.Crater then
+		require(script.Parent.Crater).start(ctx, point)
 	end
 end
 

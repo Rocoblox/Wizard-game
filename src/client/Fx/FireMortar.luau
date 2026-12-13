@@ -698,4 +698,15 @@ function FireMortar.land(data)
 	crater(point, up, el, spell, budget)
 end
 
+-- end one shell's flight (Epic Fire Rain draws its own small landing)
+function FireMortar.finishShot(data)
+	local entry = shells[key(data, data.i)]
+	shells[key(data, data.i)] = nil
+	if entry then
+		FireMortar.finish(entry)
+	end
+end
+FireMortar.makeShell = makeShell
+FireMortar.crater = crater -- (point, normal, el, spell, budget): the burning crater of a Crater option -- (Epic Giant Fireball, Inferno Vortex reuse the molten shell)
+
 return FireMortar

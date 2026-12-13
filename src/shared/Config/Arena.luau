@@ -57,17 +57,34 @@ return {
 		RespawnMax = 20,
 		RetryEvery = 1, -- s, when the spot is occupied
 		-- effect kinds that are warnings, charging or casting, not impacts: never break anything
-		IgnoreKinds = { "CastCharge", "CastCancel", "SlamCharge", "ZapCharge", "Status", "BodyHit", "Deflected", "DownShieldHit" },
+		IgnoreKinds = {
+			"CastCharge",
+			"CastCancel",
+			"SlamCharge",
+			"ZapCharge",
+			"Status",
+			"BodyHit",
+			"Deflected",
+			"DownShieldHit",
+		},
 		-- a body flung sideways at least this fast (studs/s) breaks what it crashes into (owner: pushed into a
 		-- tree or stone, it breaks); faster = stronger. Walking is 16, so only knockback / ragdoll / dashes count
 		BodySpeed1 = 34, -- PLACEHOLDER: breaks Toughness 1 (bushes, bamboo, steps)
 		BodySpeed2 = 50, -- PLACEHOLDER: Toughness 2 (trees, rocks)
 		BodySpeed3 = 75, -- PLACEHOLDER: Toughness 3 (giant trees, pillars)
 		BodyRadius = 3, -- studs round the flying body
-		-- client debris
-		DebrisPerPiece = 4, -- small chunks thrown per broken piece (big props get more, up to 10)
-		DebrisLife = 2.5, -- s before chunks fade
-		MaxDebris = 150, -- live chunks cap on each player's computer
+		-- client smash: the piece cracks into fragments that fill its shape, then they burst away from the hit
+		FragmentsPerBreak = 48, -- fragments one broken piece is shared out into (by part size; each part gets 1+)
+		MaxFragmentsPerPart = 24, -- most fragments one single part can crack into
+		DebrisLife = 3, -- s the fragments lie around before they sink away
+		MaxDebris = 300, -- about this many fragments at once on each player's computer (oldest sink away first)
+		FragmentMinAge = 0.6, -- s: fresh fragments are never cleared to make room (so a slam keeps its rubble)
+		MinBurstShare = 0.2, -- in a huge blast each break still gets at least this share of its fragments
+		SecondSoundShare = 0.15, -- a second break sound (wood + leaves) plays when that kind is this share of the piece
+		LeafSoundWeight = 0.15, -- leaf crowns count for this much of their size when picking the sound (they are airy)
+		MaxBreakSounds = 2, -- at most this many break sounds of each kind (stone, wood, leaves) play...
+		BreakSoundWindow = 0.3, -- ...within this many seconds (a big slam is one crash, not 30)
+		RubbleVolume = 30, -- stone pieces at least this big (studs^3) also play the falling-rubble sound
 		RegrowTime = 0.35, -- s, the piece scales back in
 	},
 }
