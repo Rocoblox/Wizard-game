@@ -1,0 +1,44 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); Blender +Z = Roblox up",
+ "meshes": {
+  "PlasmaShell": {
+   "size": [
+    1.9998,
+    1.9916,
+    2.0383
+   ],
+   "tris": 2144,
+   "origin_from_centre": [
+    -0.0047,
+    -0.0287,
+    0.0007
+   ]
+  },
+  "ArcTendril": {
+   "size": [
+    1.8923,
+    4.2613,
+    1.4624
+   ],
+   "tris": 440,
+   "origin_from_centre": [
+    0.0755,
+    -0.103,
+    -0.1841
+   ]
+  },
+  "WhipLash": {
+   "size": [
+    2.8046,
+    0.4923,
+    2.639
+   ],
+   "tris": 390,
+   "origin_from_centre": [
+    -0.1631,
+    0.0243,
+    0.467
+   ]
+  }
+ }
+}

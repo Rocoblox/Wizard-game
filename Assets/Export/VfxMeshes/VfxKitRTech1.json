@@ -1,0 +1,37 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); Blender +Z = Roblox up",
+ "meshes": {
+  "HarpoonHead": {
+   "size": [
+    1.1,
+    0.84,
+    2.9
+   ],
+   "tris": 116
+  },
+  "MortarShell": {
+   "size": [
+    1.28,
+    1.28,
+    2.55
+   ],
+   "tris": 344
+  },
+  "TurretSpire": {
+   "size": [
+    2.3,
+    4.3509,
+    1.9919
+   ],
+   "tris": 632
+  },
+  "CometNose": {
+   "size": [
+    2.0401,
+    2.021,
+    4.1334
+   ],
+   "tris": 5184
+  }
+ }
+}

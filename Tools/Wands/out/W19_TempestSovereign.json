@@ -1,0 +1,124 @@
+{
+ "info": {
+  "name": "Tempest Sovereign",
+  "tier": "Legendary",
+  "element": "Lightning / Wind",
+  "blurb": "A split storm-spear: three floating blades crackle around a captive bolt while the wind turns below."
+ },
+ "fx": {
+  "light": [
+   {
+    "color": "#9FD4FF",
+    "brightness": 1.1,
+    "range": 8,
+    "at": "Tip",
+    "flicker": 0.3
+   },
+   {
+    "color": "#3E8CFF",
+    "brightness": 0.4,
+    "range": 3,
+    "at": "FX_Gale",
+    "flicker": 0.1
+   }
+  ],
+  "emitters": [
+   {
+    "preset": "Flare",
+    "at": "Tip",
+    "color": "#9FD4FF",
+    "rate": 2,
+    "size": 0.9
+   },
+   {
+    "preset": "Rays",
+    "at": "Tip",
+    "color": "#CFE8FF",
+    "color2": "#3E8CFF",
+    "rate": 1,
+    "size": 0.9
+   },
+   {
+    "preset": "Sparkle",
+    "at": "FX_SegA",
+    "color": "#E8F4FF",
+    "rate": 5
+   },
+   {
+    "preset": "Mist",
+    "at": "FX_Gale",
+    "color": "#5F8FD0",
+    "rate": 2,
+    "size": 0.9
+   },
+   {
+    "preset": "Orbit",
+    "at": "FX_Gale",
+    "color": "#9FD4FF",
+    "rate": 3,
+    "radius": 0.22,
+    "count": 3
+   }
+  ],
+  "beams": [
+   {
+    "preset": "Arc",
+    "a": "FX_SegA",
+    "b": "FX_SegB",
+    "color": "#BFE2FF"
+   },
+   {
+    "preset": "Arc",
+    "a": "FX_SegB",
+    "b": "FX_SegC",
+    "color": "#BFE2FF"
+   },
+   {
+    "preset": "Arc",
+    "a": "FX_SegC",
+    "b": "FX_SegA",
+    "color": "#9FD4FF"
+   }
+  ],
+  "trail": {
+   "color": "#9FD4FF",
+   "from": "Tip",
+   "to": "FX_TrailBase"
+  },
+  "pulse": [
+   {
+    "material": "GlowStorm",
+    "speed": 2.2,
+    "min": 0.0,
+    "max": 0.45
+   }
+  ]
+ },
+ "report": {
+  "id": "W19_TempestSovereign",
+  "name": "Tempest Sovereign",
+  "tier": "Legendary",
+  "length": 2.65,
+  "butt_z": -0.65,
+  "tip_end_z": 2.0,
+  "grip_radius": 0.094,
+  "max_radius": 0.205,
+  "tris": 6870,
+  "meshparts": [
+   "W19_TempestSovereign_GlassBlue",
+   "W19_TempestSovereign_GlowStorm",
+   "W19_TempestSovereign_LeatherBlue",
+   "W19_TempestSovereign_Silver",
+   "W19_TempestSovereign_StormEnamel",
+   "W19_TempestSovereign_StormSteel",
+   "W19_TempestSovereign_Core_GlowStorm",
+   "W19_TempestSovereign_Core_MagicShell",
+   "W19_TempestSovereign_Gale_MagicShell",
+   "W19_TempestSovereign_Gale_Silver",
+   "W19_TempestSovereign_Split_GlowStorm",
+   "W19_TempestSovereign_Split_Silver",
+   "W19_TempestSovereign_Split_StormSteel"
+  ],
+  "problems": []
+ }
+}

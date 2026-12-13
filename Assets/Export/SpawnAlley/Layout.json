@@ -1,0 +1,2989 @@
+{
+ "axes": "roblox = (-x, z, y) of blender",
+ "instances": [
+  {
+   "module": "Ground",
+   "group": "Ground",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "BLD_Gate_18",
+   "group": "Square",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinWhite",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": false,
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinWhite",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": false,
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "module": "BLD_Koshi_18",
+   "group": "Square",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    18.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinRed",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    18.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "module": "BLD_Koshi_12",
+   "group": "Square",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -15.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinRed",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -15.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "module": "BLD_Koshi_12",
+   "group": "Square",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    18.0,
+    0.0,
+    2.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinRed",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": false,
+   "pos": [
+    18.0,
+    0.0,
+    2.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "module": "SHOP_Spell",
+   "group": "Shops",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    18.0,
+    0.0,
+    17.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "module": "BLD_Koshi_12",
+   "group": "Square",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    18.0,
+    0.0,
+    32.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinRed",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": false,
+   "pos": [
+    18.0,
+    0.0,
+    32.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "module": "BLD_Kura_12",
+   "group": "Square",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -18.0,
+    0.0,
+    2.0
+   ],
+   "rot": [
+    -0.0,
+    0.0,
+    -1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0
+   ]
+  },
+  {
+   "module": "SHOP_Wand",
+   "group": "Shops",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -18.0,
+    0.0,
+    17.0
+   ],
+   "rot": [
+    -0.0,
+    0.0,
+    -1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0
+   ]
+  },
+  {
+   "module": "BLD_Tall_15",
+   "group": "Square",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -18.0,
+    0.0,
+    33.5
+   ],
+   "rot": [
+    -0.0,
+    0.0,
+    -1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinRed",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": false,
+   "pos": [
+    -18.0,
+    0.0,
+    33.5
+   ],
+   "rot": [
+    -0.0,
+    0.0,
+    -1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0
+   ]
+  },
+  {
+   "module": "BLD_Corner_18",
+   "group": "Lane",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    8.0,
+    0.0,
+    41.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinRed",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": false,
+   "pos": [
+    8.0,
+    0.0,
+    41.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "module": "BLD_Tall_12",
+   "group": "Lane",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    8.0,
+    0.0,
+    56.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinWhite",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    8.0,
+    0.0,
+    56.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "module": "BLD_Corner_15",
+   "group": "Lane",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -8.0,
+    0.0,
+    39.5
+   ],
+   "rot": [
+    -0.0,
+    0.0,
+    -1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinRed",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": false,
+   "pos": [
+    -8.0,
+    0.0,
+    39.5
+   ],
+   "rot": [
+    -0.0,
+    0.0,
+    -1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0
+   ]
+  },
+  {
+   "module": "SHOP_Forge",
+   "group": "Shops",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -8.0,
+    0.0,
+    57.0
+   ],
+   "rot": [
+    -0.0,
+    0.0,
+    -1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0
+   ]
+  },
+  {
+   "module": "BLD_Corner_18_D13",
+   "group": "Plaza",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    17.0,
+    2.0,
+    75.0
+   ],
+   "rot": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinRed",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": false,
+   "pos": [
+    17.0,
+    2.0,
+    75.0
+   ],
+   "rot": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "module": "BLD_Corner_18_D8",
+   "group": "Plaza",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -17.0,
+    2.0,
+    75.0
+   ],
+   "rot": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinRed",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": false,
+   "pos": [
+    -17.0,
+    2.0,
+    75.0
+   ],
+   "rot": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "module": "BLD_Shutter_15",
+   "group": "Plaza",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    18.0,
+    2.0,
+    82.5
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinWhite",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": false,
+   "pos": [
+    18.0,
+    2.0,
+    82.5
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "module": "BLD_Kura_12",
+   "group": "Plaza",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    18.0,
+    2.0,
+    96.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "module": "BLD_Tall_15",
+   "group": "Plaza",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -18.0,
+    2.0,
+    82.5
+   ],
+   "rot": [
+    -0.0,
+    0.0,
+    -1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinWhite",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": false,
+   "pos": [
+    -18.0,
+    2.0,
+    82.5
+   ],
+   "rot": [
+    -0.0,
+    0.0,
+    -1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0
+   ]
+  },
+  {
+   "module": "BLD_Koshi_12",
+   "group": "Plaza",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -18.0,
+    2.0,
+    96.0
+   ],
+   "rot": [
+    -0.0,
+    0.0,
+    -1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinWhite",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": false,
+   "pos": [
+    -18.0,
+    2.0,
+    96.0
+   ],
+   "rot": [
+    -0.0,
+    0.0,
+    -1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0
+   ]
+  },
+  {
+   "module": "BLD_Gate_18",
+   "group": "Plaza",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    0.0,
+    2.0,
+    102.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinWhite",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    0.0,
+    2.0,
+    102.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinWhite",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": false,
+   "pos": [
+    0.0,
+    2.0,
+    102.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "BLD_Koshi_12",
+   "group": "Plaza",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    15.0,
+    2.0,
+    102.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinRed",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    15.0,
+    2.0,
+    102.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "BLD_Koshi_18",
+   "group": "Plaza",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -18.0,
+    2.0,
+    102.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinRed",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -18.0,
+    2.0,
+    102.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "BG_Rooftops",
+   "group": "Backdrop",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    38.0,
+    0.0,
+    15.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "module": "BG_Rooftops",
+   "group": "Backdrop",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    38.0,
+    0.0,
+    75.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "module": "BG_Rooftops",
+   "group": "Backdrop",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -38.0,
+    0.0,
+    15.0
+   ],
+   "rot": [
+    -0.0,
+    0.0,
+    -1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0
+   ]
+  },
+  {
+   "module": "BG_Rooftops",
+   "group": "Backdrop",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -38.0,
+    0.0,
+    75.0
+   ],
+   "rot": [
+    -0.0,
+    0.0,
+    -1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0
+   ]
+  },
+  {
+   "module": "BG_Rooftops",
+   "group": "Backdrop",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    0.0,
+    0.0,
+    -20.0
+   ],
+   "rot": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "module": "BG_Rooftops",
+   "group": "Backdrop",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    0.0,
+    2.0,
+    120.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "BG_Pagoda",
+   "group": "Backdrop",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    17.0,
+    2.0,
+    134.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_BambooClump",
+   "group": "Props",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    0.0,
+    0.0,
+    -9.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_PlanterMaple",
+   "group": "Props",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    8.0,
+    0.0,
+    2.0
+   ],
+   "rot": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "module": "PRP_PlanterMaple",
+   "group": "Props",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -8.0,
+    0.0,
+    2.0
+   ],
+   "rot": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "module": "PRP_Well",
+   "group": "Props",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -13.0,
+    0.0,
+    4.5
+   ],
+   "rot": [
+    -0.0,
+    0.0,
+    -1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0
+   ]
+  },
+  {
+   "module": "PRP_Bench",
+   "group": "Props",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    14.0,
+    0.0,
+    1.6
+   ],
+   "rot": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "module": "PRP_KasugaToro",
+   "group": "Props",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    10.5,
+    0.0,
+    29.4
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_KasugaToro",
+   "group": "Props",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -10.5,
+    0.0,
+    29.4
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_Nobori",
+   "group": "Props",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    16.4,
+    0.0,
+    6.6
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "module": "PRP_Nobori",
+   "group": "Props",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    16.4,
+    0.0,
+    27.4
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "module": "PRP_Nobori",
+   "group": "Props",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -16.4,
+    0.0,
+    6.6
+   ],
+   "rot": [
+    -0.0,
+    0.0,
+    -1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0
+   ]
+  },
+  {
+   "module": "PRP_Nobori",
+   "group": "Props",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -16.4,
+    0.0,
+    27.4
+   ],
+   "rot": [
+    -0.0,
+    0.0,
+    -1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0
+   ]
+  },
+  {
+   "module": "PRP_PottedBonsai",
+   "group": "Props",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    16.6,
+    0.0,
+    30.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "module": "PRP_RainBarrel",
+   "group": "Props",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    7.0,
+    0.0,
+    33.3
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "module": "PRP_Barrel",
+   "group": "Props",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -7.0,
+    0.0,
+    34.6
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_Barrel",
+   "group": "Props",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -7.15,
+    0.0,
+    36.4
+   ],
+   "rot": [
+    0.766044,
+    0.0,
+    0.642788,
+    0.0,
+    1.0,
+    0.0,
+    -0.642788,
+    0.0,
+    0.766044
+   ]
+  },
+  {
+   "module": "PRP_PottedBonsai",
+   "group": "Props",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    7.2,
+    0.0,
+    47.5
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "module": "PRP_KomodaruStack",
+   "group": "Props",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    6.9,
+    0.0,
+    56.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "module": "PRP_Torii",
+   "group": "Props",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    0.0,
+    2.53,
+    95.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_KasugaToro",
+   "group": "Props",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    6.6,
+    2.0,
+    85.6
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_KasugaToro",
+   "group": "Props",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -6.6,
+    2.0,
+    85.6
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_MapleTree",
+   "group": "Props",
+   "scale": 0.66,
+   "lights": true,
+   "pos": [
+    12.2,
+    2.0,
+    81.0
+   ],
+   "rot": [
+    0.866025,
+    0.0,
+    0.5,
+    0.0,
+    1.0,
+    0.0,
+    -0.5,
+    0.0,
+    0.866025
+   ]
+  },
+  {
+   "module": "PRP_MapleTree",
+   "group": "Props",
+   "scale": 0.66,
+   "lights": true,
+   "pos": [
+    -12.2,
+    2.0,
+    81.0
+   ],
+   "rot": [
+    0.5,
+    0.0,
+    -0.866025,
+    0.0,
+    1.0,
+    0.0,
+    0.866025,
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "module": "PRP_YukimiToro",
+   "group": "Props",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    11.0,
+    2.0,
+    78.4
+   ],
+   "rot": [
+    0.939693,
+    0.0,
+    0.34202,
+    0.0,
+    1.0,
+    0.0,
+    -0.34202,
+    0.0,
+    0.939693
+   ]
+  },
+  {
+   "module": "PRP_YukimiToro",
+   "group": "Props",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -11.0,
+    2.0,
+    78.4
+   ],
+   "rot": [
+    0.939693,
+    0.0,
+    -0.34202,
+    0.0,
+    1.0,
+    0.0,
+    0.34202,
+    0.0,
+    0.939693
+   ]
+  },
+  {
+   "module": "PRP_Hokora",
+   "group": "Props",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -14.3,
+    2.0,
+    99.4
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_Bench",
+   "group": "Props",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    12.6,
+    2.0,
+    99.6
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    14.8942,
+    14.9995,
+    4.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    11.9561,
+    14.3973,
+    4.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    8.9844,
+    13.989,
+    4.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    5.996,
+    13.7289,
+    4.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    2.9995,
+    13.5864,
+    4.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    0.0,
+    13.5408,
+    4.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -2.9995,
+    13.5864,
+    4.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -5.996,
+    13.7289,
+    4.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -8.9844,
+    13.989,
+    4.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -11.9561,
+    14.3973,
+    4.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -14.8942,
+    14.9995,
+    4.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    14.8942,
+    14.9995,
+    28.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    11.9561,
+    14.3973,
+    28.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    8.9844,
+    13.989,
+    28.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    5.996,
+    13.7289,
+    28.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    2.9995,
+    13.5864,
+    28.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    0.0,
+    13.5408,
+    28.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -2.9995,
+    13.5864,
+    28.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -5.996,
+    13.7289,
+    28.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -8.9844,
+    13.989,
+    28.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -11.9561,
+    14.3973,
+    28.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -14.8942,
+    14.9995,
+    28.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    4.4817,
+    13.8819,
+    35.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    1.4995,
+    13.5749,
+    35.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -1.4995,
+    13.5749,
+    35.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -4.4817,
+    13.8819,
+    35.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    4.4817,
+    13.8819,
+    41.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    1.4995,
+    13.5749,
+    41.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -1.4995,
+    13.5749,
+    41.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -4.4817,
+    13.8819,
+    41.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    4.4817,
+    13.8819,
+    53.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    1.4995,
+    13.5749,
+    53.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -1.4995,
+    13.5749,
+    53.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -4.4817,
+    13.8819,
+    53.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    4.4817,
+    13.8819,
+    59.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    1.4995,
+    13.5749,
+    59.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -1.4995,
+    13.5749,
+    59.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -4.4817,
+    13.8819,
+    59.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    4.4817,
+    13.8819,
+    65.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    1.4995,
+    13.5749,
+    65.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -1.4995,
+    13.5749,
+    65.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -4.4817,
+    13.8819,
+    65.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    14.9105,
+    16.5817,
+    79.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    11.963,
+    16.0269,
+    79.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    8.9869,
+    15.6518,
+    79.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    5.9966,
+    15.4132,
+    79.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    2.9996,
+    15.2825,
+    79.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    0.0,
+    15.2407,
+    79.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -2.9996,
+    15.2825,
+    79.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -5.9966,
+    15.4132,
+    79.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -8.9869,
+    15.6518,
+    79.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -11.963,
+    16.0269,
+    79.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "PRP_ChochinSmall",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    -14.9105,
+    16.5817,
+    79.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "module": "Decor",
+   "group": "Lanterns",
+   "scale": 1.0,
+   "lights": true,
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  }
+ ],
+ "bounds": [
+  {
+   "pos": [
+    0.0,
+    40.0,
+    0.0
+   ],
+   "size": [
+    37.0,
+    80,
+    1.0
+   ]
+  },
+  {
+   "pos": [
+    18.0,
+    40.0,
+    16.0
+   ],
+   "size": [
+    1.0,
+    80,
+    33.0
+   ]
+  },
+  {
+   "pos": [
+    -18.0,
+    40.0,
+    16.0
+   ],
+   "size": [
+    1.0,
+    80,
+    33.0
+   ]
+  },
+  {
+   "pos": [
+    13.0,
+    40.0,
+    32.0
+   ],
+   "size": [
+    11.0,
+    80,
+    1.0
+   ]
+  },
+  {
+   "pos": [
+    -13.0,
+    40.0,
+    32.0
+   ],
+   "size": [
+    11.0,
+    80,
+    1.0
+   ]
+  },
+  {
+   "pos": [
+    8.0,
+    40.0,
+    53.5
+   ],
+   "size": [
+    1.0,
+    80,
+    44.0
+   ]
+  },
+  {
+   "pos": [
+    -8.0,
+    40.0,
+    53.5
+   ],
+   "size": [
+    1.0,
+    80,
+    44.0
+   ]
+  },
+  {
+   "pos": [
+    13.0,
+    40.0,
+    75.0
+   ],
+   "size": [
+    11.0,
+    80,
+    1.0
+   ]
+  },
+  {
+   "pos": [
+    -13.0,
+    40.0,
+    75.0
+   ],
+   "size": [
+    11.0,
+    80,
+    1.0
+   ]
+  },
+  {
+   "pos": [
+    18.0,
+    40.0,
+    88.75
+   ],
+   "size": [
+    1.0,
+    80,
+    28.5
+   ]
+  },
+  {
+   "pos": [
+    -18.0,
+    40.0,
+    88.75
+   ],
+   "size": [
+    1.0,
+    80,
+    28.5
+   ]
+  },
+  {
+   "pos": [
+    0.0,
+    40.0,
+    102.5
+   ],
+   "size": [
+    37.0,
+    80,
+    1.0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); Blender +Z = Roblox up",
+ "meshes": {
+  "FlameBlade": {
+   "size": [
+    0.9673,
+    2.0036,
+    0.0484
+   ],
+   "tris": 1620
+  },
+  "FlameCrown": {
+   "size": [
+    2.529,
+    1.4058,
+    2.7979
+   ],
+   "tris": 4008
+  },
+  "FireLash": {
+   "size": [
+    3.8709,
+    0.2379,
+    3.042
+   ],
+   "tris": 2758
+  },
+  "CrustPlate": {
+   "size": [
+    1.4334,
+    0.4873,
+    1.2747
+   ],
+   "tris": 480
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); Blender +Z = Roblox up",
+ "meshes": {
+  "LavaWallCrust": {
+   "size": [
+    2.0207,
+    1.4308,
+    0.3179
+   ],
+   "tris": 2880
+  },
+  "LavaWallLip": {
+   "size": [
+    2.0998,
+    0.7405,
+    0.2547
+   ],
+   "tris": 3168
+  }
+ }
+}

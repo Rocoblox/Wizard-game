@@ -1,0 +1,61 @@
+{
+ "info": {
+  "name": "Frostpine",
+  "tier": "Uncommon",
+  "element": "Frost",
+  "blurb": "Frosted pine wrapped in white cloth; a cluster of ice crystals grows from the tip."
+ },
+ "fx": {
+  "light": {
+   "color": "#A8E6FF",
+   "brightness": 0.55,
+   "range": 4,
+   "at": "Tip",
+   "flicker": 0.0
+  },
+  "emitters": [
+   {
+    "preset": "Frost",
+    "at": "Tip",
+    "color": "#DFF4FF",
+    "color2": "#A8E6FF",
+    "rate": 4
+   },
+   {
+    "preset": "Mist",
+    "at": "FX_Cluster",
+    "color": "#A8E6FF",
+    "rate": 2,
+    "size": 0.7
+   }
+  ],
+  "pulse": [
+   {
+    "material": "GlowFrost",
+    "speed": 0.7,
+    "min": 0.0,
+    "max": 0.3
+   }
+  ]
+ },
+ "report": {
+  "id": "W07_Frostpine",
+  "name": "Frostpine",
+  "tier": "Uncommon",
+  "length": 2.215,
+  "butt_z": -0.665,
+  "tip_end_z": 1.55,
+  "grip_radius": 0.094,
+  "max_radius": 0.111,
+  "tris": 4250,
+  "meshparts": [
+   "W07_Frostpine_ClothWhite",
+   "W07_Frostpine_GlassBlue",
+   "W07_Frostpine_GlowFrost",
+   "W07_Frostpine_Ice",
+   "W07_Frostpine_Silver",
+   "W07_Frostpine_WoodFrost"
+  ],
+  "problems": []
+ }
+}

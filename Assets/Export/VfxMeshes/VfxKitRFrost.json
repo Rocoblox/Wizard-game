@@ -1,0 +1,41 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); Blender +Z = Roblox up; Roblox X = -Blender x, Z = +Blender y",
+ "pivot": "Roblox studs from the bounding-box centre (set as PivotOffset; PivotFrac = pivot / Size)",
+ "texture": "CrystalLook (asset 95880762032759), template <Name>_Look",
+ "meshes": {
+  "GlacierSpike": {
+   "size": [
+    2.636,
+    4.5268,
+    2.361
+   ],
+   "tris": 582,
+   "pivot": [
+    0.1466,
+    -2.2634,
+    -0.094
+   ]
+  },
+  "ShockCrystal": {
+   "size": [
+    1.6621,
+    2.6657,
+    1.6577
+   ],
+   "tris": 504,
+   "pivot": [
+    -0.1949,
+    -1.3328,
+    0.1196
+   ]
+  },
+  "PrismCrystal": {
+   "size": [
+    1.5832,
+    3.4,
+    0.689
+   ],
+   "tris": 144
+  }
+ }
+}

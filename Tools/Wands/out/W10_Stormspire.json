@@ -1,0 +1,94 @@
+{
+ "info": {
+  "name": "Stormspire",
+  "tier": "Rare",
+  "element": "Lightning",
+  "blurb": "Dark iron bound with silver runes; three twisted prongs cage a storm crystal that crackles between them."
+ },
+ "fx": {
+  "light": {
+   "color": "#9FD4FF",
+   "brightness": 0.8,
+   "range": 5,
+   "at": "FX_Core",
+   "flicker": 0.25
+  },
+  "emitters": [
+   {
+    "preset": "Flare",
+    "at": "FX_Core",
+    "color": "#BFE3FF",
+    "rate": 1,
+    "size": 0.8
+   },
+   {
+    "preset": "Sparkle",
+    "at": "Tip",
+    "color": "#DDF0FF",
+    "color2": "#9FD4FF",
+    "rate": 5
+   },
+   {
+    "preset": "Orbit",
+    "at": "FX_Core",
+    "color": "#9FD4FF",
+    "rate": 3,
+    "radius": 0.14,
+    "count": 3
+   }
+  ],
+  "beams": [
+   {
+    "preset": "Arc",
+    "a": "FX_A",
+    "b": "FX_B",
+    "color": "#9FD4FF"
+   },
+   {
+    "preset": "Arc",
+    "a": "FX_B",
+    "b": "FX_C",
+    "color": "#9FD4FF"
+   },
+   {
+    "preset": "Arc",
+    "a": "FX_C",
+    "b": "FX_A",
+    "color": "#9FD4FF"
+   }
+  ],
+  "trail": {
+   "color": "#8FC8FF",
+   "from": "Tip",
+   "to": "FX_TrailBase"
+  },
+  "pulse": [
+   {
+    "material": "GlowStorm",
+    "speed": 2.0,
+    "min": 0.0,
+    "max": 0.4
+   }
+  ]
+ },
+ "report": {
+  "id": "W10_Stormspire",
+  "name": "Stormspire",
+  "tier": "Rare",
+  "length": 2.325,
+  "butt_z": -0.635,
+  "tip_end_z": 1.69,
+  "grip_radius": 0.096,
+  "max_radius": 0.126,
+  "tris": 4332,
+  "meshparts": [
+   "W10_Stormspire_GlassStorm",
+   "W10_Stormspire_GlowStorm",
+   "W10_Stormspire_Iron",
+   "W10_Stormspire_IronDark",
+   "W10_Stormspire_LeatherBlue",
+   "W10_Stormspire_Silver"
+  ],
+  "problems": []
+ }
+}

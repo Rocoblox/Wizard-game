@@ -1,0 +1,32 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); Blender +Z = Roblox up",
+ "meshes": {
+  "FrostSpiral": {
+   "size": [
+    2.6789,
+    6.2595,
+    2.7124
+   ],
+   "tris": 2400,
+   "centre_offset_z": 2.891
+  },
+  "FrostImpact": {
+   "size": [
+    2.5043,
+    2.2401,
+    2.0273
+   ],
+   "tris": 440,
+   "centre_offset_z": 0.9454
+  },
+  "FlameJet": {
+   "size": [
+    2.209,
+    6.0296,
+    2.2484
+   ],
+   "tris": 1820,
+   "centre_offset_z": 3.0125
+  }
+ }
+}

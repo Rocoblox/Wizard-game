@@ -1,0 +1,112 @@
+{
+ "info": {
+  "name": "Wyrmscale",
+  "tier": "Legendary",
+  "element": "Fire",
+  "blurb": "Clad in wyrm scales; a gold talon clutches a living ember between two swept horns."
+ },
+ "fx": {
+  "light": [
+   {
+    "color": "#FF7A2E",
+    "brightness": 1.1,
+    "range": 7,
+    "at": "Tip",
+    "flicker": 0.25
+   },
+   {
+    "color": "#FF3326",
+    "brightness": 0.35,
+    "range": 3,
+    "at": "FX_Wrist",
+    "flicker": 0.15
+   }
+  ],
+  "emitters": [
+   {
+    "preset": "Flare",
+    "at": "Tip",
+    "color": "#FF8A3D",
+    "rate": 2,
+    "size": 1.0
+   },
+   {
+    "preset": "Embers",
+    "at": "Tip",
+    "color": "#FFB347",
+    "color2": "#C8102E",
+    "rate": 8
+   },
+   {
+    "preset": "Smoke",
+    "at": "FX_Smoke",
+    "color": "#2A1E1A",
+    "rate": 3,
+    "size": 0.8
+   },
+   {
+    "preset": "Rays",
+    "at": "Tip",
+    "color": "#FF9A4A",
+    "color2": "#FF3326",
+    "rate": 1,
+    "size": 0.8
+   },
+   {
+    "preset": "Embers",
+    "at": "FX_HornA",
+    "color": "#FF6A1F",
+    "color2": "#3A1A10",
+    "rate": 2,
+    "size": 0.6
+   }
+  ],
+  "trail": {
+   "color": "#FF6A1F",
+   "from": "Tip",
+   "to": "FX_TrailBase"
+  },
+  "pulse": [
+   {
+    "material": "GlowEmber",
+    "speed": 1.4,
+    "min": 0.0,
+    "max": 0.4
+   },
+   {
+    "material": "GlowAmber",
+    "speed": 0.9,
+    "min": 0.0,
+    "max": 0.3
+   }
+  ]
+ },
+ "report": {
+  "id": "W18_Wyrmscale",
+  "name": "Wyrmscale",
+  "tier": "Legendary",
+  "length": 2.57,
+  "butt_z": -0.68,
+  "tip_end_z": 1.89,
+  "grip_radius": 0.097,
+  "max_radius": 0.234,
+  "tris": 9528,
+  "meshparts": [
+   "W18_Wyrmscale_BlackGold",
+   "W18_Wyrmscale_GlassAmber",
+   "W18_Wyrmscale_GlassRed",
+   "W18_Wyrmscale_GlowEmber",
+   "W18_Wyrmscale_Gold",
+   "W18_Wyrmscale_Horn",
+   "W18_Wyrmscale_LeatherRed",
+   "W18_Wyrmscale_WyrmBelly",
+   "W18_Wyrmscale_WyrmScale",
+   "W18_Wyrmscale_Cinders_GlowEmber",
+   "W18_Wyrmscale_Cinders_Obsidian",
+   "W18_Wyrmscale_Ember_GlowAmber",
+   "W18_Wyrmscale_Ember_GlowEmber",
+   "W18_Wyrmscale_ScaleRing_Gold"
+  ],
+  "problems": []
+ }
+}

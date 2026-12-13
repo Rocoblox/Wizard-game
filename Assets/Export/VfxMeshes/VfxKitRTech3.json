@@ -1,0 +1,45 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); Blender +Z = Roblox up",
+ "meshes": {
+  "TechPylon": {
+   "size": [
+    1.2029,
+    4.08,
+    1.2622
+   ],
+   "tris": 972
+  },
+  "TechLanceHead": {
+   "size": [
+    1.24,
+    3.1,
+    0.61
+   ],
+   "tris": 328
+  },
+  "TechDomeRibs": {
+   "size": [
+    2.0964,
+    1.0944,
+    2.0964
+   ],
+   "tris": 3464
+  },
+  "TechOrbBands": {
+   "size": [
+    2.07,
+    2.0621,
+    2.07
+   ],
+   "tris": 1728
+  },
+  "TechVortexArms": {
+   "size": [
+    2.0,
+    0.06,
+    2.0
+   ],
+   "tris": 1296
+  }
+ }
+}

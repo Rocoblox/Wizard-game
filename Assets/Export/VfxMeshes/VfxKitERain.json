@@ -1,0 +1,61 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); Blender +Z = Roblox up",
+ "meshes": {
+  "MeteorRock": {
+   "size": [
+    2.2163,
+    3.1384,
+    2.1421
+   ],
+   "tris": 1064
+  },
+  "MeteorCore": {
+   "size": [
+    2.2163,
+    3.1384,
+    2.1422
+   ],
+   "tris": 96
+  },
+  "Hailstone": {
+   "size": [
+    2.5761,
+    1.8949,
+    2.1942
+   ],
+   "tris": 1280
+  },
+  "Overhang": {
+   "size": [
+    5.5389,
+    2.3429,
+    5.3613
+   ],
+   "tris": 1540
+  },
+  "OverhangCore": {
+   "size": [
+    5.5389,
+    2.3437,
+    5.3613
+   ],
+   "tris": 96
+  },
+  "AirColumn": {
+   "size": [
+    3.9759,
+    3.3287,
+    4.0166
+   ],
+   "tris": 3200
+  },
+  "RainCurtain": {
+   "size": [
+    2.041,
+    4.2446,
+    2.0367
+   ],
+   "tris": 1800
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "info": {
+  "name": "Ash Apprentice",
+  "tier": "Common",
+  "element": "Arcane",
+  "blurb": "A neat apprentice's wand of turned ash and brass, with a ring at the butt to hang it from a belt."
+ },
+ "fx": {
+  "light": {
+   "color": "#9FD4FF",
+   "brightness": 0.45,
+   "range": 3,
+   "at": "Tip"
+  },
+  "emitters": [
+   {
+    "preset": "Motes",
+    "at": "Tip",
+    "color": "#BFE6FF",
+    "rate": 2,
+    "size": 0.7
+   }
+  ]
+ },
+ "report": {
+  "id": "W03_AshApprentice",
+  "name": "Ash Apprentice",
+  "tier": "Common",
+  "length": 2.074,
+  "butt_z": -0.704,
+  "tip_end_z": 1.37,
+  "grip_radius": 0.09,
+  "max_radius": 0.094,
+  "tris": 2856,
+  "meshparts": [
+   "W03_AshApprentice_Brass",
+   "W03_AshApprentice_WoodAsh"
+  ],
+  "problems": []
+ }
+}

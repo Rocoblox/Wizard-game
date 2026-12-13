@@ -1,0 +1,104 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); Blender +Z = Roblox up",
+ "meshes": {
+  "InkGlob": {
+   "size": [
+    1.459,
+    1.9656,
+    3.1054
+   ],
+   "tris": 3512,
+   "centre_z_was": -0.2295
+  },
+  "InkTendril": {
+   "size": [
+    1.8679,
+    3.328,
+    1.0868
+   ],
+   "tris": 1140,
+   "centre_z_was": 1.664
+  },
+  "InkSplatter": {
+   "size": [
+    2.3999,
+    0.0895,
+    2.4508
+   ],
+   "tris": 4820,
+   "centre_z_was": 0.0203
+  },
+  "InkCrown": {
+   "size": [
+    2.8376,
+    2.043,
+    2.8913
+   ],
+   "tris": 7168,
+   "centre_z_was": 1.0104
+  },
+  "InkRun": {
+   "size": [
+    0.3098,
+    1.9732,
+    0.1136
+   ],
+   "tris": 576,
+   "centre_z_was": 0.0134
+  },
+  "MudPuddle": {
+   "size": [
+    2.6922,
+    0.2629,
+    1.975
+   ],
+   "tris": 2720,
+   "centre_z_was": 0.081
+  },
+  "MudClumpA": {
+   "size": [
+    2.4258,
+    1.559,
+    1.9623
+   ],
+   "tris": 1500,
+   "centre_z_was": -0.0178
+  },
+  "MudClumpB": {
+   "size": [
+    2.3726,
+    1.4222,
+    1.8717
+   ],
+   "tris": 1520,
+   "centre_z_was": 0.0324
+  },
+  "MudSheet": {
+   "size": [
+    2.1688,
+    1.6758,
+    2.3055
+   ],
+   "tris": 3200,
+   "centre_z_was": -0.4609
+  },
+  "MudCake": {
+   "size": [
+    2.4446,
+    2.6776,
+    2.3022
+   ],
+   "tris": 2656,
+   "centre_z_was": -0.325
+  },
+  "MudDrip": {
+   "size": [
+    1.0946,
+    2.0,
+    1.1044
+   ],
+   "tris": 1312,
+   "centre_z_was": 0.0
+  }
+ }
+}

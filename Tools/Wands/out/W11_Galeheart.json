@@ -1,0 +1,76 @@
+{
+ "info": {
+  "name": "Galeheart",
+  "tier": "Rare",
+  "element": "Wind",
+  "blurb": "Pale wood and silver; four swept vanes hold a white wind orb, a silver ring drifts around them."
+ },
+ "fx": {
+  "light": {
+   "color": "#DDF2FF",
+   "brightness": 0.8,
+   "range": 5,
+   "at": "Tip",
+   "flicker": 0.0
+  },
+  "emitters": [
+   {
+    "preset": "Orbit",
+    "at": "FX_Orb",
+    "color": "#E8F4FF",
+    "rate": 3,
+    "radius": 0.3,
+    "count": 3
+   },
+   {
+    "preset": "Motes",
+    "at": "Tip",
+    "color": "#CFEFFF",
+    "color2": "#8FD0FF",
+    "rate": 4
+   },
+   {
+    "preset": "Sparkle",
+    "at": "FX_Ring",
+    "color": "#F2FAFF",
+    "rate": 3
+   }
+  ],
+  "trail": {
+   "color": "#CFEFFF",
+   "from": "Tip",
+   "to": "FX_TrailBase"
+  },
+  "pulse": [
+   {
+    "material": "GlowWhite",
+    "speed": 1.4,
+    "min": 0.0,
+    "max": 0.35
+   }
+  ]
+ },
+ "report": {
+  "id": "W11_Galeheart",
+  "name": "Galeheart",
+  "tier": "Rare",
+  "length": 2.243,
+  "butt_z": -0.603,
+  "tip_end_z": 1.64,
+  "grip_radius": 0.088,
+  "max_radius": 0.325,
+  "tris": 6220,
+  "meshparts": [
+   "W11_Galeheart_GlassClear",
+   "W11_Galeheart_GlowFrost",
+   "W11_Galeheart_GlowWhite",
+   "W11_Galeheart_MagicShell",
+   "W11_Galeheart_SilverSatin",
+   "W11_Galeheart_Steel",
+   "W11_Galeheart_WoodPale",
+   "W11_Galeheart_Ring_GlowWhite",
+   "W11_Galeheart_Ring_SilverSatin"
+  ],
+  "problems": []
+ }
+}

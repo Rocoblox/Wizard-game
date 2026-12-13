@@ -1,0 +1,2381 @@
+{
+ "kit": "Shops",
+ "axes": "roblox = (-x, z, y) of blender",
+ "modules": {
+  "SHOP_Spell": {
+   "parts": [
+    {
+     "name": "SHOP_Spell_StoneFound",
+     "material": "StoneFound",
+     "roblox_material": "Cobblestone",
+     "color": "#6B6761",
+     "glow": false,
+     "center": [
+      0.0,
+      0.4,
+      6.85
+     ],
+     "size": [
+      18.0,
+      0.8,
+      14.3
+     ],
+     "tris": 44
+    },
+    {
+     "name": "SHOP_Spell_Plaster",
+     "material": "Plaster",
+     "roblox_material": "Plaster",
+     "color": "#E8DFCC",
+     "glow": false,
+     "center": [
+      0.0,
+      14.7583,
+      6.78
+     ],
+     "size": [
+      18.0,
+      27.9166,
+      14.44
+     ],
+     "tris": 188
+    },
+    {
+     "name": "SHOP_Spell_WoodCharred",
+     "material": "WoodCharred",
+     "roblox_material": "WoodPlanks",
+     "color": "#262021",
+     "glow": false,
+     "center": [
+      0.109,
+      6.0,
+      1.315
+     ],
+     "size": [
+      15.882,
+      10.4,
+      3.47
+     ],
+     "tris": 444
+    },
+    {
+     "name": "SHOP_Spell_WoodDark",
+     "material": "WoodDark",
+     "roblox_material": "Wood",
+     "color": "#3B2A20",
+     "glow": false,
+     "center": [
+      0.0,
+      14.9839,
+      7.0
+     ],
+     "size": [
+      21.24,
+      28.3677,
+      20.28
+     ],
+     "tris": 3036
+    },
+    {
+     "name": "SHOP_Spell_WoodWarm",
+     "material": "WoodWarm",
+     "roblox_material": "Wood",
+     "color": "#7A5238",
+     "glow": false,
+     "center": [
+      0.0,
+      1.875,
+      1.325
+     ],
+     "size": [
+      11.0,
+      2.25,
+      3.05
+     ],
+     "tris": 24
+    },
+    {
+     "name": "SHOP_Spell_WindowGlow",
+     "material": "WindowGlow",
+     "roblox_material": "Neon",
+     "color": "#F2A54A",
+     "glow": true,
+     "center": [
+      -0.35,
+      12.225,
+      1.36
+     ],
+     "size": [
+      15.9,
+      21.85,
+      2.92
+     ],
+     "tris": 200
+    },
+    {
+     "name": "SHOP_Spell_WoodBengara",
+     "material": "WoodBengara",
+     "roblox_material": "Wood",
+     "color": "#6E3226",
+     "glow": false,
+     "center": [
+      -5.33,
+      4.975,
+      1.07
+     ],
+     "size": [
+      6.24,
+      7.49,
+      3.06
+     ],
+     "tris": 144
+    },
+    {
+     "name": "SHOP_Spell_RoofTileDark",
+     "material": "RoofTileDark",
+     "roblox_material": "Slate",
+     "color": "#3A414A",
+     "glow": false,
+     "center": [
+      0.0,
+      19.2839,
+      7.0
+     ],
+     "size": [
+      21.0,
+      22.3677,
+      20.0
+     ],
+     "tris": 92
+    },
+    {
+     "name": "SHOP_Spell_SpellGlow",
+     "material": "SpellGlow",
+     "roblox_material": "Neon",
+     "color": "#57C7FF",
+     "glow": true,
+     "center": [
+      0.002,
+      13.0672,
+      -0.2959
+     ],
+     "size": [
+      19.5687,
+      20.7943,
+      5.9919
+     ],
+     "tris": 2604
+    },
+    {
+     "name": "SHOP_Spell_Gold",
+     "material": "Gold",
+     "roblox_material": "Metal",
+     "color": "#C9A14A",
+     "glow": false,
+     "center": [
+      2.4703,
+      13.4491,
+      -0.48
+     ],
+     "size": [
+      10.3007,
+      22.2418,
+      0.54
+     ],
+     "tris": 352
+    },
+    {
+     "name": "SHOP_Spell_RoofTile",
+     "material": "RoofTile",
+     "roblox_material": "Slate",
+     "color": "#4C5560",
+     "glow": false,
+     "center": [
+      0.0,
+      20.2046,
+      6.9492
+     ],
+     "size": [
+      21.04,
+      19.7462,
+      20.3768
+     ],
+     "tris": 2344
+    },
+    {
+     "name": "SHOP_Spell_RoofRidge",
+     "material": "RoofRidge",
+     "roblox_material": "Slate",
+     "color": "#2E343B",
+     "glow": false,
+     "center": [
+      0.0,
+      20.9563,
+      7.0
+     ],
+     "size": [
+      20.76,
+      19.6029,
+      19.9837
+     ],
+     "tris": 196
+    },
+    {
+     "name": "SHOP_Spell_PlasterAged",
+     "material": "PlasterAged",
+     "roblox_material": "Plaster",
+     "color": "#D9CCB2",
+     "glow": false,
+     "center": [
+      0.0,
+      15.25,
+      -0.2
+     ],
+     "size": [
+      14.3533,
+      2.7,
+      0.28
+     ],
+     "tris": 120
+    },
+    {
+     "name": "SHOP_Spell_NamakoGrout",
+     "material": "NamakoGrout",
+     "roblox_material": "Plaster",
+     "color": "#E4DCCB",
+     "glow": false,
+     "center": [
+      0.0,
+      29.2677,
+      7.0
+     ],
+     "size": [
+      20.3,
+      0.16,
+      1.32
+     ],
+     "tris": 12
+    },
+    {
+     "name": "SHOP_Spell_NorenIndigo",
+     "material": "NorenIndigo",
+     "roblox_material": "Fabric",
+     "color": "#22304A",
+     "glow": false,
+     "center": [
+      0.0,
+      13.45,
+      0.985
+     ],
+     "size": [
+      10.8,
+      21.56,
+      3.23
+     ],
+     "tris": 192
+    },
+    {
+     "name": "SHOP_Spell_Ink",
+     "material": "Ink",
+     "roblox_material": "SmoothPlastic",
+     "color": "#1A1A1C",
+     "glow": false,
+     "center": [
+      -1.03,
+      12.935,
+      1.015
+     ],
+     "size": [
+      5.16,
+      20.53,
+      3.17
+     ],
+     "tris": 80
+    },
+    {
+     "name": "SHOP_Spell_Rope",
+     "material": "Rope",
+     "roblox_material": "Fabric",
+     "color": "#9C8559",
+     "glow": false,
+     "center": [
+      0.0008,
+      24.2105,
+      -1.6473
+     ],
+     "size": [
+      19.2533,
+      1.2324,
+      3.1604
+     ],
+     "tris": 144
+    },
+    {
+     "name": "SHOP_Spell_IronBlack",
+     "material": "IronBlack",
+     "roblox_material": "Metal",
+     "color": "#232426",
+     "glow": false,
+     "center": [
+      0.0,
+      16.68,
+      -0.8975
+     ],
+     "size": [
+      14.6779,
+      16.36,
+      1.795
+     ],
+     "tris": 76
+    },
+    {
+     "name": "SHOP_Spell_NorenPrint",
+     "material": "NorenPrint",
+     "roblox_material": "Fabric",
+     "color": "#E6DCC3",
+     "glow": false,
+     "center": [
+      0.0004,
+      12.9272,
+      -0.304
+     ],
+     "size": [
+      19.7425,
+      21.3343,
+      5.9081
+     ],
+     "tris": 1076
+    },
+    {
+     "name": "SHOP_Spell_StoneCurb",
+     "material": "StoneCurb",
+     "roblox_material": "Granite",
+     "color": "#5C5A56",
+     "glow": false,
+     "center": [
+      -2.675,
+      3.365,
+      0.41
+     ],
+     "size": [
+      0.35,
+      0.01,
+      0.38
+     ],
+     "tris": 12
+    },
+    {
+     "name": "SHOP_Spell_Bamboo",
+     "material": "Bamboo",
+     "roblox_material": "Wood",
+     "color": "#8E8A4E",
+     "glow": false,
+     "center": [
+      -4.075,
+      3.26,
+      0.2
+     ],
+     "size": [
+      1.0786,
+      0.12,
+      0.3999
+     ],
+     "tris": 20
+    },
+    {
+     "name": "SHOP_Spell_PaperShoji",
+     "material": "PaperShoji",
+     "roblox_material": "SmoothPlastic",
+     "color": "#F0E6CF",
+     "glow": true,
+     "center": [
+      3.425,
+      4.475,
+      2.2
+     ],
+     "size": [
+      3.42,
+      4.43,
+      0.9
+     ],
+     "tris": 280
+    },
+    {
+     "name": "SHOP_Spell_RuneGlow",
+     "material": "RuneGlow",
+     "roblox_material": "Neon",
+     "color": "#6FD3FF",
+     "glow": true,
+     "center": [
+      3.695,
+      4.475,
+      2.2
+     ],
+     "size": [
+      2.88,
+      1.73,
+      0.9
+     ],
+     "tris": 84
+    },
+    {
+     "name": "SHOP_Spell_NorenTeal",
+     "material": "NorenTeal",
+     "roblox_material": "Fabric",
+     "color": "#1F4A4A",
+     "glow": false,
+     "center": [
+      -2.55,
+      5.045,
+      2.3
+     ],
+     "size": [
+      1.4,
+      4.75,
+      0.6
+     ],
+     "tris": 36
+    },
+    {
+     "name": "SHOP_Spell_NorenRust",
+     "material": "NorenRust",
+     "roblox_material": "Fabric",
+     "color": "#7A3B22",
+     "glow": false,
+     "center": [
+      -2.91,
+      5.045,
+      2.3
+     ],
+     "size": [
+      1.4,
+      4.75,
+      0.6
+     ],
+     "tris": 36
+    },
+    {
+     "name": "SHOP_Spell_Brass",
+     "material": "Brass",
+     "roblox_material": "Metal",
+     "color": "#B08A3E",
+     "glow": false,
+     "center": [
+      -4.425,
+      5.045,
+      2.3
+     ],
+     "size": [
+      0.5712,
+      3.75,
+      0.14
+     ],
+     "tris": 120
+    }
+   ],
+   "markers": [
+    {
+     "name": "SHOP_Spell_Lantern1",
+     "kind": "light",
+     "pos": [
+      7.3,
+      8.99,
+      -1.75
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#57C7FF",
+      "preview_power": 70,
+      "range": 14,
+      "brightness": 1.2
+     }
+    },
+    {
+     "name": "SHOP_Spell_Lantern2",
+     "kind": "light",
+     "pos": [
+      -7.3,
+      8.99,
+      -1.75
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#57C7FF",
+      "preview_power": 70,
+      "range": 14,
+      "brightness": 1.2
+     }
+    },
+    {
+     "name": "SHOP_Spell_Vendor",
+     "kind": "vendor",
+     "pos": [
+      0.0,
+      0.86,
+      1.3
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "facing": "-Y"
+     }
+    },
+    {
+     "name": "SHOP_Spell_Prompt1",
+     "kind": "prompt",
+     "pos": [
+      3.5,
+      3.0,
+      -1.4
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "SHOP_Spell_Prompt2",
+     "kind": "prompt",
+     "pos": [
+      0.0,
+      3.0,
+      -1.4
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "SHOP_Spell_Prompt3",
+     "kind": "prompt",
+     "pos": [
+      -3.5,
+      3.0,
+      -1.4
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "SHOP_Spell_ShopLight",
+     "kind": "light",
+     "pos": [
+      0.0,
+      7.6,
+      1.7
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#F2A54A",
+      "preview_power": 140,
+      "range": 12,
+      "brightness": 1.0
+     }
+    },
+    {
+     "name": "SHOP_Spell_ScrollGlow",
+     "kind": "light",
+     "pos": [
+      0.0,
+      19.0,
+      -3.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#57C7FF",
+      "preview_power": 260,
+      "range": 16,
+      "brightness": 1.0
+     }
+    },
+    {
+     "name": "COL_SHOP_Spell_Mass",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      15.2339,
+      7.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      18.0,
+      30.4677,
+      14.0
+     ]
+    },
+    {
+     "name": "COL_SHOP_Spell_Recess",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      4.4,
+      1.5
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      11.0,
+      8.8,
+      3.0
+     ]
+    },
+    {
+     "name": "COL_SHOP_Spell_Counter",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      3.0,
+      0.25
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      11.0,
+      6.0,
+      1.5
+     ]
+    },
+    {
+     "name": "COL_SHOP_Spell_Plinth",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      0.4,
+      -0.15
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      18.0,
+      0.8,
+      0.3
+     ]
+    }
+   ]
+  },
+  "SHOP_Wand": {
+   "parts": [
+    {
+     "name": "SHOP_Wand_StoneFound",
+     "material": "StoneFound",
+     "roblox_material": "Cobblestone",
+     "color": "#6B6761",
+     "glow": false,
+     "center": [
+      0.0,
+      0.4,
+      6.85
+     ],
+     "size": [
+      18.0,
+      0.8,
+      14.3
+     ],
+     "tris": 44
+    },
+    {
+     "name": "SHOP_Wand_Plaster",
+     "material": "Plaster",
+     "roblox_material": "Plaster",
+     "color": "#E8DFCC",
+     "glow": false,
+     "center": [
+      0.0,
+      11.2583,
+      6.78
+     ],
+     "size": [
+      18.0,
+      20.9166,
+      14.44
+     ],
+     "tris": 188
+    },
+    {
+     "name": "SHOP_Wand_WoodCharred",
+     "material": "WoodCharred",
+     "roblox_material": "WoodPlanks",
+     "color": "#262021",
+     "glow": false,
+     "center": [
+      0.0,
+      14.2339,
+      3.505
+     ],
+     "size": [
+      15.6639,
+      26.8677,
+      7.29
+     ],
+     "tris": 408
+    },
+    {
+     "name": "SHOP_Wand_WoodDark",
+     "material": "WoodDark",
+     "roblox_material": "Wood",
+     "color": "#3B2A20",
+     "glow": false,
+     "center": [
+      0.0,
+      15.0186,
+      7.0
+     ],
+     "size": [
+      21.24,
+      28.4372,
+      20.28
+     ],
+     "tris": 2204
+    },
+    {
+     "name": "SHOP_Wand_WoodWarm",
+     "material": "WoodWarm",
+     "roblox_material": "Wood",
+     "color": "#7A5238",
+     "glow": false,
+     "center": [
+      -1.28,
+      2.62,
+      0.57
+     ],
+     "size": [
+      13.56,
+      5.24,
+      4.56
+     ],
+     "tris": 280
+    },
+    {
+     "name": "SHOP_Wand_WindowGlow",
+     "material": "WindowGlow",
+     "roblox_material": "Neon",
+     "color": "#F2A54A",
+     "glow": true,
+     "center": [
+      0.0,
+      8.8,
+      1.36
+     ],
+     "size": [
+      16.6,
+      15.0,
+      2.92
+     ],
+     "tris": 60
+    },
+    {
+     "name": "SHOP_Wand_WoodBengara",
+     "material": "WoodBengara",
+     "roblox_material": "Wood",
+     "color": "#6E3226",
+     "glow": false,
+     "center": [
+      0.0,
+      4.975,
+      -0.205
+     ],
+     "size": [
+      16.9,
+      7.49,
+      0.51
+     ],
+     "tris": 216
+    },
+    {
+     "name": "SHOP_Wand_RoofTileDark",
+     "material": "RoofTileDark",
+     "roblox_material": "Slate",
+     "color": "#3A414A",
+     "glow": false,
+     "center": [
+      0.0,
+      19.3631,
+      7.0
+     ],
+     "size": [
+      21.0,
+      18.1093,
+      20.0
+     ],
+     "tris": 104
+    },
+    {
+     "name": "SHOP_Wand_RoofTile",
+     "material": "RoofTile",
+     "roblox_material": "Slate",
+     "color": "#4C5560",
+     "glow": false,
+     "center": [
+      0.0,
+      16.7046,
+      6.9492
+     ],
+     "size": [
+      21.04,
+      12.7462,
+      20.3768
+     ],
+     "tris": 2344
+    },
+    {
+     "name": "SHOP_Wand_RoofRidge",
+     "material": "RoofRidge",
+     "roblox_material": "Slate",
+     "color": "#2E343B",
+     "glow": false,
+     "center": [
+      0.0,
+      19.8613,
+      7.0
+     ],
+     "size": [
+      20.76,
+      17.4129,
+      19.9837
+     ],
+     "tris": 216
+    },
+    {
+     "name": "SHOP_Wand_PlasterAged",
+     "material": "PlasterAged",
+     "roblox_material": "Plaster",
+     "color": "#D9CCB2",
+     "glow": false,
+     "center": [
+      0.0,
+      14.9,
+      -0.2
+     ],
+     "size": [
+      14.02,
+      2.8,
+      0.28
+     ],
+     "tris": 216
+    },
+    {
+     "name": "SHOP_Wand_NamakoGrout",
+     "material": "NamakoGrout",
+     "roblox_material": "Plaster",
+     "color": "#E4DCCB",
+     "glow": false,
+     "center": [
+      0.0,
+      22.2677,
+      7.0
+     ],
+     "size": [
+      20.3,
+      0.16,
+      1.32
+     ],
+     "tris": 12
+    },
+    {
+     "name": "SHOP_Wand_Gold",
+     "material": "Gold",
+     "roblox_material": "Metal",
+     "color": "#C9A14A",
+     "glow": false,
+     "center": [
+      0.0,
+      26.1177,
+      6.83
+     ],
+     "size": [
+      12.5,
+      2.5,
+      0.14
+     ],
+     "tris": 252
+    },
+    {
+     "name": "SHOP_Wand_WandGlow",
+     "material": "WandGlow",
+     "roblox_material": "Neon",
+     "color": "#8FE3B0",
+     "glow": true,
+     "center": [
+      -0.86,
+      16.8814,
+      2.1873
+     ],
+     "size": [
+      17.48,
+      26.7629,
+      9.3453
+     ],
+     "tris": 974
+    },
+    {
+     "name": "SHOP_Wand_Brass",
+     "material": "Brass",
+     "roblox_material": "Metal",
+     "color": "#B08A3E",
+     "glow": false,
+     "center": [
+      0.878,
+      16.6078,
+      3.538
+     ],
+     "size": [
+      17.8673,
+      26.3155,
+      6.934
+     ],
+     "tris": 850
+    },
+    {
+     "name": "SHOP_Wand_IronBlack",
+     "material": "IronBlack",
+     "roblox_material": "Metal",
+     "color": "#232426",
+     "glow": false,
+     "center": [
+      0.3486,
+      14.1111,
+      2.3136
+     ],
+     "size": [
+      16.8171,
+      27.8223,
+      8.8928
+     ],
+     "tris": 676
+    },
+    {
+     "name": "SHOP_Wand_Rope",
+     "material": "Rope",
+     "roblox_material": "Fabric",
+     "color": "#9C8559",
+     "glow": false,
+     "center": [
+      0.0,
+      9.5675,
+      -2.2
+     ],
+     "size": [
+      9.25,
+      1.45,
+      0.05
+     ],
+     "tris": 96
+    },
+    {
+     "name": "SHOP_Wand_NorenPrint",
+     "material": "NorenPrint",
+     "roblox_material": "Fabric",
+     "color": "#E6DCC3",
+     "glow": false,
+     "center": [
+      0.0,
+      7.6212,
+      -1.3675
+     ],
+     "size": [
+      9.46,
+      2.4425,
+      1.705
+     ],
+     "tris": 340
+    },
+    {
+     "name": "SHOP_Wand_NorenTeal",
+     "material": "NorenTeal",
+     "roblox_material": "Fabric",
+     "color": "#1F4A4A",
+     "glow": false,
+     "center": [
+      0.0,
+      6.07,
+      -0.0512
+     ],
+     "size": [
+      10.8,
+      5.34,
+      1.1576
+     ],
+     "tris": 180
+    },
+    {
+     "name": "SHOP_Wand_WoodLight",
+     "material": "WoodLight",
+     "roblox_material": "WoodPlanks",
+     "color": "#A27A52",
+     "glow": false,
+     "center": [
+      0.075,
+      4.48,
+      1.2318
+     ],
+     "size": [
+      10.25,
+      3.56,
+      2.7365
+     ],
+     "tris": 204
+    },
+    {
+     "name": "SHOP_Wand_StoneLantern",
+     "material": "StoneLantern",
+     "roblox_material": "Granite",
+     "color": "#8C887F",
+     "glow": false,
+     "center": [
+      -4.35,
+      3.95,
+      0.35
+     ],
+     "size": [
+      1.0724,
+      1.1,
+      0.3
+     ],
+     "tris": 52
+    },
+    {
+     "name": "SHOP_Wand_BambooDry",
+     "material": "BambooDry",
+     "roblox_material": "Wood",
+     "color": "#B59B62",
+     "glow": false,
+     "center": [
+      -7.53,
+      2.1988,
+      -1.206
+     ],
+     "size": [
+      0.4159,
+      3.6024,
+      0.492
+     ],
+     "tris": 40
+    },
+    {
+     "name": "SHOP_Wand_Bamboo",
+     "material": "Bamboo",
+     "roblox_material": "Wood",
+     "color": "#8E8A4E",
+     "glow": false,
+     "center": [
+      -7.4,
+      1.8996,
+      -0.9395
+     ],
+     "size": [
+      0.8058,
+      3.0064,
+      0.7909
+     ],
+     "tris": 80
+    },
+    {
+     "name": "SHOP_Wand_BarkDark",
+     "material": "BarkDark",
+     "roblox_material": "Wood",
+     "color": "#3A3028",
+     "glow": false,
+     "center": [
+      -0.225,
+      6.63,
+      1.9
+     ],
+     "size": [
+      9.65,
+      1.22,
+      0.2078
+     ],
+     "tris": 60
+    }
+   ],
+   "markers": [
+    {
+     "name": "SHOP_Wand_WandTip",
+     "kind": "light",
+     "pos": [
+      -8.9425,
+      29.8275,
+      6.28
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#8FE3B0",
+      "preview_power": 320,
+      "range": 20,
+      "brightness": 1.5
+     }
+    },
+    {
+     "name": "SHOP_Wand_Lantern1",
+     "kind": "light",
+     "pos": [
+      7.3,
+      8.99,
+      -1.75
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#8FE3B0",
+      "preview_power": 70,
+      "range": 14,
+      "brightness": 1.2
+     }
+    },
+    {
+     "name": "SHOP_Wand_Lantern2",
+     "kind": "light",
+     "pos": [
+      -7.3,
+      8.99,
+      -1.75
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#8FE3B0",
+      "preview_power": 70,
+      "range": 14,
+      "brightness": 1.2
+     }
+    },
+    {
+     "name": "SHOP_Wand_Vendor",
+     "kind": "vendor",
+     "pos": [
+      0.0,
+      0.86,
+      1.3
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "facing": "-Y"
+     }
+    },
+    {
+     "name": "SHOP_Wand_Prompt1",
+     "kind": "prompt",
+     "pos": [
+      3.5,
+      3.0,
+      -1.4
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "SHOP_Wand_Prompt2",
+     "kind": "prompt",
+     "pos": [
+      0.0,
+      3.0,
+      -1.4
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "SHOP_Wand_Prompt3",
+     "kind": "prompt",
+     "pos": [
+      -3.5,
+      3.0,
+      -1.4
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "SHOP_Wand_ShopLight",
+     "kind": "light",
+     "pos": [
+      0.0,
+      7.6,
+      1.7
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#F2A54A",
+      "preview_power": 140,
+      "range": 12,
+      "brightness": 1.0
+     }
+    },
+    {
+     "name": "COL_SHOP_Wand_Mass",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      11.7339,
+      7.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      18.0,
+      23.4677,
+      14.0
+     ]
+    },
+    {
+     "name": "COL_SHOP_Wand_Recess",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      4.4,
+      1.5
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      11.0,
+      8.8,
+      3.0
+     ]
+    },
+    {
+     "name": "COL_SHOP_Wand_Counter",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      3.0,
+      0.25
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      11.0,
+      6.0,
+      1.5
+     ]
+    },
+    {
+     "name": "COL_SHOP_Wand_Plinth",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      0.4,
+      -0.15
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      18.0,
+      0.8,
+      0.3
+     ]
+    },
+    {
+     "name": "COL_SHOP_Wand_RoofSign",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      25.7677,
+      6.55
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      14.4,
+      5.6,
+      1.9
+     ]
+    },
+    {
+     "name": "COL_SHOP_Wand_Barrel",
+     "kind": "collision",
+     "pos": [
+      -7.4,
+      0.65,
+      -1.05
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      1.4,
+      1.3,
+      1.4
+     ]
+    }
+   ]
+  },
+  "SHOP_Forge": {
+   "parts": [
+    {
+     "name": "SHOP_Forge_StoneFound",
+     "material": "StoneFound",
+     "roblox_material": "Cobblestone",
+     "color": "#6B6761",
+     "glow": false,
+     "center": [
+      0.0,
+      15.7,
+      7.85
+     ],
+     "size": [
+      20.0,
+      31.4,
+      16.3
+     ],
+     "tris": 288
+    },
+    {
+     "name": "SHOP_Forge_Plaster",
+     "material": "Plaster",
+     "roblox_material": "Plaster",
+     "color": "#E8DFCC",
+     "glow": false,
+     "center": [
+      0.0,
+      12.2065,
+      8.0
+     ],
+     "size": [
+      23.24,
+      22.8129,
+      22.0
+     ],
+     "tris": 1256
+    },
+    {
+     "name": "SHOP_Forge_WoodCharred",
+     "material": "WoodCharred",
+     "roblox_material": "WoodPlanks",
+     "color": "#262021",
+     "glow": false,
+     "center": [
+      -1.255,
+      8.45,
+      -0.15
+     ],
+     "size": [
+      14.61,
+      15.3,
+      6.4
+     ],
+     "tris": 48
+    },
+    {
+     "name": "SHOP_Forge_WoodDark",
+     "material": "WoodDark",
+     "roblox_material": "Wood",
+     "color": "#3B2A20",
+     "glow": false,
+     "center": [
+      0.0,
+      9.5822,
+      7.835
+     ],
+     "size": [
+      23.0,
+      17.5643,
+      22.61
+     ],
+     "tris": 676
+    },
+    {
+     "name": "SHOP_Forge_WoodWarm",
+     "material": "WoodWarm",
+     "roblox_material": "Wood",
+     "color": "#7A5238",
+     "glow": false,
+     "center": [
+      -0.0517,
+      1.675,
+      0.5253
+     ],
+     "size": [
+      17.1434,
+      3.35,
+      4.6494
+     ],
+     "tris": 284
+    },
+    {
+     "name": "SHOP_Forge_NamakoTile",
+     "material": "NamakoTile",
+     "roblox_material": "Slate",
+     "color": "#4A5058",
+     "glow": false,
+     "center": [
+      0.0,
+      4.275,
+      -0.025
+     ],
+     "size": [
+      19.1,
+      6.25,
+      0.15
+     ],
+     "tris": 24
+    },
+    {
+     "name": "SHOP_Forge_NamakoGrout",
+     "material": "NamakoGrout",
+     "roblox_material": "Plaster",
+     "color": "#E4DCCB",
+     "glow": false,
+     "center": [
+      0.0,
+      12.445,
+      4.22
+     ],
+     "size": [
+      22.3,
+      22.696,
+      8.88
+     ],
+     "tris": 348
+    },
+    {
+     "name": "SHOP_Forge_PlasterShadow",
+     "material": "PlasterShadow",
+     "roblox_material": "Plaster",
+     "color": "#BFB49E",
+     "glow": false,
+     "center": [
+      0.0,
+      10.075,
+      1.025
+     ],
+     "size": [
+      20.0,
+      18.55,
+      3.95
+     ],
+     "tris": 816
+    },
+    {
+     "name": "SHOP_Forge_IronBlack",
+     "material": "IronBlack",
+     "roblox_material": "Metal",
+     "color": "#232426",
+     "glow": false,
+     "center": [
+      0.0,
+      16.475,
+      4.075
+     ],
+     "size": [
+      17.75,
+      32.65,
+      16.05
+     ],
+     "tris": 2300
+    },
+    {
+     "name": "SHOP_Forge_RoofTileDark",
+     "material": "RoofTileDark",
+     "roblox_material": "Slate",
+     "color": "#3A414A",
+     "glow": false,
+     "center": [
+      0.0,
+      17.8312,
+      8.0
+     ],
+     "size": [
+      23.0,
+      15.0455,
+      22.0
+     ],
+     "tris": 84
+    },
+    {
+     "name": "SHOP_Forge_RoofTile",
+     "material": "RoofTile",
+     "roblox_material": "Slate",
+     "color": "#4C5560",
+     "glow": false,
+     "center": [
+      0.0,
+      17.6495,
+      7.9492
+     ],
+     "size": [
+      23.04,
+      14.6359,
+      22.3768
+     ],
+     "tris": 2576
+    },
+    {
+     "name": "SHOP_Forge_RoofRidge",
+     "material": "RoofRidge",
+     "roblox_material": "Slate",
+     "color": "#2E343B",
+     "glow": false,
+     "center": [
+      0.0,
+      18.5201,
+      8.0
+     ],
+     "size": [
+      22.76,
+      14.7306,
+      21.9837
+     ],
+     "tris": 196
+    },
+    {
+     "name": "SHOP_Forge_WindowGlow",
+     "material": "WindowGlow",
+     "roblox_material": "Neon",
+     "color": "#F2A54A",
+     "glow": true,
+     "center": [
+      0.05,
+      8.75,
+      1.36
+     ],
+     "size": [
+      11.1,
+      14.9,
+      2.92
+     ],
+     "tris": 36
+    },
+    {
+     "name": "SHOP_Forge_StoneCurb",
+     "material": "StoneCurb",
+     "roblox_material": "Granite",
+     "color": "#5C5A56",
+     "glow": false,
+     "center": [
+      -5.115,
+      16.525,
+      6.8
+     ],
+     "size": [
+      6.37,
+      26.85,
+      10.4
+     ],
+     "tris": 276
+    },
+    {
+     "name": "SHOP_Forge_ForgeGlow",
+     "material": "ForgeGlow",
+     "roblox_material": "Neon",
+     "color": "#FF7A2A",
+     "glow": true,
+     "center": [
+      0.0,
+      17.335,
+      4.2
+     ],
+     "size": [
+      17.44,
+      29.43,
+      14.7
+     ],
+     "tris": 644
+    },
+    {
+     "name": "SHOP_Forge_Gold",
+     "material": "Gold",
+     "roblox_material": "Metal",
+     "color": "#C9A14A",
+     "glow": false,
+     "center": [
+      -8.4,
+      14.5711,
+      -2.15
+     ],
+     "size": [
+      0.56,
+      1.3382,
+      1.4804
+     ],
+     "tris": 48
+    },
+    {
+     "name": "SHOP_Forge_NorenRust",
+     "material": "NorenRust",
+     "roblox_material": "Fabric",
+     "color": "#7A3B22",
+     "glow": false,
+     "center": [
+      0.0,
+      7.36,
+      -0.72
+     ],
+     "size": [
+      11.7,
+      2.72,
+      0.26
+     ],
+     "tris": 240
+    },
+    {
+     "name": "SHOP_Forge_NorenPrint",
+     "material": "NorenPrint",
+     "roblox_material": "Fabric",
+     "color": "#E6DCC3",
+     "glow": false,
+     "center": [
+      0.0,
+      7.35,
+      -0.77
+     ],
+     "size": [
+      1.64,
+      1.64,
+      0.07
+     ],
+     "tris": 216
+    },
+    {
+     "name": "SHOP_Forge_SpellGlow",
+     "material": "SpellGlow",
+     "roblox_material": "Neon",
+     "color": "#57C7FF",
+     "glow": true,
+     "center": [
+      2.7275,
+      4.45,
+      1.385
+     ],
+     "size": [
+      3.405,
+      2.3,
+      2.39
+     ],
+     "tris": 36
+    },
+    {
+     "name": "SHOP_Forge_WandGlow",
+     "material": "WandGlow",
+     "roblox_material": "Neon",
+     "color": "#8FE3B0",
+     "glow": true,
+     "center": [
+      2.7175,
+      4.45,
+      1.385
+     ],
+     "size": [
+      5.185,
+      2.3,
+      2.39
+     ],
+     "tris": 36
+    },
+    {
+     "name": "SHOP_Forge_RuneGlow",
+     "material": "RuneGlow",
+     "roblox_material": "Neon",
+     "color": "#6FD3FF",
+     "glow": true,
+     "center": [
+      2.36,
+      4.75,
+      2.4
+     ],
+     "size": [
+      2.38,
+      1.7,
+      0.36
+     ],
+     "tris": 24
+    },
+    {
+     "name": "SHOP_Forge_Ink",
+     "material": "Ink",
+     "roblox_material": "SmoothPlastic",
+     "color": "#1A1A1C",
+     "glow": false,
+     "center": [
+      7.7,
+      0.975,
+      -1.0
+     ],
+     "size": [
+      1.4429,
+      0.05,
+      1.48
+     ],
+     "tris": 52
+    }
+   ],
+   "markers": [
+    {
+     "name": "SHOP_Forge_Smoke",
+     "kind": "smoke",
+     "pos": [
+      -6.5,
+      33.0,
+      10.2
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#4A4440"
+     }
+    },
+    {
+     "name": "SHOP_Forge_ChimneyGlow",
+     "kind": "light",
+     "pos": [
+      -6.5,
+      30.7,
+      7.8
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#FF7A2A",
+      "preview_power": 180,
+      "range": 12,
+      "brightness": 1.2
+     }
+    },
+    {
+     "name": "SHOP_Forge_FurnaceInner",
+     "kind": "light",
+     "pos": [
+      -3.55,
+      4.3,
+      2.1
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#FF7A2A",
+      "preview_power": 120,
+      "range": 8,
+      "brightness": 1.0
+     }
+    },
+    {
+     "name": "SHOP_Forge_FurnaceLight",
+     "kind": "light",
+     "pos": [
+      -3.55,
+      4.55,
+      1.35
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#FF7A2A",
+      "preview_power": 420,
+      "range": 18,
+      "brightness": 2.0
+     }
+    },
+    {
+     "name": "SHOP_Forge_Lantern1",
+     "kind": "light",
+     "pos": [
+      8.3,
+      9.1,
+      -1.75
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#FF7A2A",
+      "preview_power": 70,
+      "range": 14,
+      "brightness": 1.2
+     }
+    },
+    {
+     "name": "SHOP_Forge_Lantern2",
+     "kind": "light",
+     "pos": [
+      -8.3,
+      9.1,
+      -1.75
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#FF7A2A",
+      "preview_power": 70,
+      "range": 14,
+      "brightness": 1.2
+     }
+    },
+    {
+     "name": "SHOP_Forge_Vendor",
+     "kind": "vendor",
+     "pos": [
+      0.0,
+      0.86,
+      1.3
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "facing": "-Y"
+     }
+    },
+    {
+     "name": "SHOP_Forge_Prompt1",
+     "kind": "prompt",
+     "pos": [
+      3.5,
+      3.0,
+      -1.4
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "SHOP_Forge_Prompt2",
+     "kind": "prompt",
+     "pos": [
+      0.0,
+      3.0,
+      -1.4
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "SHOP_Forge_Prompt3",
+     "kind": "prompt",
+     "pos": [
+      -3.5,
+      3.0,
+      -1.4
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "SHOP_Forge_ShopLight",
+     "kind": "light",
+     "pos": [
+      0.0,
+      7.9,
+      1.7
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#F2A54A",
+      "preview_power": 140,
+      "range": 12,
+      "brightness": 1.0
+     }
+    },
+    {
+     "name": "COL_SHOP_Forge_Mass",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      12.677,
+      8.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      20.0,
+      25.3539,
+      16.0
+     ]
+    },
+    {
+     "name": "COL_SHOP_Forge_Recess",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      4.4,
+      1.5
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      12.0,
+      8.8,
+      3.0
+     ]
+    },
+    {
+     "name": "COL_SHOP_Forge_Counter",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      3.0,
+      0.25
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      12.0,
+      6.0,
+      1.5
+     ]
+    },
+    {
+     "name": "COL_SHOP_Forge_Plinth",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      0.4,
+      -0.15
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      20.0,
+      0.8,
+      0.3
+     ]
+    },
+    {
+     "name": "COL_SHOP_Forge_Chimney",
+     "kind": "collision",
+     "pos": [
+      -6.5,
+      26.15,
+      10.2
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      3.8,
+      13.3,
+      3.8
+     ]
+    },
+    {
+     "name": "COL_SHOP_Forge_Anvil",
+     "kind": "collision",
+     "pos": [
+      -7.475,
+      1.35,
+      -1.075
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      2.25,
+      2.7,
+      1.45
+     ]
+    },
+    {
+     "name": "COL_SHOP_Forge_QuenchTub",
+     "kind": "collision",
+     "pos": [
+      7.7,
+      0.6,
+      -1.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.2,
+      1.7
+     ]
+    }
+   ]
+  }
+ }
+}

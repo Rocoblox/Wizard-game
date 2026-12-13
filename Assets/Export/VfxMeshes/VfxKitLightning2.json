@@ -1,0 +1,70 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); Blender +Z = Roblox up",
+ "meshes": {
+  "FencePost": {
+   "size": [
+    0.6,
+    4.2038,
+    0.5706
+   ],
+   "tris": 1340,
+   "origin_from_centre": [
+    -0.0,
+    0.0005,
+    0.0
+   ]
+  },
+  "FulguriteCrack": {
+   "size": [
+    3.6165,
+    0.3595,
+    3.2772
+   ],
+   "tris": 2076,
+   "origin_from_centre": [
+    0.0535,
+    -0.0744,
+    -0.1204
+   ]
+  },
+  "ThunderChannel": {
+   "size": [
+    2.2297,
+    8.1493,
+    1.5716
+   ],
+   "tris": 1688,
+   "origin_from_centre": [
+    0.2637,
+    -0.0358,
+    0.0418
+   ]
+  },
+  "ArcWebA": {
+   "size": [
+    2.0443,
+    1.7781,
+    0.1473
+   ],
+   "tris": 1532,
+   "origin_from_centre": [
+    -0.0013,
+    0.0122,
+    -0.0029
+   ]
+  },
+  "ArcWebB": {
+   "size": [
+    2.0197,
+    1.9737,
+    0.1434
+   ],
+   "tris": 1404,
+   "origin_from_centre": [
+    -0.0001,
+    -0.0141,
+    -0.0001
+   ]
+  }
+ }
+}

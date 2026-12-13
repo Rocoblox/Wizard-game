@@ -1,0 +1,110 @@
+{
+ "info": {
+  "name": "Solar Crown",
+  "tier": "Legendary",
+  "element": "Light / Fire",
+  "blurb": "A gold filigree wand crowned with eight sun-blades around a captive sun; two rings turn against each other."
+ },
+ "fx": {
+  "light": [
+   {
+    "color": "#FFD27A",
+    "brightness": 1.2,
+    "range": 8,
+    "at": "Tip",
+    "flicker": 0.04
+   },
+   {
+    "color": "#FFB347",
+    "brightness": 0.4,
+    "range": 3,
+    "at": "FX_CrownBase"
+   }
+  ],
+  "emitters": [
+   {
+    "preset": "Rays",
+    "at": "Tip",
+    "color": "#FFE3A0",
+    "color2": "#FFB347",
+    "rate": 2,
+    "size": 1.1
+   },
+   {
+    "preset": "Flare",
+    "at": "Tip",
+    "color": "#FFD15C",
+    "rate": 2,
+    "size": 1.0
+   },
+   {
+    "preset": "Sparkle",
+    "at": "FX_RingA",
+    "color": "#FFF1C4",
+    "rate": 4
+   },
+   {
+    "preset": "Embers",
+    "at": "Tip",
+    "color": "#FFD15C",
+    "color2": "#FF6A1F",
+    "rate": 5,
+    "size": 0.7
+   },
+   {
+    "preset": "Orbit",
+    "at": "Tip",
+    "color": "#FFD15C",
+    "rate": 3,
+    "radius": 0.28,
+    "count": 4
+   }
+  ],
+  "trail": {
+   "color": "#FFD15C",
+   "from": "Tip",
+   "to": "FX_TrailBase"
+  },
+  "pulse": [
+   {
+    "material": "GlowGold",
+    "speed": 1.1,
+    "min": 0.0,
+    "max": 0.35
+   },
+   {
+    "material": "GlowAmber",
+    "speed": 0.7,
+    "min": 0.0,
+    "max": 0.3
+   }
+  ]
+ },
+ "report": {
+  "id": "W17_SolarCrown",
+  "name": "Solar Crown",
+  "tier": "Legendary",
+  "length": 2.502,
+  "butt_z": -0.65,
+  "tip_end_z": 1.852,
+  "grip_radius": 0.099,
+  "max_radius": 0.295,
+  "tris": 9186,
+  "meshparts": [
+   "W17_SolarCrown_GlassAmber",
+   "W17_SolarCrown_GlowAmber",
+   "W17_SolarCrown_GlowGold",
+   "W17_SolarCrown_Gold",
+   "W17_SolarCrown_GoldDark",
+   "W17_SolarCrown_Ivory",
+   "W17_SolarCrown_LeatherCream",
+   "W17_SolarCrown_RingA_GlowGold",
+   "W17_SolarCrown_RingA_Gold",
+   "W17_SolarCrown_RingB_GlowAmber",
+   "W17_SolarCrown_RingB_GoldDark",
+   "W17_SolarCrown_Sun_GlassGold",
+   "W17_SolarCrown_Sun_GlowGold"
+  ],
+  "problems": []
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "info": {
+  "name": "Prism Lance",
+  "tier": "Epic",
+  "element": "Light",
+  "blurb": "Crystal segments bound in gold; a long prism point with a spinning ring of coloured gems."
+ },
+ "fx": {
+  "light": {
+   "color": "#FFF2D0",
+   "brightness": 1.0,
+   "range": 6,
+   "at": "Tip",
+   "flicker": 0.0
+  },
+  "emitters": [
+   {
+    "preset": "Sparkle",
+    "at": "Tip",
+    "color": "#FFFFFF",
+    "color2": "#9FD4FF",
+    "rate": 5
+   },
+   {
+    "preset": "Flare",
+    "at": "Tip",
+    "color": "#FFF2D0",
+    "rate": 1,
+    "size": 0.8
+   },
+   {
+    "preset": "Orbit",
+    "at": "FX_Ring",
+    "color": "#BFE6FF",
+    "rate": 3,
+    "radius": 0.2,
+    "count": 3
+   },
+   {
+    "preset": "Motes",
+    "at": "FX_Ring",
+    "color": "#FFE7A8",
+    "color2": "#8FD0FF",
+    "rate": 3
+   }
+  ],
+  "trail": {
+   "color": "#FFF2D0",
+   "from": "Tip",
+   "to": "FX_TrailBase"
+  },
+  "pulse": [
+   {
+    "material": "GlowWhite",
+    "speed": 1.6,
+    "min": 0.0,
+    "max": 0.35
+   }
+  ]
+ },
+ "report": {
+  "id": "W15_PrismLance",
+  "name": "Prism Lance",
+  "tier": "Epic",
+  "length": 2.4,
+  "butt_z": -0.62,
+  "tip_end_z": 1.78,
+  "grip_radius": 0.087,
+  "max_radius": 0.198,
+  "tris": 5956,
+  "meshparts": [
+   "W15_PrismLance_ClothWhite",
+   "W15_PrismLance_GlassClear",
+   "W15_PrismLance_GlowWhite",
+   "W15_PrismLance_Gold",
+   "W15_PrismLance_Glints_GlassClear",
+   "W15_PrismLance_Glints_GlowWhite",
+   "W15_PrismLance_Ring_GlassAmber",
+   "W15_PrismLance_Ring_GlassAqua",
+   "W15_PrismLance_Ring_GlassBlue",
+   "W15_PrismLance_Ring_GlassGold",
+   "W15_PrismLance_Ring_GlassGreen",
+   "W15_PrismLance_Ring_GlassViolet",
+   "W15_PrismLance_Ring_Gold"
+  ],
+  "problems": []
+ }
+}

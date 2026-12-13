@@ -1,0 +1,67 @@
+{
+ "info": {
+  "name": "Emberwood",
+  "tier": "Uncommon",
+  "element": "Fire",
+  "blurb": "Charred wood still burning inside: ember cracks glow up the shaft to a smouldering amber point."
+ },
+ "fx": {
+  "light": {
+   "color": "#FF8A3A",
+   "brightness": 0.6,
+   "range": 4,
+   "at": "Tip",
+   "flicker": 0.3
+  },
+  "emitters": [
+   {
+    "preset": "Embers",
+    "at": "Tip",
+    "color": "#FFB347",
+    "color2": "#FF3326",
+    "rate": 5
+   },
+   {
+    "preset": "Smoke",
+    "at": "FX_Head",
+    "color": "#2A2422",
+    "rate": 2,
+    "size": 0.7
+   }
+  ],
+  "pulse": [
+   {
+    "material": "GlowEmber",
+    "speed": 1.6,
+    "min": 0.0,
+    "max": 0.4
+   },
+   {
+    "material": "GlowAmber",
+    "speed": 1.1,
+    "min": 0.0,
+    "max": 0.3
+   }
+  ]
+ },
+ "report": {
+  "id": "W08_Emberwood",
+  "name": "Emberwood",
+  "tier": "Uncommon",
+  "length": 2.163,
+  "butt_z": -0.618,
+  "tip_end_z": 1.545,
+  "grip_radius": 0.102,
+  "max_radius": 0.104,
+  "tris": 4262,
+  "meshparts": [
+   "W08_Emberwood_GlassAmber",
+   "W08_Emberwood_GlowAmber",
+   "W08_Emberwood_GlowEmber",
+   "W08_Emberwood_IronDark",
+   "W08_Emberwood_LeatherDark",
+   "W08_Emberwood_WoodCharred"
+  ],
+  "problems": []
+ }
+}

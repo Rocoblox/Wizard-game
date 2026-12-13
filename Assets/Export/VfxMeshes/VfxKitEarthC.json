@@ -1,0 +1,61 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); Blender +Z = Roblox up",
+ "meshes": {
+  "StrataPillar": {
+   "size": [
+    2.0808,
+    6.92,
+    2.1025
+   ],
+   "tris": 820
+  },
+  "StrataCore": {
+   "size": [
+    2.0817,
+    6.92,
+    2.1034
+   ],
+   "tris": 256
+  },
+  "SpikeCluster": {
+   "size": [
+    2.0586,
+    2.7062,
+    2.1702
+   ],
+   "tris": 332
+  },
+  "FracturedSlab": {
+   "size": [
+    1.9842,
+    1.3704,
+    0.3751
+   ],
+   "tris": 516
+  },
+  "SlabCore": {
+   "size": [
+    1.9842,
+    1.3704,
+    0.3765
+   ],
+   "tris": 28
+  },
+  "CarvedFist": {
+   "size": [
+    1.3463,
+    1.0808,
+    2.4316
+   ],
+   "tris": 1280
+  },
+  "FistCore": {
+   "size": [
+    1.3465,
+    1.0814,
+    2.4316
+   ],
+   "tris": 116
+  }
+ }
+}

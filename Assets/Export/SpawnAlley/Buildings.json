@@ -1,0 +1,4756 @@
+{
+ "kit": "Buildings",
+ "axes": "roblox = (-x, z, y) of blender",
+ "modules": {
+  "BLD_Koshi_18": {
+   "parts": [
+    {
+     "name": "BLD_Koshi_18_Bamboo",
+     "material": "Bamboo",
+     "roblox_material": "Wood",
+     "color": "#8E8A4E",
+     "glow": false,
+     "center": [
+      -0.025,
+      4.385,
+      -0.785
+     ],
+     "size": [
+      16.55,
+      8.7512,
+      1.41
+     ],
+     "tris": 140
+    },
+    {
+     "name": "BLD_Koshi_18_BambooDry",
+     "material": "BambooDry",
+     "roblox_material": "Wood",
+     "color": "#B59B62",
+     "glow": false,
+     "center": [
+      2.725,
+      1.006,
+      -0.7956
+     ],
+     "size": [
+      11.03,
+      2.0021,
+      1.2192
+     ],
+     "tris": 760
+    },
+    {
+     "name": "BLD_Koshi_18_IronBlack",
+     "material": "IronBlack",
+     "roblox_material": "Metal",
+     "color": "#232426",
+     "glow": false,
+     "center": [
+      -5.8,
+      8.73,
+      -0.325
+     ],
+     "size": [
+      4.9,
+      0.1,
+      0.45
+     ],
+     "tris": 24
+    },
+    {
+     "name": "BLD_Koshi_18_NorenIndigo",
+     "material": "NorenIndigo",
+     "roblox_material": "Fabric",
+     "color": "#22304A",
+     "glow": false,
+     "center": [
+      -5.8,
+      7.33,
+      -0.5
+     ],
+     "size": [
+      4.5,
+      2.66,
+      0.06
+     ],
+     "tris": 36
+    },
+    {
+     "name": "BLD_Koshi_18_NorenPrint",
+     "material": "NorenPrint",
+     "roblox_material": "Fabric",
+     "color": "#E6DCC3",
+     "glow": false,
+     "center": [
+      -5.8,
+      7.35,
+      -0.555
+     ],
+     "size": [
+      0.868,
+      0.868,
+      0.04
+     ],
+     "tris": 44
+    },
+    {
+     "name": "BLD_Koshi_18_PaperShoji",
+     "material": "PaperShoji",
+     "roblox_material": "SmoothPlastic",
+     "color": "#F0E6CF",
+     "glow": true,
+     "center": [
+      -5.8,
+      5.9,
+      0.72
+     ],
+     "size": [
+      4.28,
+      5.36,
+      0.22
+     ],
+     "tris": 24
+    },
+    {
+     "name": "BLD_Koshi_18_Plaster",
+     "material": "Plaster",
+     "roblox_material": "Plaster",
+     "color": "#E8DFCC",
+     "glow": false,
+     "center": [
+      0.0,
+      11.1833,
+      6.92
+     ],
+     "size": [
+      18.0,
+      20.8666,
+      14.16
+     ],
+     "tris": 520
+    },
+    {
+     "name": "BLD_Koshi_18_RoofRidge",
+     "material": "RoofRidge",
+     "roblox_material": "Slate",
+     "color": "#2E343B",
+     "glow": false,
+     "center": [
+      0.0,
+      17.4082,
+      3.875
+     ],
+     "size": [
+      20.96,
+      12.687,
+      8.65
+     ],
+     "tris": 204
+    },
+    {
+     "name": "BLD_Koshi_18_RoofTile",
+     "material": "RoofTile",
+     "roblox_material": "Slate",
+     "color": "#4C5560",
+     "glow": false,
+     "center": [
+      0.0,
+      16.7463,
+      6.9453
+     ],
+     "size": [
+      21.16,
+      13.1658,
+      20.9207
+     ],
+     "tris": 1512
+    },
+    {
+     "name": "BLD_Koshi_18_RoofTileDark",
+     "material": "RoofTileDark",
+     "roblox_material": "Slate",
+     "color": "#3A414A",
+     "glow": false,
+     "center": [
+      0.0,
+      16.1581,
+      7.0
+     ],
+     "size": [
+      21.0,
+      11.9021,
+      20.6219
+     ],
+     "tris": 36
+    },
+    {
+     "name": "BLD_Koshi_18_StoneFound",
+     "material": "StoneFound",
+     "roblox_material": "Cobblestone",
+     "color": "#6B6761",
+     "glow": false,
+     "center": [
+      0.0,
+      0.4,
+      6.85
+     ],
+     "size": [
+      18.0,
+      0.8,
+      14.3
+     ],
+     "tris": 44
+    },
+    {
+     "name": "BLD_Koshi_18_StonePaveWarm",
+     "material": "StonePaveWarm",
+     "roblox_material": "Slate",
+     "color": "#8A8378",
+     "glow": false,
+     "center": [
+      -5.8,
+      0.225,
+      -0.775
+     ],
+     "size": [
+      4.3,
+      0.45,
+      1.05
+     ],
+     "tris": 44
+    },
+    {
+     "name": "BLD_Koshi_18_WindowGlow",
+     "material": "WindowGlow",
+     "roblox_material": "Neon",
+     "color": "#F2A54A",
+     "glow": true,
+     "center": [
+      5.625,
+      5.05,
+      1.14
+     ],
+     "size": [
+      5.45,
+      7.6,
+      0.16
+     ],
+     "tris": 12
+    },
+    {
+     "name": "BLD_Koshi_18_WoodBengara",
+     "material": "WoodBengara",
+     "roblox_material": "Wood",
+     "color": "#6E3226",
+     "glow": false,
+     "center": [
+      2.725,
+      5.05,
+      0.18
+     ],
+     "size": [
+      11.15,
+      7.5,
+      0.52
+     ],
+     "tris": 672
+    },
+    {
+     "name": "BLD_Koshi_18_WoodCharred",
+     "material": "WoodCharred",
+     "roblox_material": "WoodPlanks",
+     "color": "#262021",
+     "glow": false,
+     "center": [
+      0.0,
+      8.65,
+      1.14
+     ],
+     "size": [
+      12.9,
+      14.8,
+      0.16
+     ],
+     "tris": 24
+    },
+    {
+     "name": "BLD_Koshi_18_WoodDark",
+     "material": "WoodDark",
+     "roblox_material": "Wood",
+     "color": "#3B2A20",
+     "glow": false,
+     "center": [
+      0.0,
+      11.4774,
+      7.0
+     ],
+     "size": [
+      21.04,
+      21.3549,
+      20.4981
+     ],
+     "tris": 1116
+    },
+    {
+     "name": "BLD_Koshi_18_WoodWarm",
+     "material": "WoodWarm",
+     "roblox_material": "Wood",
+     "color": "#7A5238",
+     "glow": false,
+     "center": [
+      0.0,
+      11.3776,
+      7.0
+     ],
+     "size": [
+      21.0,
+      20.9151,
+      20.122
+     ],
+     "tris": 324
+    }
+   ],
+   "markers": [
+    {
+     "name": "BLD_Koshi_18_Hook0",
+     "kind": "lantern_hook",
+     "pos": [
+      -2.7,
+      9.6566,
+      -2.2
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "BLD_Koshi_18_Glow0",
+     "kind": "light",
+     "pos": [
+      5.625,
+      5.2,
+      -1.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#F2A54A",
+      "preview_power": 30
+     }
+    },
+    {
+     "name": "COL_BLD_Koshi_18_Mass",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      15.0,
+      6.85
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      18.0,
+      30.0,
+      14.3
+     ]
+    },
+    {
+     "name": "COL_BLD_Koshi_18_Inuyarai0",
+     "kind": "collision",
+     "pos": [
+      5.625,
+      1.1,
+      -0.9
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      5.55,
+      2.2,
+      1.2
+     ]
+    },
+    {
+     "name": "COL_BLD_Koshi_18_Inuyarai1",
+     "kind": "collision",
+     "pos": [
+      -0.175,
+      1.1,
+      -0.9
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      5.55,
+      2.2,
+      1.2
+     ]
+    }
+   ]
+  },
+  "BLD_Koshi_12": {
+   "parts": [
+    {
+     "name": "BLD_Koshi_12_Bamboo",
+     "material": "Bamboo",
+     "roblox_material": "Wood",
+     "color": "#8E8A4E",
+     "glow": false,
+     "center": [
+      0.025,
+      4.385,
+      -0.785
+     ],
+     "size": [
+      10.55,
+      8.7512,
+      1.41
+     ],
+     "tris": 80
+    },
+    {
+     "name": "BLD_Koshi_12_BambooDry",
+     "material": "BambooDry",
+     "roblox_material": "Wood",
+     "color": "#B59B62",
+     "glow": false,
+     "center": [
+      -2.725,
+      1.006,
+      -0.7956
+     ],
+     "size": [
+      5.03,
+      2.0021,
+      1.2192
+     ],
+     "tris": 360
+    },
+    {
+     "name": "BLD_Koshi_12_IronBlack",
+     "material": "IronBlack",
+     "roblox_material": "Metal",
+     "color": "#232426",
+     "glow": false,
+     "center": [
+      2.8,
+      8.73,
+      -0.325
+     ],
+     "size": [
+      4.9,
+      0.1,
+      0.45
+     ],
+     "tris": 24
+    },
+    {
+     "name": "BLD_Koshi_12_NorenPrint",
+     "material": "NorenPrint",
+     "roblox_material": "Fabric",
+     "color": "#E6DCC3",
+     "glow": false,
+     "center": [
+      2.8,
+      7.35,
+      -0.555
+     ],
+     "size": [
+      0.868,
+      0.868,
+      0.04
+     ],
+     "tris": 44
+    },
+    {
+     "name": "BLD_Koshi_12_NorenTeal",
+     "material": "NorenTeal",
+     "roblox_material": "Fabric",
+     "color": "#1F4A4A",
+     "glow": false,
+     "center": [
+      2.8,
+      7.33,
+      -0.5
+     ],
+     "size": [
+      4.5,
+      2.66,
+      0.06
+     ],
+     "tris": 36
+    },
+    {
+     "name": "BLD_Koshi_12_PaperShoji",
+     "material": "PaperShoji",
+     "roblox_material": "SmoothPlastic",
+     "color": "#F0E6CF",
+     "glow": true,
+     "center": [
+      0.145,
+      9.635,
+      0.915
+     ],
+     "size": [
+      9.59,
+      12.83,
+      0.61
+     ],
+     "tris": 36
+    },
+    {
+     "name": "BLD_Koshi_12_Plaster",
+     "material": "Plaster",
+     "roblox_material": "Plaster",
+     "color": "#E8DFCC",
+     "glow": false,
+     "center": [
+      0.0,
+      11.1833,
+      7.0
+     ],
+     "size": [
+      12.0,
+      20.8666,
+      14.0
+     ],
+     "tris": 196
+    },
+    {
+     "name": "BLD_Koshi_12_RoofRidge",
+     "material": "RoofRidge",
+     "roblox_material": "Slate",
+     "color": "#2E343B",
+     "glow": false,
+     "center": [
+      0.0,
+      17.4082,
+      3.875
+     ],
+     "size": [
+      14.96,
+      12.687,
+      8.65
+     ],
+     "tris": 204
+    },
+    {
+     "name": "BLD_Koshi_12_RoofTile",
+     "material": "RoofTile",
+     "roblox_material": "Slate",
+     "color": "#4C5560",
+     "glow": false,
+     "center": [
+      0.0,
+      16.7463,
+      6.9453
+     ],
+     "size": [
+      15.16,
+      13.1658,
+      20.9207
+     ],
+     "tris": 1092
+    },
+    {
+     "name": "BLD_Koshi_12_RoofTileDark",
+     "material": "RoofTileDark",
+     "roblox_material": "Slate",
+     "color": "#3A414A",
+     "glow": false,
+     "center": [
+      0.0,
+      16.1581,
+      7.0
+     ],
+     "size": [
+      15.0,
+      11.9021,
+      20.6219
+     ],
+     "tris": 36
+    },
+    {
+     "name": "BLD_Koshi_12_StoneFound",
+     "material": "StoneFound",
+     "roblox_material": "Cobblestone",
+     "color": "#6B6761",
+     "glow": false,
+     "center": [
+      0.0,
+      0.4,
+      6.85
+     ],
+     "size": [
+      12.0,
+      0.8,
+      14.3
+     ],
+     "tris": 44
+    },
+    {
+     "name": "BLD_Koshi_12_StonePaveWarm",
+     "material": "StonePaveWarm",
+     "roblox_material": "Slate",
+     "color": "#8A8378",
+     "glow": false,
+     "center": [
+      2.8,
+      0.225,
+      -0.775
+     ],
+     "size": [
+      4.3,
+      0.45,
+      1.05
+     ],
+     "tris": 44
+    },
+    {
+     "name": "BLD_Koshi_12_WindowGlow",
+     "material": "WindowGlow",
+     "roblox_material": "Neon",
+     "color": "#F2A54A",
+     "glow": true,
+     "center": [
+      -0.35,
+      8.65,
+      1.14
+     ],
+     "size": [
+      10.0,
+      14.8,
+      0.16
+     ],
+     "tris": 24
+    },
+    {
+     "name": "BLD_Koshi_12_WoodBengara",
+     "material": "WoodBengara",
+     "roblox_material": "Wood",
+     "color": "#6E3226",
+     "glow": false,
+     "center": [
+      -0.24,
+      8.675,
+      -0.08
+     ],
+     "size": [
+      10.12,
+      14.75,
+      1.04
+     ],
+     "tris": 672
+    },
+    {
+     "name": "BLD_Koshi_12_WoodDark",
+     "material": "WoodDark",
+     "roblox_material": "Wood",
+     "color": "#3B2A20",
+     "glow": false,
+     "center": [
+      0.0,
+      11.4774,
+      7.0
+     ],
+     "size": [
+      15.04,
+      21.3549,
+      20.4981
+     ],
+     "tris": 1032
+    },
+    {
+     "name": "BLD_Koshi_12_WoodWarm",
+     "material": "WoodWarm",
+     "roblox_material": "Wood",
+     "color": "#7A5238",
+     "glow": false,
+     "center": [
+      0.0,
+      11.3776,
+      7.0
+     ],
+     "size": [
+      15.0,
+      20.9151,
+      20.122
+     ],
+     "tris": 324
+    }
+   ],
+   "markers": [
+    {
+     "name": "BLD_Koshi_12_Hook0",
+     "kind": "lantern_hook",
+     "pos": [
+      -0.3,
+      9.6566,
+      -2.2
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "BLD_Koshi_12_Glow0",
+     "kind": "light",
+     "pos": [
+      -2.725,
+      5.2,
+      -1.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#F2A54A",
+      "preview_power": 30
+     }
+    },
+    {
+     "name": "BLD_Koshi_12_Glow1",
+     "kind": "light",
+     "pos": [
+      2.7,
+      14.5,
+      -0.9
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#F2A54A",
+      "preview_power": 30
+     }
+    },
+    {
+     "name": "COL_BLD_Koshi_12_Mass",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      15.0,
+      6.85
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      12.0,
+      30.0,
+      14.3
+     ]
+    },
+    {
+     "name": "COL_BLD_Koshi_12_Inuyarai0",
+     "kind": "collision",
+     "pos": [
+      -2.725,
+      1.1,
+      -0.9
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      5.35,
+      2.2,
+      1.2
+     ]
+    }
+   ]
+  },
+  "BLD_Shutter_15": {
+   "parts": [
+    {
+     "name": "BLD_Shutter_15_Bamboo",
+     "material": "Bamboo",
+     "roblox_material": "Wood",
+     "color": "#8E8A4E",
+     "glow": false,
+     "center": [
+      4.875,
+      1.035,
+      -0.785
+     ],
+     "size": [
+      3.75,
+      2.0512,
+      1.41
+     ],
+     "tris": 60
+    },
+    {
+     "name": "BLD_Shutter_15_BambooDry",
+     "material": "BambooDry",
+     "roblox_material": "Wood",
+     "color": "#B59B62",
+     "glow": false,
+     "center": [
+      4.875,
+      1.006,
+      -0.7956
+     ],
+     "size": [
+      3.73,
+      2.0021,
+      1.2192
+     ],
+     "tris": 260
+    },
+    {
+     "name": "BLD_Shutter_15_IronBlack",
+     "material": "IronBlack",
+     "roblox_material": "Metal",
+     "color": "#232426",
+     "glow": false,
+     "center": [
+      0.0,
+      5.47,
+      0.565
+     ],
+     "size": [
+      0.9,
+      0.7,
+      0.25
+     ],
+     "tris": 24
+    },
+    {
+     "name": "BLD_Shutter_15_PaperShoji",
+     "material": "PaperShoji",
+     "roblox_material": "SmoothPlastic",
+     "color": "#F0E6CF",
+     "glow": true,
+     "center": [
+      0.0,
+      14.925,
+      0.7
+     ],
+     "size": [
+      10.6,
+      3.43,
+      0.2
+     ],
+     "tris": 36
+    },
+    {
+     "name": "BLD_Shutter_15_Plaster",
+     "material": "Plaster",
+     "roblox_material": "Plaster",
+     "color": "#E8DFCC",
+     "glow": false,
+     "center": [
+      0.0,
+      11.1833,
+      7.0
+     ],
+     "size": [
+      15.0,
+      20.8666,
+      14.0
+     ],
+     "tris": 244
+    },
+    {
+     "name": "BLD_Shutter_15_RoofRidge",
+     "material": "RoofRidge",
+     "roblox_material": "Slate",
+     "color": "#2E343B",
+     "glow": false,
+     "center": [
+      0.0,
+      17.4082,
+      3.875
+     ],
+     "size": [
+      17.96,
+      12.687,
+      8.65
+     ],
+     "tris": 204
+    },
+    {
+     "name": "BLD_Shutter_15_RoofTile",
+     "material": "RoofTile",
+     "roblox_material": "Slate",
+     "color": "#4C5560",
+     "glow": false,
+     "center": [
+      0.0,
+      16.7463,
+      6.9453
+     ],
+     "size": [
+      18.16,
+      13.1658,
+      20.9207
+     ],
+     "tris": 1287
+    },
+    {
+     "name": "BLD_Shutter_15_RoofTileDark",
+     "material": "RoofTileDark",
+     "roblox_material": "Slate",
+     "color": "#3A414A",
+     "glow": false,
+     "center": [
+      0.0,
+      16.1581,
+      7.0
+     ],
+     "size": [
+      18.0,
+      11.9021,
+      20.6219
+     ],
+     "tris": 36
+    },
+    {
+     "name": "BLD_Shutter_15_StoneFound",
+     "material": "StoneFound",
+     "roblox_material": "Cobblestone",
+     "color": "#6B6761",
+     "glow": false,
+     "center": [
+      0.0,
+      0.4,
+      6.85
+     ],
+     "size": [
+      15.0,
+      0.8,
+      14.3
+     ],
+     "tris": 44
+    },
+    {
+     "name": "BLD_Shutter_15_StonePaveWarm",
+     "material": "StonePaveWarm",
+     "roblox_material": "Slate",
+     "color": "#8A8378",
+     "glow": false,
+     "center": [
+      0.0,
+      0.225,
+      -0.775
+     ],
+     "size": [
+      4.3,
+      0.45,
+      1.05
+     ],
+     "tris": 44
+    },
+    {
+     "name": "BLD_Shutter_15_WindowGlow",
+     "material": "WindowGlow",
+     "roblox_material": "Neon",
+     "color": "#F2A54A",
+     "glow": true,
+     "center": [
+      1.35,
+      14.925,
+      0.78
+     ],
+     "size": [
+      2.58,
+      3.43,
+      0.04
+     ],
+     "tris": 12
+    },
+    {
+     "name": "BLD_Shutter_15_WoodCharred",
+     "material": "WoodCharred",
+     "roblox_material": "WoodPlanks",
+     "color": "#262021",
+     "glow": false,
+     "center": [
+      0.0,
+      4.86,
+      0.595
+     ],
+     "size": [
+      13.4,
+      7.88,
+      0.53
+     ],
+     "tris": 72
+    },
+    {
+     "name": "BLD_Shutter_15_WoodDark",
+     "material": "WoodDark",
+     "roblox_material": "Wood",
+     "color": "#3B2A20",
+     "glow": false,
+     "center": [
+      0.0,
+      11.4774,
+      7.0
+     ],
+     "size": [
+      18.04,
+      21.3549,
+      20.4981
+     ],
+     "tris": 1620
+    },
+    {
+     "name": "BLD_Shutter_15_WoodWarm",
+     "material": "WoodWarm",
+     "roblox_material": "Wood",
+     "color": "#7A5238",
+     "glow": false,
+     "center": [
+      0.0,
+      11.3776,
+      7.0
+     ],
+     "size": [
+      18.0,
+      20.9151,
+      20.122
+     ],
+     "tris": 1164
+    }
+   ],
+   "markers": [
+    {
+     "name": "BLD_Shutter_15_Hook0",
+     "kind": "lantern_hook",
+     "pos": [
+      3.1,
+      9.6566,
+      -2.2
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "BLD_Shutter_15_PlantHook0",
+     "kind": "plant_hook",
+     "pos": [
+      3.54,
+      14.87,
+      -1.08
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "BLD_Shutter_15_PlantHook1",
+     "kind": "plant_hook",
+     "pos": [
+      0.0,
+      14.87,
+      -1.08
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "BLD_Shutter_15_PlantHook2",
+     "kind": "plant_hook",
+     "pos": [
+      -3.54,
+      14.87,
+      -1.08
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "BLD_Shutter_15_Glow0",
+     "kind": "light",
+     "pos": [
+      0.0,
+      14.925,
+      -0.9
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#F2A54A",
+      "preview_power": 30
+     }
+    },
+    {
+     "name": "COL_BLD_Shutter_15_Mass",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      15.0,
+      6.85
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      15.0,
+      30.0,
+      14.3
+     ]
+    },
+    {
+     "name": "COL_BLD_Shutter_15_Inuyarai0",
+     "kind": "collision",
+     "pos": [
+      4.875,
+      1.1,
+      -0.9
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      4.05,
+      2.2,
+      1.2
+     ]
+    }
+   ]
+  },
+  "BLD_Tall_15": {
+   "parts": [
+    {
+     "name": "BLD_Tall_15_Bamboo",
+     "material": "Bamboo",
+     "roblox_material": "Wood",
+     "color": "#8E8A4E",
+     "glow": false,
+     "center": [
+      -2.2462,
+      6.5753,
+      -0.1088
+     ],
+     "size": [
+      7.5674,
+      4.3706,
+      0.9223
+     ],
+     "tris": 70
+    },
+    {
+     "name": "BLD_Tall_15_IronBlack",
+     "material": "IronBlack",
+     "roblox_material": "Metal",
+     "color": "#232426",
+     "glow": false,
+     "center": [
+      -0.9625,
+      8.73,
+      -0.325
+     ],
+     "size": [
+      4.9,
+      0.1,
+      0.45
+     ],
+     "tris": 24
+    },
+    {
+     "name": "BLD_Tall_15_NorenIndigo",
+     "material": "NorenIndigo",
+     "roblox_material": "Fabric",
+     "color": "#22304A",
+     "glow": false,
+     "center": [
+      -0.9625,
+      7.33,
+      -0.5
+     ],
+     "size": [
+      4.5,
+      2.66,
+      0.06
+     ],
+     "tris": 36
+    },
+    {
+     "name": "BLD_Tall_15_NorenPrint",
+     "material": "NorenPrint",
+     "roblox_material": "Fabric",
+     "color": "#E6DCC3",
+     "glow": false,
+     "center": [
+      -0.9625,
+      7.35,
+      -0.555
+     ],
+     "size": [
+      0.868,
+      0.868,
+      0.04
+     ],
+     "tris": 44
+    },
+    {
+     "name": "BLD_Tall_15_PaperShoji",
+     "material": "PaperShoji",
+     "roblox_material": "SmoothPlastic",
+     "color": "#F0E6CF",
+     "glow": true,
+     "center": [
+      -2.5862,
+      13.48,
+      0.915
+     ],
+     "size": [
+      7.5275,
+      20.52,
+      0.61
+     ],
+     "tris": 48
+    },
+    {
+     "name": "BLD_Tall_15_Plaster",
+     "material": "Plaster",
+     "roblox_material": "Plaster",
+     "color": "#E8DFCC",
+     "glow": false,
+     "center": [
+      0.0,
+      14.6833,
+      7.0
+     ],
+     "size": [
+      15.0,
+      27.8666,
+      14.0
+     ],
+     "tris": 436
+    },
+    {
+     "name": "BLD_Tall_15_RoofRidge",
+     "material": "RoofRidge",
+     "roblox_material": "Slate",
+     "color": "#2E343B",
+     "glow": false,
+     "center": [
+      0.0,
+      20.9082,
+      3.875
+     ],
+     "size": [
+      17.96,
+      19.687,
+      8.65
+     ],
+     "tris": 204
+    },
+    {
+     "name": "BLD_Tall_15_RoofTile",
+     "material": "RoofTile",
+     "roblox_material": "Slate",
+     "color": "#4C5560",
+     "glow": false,
+     "center": [
+      0.0,
+      20.2463,
+      6.9453
+     ],
+     "size": [
+      18.16,
+      20.1658,
+      20.9207
+     ],
+     "tris": 1287
+    },
+    {
+     "name": "BLD_Tall_15_RoofTileDark",
+     "material": "RoofTileDark",
+     "roblox_material": "Slate",
+     "color": "#3A414A",
+     "glow": false,
+     "center": [
+      0.0,
+      19.6581,
+      7.0
+     ],
+     "size": [
+      18.0,
+      18.9021,
+      20.6219
+     ],
+     "tris": 36
+    },
+    {
+     "name": "BLD_Tall_15_StoneFound",
+     "material": "StoneFound",
+     "roblox_material": "Cobblestone",
+     "color": "#6B6761",
+     "glow": false,
+     "center": [
+      0.0,
+      0.4,
+      6.85
+     ],
+     "size": [
+      15.0,
+      0.8,
+      14.3
+     ],
+     "tris": 44
+    },
+    {
+     "name": "BLD_Tall_15_StonePaveWarm",
+     "material": "StonePaveWarm",
+     "roblox_material": "Slate",
+     "color": "#8A8378",
+     "glow": false,
+     "center": [
+      -0.9625,
+      0.225,
+      -0.775
+     ],
+     "size": [
+      4.3,
+      0.45,
+      1.05
+     ],
+     "tris": 44
+    },
+    {
+     "name": "BLD_Tall_15_WindowGlow",
+     "material": "WindowGlow",
+     "roblox_material": "Neon",
+     "color": "#F2A54A",
+     "glow": true,
+     "center": [
+      0.6,
+      12.495,
+      0.91
+     ],
+     "size": [
+      12.5,
+      22.49,
+      0.62
+     ],
+     "tris": 36
+    },
+    {
+     "name": "BLD_Tall_15_WoodBengara",
+     "material": "WoodBengara",
+     "roblox_material": "Wood",
+     "color": "#6E3226",
+     "glow": false,
+     "center": [
+      0.49,
+      12.475,
+      -0.08
+     ],
+     "size": [
+      12.62,
+      22.35,
+      1.04
+     ],
+     "tris": 900
+    },
+    {
+     "name": "BLD_Tall_15_WoodCharred",
+     "material": "WoodCharred",
+     "roblox_material": "WoodPlanks",
+     "color": "#262021",
+     "glow": false,
+     "center": [
+      3.25,
+      21.9,
+      1.14
+     ],
+     "size": [
+      5.4,
+      3.5,
+      0.16
+     ],
+     "tris": 12
+    },
+    {
+     "name": "BLD_Tall_15_WoodDark",
+     "material": "WoodDark",
+     "roblox_material": "Wood",
+     "color": "#3B2A20",
+     "glow": false,
+     "center": [
+      0.0,
+      14.9774,
+      7.0
+     ],
+     "size": [
+      18.04,
+      28.3549,
+      20.4981
+     ],
+     "tris": 1296
+    },
+    {
+     "name": "BLD_Tall_15_WoodWarm",
+     "material": "WoodWarm",
+     "roblox_material": "Wood",
+     "color": "#7A5238",
+     "glow": false,
+     "center": [
+      0.0,
+      14.8776,
+      7.0
+     ],
+     "size": [
+      18.0,
+      27.9151,
+      20.122
+     ],
+     "tris": 876
+    }
+   ],
+   "markers": [
+    {
+     "name": "BLD_Tall_15_Hook0",
+     "kind": "lantern_hook",
+     "pos": [
+      2.1375,
+      9.6566,
+      -2.2
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "BLD_Tall_15_PlantHook0",
+     "kind": "plant_hook",
+     "pos": [
+      -1.8,
+      21.37,
+      -1.88
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "BLD_Tall_15_Glow0",
+     "kind": "light",
+     "pos": [
+      4.3938,
+      5.2,
+      -1.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#F2A54A",
+      "preview_power": 30
+     }
+    },
+    {
+     "name": "BLD_Tall_15_Glow1",
+     "kind": "light",
+     "pos": [
+      0.0,
+      14.65,
+      -0.9
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#F2A54A",
+      "preview_power": 30
+     }
+    },
+    {
+     "name": "COL_BLD_Tall_15_Mass",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      16.1796,
+      6.85
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      15.0,
+      32.3592,
+      14.3
+     ]
+    }
+   ]
+  },
+  "BLD_Kura_12": {
+   "parts": [
+    {
+     "name": "BLD_Kura_12_Brass",
+     "material": "Brass",
+     "roblox_material": "Metal",
+     "color": "#B08A3E",
+     "glow": false,
+     "center": [
+      0.0,
+      11.1,
+      -0.22
+     ],
+     "size": [
+      1.93,
+      1.62,
+      0.08
+     ],
+     "tris": 96
+    },
+    {
+     "name": "BLD_Kura_12_Ink",
+     "material": "Ink",
+     "roblox_material": "SmoothPlastic",
+     "color": "#1A1A1C",
+     "glow": false,
+     "center": [
+      0.0,
+      17.8246,
+      0.72
+     ],
+     "size": [
+      11.9,
+      2.6491,
+      1.76
+     ],
+     "tris": 68
+    },
+    {
+     "name": "BLD_Kura_12_IronBlack",
+     "material": "IronBlack",
+     "roblox_material": "Metal",
+     "color": "#232426",
+     "glow": false,
+     "center": [
+      0.0,
+      11.1,
+      -0.025
+     ],
+     "size": [
+      2.4,
+      2.4,
+      0.55
+     ],
+     "tris": 148
+    },
+    {
+     "name": "BLD_Kura_12_NamakoGrout",
+     "material": "NamakoGrout",
+     "roblox_material": "Plaster",
+     "color": "#E4DCCB",
+     "glow": false,
+     "center": [
+      0.0,
+      3.625,
+      6.59
+     ],
+     "size": [
+      12.48,
+      5.39,
+      13.66
+     ],
+     "tris": 1664
+    },
+    {
+     "name": "BLD_Kura_12_NamakoTile",
+     "material": "NamakoTile",
+     "roblox_material": "Slate",
+     "color": "#4A5058",
+     "glow": false,
+     "center": [
+      0.0,
+      3.625,
+      6.49
+     ],
+     "size": [
+      12.24,
+      4.75,
+      13.22
+     ],
+     "tris": 36
+    },
+    {
+     "name": "BLD_Kura_12_Plaster",
+     "material": "Plaster",
+     "roblox_material": "Plaster",
+     "color": "#E8DFCC",
+     "glow": false,
+     "center": [
+      0.0,
+      10.3119,
+      6.4569
+     ],
+     "size": [
+      16.6201,
+      19.1238,
+      16.3262
+     ],
+     "tris": 948
+    },
+    {
+     "name": "BLD_Kura_12_RoofRidge",
+     "material": "RoofRidge",
+     "roblox_material": "Slate",
+     "color": "#2E343B",
+     "glow": false,
+     "center": [
+      0.0,
+      17.747,
+      6.7
+     ],
+     "size": [
+      5.0,
+      8.1043,
+      15.76
+     ],
+     "tris": 344
+    },
+    {
+     "name": "BLD_Kura_12_RoofTile",
+     "material": "RoofTile",
+     "roblox_material": "Slate",
+     "color": "#4C5560",
+     "glow": false,
+     "center": [
+      -0.0549,
+      17.3971,
+      6.2966
+     ],
+     "size": [
+      17.0899,
+      8.3622,
+      16.7667
+     ],
+     "tris": 817
+    },
+    {
+     "name": "BLD_Kura_12_RoofTileDark",
+     "material": "RoofTileDark",
+     "roblox_material": "Slate",
+     "color": "#3A414A",
+     "glow": false,
+     "center": [
+      0.0,
+      16.5463,
+      6.3464
+     ],
+     "size": [
+      16.7439,
+      6.5638,
+      16.5072
+     ],
+     "tris": 36
+    },
+    {
+     "name": "BLD_Kura_12_StoneFound",
+     "material": "StoneFound",
+     "roblox_material": "Cobblestone",
+     "color": "#6B6761",
+     "glow": false,
+     "center": [
+      0.0,
+      0.4,
+      6.85
+     ],
+     "size": [
+      12.6,
+      0.8,
+      14.3
+     ],
+     "tris": 44
+    },
+    {
+     "name": "BLD_Kura_12_WoodCharred",
+     "material": "WoodCharred",
+     "roblox_material": "WoodPlanks",
+     "color": "#262021",
+     "glow": false,
+     "center": [
+      0.0,
+      11.1,
+      0.325
+     ],
+     "size": [
+      2.5,
+      2.5,
+      0.15
+     ],
+     "tris": 12
+    }
+   ],
+   "markers": [
+    {
+     "name": "COL_BLD_Kura_12_Mass",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      15.0,
+      6.85
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      12.6,
+      30.0,
+      14.3
+     ]
+    }
+   ]
+  },
+  "BLD_Gate_18": {
+   "parts": [
+    {
+     "name": "BLD_Gate_18_IronBlack",
+     "material": "IronBlack",
+     "roblox_material": "Metal",
+     "color": "#232426",
+     "glow": false,
+     "center": [
+      0.0,
+      5.0,
+      0.3675
+     ],
+     "size": [
+      9.8,
+      7.64,
+      0.265
+     ],
+     "tris": 704
+    },
+    {
+     "name": "BLD_Gate_18_Plaster",
+     "material": "Plaster",
+     "roblox_material": "Plaster",
+     "color": "#E8DFCC",
+     "glow": false,
+     "center": [
+      0.0,
+      4.65,
+      0.8
+     ],
+     "size": [
+      18.0,
+      6.7,
+      1.6
+     ],
+     "tris": 24
+    },
+    {
+     "name": "BLD_Gate_18_RoofRidge",
+     "material": "RoofRidge",
+     "roblox_material": "Slate",
+     "color": "#2E343B",
+     "glow": false,
+     "center": [
+      0.0,
+      10.8771,
+      0.8
+     ],
+     "size": [
+      17.96,
+      5.0187,
+      2.04
+     ],
+     "tris": 376
+    },
+    {
+     "name": "BLD_Gate_18_RoofTile",
+     "material": "RoofTile",
+     "roblox_material": "Slate",
+     "color": "#4C5560",
+     "glow": false,
+     "center": [
+      0.0,
+      10.3032,
+      0.8
+     ],
+     "size": [
+      18.16,
+      5.4692,
+      5.6062
+     ],
+     "tris": 1408
+    },
+    {
+     "name": "BLD_Gate_18_RoofTileDark",
+     "material": "RoofTileDark",
+     "roblox_material": "Slate",
+     "color": "#3A414A",
+     "glow": false,
+     "center": [
+      0.0,
+      9.7893,
+      0.8
+     ],
+     "size": [
+      18.0,
+      4.4021,
+      5.24
+     ],
+     "tris": 72
+    },
+    {
+     "name": "BLD_Gate_18_StoneFound",
+     "material": "StoneFound",
+     "roblox_material": "Cobblestone",
+     "color": "#6B6761",
+     "glow": false,
+     "center": [
+      0.0,
+      0.65,
+      0.8
+     ],
+     "size": [
+      18.0,
+      1.3,
+      2.2
+     ],
+     "tris": 124
+    },
+    {
+     "name": "BLD_Gate_18_WoodCharred",
+     "material": "WoodCharred",
+     "roblox_material": "WoodPlanks",
+     "color": "#262021",
+     "glow": false,
+     "center": [
+      0.0,
+      5.075,
+      0.865
+     ],
+     "size": [
+      9.9,
+      9.85,
+      0.17
+     ],
+     "tris": 24
+    },
+    {
+     "name": "BLD_Gate_18_WoodDark",
+     "material": "WoodDark",
+     "roblox_material": "Wood",
+     "color": "#3B2A20",
+     "glow": false,
+     "center": [
+      0.0,
+      6.0174,
+      0.8
+     ],
+     "size": [
+      18.0,
+      12.0349,
+      5.1251
+     ],
+     "tris": 868
+    },
+    {
+     "name": "BLD_Gate_18_WoodWarm",
+     "material": "WoodWarm",
+     "roblox_material": "Wood",
+     "color": "#7A5238",
+     "glow": false,
+     "center": [
+      0.0,
+      5.9811,
+      0.8
+     ],
+     "size": [
+      18.0,
+      11.6621,
+      4.809
+     ],
+     "tris": 512
+    }
+   ],
+   "markers": [
+    {
+     "name": "BLD_Gate_18_HookL",
+     "kind": "lantern_hook",
+     "pos": [
+      5.5,
+      10.1,
+      -1.2
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "BLD_Gate_18_HookR",
+     "kind": "lantern_hook",
+     "pos": [
+      -5.5,
+      10.1,
+      -1.2
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "COL_BLD_Gate_18_Mass",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      15.0,
+      0.8
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      18.0,
+      30.0,
+      2.2
+     ]
+    }
+   ]
+  },
+  "BLD_Corner_18": {
+   "parts": [
+    {
+     "name": "BLD_Corner_18_Bamboo",
+     "material": "Bamboo",
+     "roblox_material": "Wood",
+     "color": "#8E8A4E",
+     "glow": false,
+     "center": [
+      0.0053,
+      4.385,
+      0.8928
+     ],
+     "size": [
+      18.3795,
+      8.7512,
+      4.7656
+     ],
+     "tris": 160
+    },
+    {
+     "name": "BLD_Corner_18_BambooDry",
+     "material": "BambooDry",
+     "roblox_material": "Wood",
+     "color": "#B59B62",
+     "glow": false,
+     "center": [
+      -5.625,
+      1.006,
+      -0.7956
+     ],
+     "size": [
+      5.23,
+      2.0021,
+      1.2192
+     ],
+     "tris": 380
+    },
+    {
+     "name": "BLD_Corner_18_IronBlack",
+     "material": "IronBlack",
+     "roblox_material": "Metal",
+     "color": "#232426",
+     "glow": false,
+     "center": [
+      0.0,
+      8.73,
+      -0.325
+     ],
+     "size": [
+      4.9,
+      0.1,
+      0.45
+     ],
+     "tris": 24
+    },
+    {
+     "name": "BLD_Corner_18_NorenPrint",
+     "material": "NorenPrint",
+     "roblox_material": "Fabric",
+     "color": "#E6DCC3",
+     "glow": false,
+     "center": [
+      0.0,
+      7.35,
+      -0.555
+     ],
+     "size": [
+      0.868,
+      0.868,
+      0.04
+     ],
+     "tris": 44
+    },
+    {
+     "name": "BLD_Corner_18_NorenRust",
+     "material": "NorenRust",
+     "roblox_material": "Fabric",
+     "color": "#7A3B22",
+     "glow": false,
+     "center": [
+      0.0,
+      7.33,
+      -0.5
+     ],
+     "size": [
+      4.5,
+      2.66,
+      0.06
+     ],
+     "tris": 36
+    },
+    {
+     "name": "BLD_Corner_18_PaperShoji",
+     "material": "PaperShoji",
+     "roblox_material": "SmoothPlastic",
+     "color": "#F0E6CF",
+     "glow": true,
+     "center": [
+      0.0,
+      9.585,
+      2.0967
+     ],
+     "size": [
+      18.1,
+      12.73,
+      2.9733
+     ],
+     "tris": 60
+    },
+    {
+     "name": "BLD_Corner_18_Plaster",
+     "material": "Plaster",
+     "roblox_material": "Plaster",
+     "color": "#E8DFCC",
+     "glow": false,
+     "center": [
+      0.0,
+      11.1833,
+      6.92
+     ],
+     "size": [
+      18.72,
+      20.8666,
+      14.16
+     ],
+     "tris": 832
+    },
+    {
+     "name": "BLD_Corner_18_RoofRidge",
+     "material": "RoofRidge",
+     "roblox_material": "Slate",
+     "color": "#2E343B",
+     "glow": false,
+     "center": [
+      0.0,
+      17.4082,
+      3.875
+     ],
+     "size": [
+      20.96,
+      12.687,
+      8.65
+     ],
+     "tris": 204
+    },
+    {
+     "name": "BLD_Corner_18_RoofTile",
+     "material": "RoofTile",
+     "roblox_material": "Slate",
+     "color": "#4C5560",
+     "glow": false,
+     "center": [
+      0.0,
+      16.7463,
+      6.9453
+     ],
+     "size": [
+      21.16,
+      13.1658,
+      20.9207
+     ],
+     "tris": 1512
+    },
+    {
+     "name": "BLD_Corner_18_RoofTileDark",
+     "material": "RoofTileDark",
+     "roblox_material": "Slate",
+     "color": "#3A414A",
+     "glow": false,
+     "center": [
+      0.0,
+      16.1581,
+      7.0
+     ],
+     "size": [
+      21.0,
+      11.9021,
+      20.6219
+     ],
+     "tris": 36
+    },
+    {
+     "name": "BLD_Corner_18_StoneFound",
+     "material": "StoneFound",
+     "roblox_material": "Cobblestone",
+     "color": "#6B6761",
+     "glow": false,
+     "center": [
+      0.0,
+      0.4,
+      6.85
+     ],
+     "size": [
+      18.0,
+      0.8,
+      14.3
+     ],
+     "tris": 44
+    },
+    {
+     "name": "BLD_Corner_18_StonePaveWarm",
+     "material": "StonePaveWarm",
+     "roblox_material": "Slate",
+     "color": "#8A8378",
+     "glow": false,
+     "center": [
+      0.0,
+      0.225,
+      -0.775
+     ],
+     "size": [
+      4.3,
+      0.45,
+      1.05
+     ],
+     "tris": 44
+    },
+    {
+     "name": "BLD_Corner_18_WindowGlow",
+     "material": "WindowGlow",
+     "roblox_material": "Neon",
+     "color": "#F2A54A",
+     "glow": true,
+     "center": [
+      -5.625,
+      5.05,
+      1.14
+     ],
+     "size": [
+      5.45,
+      7.6,
+      0.16
+     ],
+     "tris": 12
+    },
+    {
+     "name": "BLD_Corner_18_WoodBengara",
+     "material": "WoodBengara",
+     "roblox_material": "Wood",
+     "color": "#6E3226",
+     "glow": false,
+     "center": [
+      -5.625,
+      5.05,
+      0.18
+     ],
+     "size": [
+      5.35,
+      7.5,
+      0.52
+     ],
+     "tris": 336
+    },
+    {
+     "name": "BLD_Corner_18_WoodCharred",
+     "material": "WoodCharred",
+     "roblox_material": "WoodPlanks",
+     "color": "#262021",
+     "glow": false,
+     "center": [
+      0.0,
+      8.5,
+      4.4317
+     ],
+     "size": [
+      18.12,
+      14.2,
+      8.2033
+     ],
+     "tris": 60
+    },
+    {
+     "name": "BLD_Corner_18_WoodDark",
+     "material": "WoodDark",
+     "roblox_material": "Wood",
+     "color": "#3B2A20",
+     "glow": false,
+     "center": [
+      0.0,
+      11.4774,
+      7.0
+     ],
+     "size": [
+      21.16,
+      21.3549,
+      20.4981
+     ],
+     "tris": 1872
+    },
+    {
+     "name": "BLD_Corner_18_WoodWarm",
+     "material": "WoodWarm",
+     "roblox_material": "Wood",
+     "color": "#7A5238",
+     "glow": false,
+     "center": [
+      0.0,
+      11.3776,
+      7.0
+     ],
+     "size": [
+      21.0,
+      20.9151,
+      20.122
+     ],
+     "tris": 324
+    }
+   ],
+   "markers": [
+    {
+     "name": "BLD_Corner_18_Hook0",
+     "kind": "lantern_hook",
+     "pos": [
+      3.1,
+      9.6566,
+      -2.2
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "BLD_Corner_18_Glow0",
+     "kind": "light",
+     "pos": [
+      -5.625,
+      5.2,
+      -1.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#F2A54A",
+      "preview_power": 30
+     }
+    },
+    {
+     "name": "COL_BLD_Corner_18_Mass",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      15.0,
+      6.85
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      18.0,
+      30.0,
+      14.3
+     ]
+    },
+    {
+     "name": "COL_BLD_Corner_18_Inuyarai0",
+     "kind": "collision",
+     "pos": [
+      -5.625,
+      1.1,
+      -0.9
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      5.55,
+      2.2,
+      1.2
+     ]
+    }
+   ]
+  },
+  "BLD_Roji_7": {
+   "parts": [
+    {
+     "name": "BLD_Roji_7_Bamboo",
+     "material": "Bamboo",
+     "roblox_material": "Wood",
+     "color": "#8E8A4E",
+     "glow": false,
+     "center": [
+      0.162,
+      7.177,
+      4.8364
+     ],
+     "size": [
+      4.8873,
+      14.3603,
+      1.8344
+     ],
+     "tris": 140
+    },
+    {
+     "name": "BLD_Roji_7_Gravel",
+     "material": "Gravel",
+     "roblox_material": "Pebble",
+     "color": "#5A564F",
+     "glow": false,
+     "center": [
+      0.0,
+      0.075,
+      4.25
+     ],
+     "size": [
+      5.0,
+      0.15,
+      4.5
+     ],
+     "tris": 12
+    },
+    {
+     "name": "BLD_Roji_7_Moss",
+     "material": "Moss",
+     "roblox_material": "Grass",
+     "color": "#4F5E34",
+     "glow": false,
+     "center": [
+      0.0,
+      7.2031,
+      4.8557
+     ],
+     "size": [
+      6.7,
+      14.1063,
+      6.0481
+     ],
+     "tris": 1580
+    },
+    {
+     "name": "BLD_Roji_7_PineGreen",
+     "material": "PineGreen",
+     "roblox_material": "Grass",
+     "color": "#33472E",
+     "glow": false,
+     "center": [
+      0.0,
+      9.791,
+      4.4947
+     ],
+     "size": [
+      6.7,
+      7.2305,
+      5.7751
+     ],
+     "tris": 784
+    },
+    {
+     "name": "BLD_Roji_7_Plaster",
+     "material": "Plaster",
+     "roblox_material": "Plaster",
+     "color": "#E8DFCC",
+     "glow": false,
+     "center": [
+      0.0,
+      3.7,
+      1.05
+     ],
+     "size": [
+      7.0,
+      5.8,
+      2.1
+     ],
+     "tris": 24
+    },
+    {
+     "name": "BLD_Roji_7_RoofRidge",
+     "material": "RoofRidge",
+     "roblox_material": "Slate",
+     "color": "#2E343B",
+     "glow": false,
+     "center": [
+      0.0,
+      8.6096,
+      1.5875
+     ],
+     "size": [
+      7.0,
+      3.0177,
+      2.125
+     ],
+     "tris": 196
+    },
+    {
+     "name": "BLD_Roji_7_RoofTile",
+     "material": "RoofTile",
+     "roblox_material": "Slate",
+     "color": "#4C5560",
+     "glow": false,
+     "center": [
+      0.0,
+      7.9798,
+      1.3719
+     ],
+     "size": [
+      7.332,
+      3.3034,
+      4.7625
+     ],
+     "tris": 738
+    },
+    {
+     "name": "BLD_Roji_7_RoofTileDark",
+     "material": "RoofTileDark",
+     "roblox_material": "Slate",
+     "color": "#3A414A",
+     "glow": false,
+     "center": [
+      0.0,
+      7.6172,
+      1.3731
+     ],
+     "size": [
+      7.5,
+      2.5387,
+      4.3939
+     ],
+     "tris": 72
+    },
+    {
+     "name": "BLD_Roji_7_StoneFound",
+     "material": "StoneFound",
+     "roblox_material": "Cobblestone",
+     "color": "#6B6761",
+     "glow": false,
+     "center": [
+      0.0,
+      0.4,
+      0.9
+     ],
+     "size": [
+      7.0,
+      0.8,
+      2.4
+     ],
+     "tris": 88
+    },
+    {
+     "name": "BLD_Roji_7_StonePaveWarm",
+     "material": "StonePaveWarm",
+     "roblox_material": "Slate",
+     "color": "#8A8378",
+     "glow": false,
+     "center": [
+      0.0,
+      0.1,
+      0.85
+     ],
+     "size": [
+      5.0,
+      0.2,
+      2.3
+     ],
+     "tris": 12
+    },
+    {
+     "name": "BLD_Roji_7_WoodDark",
+     "material": "WoodDark",
+     "roblox_material": "Wood",
+     "color": "#3B2A20",
+     "glow": false,
+     "center": [
+      0.0,
+      4.5655,
+      1.3723
+     ],
+     "size": [
+      7.54,
+      8.7311,
+      4.2804
+     ],
+     "tris": 740
+    },
+    {
+     "name": "BLD_Roji_7_WoodLight",
+     "material": "WoodLight",
+     "roblox_material": "WoodPlanks",
+     "color": "#A27A52",
+     "glow": false,
+     "center": [
+      0.0,
+      3.375,
+      1.56
+     ],
+     "size": [
+      3.6086,
+      5.55,
+      0.12
+     ],
+     "tris": 168
+    },
+    {
+     "name": "BLD_Roji_7_WoodWarm",
+     "material": "WoodWarm",
+     "roblox_material": "Wood",
+     "color": "#7A5238",
+     "glow": false,
+     "center": [
+      0.0,
+      4.5292,
+      1.3741
+     ],
+     "size": [
+      7.5,
+      8.3583,
+      3.9608
+     ],
+     "tris": 192
+    }
+   ],
+   "markers": [
+    {
+     "name": "BLD_Roji_7_Hook0",
+     "kind": "lantern_hook",
+     "pos": [
+      0.0,
+      7.25,
+      0.45
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "COL_BLD_Roji_7_ReturnL",
+     "kind": "collision",
+     "pos": [
+      3.0,
+      15.0,
+      0.9
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      1.0,
+      30.0,
+      2.4
+     ]
+    },
+    {
+     "name": "COL_BLD_Roji_7_ReturnR",
+     "kind": "collision",
+     "pos": [
+      -3.0,
+      15.0,
+      0.9
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      1.0,
+      30.0,
+      2.4
+     ]
+    },
+    {
+     "name": "COL_BLD_Roji_7_Gate",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      15.0,
+      3.95
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      7.0,
+      30.0,
+      5.1
+     ]
+    }
+   ]
+  },
+  "BG_Rooftops": {
+   "parts": [
+    {
+     "name": "BG_Rooftops_PlasterShadow",
+     "material": "PlasterShadow",
+     "roblox_material": "Plaster",
+     "color": "#BFB49E",
+     "glow": false,
+     "center": [
+      0.0,
+      11.5323,
+      5.75
+     ],
+     "size": [
+      60.0,
+      23.0647,
+      11.5
+     ],
+     "tris": 76
+    },
+    {
+     "name": "BG_Rooftops_RoofRidge",
+     "material": "RoofRidge",
+     "roblox_material": "Slate",
+     "color": "#2E343B",
+     "glow": false,
+     "center": [
+      3.225,
+      22.9313,
+      5.6
+     ],
+     "size": [
+      55.05,
+      7.4005,
+      13.0
+     ],
+     "tris": 156
+    },
+    {
+     "name": "BG_Rooftops_RoofTile",
+     "material": "RoofTile",
+     "roblox_material": "Slate",
+     "color": "#4C5560",
+     "glow": false,
+     "center": [
+      6.5,
+      21.03,
+      2.3577
+     ],
+     "size": [
+      48.0,
+      8.5257,
+      7.6845
+     ],
+     "tris": 200
+    },
+    {
+     "name": "BG_Rooftops_RoofTileDark",
+     "material": "RoofTileDark",
+     "roblox_material": "Slate",
+     "color": "#3A414A",
+     "glow": false,
+     "center": [
+      -0.2,
+      20.4326,
+      5.75
+     ],
+     "size": [
+      61.6,
+      9.7978,
+      14.3
+     ],
+     "tris": 100
+    },
+    {
+     "name": "BG_Rooftops_WoodDark",
+     "material": "WoodDark",
+     "roblox_material": "Wood",
+     "color": "#3B2A20",
+     "glow": false,
+     "center": [
+      -5.75,
+      19.4242,
+      0.3
+     ],
+     "size": [
+      50.5,
+      8.381,
+      2.5
+     ],
+     "tris": 88
+    }
+   ],
+   "markers": []
+  },
+  "BG_Pagoda": {
+   "parts": [
+    {
+     "name": "BG_Pagoda_Brass",
+     "material": "Brass",
+     "roblox_material": "Metal",
+     "color": "#B08A3E",
+     "glow": false,
+     "center": [
+      0.0,
+      47.8,
+      8.0
+     ],
+     "size": [
+      2.2,
+      15.6,
+      2.0923
+     ],
+     "tris": 416
+    },
+    {
+     "name": "BG_Pagoda_IronBlack",
+     "material": "IronBlack",
+     "roblox_material": "Metal",
+     "color": "#232426",
+     "glow": false,
+     "center": [
+      0.0,
+      47.45,
+      8.0
+     ],
+     "size": [
+      0.44,
+      14.9,
+      0.44
+     ],
+     "tris": 28
+    },
+    {
+     "name": "BG_Pagoda_PlasterShadow",
+     "material": "PlasterShadow",
+     "roblox_material": "Plaster",
+     "color": "#BFB49E",
+     "glow": false,
+     "center": [
+      0.0,
+      20.6,
+      8.0
+     ],
+     "size": [
+      9.36,
+      27.9,
+      9.36
+     ],
+     "tris": 60
+    },
+    {
+     "name": "BG_Pagoda_RoofRidge",
+     "material": "RoofRidge",
+     "roblox_material": "Slate",
+     "color": "#2E343B",
+     "glow": false,
+     "center": [
+      0.0,
+      24.6787,
+      8.0
+     ],
+     "size": [
+      17.504,
+      30.133,
+      17.504
+     ],
+     "tris": 480
+    },
+    {
+     "name": "BG_Pagoda_RoofTile",
+     "material": "RoofTile",
+     "roblox_material": "Slate",
+     "color": "#4C5560",
+     "glow": false,
+     "center": [
+      0.0,
+      24.1,
+      8.0
+     ],
+     "size": [
+      16.59,
+      30.6,
+      16.59
+     ],
+     "tris": 240
+    },
+    {
+     "name": "BG_Pagoda_StoneFound",
+     "material": "StoneFound",
+     "roblox_material": "Cobblestone",
+     "color": "#6B6761",
+     "glow": false,
+     "center": [
+      0.0,
+      0.95,
+      8.0
+     ],
+     "size": [
+      16.0,
+      1.9,
+      16.0
+     ],
+     "tris": 88
+    },
+    {
+     "name": "BG_Pagoda_WoodBengara",
+     "material": "WoodBengara",
+     "roblox_material": "Wood",
+     "color": "#6E3226",
+     "glow": false,
+     "center": [
+      0.0,
+      17.85,
+      8.0
+     ],
+     "size": [
+      9.4,
+      31.5,
+      9.4
+     ],
+     "tris": 240
+    },
+    {
+     "name": "BG_Pagoda_WoodCharred",
+     "material": "WoodCharred",
+     "roblox_material": "WoodPlanks",
+     "color": "#262021",
+     "glow": false,
+     "center": [
+      0.0,
+      18.665,
+      8.0
+     ],
+     "size": [
+      9.32,
+      29.47,
+      9.32
+     ],
+     "tris": 480
+    },
+    {
+     "name": "BG_Pagoda_WoodDark",
+     "material": "WoodDark",
+     "roblox_material": "Wood",
+     "color": "#3B2A20",
+     "glow": false,
+     "center": [
+      0.0,
+      20.8,
+      8.0
+     ],
+     "size": [
+      16.59,
+      38.4,
+      16.59
+     ],
+     "tris": 504
+    },
+    {
+     "name": "BG_Pagoda_WoodWarm",
+     "material": "WoodWarm",
+     "roblox_material": "Wood",
+     "color": "#7A5238",
+     "glow": false,
+     "center": [
+      0.0,
+      22.0475,
+      8.0
+     ],
+     "size": [
+      16.59,
+      28.695,
+      16.59
+     ],
+     "tris": 460
+    }
+   ],
+   "markers": []
+  },
+  "BLD_Corner_15": {
+   "parts": [
+    {
+     "name": "BLD_Corner_15_Bamboo",
+     "material": "Bamboo",
+     "roblox_material": "Wood",
+     "color": "#8E8A4E",
+     "glow": false,
+     "center": [
+      0.0053,
+      4.385,
+      0.8928
+     ],
+     "size": [
+      15.3795,
+      8.7512,
+      4.7656
+     ],
+     "tris": 160
+    },
+    {
+     "name": "BLD_Corner_15_BambooDry",
+     "material": "BambooDry",
+     "roblox_material": "Wood",
+     "color": "#B59B62",
+     "glow": false,
+     "center": [
+      -4.875,
+      1.006,
+      -0.7956
+     ],
+     "size": [
+      3.73,
+      2.0021,
+      1.2192
+     ],
+     "tris": 260
+    },
+    {
+     "name": "BLD_Corner_15_IronBlack",
+     "material": "IronBlack",
+     "roblox_material": "Metal",
+     "color": "#232426",
+     "glow": false,
+     "center": [
+      0.0,
+      8.73,
+      -0.325
+     ],
+     "size": [
+      4.9,
+      0.1,
+      0.45
+     ],
+     "tris": 24
+    },
+    {
+     "name": "BLD_Corner_15_NorenIndigo",
+     "material": "NorenIndigo",
+     "roblox_material": "Fabric",
+     "color": "#22304A",
+     "glow": false,
+     "center": [
+      0.0,
+      7.33,
+      -0.5
+     ],
+     "size": [
+      4.5,
+      2.66,
+      0.06
+     ],
+     "tris": 36
+    },
+    {
+     "name": "BLD_Corner_15_NorenPrint",
+     "material": "NorenPrint",
+     "roblox_material": "Fabric",
+     "color": "#E6DCC3",
+     "glow": false,
+     "center": [
+      0.0,
+      7.35,
+      -0.555
+     ],
+     "size": [
+      0.868,
+      0.868,
+      0.04
+     ],
+     "tris": 44
+    },
+    {
+     "name": "BLD_Corner_15_PaperShoji",
+     "material": "PaperShoji",
+     "roblox_material": "SmoothPlastic",
+     "color": "#F0E6CF",
+     "glow": true,
+     "center": [
+      0.0,
+      9.585,
+      2.0967
+     ],
+     "size": [
+      15.1,
+      12.73,
+      2.9733
+     ],
+     "tris": 60
+    },
+    {
+     "name": "BLD_Corner_15_Plaster",
+     "material": "Plaster",
+     "roblox_material": "Plaster",
+     "color": "#E8DFCC",
+     "glow": false,
+     "center": [
+      0.0,
+      11.1833,
+      6.92
+     ],
+     "size": [
+      15.72,
+      20.8666,
+      14.16
+     ],
+     "tris": 832
+    },
+    {
+     "name": "BLD_Corner_15_RoofRidge",
+     "material": "RoofRidge",
+     "roblox_material": "Slate",
+     "color": "#2E343B",
+     "glow": false,
+     "center": [
+      0.0,
+      17.4082,
+      3.875
+     ],
+     "size": [
+      17.96,
+      12.687,
+      8.65
+     ],
+     "tris": 204
+    },
+    {
+     "name": "BLD_Corner_15_RoofTile",
+     "material": "RoofTile",
+     "roblox_material": "Slate",
+     "color": "#4C5560",
+     "glow": false,
+     "center": [
+      0.0,
+      16.7463,
+      6.9453
+     ],
+     "size": [
+      18.16,
+      13.1658,
+      20.9207
+     ],
+     "tris": 1287
+    },
+    {
+     "name": "BLD_Corner_15_RoofTileDark",
+     "material": "RoofTileDark",
+     "roblox_material": "Slate",
+     "color": "#3A414A",
+     "glow": false,
+     "center": [
+      0.0,
+      16.1581,
+      7.0
+     ],
+     "size": [
+      18.0,
+      11.9021,
+      20.6219
+     ],
+     "tris": 36
+    },
+    {
+     "name": "BLD_Corner_15_StoneFound",
+     "material": "StoneFound",
+     "roblox_material": "Cobblestone",
+     "color": "#6B6761",
+     "glow": false,
+     "center": [
+      0.0,
+      0.4,
+      6.85
+     ],
+     "size": [
+      15.0,
+      0.8,
+      14.3
+     ],
+     "tris": 44
+    },
+    {
+     "name": "BLD_Corner_15_StonePaveWarm",
+     "material": "StonePaveWarm",
+     "roblox_material": "Slate",
+     "color": "#8A8378",
+     "glow": false,
+     "center": [
+      0.0,
+      0.225,
+      -0.775
+     ],
+     "size": [
+      4.3,
+      0.45,
+      1.05
+     ],
+     "tris": 44
+    },
+    {
+     "name": "BLD_Corner_15_WindowGlow",
+     "material": "WindowGlow",
+     "roblox_material": "Neon",
+     "color": "#F2A54A",
+     "glow": true,
+     "center": [
+      -4.875,
+      5.05,
+      1.14
+     ],
+     "size": [
+      3.95,
+      7.6,
+      0.16
+     ],
+     "tris": 12
+    },
+    {
+     "name": "BLD_Corner_15_WoodBengara",
+     "material": "WoodBengara",
+     "roblox_material": "Wood",
+     "color": "#6E3226",
+     "glow": false,
+     "center": [
+      -4.875,
+      5.05,
+      0.18
+     ],
+     "size": [
+      3.85,
+      7.5,
+      0.52
+     ],
+     "tris": 264
+    },
+    {
+     "name": "BLD_Corner_15_WoodCharred",
+     "material": "WoodCharred",
+     "roblox_material": "WoodPlanks",
+     "color": "#262021",
+     "glow": false,
+     "center": [
+      0.0,
+      8.5,
+      4.4317
+     ],
+     "size": [
+      15.12,
+      14.2,
+      8.2033
+     ],
+     "tris": 48
+    },
+    {
+     "name": "BLD_Corner_15_WoodDark",
+     "material": "WoodDark",
+     "roblox_material": "Wood",
+     "color": "#3B2A20",
+     "glow": false,
+     "center": [
+      0.0,
+      11.4774,
+      7.0
+     ],
+     "size": [
+      18.16,
+      21.3549,
+      20.4981
+     ],
+     "tris": 1704
+    },
+    {
+     "name": "BLD_Corner_15_WoodWarm",
+     "material": "WoodWarm",
+     "roblox_material": "Wood",
+     "color": "#7A5238",
+     "glow": false,
+     "center": [
+      0.0,
+      11.3776,
+      7.0
+     ],
+     "size": [
+      18.0,
+      20.9151,
+      20.122
+     ],
+     "tris": 324
+    }
+   ],
+   "markers": [
+    {
+     "name": "BLD_Corner_15_Hook0",
+     "kind": "lantern_hook",
+     "pos": [
+      3.1,
+      9.6566,
+      -2.2
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "BLD_Corner_15_Glow0",
+     "kind": "light",
+     "pos": [
+      -4.875,
+      5.2,
+      -1.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#F2A54A",
+      "preview_power": 30
+     }
+    },
+    {
+     "name": "COL_BLD_Corner_15_Mass",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      15.0,
+      6.85
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      15.0,
+      30.0,
+      14.3
+     ]
+    },
+    {
+     "name": "COL_BLD_Corner_15_Inuyarai0",
+     "kind": "collision",
+     "pos": [
+      -4.875,
+      1.1,
+      -0.9
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      4.05,
+      2.2,
+      1.2
+     ]
+    }
+   ]
+  },
+  "BLD_Corner_18_D13": {
+   "parts": [
+    {
+     "name": "BLD_Corner_18_D13_Bamboo",
+     "material": "Bamboo",
+     "roblox_material": "Wood",
+     "color": "#8E8A4E",
+     "glow": false,
+     "center": [
+      0.0053,
+      4.385,
+      0.8095
+     ],
+     "size": [
+      18.3795,
+      8.7512,
+      4.599
+     ],
+     "tris": 160
+    },
+    {
+     "name": "BLD_Corner_18_D13_BambooDry",
+     "material": "BambooDry",
+     "roblox_material": "Wood",
+     "color": "#B59B62",
+     "glow": false,
+     "center": [
+      -5.625,
+      1.006,
+      -0.7956
+     ],
+     "size": [
+      5.23,
+      2.0021,
+      1.2192
+     ],
+     "tris": 380
+    },
+    {
+     "name": "BLD_Corner_18_D13_IronBlack",
+     "material": "IronBlack",
+     "roblox_material": "Metal",
+     "color": "#232426",
+     "glow": false,
+     "center": [
+      0.0,
+      8.73,
+      -0.325
+     ],
+     "size": [
+      4.9,
+      0.1,
+      0.45
+     ],
+     "tris": 24
+    },
+    {
+     "name": "BLD_Corner_18_D13_NorenPrint",
+     "material": "NorenPrint",
+     "roblox_material": "Fabric",
+     "color": "#E6DCC3",
+     "glow": false,
+     "center": [
+      0.0,
+      7.35,
+      -0.555
+     ],
+     "size": [
+      0.868,
+      0.868,
+      0.04
+     ],
+     "tris": 44
+    },
+    {
+     "name": "BLD_Corner_18_D13_NorenTeal",
+     "material": "NorenTeal",
+     "roblox_material": "Fabric",
+     "color": "#1F4A4A",
+     "glow": false,
+     "center": [
+      0.0,
+      7.33,
+      -0.5
+     ],
+     "size": [
+      4.5,
+      2.66,
+      0.06
+     ],
+     "tris": 36
+    },
+    {
+     "name": "BLD_Corner_18_D13_PaperShoji",
+     "material": "PaperShoji",
+     "roblox_material": "SmoothPlastic",
+     "color": "#F0E6CF",
+     "glow": true,
+     "center": [
+      0.0,
+      9.585,
+      2.0133
+     ],
+     "size": [
+      18.1,
+      12.73,
+      2.8067
+     ],
+     "tris": 60
+    },
+    {
+     "name": "BLD_Corner_18_D13_Plaster",
+     "material": "Plaster",
+     "roblox_material": "Plaster",
+     "color": "#E8DFCC",
+     "glow": false,
+     "center": [
+      0.0,
+      11.072,
+      6.42
+     ],
+     "size": [
+      18.72,
+      20.644,
+      13.16
+     ],
+     "tris": 768
+    },
+    {
+     "name": "BLD_Corner_18_D13_RoofRidge",
+     "material": "RoofRidge",
+     "roblox_material": "Slate",
+     "color": "#2E343B",
+     "glow": false,
+     "center": [
+      0.0,
+      17.2969,
+      3.625
+     ],
+     "size": [
+      20.96,
+      12.4644,
+      8.15
+     ],
+     "tris": 204
+    },
+    {
+     "name": "BLD_Corner_18_D13_RoofTile",
+     "material": "RoofTile",
+     "roblox_material": "Slate",
+     "color": "#4C5560",
+     "glow": false,
+     "center": [
+      0.0,
+      16.635,
+      6.4453
+     ],
+     "size": [
+      21.16,
+      12.9432,
+      19.9207
+     ],
+     "tris": 1512
+    },
+    {
+     "name": "BLD_Corner_18_D13_RoofTileDark",
+     "material": "RoofTileDark",
+     "roblox_material": "Slate",
+     "color": "#3A414A",
+     "glow": false,
+     "center": [
+      0.0,
+      16.0468,
+      6.5
+     ],
+     "size": [
+      21.0,
+      11.6795,
+      19.6219
+     ],
+     "tris": 36
+    },
+    {
+     "name": "BLD_Corner_18_D13_StoneFound",
+     "material": "StoneFound",
+     "roblox_material": "Cobblestone",
+     "color": "#6B6761",
+     "glow": false,
+     "center": [
+      0.0,
+      0.4,
+      6.35
+     ],
+     "size": [
+      18.0,
+      0.8,
+      13.3
+     ],
+     "tris": 44
+    },
+    {
+     "name": "BLD_Corner_18_D13_StonePaveWarm",
+     "material": "StonePaveWarm",
+     "roblox_material": "Slate",
+     "color": "#8A8378",
+     "glow": false,
+     "center": [
+      0.0,
+      0.225,
+      -0.775
+     ],
+     "size": [
+      4.3,
+      0.45,
+      1.05
+     ],
+     "tris": 44
+    },
+    {
+     "name": "BLD_Corner_18_D13_WindowGlow",
+     "material": "WindowGlow",
+     "roblox_material": "Neon",
+     "color": "#F2A54A",
+     "glow": true,
+     "center": [
+      -5.625,
+      5.05,
+      1.14
+     ],
+     "size": [
+      5.45,
+      7.6,
+      0.16
+     ],
+     "tris": 12
+    },
+    {
+     "name": "BLD_Corner_18_D13_WoodBengara",
+     "material": "WoodBengara",
+     "roblox_material": "Wood",
+     "color": "#6E3226",
+     "glow": false,
+     "center": [
+      -5.625,
+      5.05,
+      0.18
+     ],
+     "size": [
+      5.35,
+      7.5,
+      0.52
+     ],
+     "tris": 336
+    },
+    {
+     "name": "BLD_Corner_18_D13_WoodCharred",
+     "material": "WoodCharred",
+     "roblox_material": "WoodPlanks",
+     "color": "#262021",
+     "glow": false,
+     "center": [
+      0.0,
+      8.5,
+      4.0983
+     ],
+     "size": [
+      18.12,
+      14.2,
+      7.5367
+     ],
+     "tris": 60
+    },
+    {
+     "name": "BLD_Corner_18_D13_WoodDark",
+     "material": "WoodDark",
+     "roblox_material": "Wood",
+     "color": "#3B2A20",
+     "glow": false,
+     "center": [
+      0.0,
+      11.3661,
+      6.5
+     ],
+     "size": [
+      21.16,
+      21.1323,
+      19.4981
+     ],
+     "tris": 1872
+    },
+    {
+     "name": "BLD_Corner_18_D13_WoodWarm",
+     "material": "WoodWarm",
+     "roblox_material": "Wood",
+     "color": "#7A5238",
+     "glow": false,
+     "center": [
+      0.0,
+      11.2663,
+      6.5
+     ],
+     "size": [
+      21.0,
+      20.6925,
+      19.122
+     ],
+     "tris": 324
+    }
+   ],
+   "markers": [
+    {
+     "name": "BLD_Corner_18_D13_Hook0",
+     "kind": "lantern_hook",
+     "pos": [
+      3.1,
+      9.6566,
+      -2.2
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "BLD_Corner_18_D13_Glow0",
+     "kind": "light",
+     "pos": [
+      -5.625,
+      5.2,
+      -1.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#F2A54A",
+      "preview_power": 30
+     }
+    },
+    {
+     "name": "COL_BLD_Corner_18_D13_Mass",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      15.0,
+      6.35
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      18.0,
+      30.0,
+      13.3
+     ]
+    },
+    {
+     "name": "COL_BLD_Corner_18_D13_Inuyarai0",
+     "kind": "collision",
+     "pos": [
+      -5.625,
+      1.1,
+      -0.9
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      5.55,
+      2.2,
+      1.2
+     ]
+    }
+   ]
+  },
+  "BLD_Corner_18_D8": {
+   "parts": [
+    {
+     "name": "BLD_Corner_18_D8_Bamboo",
+     "material": "Bamboo",
+     "roblox_material": "Wood",
+     "color": "#8E8A4E",
+     "glow": false,
+     "center": [
+      0.0053,
+      4.385,
+      0.7262
+     ],
+     "size": [
+      18.3795,
+      8.7512,
+      4.4323
+     ],
+     "tris": 160
+    },
+    {
+     "name": "BLD_Corner_18_D8_BambooDry",
+     "material": "BambooDry",
+     "roblox_material": "Wood",
+     "color": "#B59B62",
+     "glow": false,
+     "center": [
+      -5.625,
+      1.006,
+      -0.7956
+     ],
+     "size": [
+      5.23,
+      2.0021,
+      1.2192
+     ],
+     "tris": 380
+    },
+    {
+     "name": "BLD_Corner_18_D8_IronBlack",
+     "material": "IronBlack",
+     "roblox_material": "Metal",
+     "color": "#232426",
+     "glow": false,
+     "center": [
+      0.0,
+      8.73,
+      -0.325
+     ],
+     "size": [
+      4.9,
+      0.1,
+      0.45
+     ],
+     "tris": 24
+    },
+    {
+     "name": "BLD_Corner_18_D8_NorenIndigo",
+     "material": "NorenIndigo",
+     "roblox_material": "Fabric",
+     "color": "#22304A",
+     "glow": false,
+     "center": [
+      0.0,
+      7.33,
+      -0.5
+     ],
+     "size": [
+      4.5,
+      2.66,
+      0.06
+     ],
+     "tris": 36
+    },
+    {
+     "name": "BLD_Corner_18_D8_NorenPrint",
+     "material": "NorenPrint",
+     "roblox_material": "Fabric",
+     "color": "#E6DCC3",
+     "glow": false,
+     "center": [
+      0.0,
+      7.35,
+      -0.555
+     ],
+     "size": [
+      0.868,
+      0.868,
+      0.04
+     ],
+     "tris": 44
+    },
+    {
+     "name": "BLD_Corner_18_D8_PaperShoji",
+     "material": "PaperShoji",
+     "roblox_material": "SmoothPlastic",
+     "color": "#F0E6CF",
+     "glow": true,
+     "center": [
+      0.0,
+      9.585,
+      1.93
+     ],
+     "size": [
+      18.1,
+      12.73,
+      2.64
+     ],
+     "tris": 60
+    },
+    {
+     "name": "BLD_Corner_18_D8_Plaster",
+     "material": "Plaster",
+     "roblox_material": "Plaster",
+     "color": "#E8DFCC",
+     "glow": false,
+     "center": [
+      0.0,
+      10.5155,
+      3.92
+     ],
+     "size": [
+      18.72,
+      19.5309,
+      8.16
+     ],
+     "tris": 744
+    },
+    {
+     "name": "BLD_Corner_18_D8_RoofRidge",
+     "material": "RoofRidge",
+     "roblox_material": "Slate",
+     "color": "#2E343B",
+     "glow": false,
+     "center": [
+      0.0,
+      16.7403,
+      2.375
+     ],
+     "size": [
+      20.96,
+      11.3514,
+      5.65
+     ],
+     "tris": 204
+    },
+    {
+     "name": "BLD_Corner_18_D8_RoofTile",
+     "material": "RoofTile",
+     "roblox_material": "Slate",
+     "color": "#4C5560",
+     "glow": false,
+     "center": [
+      0.0,
+      16.0784,
+      3.9453
+     ],
+     "size": [
+      21.16,
+      11.8301,
+      14.9207
+     ],
+     "tris": 1512
+    },
+    {
+     "name": "BLD_Corner_18_D8_RoofTileDark",
+     "material": "RoofTileDark",
+     "roblox_material": "Slate",
+     "color": "#3A414A",
+     "glow": false,
+     "center": [
+      0.0,
+      15.4903,
+      4.0
+     ],
+     "size": [
+      21.0,
+      10.5664,
+      14.6219
+     ],
+     "tris": 36
+    },
+    {
+     "name": "BLD_Corner_18_D8_StoneFound",
+     "material": "StoneFound",
+     "roblox_material": "Cobblestone",
+     "color": "#6B6761",
+     "glow": false,
+     "center": [
+      0.0,
+      0.4,
+      3.85
+     ],
+     "size": [
+      18.0,
+      0.8,
+      8.3
+     ],
+     "tris": 44
+    },
+    {
+     "name": "BLD_Corner_18_D8_StonePaveWarm",
+     "material": "StonePaveWarm",
+     "roblox_material": "Slate",
+     "color": "#8A8378",
+     "glow": false,
+     "center": [
+      0.0,
+      0.225,
+      -0.775
+     ],
+     "size": [
+      4.3,
+      0.45,
+      1.05
+     ],
+     "tris": 44
+    },
+    {
+     "name": "BLD_Corner_18_D8_WindowGlow",
+     "material": "WindowGlow",
+     "roblox_material": "Neon",
+     "color": "#F2A54A",
+     "glow": true,
+     "center": [
+      -5.625,
+      5.05,
+      1.14
+     ],
+     "size": [
+      5.45,
+      7.6,
+      0.16
+     ],
+     "tris": 12
+    },
+    {
+     "name": "BLD_Corner_18_D8_WoodBengara",
+     "material": "WoodBengara",
+     "roblox_material": "Wood",
+     "color": "#6E3226",
+     "glow": false,
+     "center": [
+      -5.625,
+      5.05,
+      0.18
+     ],
+     "size": [
+      5.35,
+      7.5,
+      0.52
+     ],
+     "tris": 336
+    },
+    {
+     "name": "BLD_Corner_18_D8_WoodCharred",
+     "material": "WoodCharred",
+     "roblox_material": "WoodPlanks",
+     "color": "#262021",
+     "glow": false,
+     "center": [
+      0.0,
+      8.5,
+      3.415
+     ],
+     "size": [
+      18.12,
+      14.2,
+      6.17
+     ],
+     "tris": 60
+    },
+    {
+     "name": "BLD_Corner_18_D8_WoodDark",
+     "material": "WoodDark",
+     "roblox_material": "Wood",
+     "color": "#3B2A20",
+     "glow": false,
+     "center": [
+      0.0,
+      10.8096,
+      4.0
+     ],
+     "size": [
+      21.16,
+      20.0192,
+      14.4981
+     ],
+     "tris": 1848
+    },
+    {
+     "name": "BLD_Corner_18_D8_WoodWarm",
+     "material": "WoodWarm",
+     "roblox_material": "Wood",
+     "color": "#7A5238",
+     "glow": false,
+     "center": [
+      0.0,
+      10.7097,
+      4.0
+     ],
+     "size": [
+      21.0,
+      19.5794,
+      14.122
+     ],
+     "tris": 324
+    }
+   ],
+   "markers": [
+    {
+     "name": "BLD_Corner_18_D8_Hook0",
+     "kind": "lantern_hook",
+     "pos": [
+      3.1,
+      9.6566,
+      -2.2
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "BLD_Corner_18_D8_Glow0",
+     "kind": "light",
+     "pos": [
+      -5.625,
+      5.2,
+      -1.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#F2A54A",
+      "preview_power": 30
+     }
+    },
+    {
+     "name": "COL_BLD_Corner_18_D8_Mass",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      15.0,
+      3.85
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      18.0,
+      30.0,
+      8.3
+     ]
+    },
+    {
+     "name": "COL_BLD_Corner_18_D8_Inuyarai0",
+     "kind": "collision",
+     "pos": [
+      -5.625,
+      1.1,
+      -0.9
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      5.55,
+      2.2,
+      1.2
+     ]
+    }
+   ]
+  },
+  "BLD_Tall_12": {
+   "parts": [
+    {
+     "name": "BLD_Tall_12_Bamboo",
+     "material": "Bamboo",
+     "roblox_material": "Wood",
+     "color": "#8E8A4E",
+     "glow": false,
+     "center": [
+      -2.8,
+      8.7,
+      -0.5
+     ],
+     "size": [
+      5.0,
+      0.1212,
+      0.14
+     ],
+     "tris": 20
+    },
+    {
+     "name": "BLD_Tall_12_IronBlack",
+     "material": "IronBlack",
+     "roblox_material": "Metal",
+     "color": "#232426",
+     "glow": false,
+     "center": [
+      -2.8,
+      8.73,
+      -0.325
+     ],
+     "size": [
+      4.9,
+      0.1,
+      0.45
+     ],
+     "tris": 24
+    },
+    {
+     "name": "BLD_Tall_12_NorenPrint",
+     "material": "NorenPrint",
+     "roblox_material": "Fabric",
+     "color": "#E6DCC3",
+     "glow": false,
+     "center": [
+      -2.8,
+      7.35,
+      -0.555
+     ],
+     "size": [
+      0.868,
+      0.868,
+      0.04
+     ],
+     "tris": 44
+    },
+    {
+     "name": "BLD_Tall_12_NorenRust",
+     "material": "NorenRust",
+     "roblox_material": "Fabric",
+     "color": "#7A3B22",
+     "glow": false,
+     "center": [
+      -2.8,
+      7.33,
+      -0.5
+     ],
+     "size": [
+      4.5,
+      2.66,
+      0.06
+     ],
+     "tris": 36
+    },
+    {
+     "name": "BLD_Tall_12_PaperShoji",
+     "material": "PaperShoji",
+     "roblox_material": "SmoothPlastic",
+     "color": "#F0E6CF",
+     "glow": true,
+     "center": [
+      -2.8,
+      13.48,
+      0.72
+     ],
+     "size": [
+      4.28,
+      20.52,
+      0.22
+     ],
+     "tris": 36
+    },
+    {
+     "name": "BLD_Tall_12_Plaster",
+     "material": "Plaster",
+     "roblox_material": "Plaster",
+     "color": "#E8DFCC",
+     "glow": false,
+     "center": [
+      0.0,
+      14.6833,
+      7.0
+     ],
+     "size": [
+      12.0,
+      27.8666,
+      14.0
+     ],
+     "tris": 316
+    },
+    {
+     "name": "BLD_Tall_12_RoofRidge",
+     "material": "RoofRidge",
+     "roblox_material": "Slate",
+     "color": "#2E343B",
+     "glow": false,
+     "center": [
+      0.0,
+      20.9082,
+      3.875
+     ],
+     "size": [
+      14.96,
+      19.687,
+      8.65
+     ],
+     "tris": 204
+    },
+    {
+     "name": "BLD_Tall_12_RoofTile",
+     "material": "RoofTile",
+     "roblox_material": "Slate",
+     "color": "#4C5560",
+     "glow": false,
+     "center": [
+      0.0,
+      20.2463,
+      6.9453
+     ],
+     "size": [
+      15.16,
+      20.1658,
+      20.9207
+     ],
+     "tris": 1092
+    },
+    {
+     "name": "BLD_Tall_12_RoofTileDark",
+     "material": "RoofTileDark",
+     "roblox_material": "Slate",
+     "color": "#3A414A",
+     "glow": false,
+     "center": [
+      0.0,
+      19.6581,
+      7.0
+     ],
+     "size": [
+      15.0,
+      18.9021,
+      20.6219
+     ],
+     "tris": 36
+    },
+    {
+     "name": "BLD_Tall_12_StoneFound",
+     "material": "StoneFound",
+     "roblox_material": "Cobblestone",
+     "color": "#6B6761",
+     "glow": false,
+     "center": [
+      0.0,
+      0.4,
+      6.85
+     ],
+     "size": [
+      12.0,
+      0.8,
+      14.3
+     ],
+     "tris": 44
+    },
+    {
+     "name": "BLD_Tall_12_StonePaveWarm",
+     "material": "StonePaveWarm",
+     "roblox_material": "Slate",
+     "color": "#8A8378",
+     "glow": false,
+     "center": [
+      -2.8,
+      0.225,
+      -0.775
+     ],
+     "size": [
+      4.3,
+      0.45,
+      1.05
+     ],
+     "tris": 44
+    },
+    {
+     "name": "BLD_Tall_12_WindowGlow",
+     "material": "WindowGlow",
+     "roblox_material": "Neon",
+     "color": "#F2A54A",
+     "glow": true,
+     "center": [
+      0.55,
+      12.495,
+      0.91
+     ],
+     "size": [
+      9.6,
+      22.49,
+      0.62
+     ],
+     "tris": 36
+    },
+    {
+     "name": "BLD_Tall_12_WoodBengara",
+     "material": "WoodBengara",
+     "roblox_material": "Wood",
+     "color": "#6E3226",
+     "glow": false,
+     "center": [
+      0.44,
+      12.475,
+      -0.08
+     ],
+     "size": [
+      9.72,
+      22.35,
+      1.04
+     ],
+     "tris": 804
+    },
+    {
+     "name": "BLD_Tall_12_WoodCharred",
+     "material": "WoodCharred",
+     "roblox_material": "WoodPlanks",
+     "color": "#262021",
+     "glow": false,
+     "center": [
+      2.5,
+      21.9,
+      1.14
+     ],
+     "size": [
+      3.9,
+      3.5,
+      0.16
+     ],
+     "tris": 12
+    },
+    {
+     "name": "BLD_Tall_12_WoodDark",
+     "material": "WoodDark",
+     "roblox_material": "Wood",
+     "color": "#3B2A20",
+     "glow": false,
+     "center": [
+      0.0,
+      14.9774,
+      7.0
+     ],
+     "size": [
+      15.04,
+      28.3549,
+      20.4981
+     ],
+     "tris": 1100
+    },
+    {
+     "name": "BLD_Tall_12_WoodWarm",
+     "material": "WoodWarm",
+     "roblox_material": "Wood",
+     "color": "#7A5238",
+     "glow": false,
+     "center": [
+      0.0,
+      14.8776,
+      7.0
+     ],
+     "size": [
+      15.0,
+      27.9151,
+      20.122
+     ],
+     "tris": 540
+    }
+   ],
+   "markers": [
+    {
+     "name": "BLD_Tall_12_Hook0",
+     "kind": "lantern_hook",
+     "pos": [
+      0.3,
+      9.6566,
+      -2.2
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "BLD_Tall_12_Glow0",
+     "kind": "light",
+     "pos": [
+      2.725,
+      5.2,
+      -1.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#F2A54A",
+      "preview_power": 30
+     }
+    },
+    {
+     "name": "BLD_Tall_12_Glow1",
+     "kind": "light",
+     "pos": [
+      0.0,
+      14.65,
+      -0.9
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#F2A54A",
+      "preview_power": 30
+     }
+    },
+    {
+     "name": "COL_BLD_Tall_12_Mass",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      16.1796,
+      6.85
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      12.0,
+      32.3592,
+      14.3
+     ]
+    }
+   ]
+  }
+ }
+}

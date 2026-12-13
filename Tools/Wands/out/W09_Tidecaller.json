@@ -1,0 +1,61 @@
+{
+ "info": {
+  "name": "Tidecaller",
+  "tier": "Uncommon",
+  "element": "Water",
+  "blurb": "Sea-bleached driftwood with a shell pommel; a silver wave holds a droplet of the tide."
+ },
+ "fx": {
+  "light": {
+   "color": "#2FD6C8",
+   "brightness": 0.5,
+   "range": 4,
+   "at": "Tip",
+   "flicker": 0.0
+  },
+  "emitters": [
+   {
+    "preset": "Drip",
+    "at": "Tip",
+    "color": "#8FEDE6",
+    "color2": "#2FD6C8",
+    "rate": 2
+   },
+   {
+    "preset": "Mist",
+    "at": "FX_Drop",
+    "color": "#3FD0C9",
+    "rate": 2,
+    "size": 0.6
+   }
+  ],
+  "pulse": [
+   {
+    "material": "GlowAqua",
+    "speed": 0.8,
+    "min": 0.0,
+    "max": 0.3
+   }
+  ]
+ },
+ "report": {
+  "id": "W09_Tidecaller",
+  "name": "Tidecaller",
+  "tier": "Uncommon",
+  "length": 2.191,
+  "butt_z": -0.663,
+  "tip_end_z": 1.528,
+  "grip_radius": 0.098,
+  "max_radius": 0.133,
+  "tris": 4340,
+  "meshparts": [
+   "W09_Tidecaller_GlassAqua",
+   "W09_Tidecaller_GlowAqua",
+   "W09_Tidecaller_LeatherBlue",
+   "W09_Tidecaller_Shell",
+   "W09_Tidecaller_Silver",
+   "W09_Tidecaller_WoodDrift"
+  ],
+  "problems": []
+ }
+}

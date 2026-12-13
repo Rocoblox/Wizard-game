@@ -1,0 +1,167 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); Blender +Z = Roblox up; Roblox X = -Blender x, Z = +Blender y",
+ "pivot": "Roblox studs from the bounding-box centre (set as PivotOffset; PivotFrac = pivot / Size)",
+ "texture": "Assets/Blender/VfxMeshes/Textures/CrystalLook.png (CrystalArm, CrystalSpireB, CrystalShardC)",
+ "meshes": {
+  "SlashThinA": {
+   "size": [
+    0.2929,
+    0.0319,
+    1.4142
+   ],
+   "tris": 544,
+   "pivot": [
+    0.8536,
+    0.0,
+    0.0
+   ]
+  },
+  "SlashThinB": {
+   "size": [
+    0.8264,
+    0.0313,
+    1.9696
+   ],
+   "tris": 864,
+   "pivot": [
+    0.5868,
+    0.0,
+    0.0
+   ]
+  },
+  "SlashThinC": {
+   "size": [
+    1.7071,
+    0.0291,
+    1.9989
+   ],
+   "tris": 1344,
+   "pivot": [
+    0.1464,
+    0.0,
+    -0.0003
+   ]
+  },
+  "RingThin": {
+   "size": [
+    1.9736,
+    0.014,
+    2.0106
+   ],
+   "tris": 1536
+  },
+  "RingBand": {
+   "size": [
+    2.02,
+    0.3,
+    2.02
+   ],
+   "tris": 1440
+  },
+  "Lance": {
+   "size": [
+    0.44,
+    4.0,
+    0.1848
+   ],
+   "tris": 272
+  },
+  "LanceShaft": {
+   "size": [
+    0.1,
+    4.0,
+    0.0866
+   ],
+   "tris": 24
+  },
+  "StarSpike": {
+   "size": [
+    1.64,
+    2.0,
+    0.68
+   ],
+   "tris": 444
+  },
+  "SpikeCone": {
+   "size": [
+    1.7919,
+    1.368,
+    1.5106
+   ],
+   "tris": 560
+  },
+  "Gouge": {
+   "size": [
+    2.9,
+    0.8062,
+    6.0
+   ],
+   "tris": 2108,
+   "pivot": [
+    -0.0,
+    0.1469,
+    0.0
+   ]
+  },
+  "GougeCracks": {
+   "size": [
+    2.3847,
+    0.607,
+    5.2189
+   ],
+   "tris": 2248,
+   "pivot": [
+    -0.0699,
+    0.1309,
+    -0.0035
+   ]
+  },
+  "CrystalArm": {
+   "size": [
+    1.3027,
+    4.05,
+    0.5648
+   ],
+   "tris": 408,
+   "pivot": [
+    -0.0039,
+    -1.975,
+    -0.0039
+   ]
+  },
+  "CrystalSpireB": {
+   "size": [
+    1.6737,
+    4.0769,
+    1.6771
+   ],
+   "tris": 342,
+   "pivot": [
+    0.0554,
+    -1.9485,
+    0.1614
+   ]
+  },
+  "CrystalShardC": {
+   "size": [
+    0.261,
+    2.2461,
+    0.3559
+   ],
+   "tris": 30,
+   "pivot": [
+    0.0245,
+    -1.0756,
+    -0.0591
+   ]
+  },
+  "EmberChunk": {
+   "size": [
+    0.6567,
+    0.3896,
+    0.5741
+   ],
+   "tris": 26
+  }
+ }
+}

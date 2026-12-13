@@ -1,0 +1,74 @@
+{
+ "info": {
+  "name": "Moonsilver",
+  "tier": "Rare",
+  "element": "Light",
+  "blurb": "White wood and silver; a crescent moon cradles a floating pearl."
+ },
+ "fx": {
+  "light": {
+   "color": "#DCEBFF",
+   "brightness": 0.9,
+   "range": 5,
+   "at": "FX_Orb",
+   "flicker": 0.0
+  },
+  "emitters": [
+   {
+    "preset": "Flare",
+    "at": "FX_Orb",
+    "color": "#E8F0FF",
+    "rate": 1,
+    "size": 0.9
+   },
+   {
+    "preset": "Motes",
+    "at": "FX_Orb",
+    "color": "#EAF2FF",
+    "color2": "#A8C8FF",
+    "rate": 3
+   },
+   {
+    "preset": "Sparkle",
+    "at": "FX_HornL",
+    "color": "#F4F8FF",
+    "rate": 2
+   }
+  ],
+  "trail": {
+   "color": "#D8E6FF",
+   "from": "Tip",
+   "to": "FX_TrailBase"
+  },
+  "pulse": [
+   {
+    "material": "GlowFrost",
+    "speed": 0.8,
+    "min": 0.0,
+    "max": 0.3
+   }
+  ]
+ },
+ "report": {
+  "id": "W13_Moonsilver",
+  "name": "Moonsilver",
+  "tier": "Rare",
+  "length": 2.175,
+  "butt_z": -0.572,
+  "tip_end_z": 1.602,
+  "grip_radius": 0.089,
+  "max_radius": 0.191,
+  "tris": 6246,
+  "meshparts": [
+   "W13_Moonsilver_GlassBlue",
+   "W13_Moonsilver_GlassClear",
+   "W13_Moonsilver_GlowFrost",
+   "W13_Moonsilver_SilverSatin",
+   "W13_Moonsilver_WoodPale",
+   "W13_Moonsilver_Orb_GlowFrost",
+   "W13_Moonsilver_Orb_MagicShell",
+   "W13_Moonsilver_Orb_Pearl"
+  ],
+  "problems": []
+ }
+}

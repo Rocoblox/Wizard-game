@@ -1,0 +1,53 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); Blender +Z = Roblox up",
+ "meshes": {
+  "EpicRampart": {
+   "size": [
+    2.0957,
+    1.6767,
+    1.5491
+   ],
+   "tris": 348
+  },
+  "EpicRampartCore": {
+   "size": [
+    2.0957,
+    1.6767,
+    1.5491
+   ],
+   "tris": 86
+  },
+  "EpicWindGlobe": {
+   "size": [
+    2.0057,
+    1.9937,
+    2.0086
+   ],
+   "tris": 4760
+  },
+  "EpicSunCrown": {
+   "size": [
+    2.0571,
+    0.9887,
+    2.0571
+   ],
+   "tris": 4136
+  },
+  "EpicFlameLance": {
+   "size": [
+    1.3227,
+    3.7804,
+    1.1036
+   ],
+   "tris": 2944
+  },
+  "EpicIceBars": {
+   "size": [
+    2.0696,
+    2.1974,
+    0.6278
+   ],
+   "tris": 528
+  }
+ }
+}

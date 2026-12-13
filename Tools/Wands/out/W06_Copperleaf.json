@@ -1,0 +1,60 @@
+{
+ "info": {
+  "name": "Copperleaf",
+  "tier": "Uncommon",
+  "element": "Earth",
+  "blurb": "Walnut wound with copper wire; three copper leaves cup a green glass bead with a living lime glow."
+ },
+ "fx": {
+  "light": {
+   "color": "#B8F25A",
+   "brightness": 0.55,
+   "range": 4,
+   "at": "Tip",
+   "flicker": 0.0
+  },
+  "emitters": [
+   {
+    "preset": "Motes",
+    "at": "Tip",
+    "color": "#B8F25A",
+    "color2": "#56E08A",
+    "rate": 3
+   },
+   {
+    "preset": "Flare",
+    "at": "FX_Bead",
+    "color": "#9EE86A",
+    "rate": 1,
+    "size": 0.6
+   }
+  ],
+  "pulse": [
+   {
+    "material": "GlowLime",
+    "speed": 0.9,
+    "min": 0.0,
+    "max": 0.3
+   }
+  ]
+ },
+ "report": {
+  "id": "W06_Copperleaf",
+  "name": "Copperleaf",
+  "tier": "Uncommon",
+  "length": 2.2,
+  "butt_z": -0.63,
+  "tip_end_z": 1.57,
+  "grip_radius": 0.096,
+  "max_radius": 0.109,
+  "tris": 4346,
+  "meshparts": [
+   "W06_Copperleaf_Copper",
+   "W06_Copperleaf_CopperAged",
+   "W06_Copperleaf_GlassGreen",
+   "W06_Copperleaf_GlowLime",
+   "W06_Copperleaf_WoodWalnut"
+  ],
+  "problems": []
+ }
+}

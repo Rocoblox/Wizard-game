@@ -1,0 +1,45 @@
+{
+ "info": {
+  "name": "Oak Rod",
+  "tier": "Common",
+  "element": "Arcane",
+  "blurb": "A plain, honest rod of turned oak with an iron cap and a quartz nub that holds a faint spark."
+ },
+ "fx": {
+  "light": {
+   "color": "#DDEBFF",
+   "brightness": 0.4,
+   "range": 3,
+   "at": "Tip"
+  },
+  "emitters": [
+   {
+    "preset": "Sparkle",
+    "at": "Tip",
+    "color": "#E8F4FF",
+    "rate": 2,
+    "size": 0.8
+   }
+  ]
+ },
+ "report": {
+  "id": "W02_OakRod",
+  "name": "Oak Rod",
+  "tier": "Common",
+  "length": 2.004,
+  "butt_z": -0.622,
+  "tip_end_z": 1.382,
+  "grip_radius": 0.088,
+  "max_radius": 0.1,
+  "tris": 2726,
+  "meshparts": [
+   "W02_OakRod_GlassClear",
+   "W02_OakRod_GlowWhite",
+   "W02_OakRod_Iron",
+   "W02_OakRod_IronDark",
+   "W02_OakRod_OakBurn",
+   "W02_OakRod_WoodOak"
+  ],
+  "problems": []
+ }
+}

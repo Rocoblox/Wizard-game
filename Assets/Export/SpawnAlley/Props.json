@@ -1,0 +1,2518 @@
+{
+ "kit": "Props",
+ "axes": "roblox = (-x, z, y) of blender",
+ "modules": {
+  "PRP_ChochinRed": {
+   "parts": [
+    {
+     "name": "PRP_ChochinRed_IronBlack",
+     "material": "IronBlack",
+     "roblox_material": "Metal",
+     "color": "#232426",
+     "glow": false,
+     "center": [
+      0.0,
+      -0.162,
+      0.0075
+     ],
+     "size": [
+      0.252,
+      0.316,
+      0.045
+     ],
+     "tris": 24
+    },
+    {
+     "name": "PRP_ChochinRed_Ink",
+     "material": "Ink",
+     "roblox_material": "SmoothPlastic",
+     "color": "#1A1A1C",
+     "glow": false,
+     "center": [
+      0.0,
+      -1.525,
+      0.0
+     ],
+     "size": [
+      0.96,
+      2.45,
+      0.96
+     ],
+     "tris": 44
+    },
+    {
+     "name": "PRP_ChochinRed_LanternRed",
+     "material": "LanternRed",
+     "roblox_material": "Neon",
+     "color": "#C2401F",
+     "glow": true,
+     "center": [
+      0.0,
+      -1.525,
+      0.0
+     ],
+     "size": [
+      1.5,
+      2.13,
+      1.5
+     ],
+     "tris": 96
+    },
+    {
+     "name": "PRP_ChochinRed_WoodBengara",
+     "material": "WoodBengara",
+     "roblox_material": "Wood",
+     "color": "#6E3226",
+     "glow": false,
+     "center": [
+      0.0,
+      -1.525,
+      0.0
+     ],
+     "size": [
+      1.55,
+      1.464,
+      1.55
+     ],
+     "tris": 80
+    },
+    {
+     "name": "PRP_ChochinRed_LanternGlow",
+     "material": "LanternGlow",
+     "roblox_material": "Neon",
+     "color": "#FFB24A",
+     "glow": true,
+     "center": [
+      0.0,
+      -1.525,
+      0.0
+     ],
+     "size": [
+      0.6,
+      1.278,
+      0.6
+     ],
+     "tris": 8
+    }
+   ],
+   "markers": [
+    {
+     "name": "PRP_ChochinRed_Light",
+     "kind": "light",
+     "pos": [
+      0.0,
+      -1.525,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#FFB24A",
+      "preview_power": 60,
+      "range": 14,
+      "brightness": 1.2
+     }
+    }
+   ]
+  },
+  "PRP_ChochinWhite": {
+   "parts": [
+    {
+     "name": "PRP_ChochinWhite_IronBlack",
+     "material": "IronBlack",
+     "roblox_material": "Metal",
+     "color": "#232426",
+     "glow": false,
+     "center": [
+      0.0,
+      -0.162,
+      0.0075
+     ],
+     "size": [
+      0.252,
+      0.316,
+      0.045
+     ],
+     "tris": 24
+    },
+    {
+     "name": "PRP_ChochinWhite_Ink",
+     "material": "Ink",
+     "roblox_material": "SmoothPlastic",
+     "color": "#1A1A1C",
+     "glow": false,
+     "center": [
+      0.0,
+      -1.625,
+      0.0
+     ],
+     "size": [
+      0.84,
+      2.65,
+      0.84
+     ],
+     "tris": 44
+    },
+    {
+     "name": "PRP_ChochinWhite_LanternWhite",
+     "material": "LanternWhite",
+     "roblox_material": "Neon",
+     "color": "#F4DDB0",
+     "glow": true,
+     "center": [
+      0.0,
+      -1.625,
+      0.0
+     ],
+     "size": [
+      1.2,
+      2.33,
+      1.2
+     ],
+     "tris": 96
+    },
+    {
+     "name": "PRP_ChochinWhite_WoodWarm",
+     "material": "WoodWarm",
+     "roblox_material": "Wood",
+     "color": "#7A5238",
+     "glow": false,
+     "center": [
+      0.0,
+      -1.625,
+      0.0
+     ],
+     "size": [
+      1.25,
+      1.5973,
+      1.25
+     ],
+     "tris": 80
+    },
+    {
+     "name": "PRP_ChochinWhite_LanternGlow",
+     "material": "LanternGlow",
+     "roblox_material": "Neon",
+     "color": "#FFB24A",
+     "glow": true,
+     "center": [
+      0.0,
+      -1.625,
+      0.0
+     ],
+     "size": [
+      0.48,
+      1.398,
+      0.48
+     ],
+     "tris": 8
+    }
+   ],
+   "markers": [
+    {
+     "name": "PRP_ChochinWhite_Light",
+     "kind": "light",
+     "pos": [
+      0.0,
+      -1.625,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#FFB24A",
+      "preview_power": 50,
+      "range": 12,
+      "brightness": 1.0
+     }
+    }
+   ]
+  },
+  "PRP_ChochinSmall": {
+   "parts": [
+    {
+     "name": "PRP_ChochinSmall_IronBlack",
+     "material": "IronBlack",
+     "roblox_material": "Metal",
+     "color": "#232426",
+     "glow": false,
+     "center": [
+      0.0,
+      -0.08,
+      0.0
+     ],
+     "size": [
+      0.06,
+      0.16,
+      0.06
+     ],
+     "tris": 12
+    },
+    {
+     "name": "PRP_ChochinSmall_Ink",
+     "material": "Ink",
+     "roblox_material": "SmoothPlastic",
+     "color": "#1A1A1C",
+     "glow": false,
+     "center": [
+      0.0,
+      -0.7,
+      0.0
+     ],
+     "size": [
+      0.44,
+      1.08,
+      0.44
+     ],
+     "tris": 44
+    },
+    {
+     "name": "PRP_ChochinSmall_LanternRed",
+     "material": "LanternRed",
+     "roblox_material": "Neon",
+     "color": "#C2401F",
+     "glow": true,
+     "center": [
+      0.0,
+      -0.7,
+      0.0
+     ],
+     "size": [
+      1.0,
+      0.8123,
+      1.0
+     ],
+     "tris": 64
+    }
+   ],
+   "markers": []
+  },
+  "PRP_LanternString": {
+   "parts": [
+    {
+     "name": "PRP_LanternString_Rope",
+     "material": "Rope",
+     "roblox_material": "Fabric",
+     "color": "#9C8559",
+     "glow": false,
+     "center": [
+      0.0,
+      -0.6519,
+      0.0
+     ],
+     "size": [
+      16.0386,
+      1.4002,
+      0.12
+     ],
+     "tris": 248
+    }
+   ],
+   "markers": [
+    {
+     "name": "PRP_LanternString_Demo_L01",
+     "kind": "prop",
+     "pos": [
+      6.1964,
+      -0.6854,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "prop": "PRP_ChochinSmall"
+     }
+    },
+    {
+     "name": "PRP_LanternString_Demo_L02",
+     "kind": "prop",
+     "pos": [
+      3.7416,
+      -1.1465,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "prop": "PRP_ChochinSmall"
+     }
+    },
+    {
+     "name": "PRP_LanternString_Demo_L03",
+     "kind": "prop",
+     "pos": [
+      1.2497,
+      -1.336,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "prop": "PRP_ChochinSmall"
+     }
+    },
+    {
+     "name": "PRP_LanternString_Demo_L04",
+     "kind": "prop",
+     "pos": [
+      -1.2497,
+      -1.336,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "prop": "PRP_ChochinSmall"
+     }
+    },
+    {
+     "name": "PRP_LanternString_Demo_L05",
+     "kind": "prop",
+     "pos": [
+      -3.7416,
+      -1.1465,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "prop": "PRP_ChochinSmall"
+     }
+    },
+    {
+     "name": "PRP_LanternString_Demo_L06",
+     "kind": "prop",
+     "pos": [
+      -6.1964,
+      -0.6854,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "prop": "PRP_ChochinSmall"
+     }
+    }
+   ]
+  },
+  "PRP_KasugaToro": {
+   "parts": [
+    {
+     "name": "PRP_KasugaToro_StoneMoss",
+     "material": "StoneMoss",
+     "roblox_material": "Rock",
+     "color": "#77786C",
+     "glow": false,
+     "center": [
+      0.0,
+      0.43,
+      0.0
+     ],
+     "size": [
+      3.0,
+      0.86,
+      2.5981
+     ],
+     "tris": 56
+    },
+    {
+     "name": "PRP_KasugaToro_StoneLantern",
+     "material": "StoneLantern",
+     "roblox_material": "Granite",
+     "color": "#8C887F",
+     "glow": false,
+     "center": [
+      0.0,
+      4.51,
+      0.0
+     ],
+     "size": [
+      3.9,
+      7.34,
+      3.3775
+     ],
+     "tris": 706
+    },
+    {
+     "name": "PRP_KasugaToro_LanternGlow",
+     "material": "LanternGlow",
+     "roblox_material": "Neon",
+     "color": "#FFB24A",
+     "glow": true,
+     "center": [
+      -0.0,
+      5.41,
+      -0.0233
+     ],
+     "size": [
+      1.624,
+      1.26,
+      1.0989
+     ],
+     "tris": 76
+    }
+   ],
+   "markers": [
+    {
+     "name": "PRP_KasugaToro_Light",
+     "kind": "light",
+     "pos": [
+      0.0,
+      5.41,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#FFB24A",
+      "preview_power": 45,
+      "range": 12,
+      "brightness": 1.0
+     }
+    },
+    {
+     "name": "COL_KasugaBase",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      0.43,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      2.7,
+      0.86,
+      2.6
+     ]
+    },
+    {
+     "name": "COL_KasugaBody",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      4.0,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      1.4,
+      6.4,
+      1.4
+     ]
+    }
+   ]
+  },
+  "PRP_YukimiToro": {
+   "parts": [
+    {
+     "name": "PRP_YukimiToro_StoneLantern",
+     "material": "StoneLantern",
+     "roblox_material": "Granite",
+     "color": "#8C887F",
+     "glow": false,
+     "center": [
+      0.0,
+      1.8415,
+      0.0
+     ],
+     "size": [
+      4.0,
+      3.5171,
+      3.4641
+     ],
+     "tris": 746
+    },
+    {
+     "name": "PRP_YukimiToro_StoneMoss",
+     "material": "StoneMoss",
+     "roblox_material": "Rock",
+     "color": "#77786C",
+     "glow": false,
+     "center": [
+      0.0,
+      0.08,
+      0.3375
+     ],
+     "size": [
+      2.8583,
+      0.16,
+      2.4753
+     ],
+     "tris": 96
+    },
+    {
+     "name": "PRP_YukimiToro_LanternGlow",
+     "material": "LanternGlow",
+     "roblox_material": "Neon",
+     "color": "#FFB24A",
+     "glow": true,
+     "center": [
+      0.0,
+      2.0,
+      0.0
+     ],
+     "size": [
+      0.8184,
+      0.68,
+      0.7088
+     ],
+     "tris": 20
+    }
+   ],
+   "markers": [
+    {
+     "name": "PRP_YukimiToro_Light",
+     "kind": "light",
+     "pos": [
+      0.0,
+      2.0,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#FFB24A",
+      "preview_power": 30,
+      "range": 10,
+      "brightness": 0.9
+     }
+    },
+    {
+     "name": "COL_YukimiBody",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      1.25,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      2.4,
+      2.5,
+      2.4
+     ]
+    }
+   ]
+  },
+  "PRP_Barrel": {
+   "parts": [
+    {
+     "name": "PRP_Barrel_WoodWarm",
+     "material": "WoodWarm",
+     "roblox_material": "Wood",
+     "color": "#7A5238",
+     "glow": false,
+     "center": [
+      0.0,
+      0.9,
+      0.0
+     ],
+     "size": [
+      1.6,
+      1.8,
+      1.6
+     ],
+     "tris": 156
+    },
+    {
+     "name": "PRP_Barrel_IronBlack",
+     "material": "IronBlack",
+     "roblox_material": "Metal",
+     "color": "#232426",
+     "glow": false,
+     "center": [
+      0.0,
+      0.864,
+      0.0
+     ],
+     "size": [
+      1.6442,
+      1.296,
+      1.6442
+     ],
+     "tris": 192
+    },
+    {
+     "name": "PRP_Barrel_WoodDark",
+     "material": "WoodDark",
+     "roblox_material": "Wood",
+     "color": "#3B2A20",
+     "glow": false,
+     "center": [
+      0.0,
+      1.76,
+      0.0
+     ],
+     "size": [
+      1.42,
+      0.16,
+      1.42
+     ],
+     "tris": 104
+    }
+   ],
+   "markers": [
+    {
+     "name": "COL_Barrel",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      0.9,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      1.6,
+      1.8,
+      1.6
+     ]
+    }
+   ]
+  },
+  "PRP_KomodaruStack": {
+   "parts": [
+    {
+     "name": "PRP_KomodaruStack_BambooDry",
+     "material": "BambooDry",
+     "roblox_material": "Wood",
+     "color": "#B59B62",
+     "glow": false,
+     "center": [
+      0.0,
+      3.3,
+      0.0
+     ],
+     "size": [
+      5.8478,
+      6.6,
+      1.8478
+     ],
+     "tris": 324
+    },
+    {
+     "name": "PRP_KomodaruStack_Rope",
+     "material": "Rope",
+     "roblox_material": "Fabric",
+     "color": "#9C8559",
+     "glow": false,
+     "center": [
+      0.0,
+      3.3,
+      0.0
+     ],
+     "size": [
+      5.9124,
+      5.98,
+      1.9124
+     ],
+     "tris": 192
+    },
+    {
+     "name": "PRP_KomodaruStack_NorenPrint",
+     "material": "NorenPrint",
+     "roblox_material": "Fabric",
+     "color": "#E6DCC3",
+     "glow": false,
+     "center": [
+      0.0,
+      3.3,
+      -0.9389
+     ],
+     "size": [
+      4.6581,
+      5.36,
+      0.02
+     ],
+     "tris": 72
+    }
+   ],
+   "markers": [
+    {
+     "name": "COL_Komodaru",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      3.3,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      6.1,
+      6.6,
+      2.0
+     ]
+    }
+   ]
+  },
+  "PRP_CrateStack": {
+   "parts": [
+    {
+     "name": "PRP_CrateStack_WoodLight",
+     "material": "WoodLight",
+     "roblox_material": "WoodPlanks",
+     "color": "#A27A52",
+     "glow": false,
+     "center": [
+      -0.3854,
+      1.5,
+      0.1423
+     ],
+     "size": [
+      4.2709,
+      2.96,
+      1.7847
+     ],
+     "tris": 132
+    },
+    {
+     "name": "PRP_CrateStack_WoodWarm",
+     "material": "WoodWarm",
+     "roblox_material": "Wood",
+     "color": "#7A5238",
+     "glow": false,
+     "center": [
+      -0.3895,
+      1.5,
+      0.1433
+     ],
+     "size": [
+      4.379,
+      3.0,
+      1.9066
+     ],
+     "tris": 288
+    },
+    {
+     "name": "PRP_CrateStack_BambooDry",
+     "material": "BambooDry",
+     "roblox_material": "Wood",
+     "color": "#B59B62",
+     "glow": false,
+     "center": [
+      -1.1,
+      0.53,
+      -1.45
+     ],
+     "size": [
+      1.7415,
+      1.0,
+      1.2131
+     ],
+     "tris": 116
+    },
+    {
+     "name": "PRP_CrateStack_Rope",
+     "material": "Rope",
+     "roblox_material": "Fabric",
+     "color": "#9C8559",
+     "glow": false,
+     "center": [
+      -1.1,
+      0.53,
+      -1.45
+     ],
+     "size": [
+      1.4276,
+      1.06,
+      1.2733
+     ],
+     "tris": 60
+    }
+   ],
+   "markers": [
+    {
+     "name": "COL_CratesLow",
+     "kind": "collision",
+     "pos": [
+      -0.4,
+      0.8,
+      0.15
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      4.4,
+      1.6,
+      1.9
+     ]
+    },
+    {
+     "name": "COL_CrateTop",
+     "kind": "collision",
+     "pos": [
+      0.5,
+      2.3,
+      0.15
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      2.1,
+      1.4,
+      1.7
+     ]
+    }
+   ]
+  },
+  "PRP_Bench": {
+   "parts": [
+    {
+     "name": "PRP_Bench_WoodLight",
+     "material": "WoodLight",
+     "roblox_material": "WoodPlanks",
+     "color": "#A27A52",
+     "glow": false,
+     "center": [
+      0.0,
+      1.92,
+      0.0
+     ],
+     "size": [
+      5.0,
+      0.16,
+      1.6
+     ],
+     "tris": 132
+    },
+    {
+     "name": "PRP_Bench_WoodWarm",
+     "material": "WoodWarm",
+     "roblox_material": "Wood",
+     "color": "#7A5238",
+     "glow": false,
+     "center": [
+      0.0,
+      0.92,
+      0.0
+     ],
+     "size": [
+      4.42,
+      1.84,
+      1.42
+     ],
+     "tris": 308
+    },
+    {
+     "name": "PRP_Bench_NorenRust",
+     "material": "NorenRust",
+     "roblox_material": "Fabric",
+     "color": "#7A3B22",
+     "glow": false,
+     "center": [
+      -1.2,
+      1.8225,
+      -0.025
+     ],
+     "size": [
+      1.8,
+      0.455,
+      1.69
+     ],
+     "tris": 88
+    }
+   ],
+   "markers": [
+    {
+     "name": "COL_Bench",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      5.0,
+      2.0,
+      1.6
+     ]
+    }
+   ]
+  },
+  "PRP_PlanterMaple": {
+   "parts": [
+    {
+     "name": "PRP_PlanterMaple_WoodWarm",
+     "material": "WoodWarm",
+     "roblox_material": "Wood",
+     "color": "#7A5238",
+     "glow": false,
+     "center": [
+      0.0,
+      0.84,
+      0.0
+     ],
+     "size": [
+      6.0,
+      1.42,
+      2.0
+     ],
+     "tris": 128
+    },
+    {
+     "name": "PRP_PlanterMaple_WoodDark",
+     "material": "WoodDark",
+     "roblox_material": "Wood",
+     "color": "#3B2A20",
+     "glow": false,
+     "center": [
+      0.0,
+      0.8,
+      0.0
+     ],
+     "size": [
+      6.04,
+      1.6,
+      2.04
+     ],
+     "tris": 124
+    },
+    {
+     "name": "PRP_PlanterMaple_Gravel",
+     "material": "Gravel",
+     "roblox_material": "Pebble",
+     "color": "#5A564F",
+     "glow": false,
+     "center": [
+      0.0,
+      1.38,
+      0.0
+     ],
+     "size": [
+      5.64,
+      0.2,
+      1.64
+     ],
+     "tris": 12
+    },
+    {
+     "name": "PRP_PlanterMaple_Moss",
+     "material": "Moss",
+     "roblox_material": "Grass",
+     "color": "#4F5E34",
+     "glow": false,
+     "center": [
+      0.0185,
+      1.5171,
+      0.0288
+     ],
+     "size": [
+      5.7172,
+      0.6146,
+      1.4744
+     ],
+     "tris": 80
+    },
+    {
+     "name": "PRP_PlanterMaple_BarkDark",
+     "material": "BarkDark",
+     "roblox_material": "Wood",
+     "color": "#3A3028",
+     "glow": false,
+     "center": [
+      0.1874,
+      2.9979,
+      -0.0038
+     ],
+     "size": [
+      3.4689,
+      3.2276,
+      0.966
+     ],
+     "tris": 179
+    },
+    {
+     "name": "PRP_PlanterMaple_MapleRed",
+     "material": "MapleRed",
+     "roblox_material": "Grass",
+     "color": "#B8401F",
+     "glow": false,
+     "center": [
+      0.1669,
+      4.4689,
+      -0.1557
+     ],
+     "size": [
+      5.5789,
+      3.5196,
+      3.5204
+     ],
+     "tris": 720
+    },
+    {
+     "name": "PRP_PlanterMaple_MapleOrange",
+     "material": "MapleOrange",
+     "roblox_material": "Grass",
+     "color": "#D2702A",
+     "glow": false,
+     "center": [
+      -0.5608,
+      5.0042,
+      -0.0371
+     ],
+     "size": [
+      2.9479,
+      1.0978,
+      2.392
+     ],
+     "tris": 240
+    }
+   ],
+   "markers": [
+    {
+     "name": "COL_Planter",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      0.8,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      6.0,
+      1.6,
+      2.0
+     ]
+    }
+   ]
+  },
+  "PRP_MapleTree": {
+   "parts": [
+    {
+     "name": "PRP_MapleTree_BarkDark",
+     "material": "BarkDark",
+     "roblox_material": "Wood",
+     "color": "#3A3028",
+     "glow": false,
+     "center": [
+      0.1113,
+      5.7812,
+      0.1131
+     ],
+     "size": [
+      11.5347,
+      11.5624,
+      11.0441
+     ],
+     "tris": 635
+    },
+    {
+     "name": "PRP_MapleTree_MapleRed",
+     "material": "MapleRed",
+     "roblox_material": "Grass",
+     "color": "#B8401F",
+     "glow": false,
+     "center": [
+      0.1414,
+      10.3106,
+      0.1458
+     ],
+     "size": [
+      15.6791,
+      5.5139,
+      15.3537
+     ],
+     "tris": 2080
+    },
+    {
+     "name": "PRP_MapleTree_MapleOrange",
+     "material": "MapleOrange",
+     "roblox_material": "Grass",
+     "color": "#D2702A",
+     "glow": false,
+     "center": [
+      -0.3967,
+      11.8828,
+      -0.4961
+     ],
+     "size": [
+      11.5513,
+      3.9913,
+      11.7544
+     ],
+     "tris": 720
+    }
+   ],
+   "markers": [
+    {
+     "name": "COL_MapleTrunk",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      2.8,
+      0.05
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      1.4,
+      5.6,
+      1.4
+     ]
+    }
+   ]
+  },
+  "PRP_BambooClump": {
+   "parts": [
+    {
+     "name": "PRP_BambooClump_Bamboo",
+     "material": "Bamboo",
+     "roblox_material": "Wood",
+     "color": "#8E8A4E",
+     "glow": false,
+     "center": [
+      0.4661,
+      11.9917,
+      -0.0178
+     ],
+     "size": [
+      10.7825,
+      24.0313,
+      9.6559
+     ],
+     "tris": 1053
+    },
+    {
+     "name": "PRP_BambooClump_PineGreen",
+     "material": "PineGreen",
+     "roblox_material": "Grass",
+     "color": "#33472E",
+     "glow": false,
+     "center": [
+      0.4411,
+      16.0634,
+      -0.1132
+     ],
+     "size": [
+      15.0904,
+      16.1833,
+      13.691
+     ],
+     "tris": 468
+    },
+    {
+     "name": "PRP_BambooClump_BambooLeaf",
+     "material": "BambooLeaf",
+     "roblox_material": "Grass",
+     "color": "#5E7A3A",
+     "glow": false,
+     "center": [
+      0.3665,
+      15.9276,
+      0.2666
+     ],
+     "size": [
+      15.5981,
+      15.9448,
+      13.7857
+     ],
+     "tris": 828
+    },
+    {
+     "name": "PRP_BambooClump_Moss",
+     "material": "Moss",
+     "roblox_material": "Grass",
+     "color": "#4F5E34",
+     "glow": false,
+     "center": [
+      0.0,
+      0.18,
+      0.0
+     ],
+     "size": [
+      4.0,
+      0.36,
+      3.8042
+     ],
+     "tris": 50
+    }
+   ],
+   "markers": [
+    {
+     "name": "COL_BambooClump",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      4.0,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      2.6,
+      8.0,
+      2.6
+     ]
+    }
+   ]
+  },
+  "PRP_PottedBonsai": {
+   "parts": [
+    {
+     "name": "PRP_PottedBonsai_WoodDark",
+     "material": "WoodDark",
+     "roblox_material": "Wood",
+     "color": "#3B2A20",
+     "glow": false,
+     "center": [
+      0.0,
+      0.5,
+      0.0
+     ],
+     "size": [
+      1.8,
+      1.0,
+      1.2
+     ],
+     "tris": 116
+    },
+    {
+     "name": "PRP_PottedBonsai_RoofTileDark",
+     "material": "RoofTileDark",
+     "roblox_material": "Slate",
+     "color": "#3A414A",
+     "glow": false,
+     "center": [
+      0.0,
+      1.27,
+      0.0
+     ],
+     "size": [
+      1.36,
+      0.46,
+      0.92
+     ],
+     "tris": 36
+    },
+    {
+     "name": "PRP_PottedBonsai_Gravel",
+     "material": "Gravel",
+     "roblox_material": "Pebble",
+     "color": "#5A564F",
+     "glow": false,
+     "center": [
+      0.0,
+      1.42,
+      0.0
+     ],
+     "size": [
+      1.18,
+      0.06,
+      0.74
+     ],
+     "tris": 12
+    },
+    {
+     "name": "PRP_PottedBonsai_Moss",
+     "material": "Moss",
+     "roblox_material": "Grass",
+     "color": "#4F5E34",
+     "glow": false,
+     "center": [
+      -0.2471,
+      1.4678,
+      0.0474
+     ],
+     "size": [
+      0.9948,
+      0.1684,
+      0.6464
+     ],
+     "tris": 20
+    },
+    {
+     "name": "PRP_PottedBonsai_BarkDark",
+     "material": "BarkDark",
+     "roblox_material": "Wood",
+     "color": "#3A3028",
+     "glow": false,
+     "center": [
+      0.05,
+      2.1372,
+      0.0075
+     ],
+     "size": [
+      1.6086,
+      1.5532,
+      0.255
+     ],
+     "tris": 88
+    },
+    {
+     "name": "PRP_PottedBonsai_PineGreen",
+     "material": "PineGreen",
+     "roblox_material": "Grass",
+     "color": "#33472E",
+     "glow": false,
+     "center": [
+      0.0163,
+      2.6547,
+      0.0103
+     ],
+     "size": [
+      2.7274,
+      1.1613,
+      1.0734
+     ],
+     "tris": 320
+    }
+   ],
+   "markers": [
+    {
+     "name": "COL_BonsaiStand",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      0.72,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      1.8,
+      1.44,
+      1.2
+     ]
+    }
+   ]
+  },
+  "PRP_Nobori": {
+   "parts": [
+    {
+     "name": "PRP_Nobori_StoneFound",
+     "material": "StoneFound",
+     "roblox_material": "Cobblestone",
+     "color": "#6B6761",
+     "glow": false,
+     "center": [
+      0.0,
+      0.275,
+      0.0
+     ],
+     "size": [
+      1.1087,
+      0.55,
+      1.1087
+     ],
+     "tris": 60
+    },
+    {
+     "name": "PRP_Nobori_Bamboo",
+     "material": "Bamboo",
+     "roblox_material": "Wood",
+     "color": "#8E8A4E",
+     "glow": false,
+     "center": [
+      -1.115,
+      5.225,
+      0.0
+     ],
+     "size": [
+      2.47,
+      9.55,
+      0.24
+     ],
+     "tris": 154
+    },
+    {
+     "name": "PRP_Nobori_NorenIndigo",
+     "material": "NorenIndigo",
+     "roblox_material": "Fabric",
+     "color": "#22304A",
+     "glow": false,
+     "center": [
+      -1.14,
+      6.67,
+      0.0571
+     ],
+     "size": [
+      2.0,
+      6.0,
+      0.1641
+     ],
+     "tris": 164
+    },
+    {
+     "name": "PRP_Nobori_NorenPrint",
+     "material": "NorenPrint",
+     "roblox_material": "Fabric",
+     "color": "#E6DCC3",
+     "glow": false,
+     "center": [
+      -1.005,
+      6.67,
+      0.0347
+     ],
+     "size": [
+      2.27,
+      6.0,
+      0.2946
+     ],
+     "tris": 312
+    }
+   ],
+   "markers": [
+    {
+     "name": "COL_NoboriPole",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      5.0,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      0.6,
+      10.0,
+      0.6
+     ]
+    }
+   ]
+  },
+  "PRP_Kanban": {
+   "parts": [
+    {
+     "name": "PRP_Kanban_IronBlack",
+     "material": "IronBlack",
+     "roblox_material": "Metal",
+     "color": "#232426",
+     "glow": false,
+     "center": [
+      0.0,
+      -0.8,
+      -1.915
+     ],
+     "size": [
+      0.3,
+      1.9,
+      3.83
+     ],
+     "tris": 344
+    },
+    {
+     "name": "PRP_Kanban_WoodWarm",
+     "material": "WoodWarm",
+     "roblox_material": "Wood",
+     "color": "#7A5238",
+     "glow": false,
+     "center": [
+      0.0,
+      -3.55,
+      -1.8
+     ],
+     "size": [
+      0.22,
+      6.0,
+      2.5
+     ],
+     "tris": 44
+    },
+    {
+     "name": "PRP_Kanban_WoodDark",
+     "material": "WoodDark",
+     "roblox_material": "Wood",
+     "color": "#3B2A20",
+     "glow": false,
+     "center": [
+      0.0,
+      -3.49,
+      -1.8
+     ],
+     "size": [
+      0.62,
+      6.12,
+      2.8
+     ],
+     "tris": 140
+    }
+   ],
+   "markers": []
+  },
+  "PRP_Well": {
+   "parts": [
+    {
+     "name": "PRP_Well_StoneFound",
+     "material": "StoneFound",
+     "roblox_material": "Cobblestone",
+     "color": "#6B6761",
+     "glow": false,
+     "center": [
+      0.0,
+      1.16,
+      0.0
+     ],
+     "size": [
+      5.6,
+      2.32,
+      4.16
+     ],
+     "tris": 248
+    },
+    {
+     "name": "PRP_Well_Water",
+     "material": "Water",
+     "roblox_material": "Glass",
+     "color": "#1F2F38",
+     "glow": false,
+     "center": [
+      0.0,
+      1.6,
+      0.0
+     ],
+     "size": [
+      3.12,
+      0.04,
+      3.12
+     ],
+     "tris": 44
+    },
+    {
+     "name": "PRP_Well_WoodDark",
+     "material": "WoodDark",
+     "roblox_material": "Wood",
+     "color": "#3B2A20",
+     "glow": false,
+     "center": [
+      0.0,
+      3.67,
+      0.0
+     ],
+     "size": [
+      6.4,
+      7.34,
+      0.4
+     ],
+     "tris": 264
+    },
+    {
+     "name": "PRP_Well_RoofTile",
+     "material": "RoofTile",
+     "roblox_material": "Slate",
+     "color": "#4C5560",
+     "glow": false,
+     "center": [
+      0.0,
+      6.8715,
+      0.0
+     ],
+     "size": [
+      6.8,
+      1.1229,
+      3.77
+     ],
+     "tris": 88
+    },
+    {
+     "name": "PRP_Well_RoofRidge",
+     "material": "RoofRidge",
+     "roblox_material": "Slate",
+     "color": "#2E343B",
+     "glow": false,
+     "center": [
+      0.0,
+      7.45,
+      0.0
+     ],
+     "size": [
+      7.0,
+      0.22,
+      0.32
+     ],
+     "tris": 44
+    },
+    {
+     "name": "PRP_Well_IronBlack",
+     "material": "IronBlack",
+     "roblox_material": "Metal",
+     "color": "#232426",
+     "glow": false,
+     "center": [
+      -0.3444,
+      4.339,
+      0.0
+     ],
+     "size": [
+      0.81,
+      3.262,
+      0.7373
+     ],
+     "tris": 236
+    },
+    {
+     "name": "PRP_Well_WoodWarm",
+     "material": "WoodWarm",
+     "roblox_material": "Wood",
+     "color": "#7A5238",
+     "glow": false,
+     "center": [
+      -0.18,
+      4.18,
+      0.0
+     ],
+     "size": [
+      1.08,
+      3.16,
+      0.6848
+     ],
+     "tris": 140
+    },
+    {
+     "name": "PRP_Well_Rope",
+     "material": "Rope",
+     "roblox_material": "Fabric",
+     "color": "#9C8559",
+     "glow": false,
+     "center": [
+      0.0,
+      3.475,
+      -0.0043
+     ],
+     "size": [
+      0.8056,
+      3.85,
+      0.0814
+     ],
+     "tris": 32
+    }
+   ],
+   "markers": [
+    {
+     "name": "COL_WellCurb",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      1.16,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      4.2,
+      2.32,
+      4.2
+     ]
+    },
+    {
+     "name": "COL_WellPostL",
+     "kind": "collision",
+     "pos": [
+      2.5,
+      3.15,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      0.4,
+      6.3,
+      0.4
+     ]
+    },
+    {
+     "name": "COL_WellPostR",
+     "kind": "collision",
+     "pos": [
+      -2.5,
+      3.15,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      0.4,
+      6.3,
+      0.4
+     ]
+    }
+   ]
+  },
+  "PRP_RainBarrel": {
+   "parts": [
+    {
+     "name": "PRP_RainBarrel_WoodWarm",
+     "material": "WoodWarm",
+     "roblox_material": "Wood",
+     "color": "#7A5238",
+     "glow": false,
+     "center": [
+      0.0,
+      1.3,
+      0.0
+     ],
+     "size": [
+      2.04,
+      2.6,
+      2.04
+     ],
+     "tris": 116
+    },
+    {
+     "name": "PRP_RainBarrel_IronBlack",
+     "material": "IronBlack",
+     "roblox_material": "Metal",
+     "color": "#232426",
+     "glow": false,
+     "center": [
+      0.0,
+      5.599,
+      0.0
+     ],
+     "size": [
+      2.0794,
+      10.562,
+      2.0794
+     ],
+     "tris": 156
+    },
+    {
+     "name": "PRP_RainBarrel_Water",
+     "material": "Water",
+     "roblox_material": "Glass",
+     "color": "#1F2F38",
+     "glow": false,
+     "center": [
+      0.0,
+      2.32,
+      0.0
+     ],
+     "size": [
+      1.8969,
+      0.04,
+      1.8969
+     ],
+     "tris": 44
+    },
+    {
+     "name": "PRP_RainBarrel_Copper",
+     "material": "Copper",
+     "roblox_material": "Metal",
+     "color": "#A0603A",
+     "glow": false,
+     "center": [
+      0.0,
+      6.6,
+      0.0
+     ],
+     "size": [
+      0.44,
+      8.4,
+      0.44
+     ],
+     "tris": 534
+    }
+   ],
+   "markers": [
+    {
+     "name": "COL_RainBarrel",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      1.3,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      2.0,
+      2.6,
+      2.0
+     ]
+    }
+   ]
+  },
+  "PRP_Torii": {
+   "parts": [
+    {
+     "name": "PRP_Torii_StoneFound",
+     "material": "StoneFound",
+     "roblox_material": "Cobblestone",
+     "color": "#6B6761",
+     "glow": false,
+     "center": [
+      0.0,
+      0.29,
+      0.0
+     ],
+     "size": [
+      20.4021,
+      0.58,
+      2.4021
+     ],
+     "tris": 88
+    },
+    {
+     "name": "PRP_Torii_Ink",
+     "material": "Ink",
+     "roblox_material": "SmoothPlastic",
+     "color": "#1A1A1C",
+     "glow": false,
+     "center": [
+      0.0,
+      10.285,
+      0.0
+     ],
+     "size": [
+      26.736,
+      19.45,
+      1.8
+     ],
+     "tris": 722
+    },
+    {
+     "name": "PRP_Torii_Vermilion",
+     "material": "Vermilion",
+     "roblox_material": "WoodPlanks",
+     "color": "#B5381F",
+     "glow": false,
+     "center": [
+      0.0,
+      10.9219,
+      0.0
+     ],
+     "size": [
+      26.5,
+      16.9438,
+      1.6
+     ],
+     "tris": 796
+    },
+    {
+     "name": "PRP_Torii_Gold",
+     "material": "Gold",
+     "roblox_material": "Metal",
+     "color": "#C9A14A",
+     "glow": false,
+     "center": [
+      0.0,
+      15.5,
+      -0.525
+     ],
+     "size": [
+      2.1,
+      2.5,
+      0.05
+     ],
+     "tris": 176
+    },
+    {
+     "name": "PRP_Torii_Rope",
+     "material": "Rope",
+     "roblox_material": "Fabric",
+     "color": "#9C8559",
+     "glow": false,
+     "center": [
+      0.0001,
+      11.7738,
+      -0.0471
+     ],
+     "size": [
+      16.9127,
+      2.2475,
+      0.7554
+     ],
+     "tris": 946
+    },
+    {
+     "name": "PRP_Torii_RopeShide",
+     "material": "RopeShide",
+     "roblox_material": "Fabric",
+     "color": "#F2EDE0",
+     "glow": false,
+     "center": [
+      -0.08,
+      10.9935,
+      -0.05
+     ],
+     "size": [
+      11.28,
+      1.966,
+      0.03
+     ],
+     "tris": 240
+    }
+   ],
+   "markers": [
+    {
+     "name": "PRP_Torii_Portal",
+     "kind": "portal",
+     "pos": [
+      0.0,
+      6.5,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "width": 16.56,
+      "height": 13.0,
+      "clear_height_under_shide": 9.8
+     }
+    },
+    {
+     "name": "COL_ToriiPillarL",
+     "kind": "collision",
+     "pos": [
+      9.0,
+      8.6,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      1.6,
+      17.2,
+      1.6
+     ]
+    },
+    {
+     "name": "COL_ToriiPillarR",
+     "kind": "collision",
+     "pos": [
+      -9.0,
+      8.6,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      1.6,
+      17.2,
+      1.6
+     ]
+    }
+   ]
+  },
+  "PRP_Hokora": {
+   "parts": [
+    {
+     "name": "PRP_Hokora_StoneFound",
+     "material": "StoneFound",
+     "roblox_material": "Cobblestone",
+     "color": "#6B6761",
+     "glow": false,
+     "center": [
+      0.0,
+      0.6,
+      0.1
+     ],
+     "size": [
+      2.8,
+      1.2,
+      2.6
+     ],
+     "tris": 88
+    },
+    {
+     "name": "PRP_Hokora_WoodDark",
+     "material": "WoodDark",
+     "roblox_material": "Wood",
+     "color": "#3B2A20",
+     "glow": false,
+     "center": [
+      0.0,
+      2.43,
+      0.4
+     ],
+     "size": [
+      1.7,
+      2.46,
+      2.3
+     ],
+     "tris": 176
+    },
+    {
+     "name": "PRP_Hokora_WoodWarm",
+     "material": "WoodWarm",
+     "roblox_material": "Wood",
+     "color": "#7A5238",
+     "glow": false,
+     "center": [
+      0.0,
+      1.94,
+      0.4
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.2
+     ],
+     "tris": 44
+    },
+    {
+     "name": "PRP_Hokora_PaperShoji",
+     "material": "PaperShoji",
+     "roblox_material": "SmoothPlastic",
+     "color": "#F0E6CF",
+     "glow": true,
+     "center": [
+      0.0,
+      1.89,
+      -0.225
+     ],
+     "size": [
+      1.04,
+      0.9,
+      0.03
+     ],
+     "tris": 12
+    },
+    {
+     "name": "PRP_Hokora_RoofTile",
+     "material": "RoofTile",
+     "roblox_material": "Slate",
+     "color": "#4C5560",
+     "glow": false,
+     "center": [
+      0.0,
+      2.9892,
+      0.4
+     ],
+     "size": [
+      2.4,
+      0.8956,
+      2.7032
+     ],
+     "tris": 88
+    },
+    {
+     "name": "PRP_Hokora_RoofRidge",
+     "material": "RoofRidge",
+     "roblox_material": "Slate",
+     "color": "#2E343B",
+     "glow": false,
+     "center": [
+      0.0,
+      3.41,
+      0.4
+     ],
+     "size": [
+      2.5,
+      0.18,
+      0.24
+     ],
+     "tris": 44
+    },
+    {
+     "name": "PRP_Hokora_Rope",
+     "material": "Rope",
+     "roblox_material": "Fabric",
+     "color": "#9C8559",
+     "glow": false,
+     "center": [
+      0.0,
+      2.5589,
+      -0.3048
+     ],
+     "size": [
+      1.6285,
+      0.2129,
+      0.0905
+     ],
+     "tris": 86
+    },
+    {
+     "name": "PRP_Hokora_RopeShide",
+     "material": "RopeShide",
+     "roblox_material": "Fabric",
+     "color": "#F2EDE0",
+     "glow": false,
+     "center": [
+      -0.028,
+      2.236,
+      -0.3
+     ],
+     "size": [
+      0.868,
+      0.588,
+      0.03
+     ],
+     "tris": 120
+    },
+    {
+     "name": "PRP_Hokora_Ink",
+     "material": "Ink",
+     "roblox_material": "SmoothPlastic",
+     "color": "#1A1A1C",
+     "glow": false,
+     "center": [
+      0.0,
+      0.82,
+      -0.7
+     ],
+     "size": [
+      1.96,
+      0.44,
+      0.2252
+     ],
+     "tris": 80
+    },
+    {
+     "name": "PRP_Hokora_PineGreen",
+     "material": "PineGreen",
+     "roblox_material": "Grass",
+     "color": "#33472E",
+     "glow": false,
+     "center": [
+      -0.0117,
+      1.2356,
+      -0.7014
+     ],
+     "size": [
+      2.0757,
+      0.5712,
+      0.4232
+     ],
+     "tris": 56
+    },
+    {
+     "name": "PRP_Hokora_Plaster",
+     "material": "Plaster",
+     "roblox_material": "Plaster",
+     "color": "#E8DFCC",
+     "glow": false,
+     "center": [
+      0.0,
+      0.732,
+      -0.6
+     ],
+     "size": [
+      0.52,
+      0.264,
+      0.52
+     ],
+     "tris": 80
+    }
+   ],
+   "markers": [
+    {
+     "name": "COL_HokoraPlinth",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      0.6,
+      0.1
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      2.8,
+      1.2,
+      2.6
+     ]
+    },
+    {
+     "name": "COL_HokoraShrine",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      2.0,
+      0.4
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.6,
+      1.4
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); Blender +Z = Roblox up",
+ "meshes": {
+  "StoneSpikeA": {
+   "size": [
+    1.2607,
+    2.8697,
+    1.3515
+   ],
+   "tris": 210,
+   "base_below_centre": 1.4348
+  },
+  "StoneSpikeB": {
+   "size": [
+    1.6137,
+    2.2393,
+    1.747
+   ],
+   "tris": 210,
+   "base_below_centre": 1.1197
+  },
+  "StoneSpikeC": {
+   "size": [
+    1.5141,
+    2.5383,
+    1.3445
+   ],
+   "tris": 420,
+   "base_below_centre": 1.2692
+  },
+  "WindCoil": {
+   "size": [
+    1.9426,
+    2.16,
+    2.0067
+   ],
+   "tris": 2184,
+   "base_below_centre": 1.08
+  }
+ }
+}

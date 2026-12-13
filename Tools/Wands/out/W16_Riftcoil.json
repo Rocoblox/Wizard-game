@@ -1,0 +1,103 @@
+{
+ "info": {
+  "name": "Riftcoil",
+  "tier": "Epic",
+  "element": "Arcane",
+  "blurb": "Steel and copper coil around a living thread of arcane light; a rune cube turns above the claws."
+ },
+ "fx": {
+  "light": {
+   "color": "#7FCBFF",
+   "brightness": 0.9,
+   "range": 6,
+   "at": "Tip",
+   "flicker": 0.05
+  },
+  "emitters": [
+   {
+    "preset": "Flare",
+    "at": "Tip",
+    "color": "#8FD4FF",
+    "rate": 2,
+    "size": 0.9
+   },
+   {
+    "preset": "Sparkle",
+    "at": "Tip",
+    "color": "#CFEFFF",
+    "rate": 5
+   },
+   {
+    "preset": "Orbit",
+    "at": "FX_CubeOrbit",
+    "color": "#6FC8FF",
+    "rate": 3,
+    "radius": 0.16,
+    "count": 3
+   },
+   {
+    "preset": "Motes",
+    "at": "FX_Core",
+    "color": "#6FC8FF",
+    "color2": "#B06A3E",
+    "rate": 2,
+    "size": 0.6
+   }
+  ],
+  "beams": [
+   {
+    "preset": "Arc",
+    "a": "FX_ClawA",
+    "b": "FX_ClawC",
+    "color": "#9FD4FF"
+   },
+   {
+    "preset": "Arc",
+    "a": "FX_CoreTop",
+    "b": "Tip",
+    "color": "#6FC8FF"
+   }
+  ],
+  "trail": {
+   "color": "#6FC8FF",
+   "from": "Tip",
+   "to": "FX_TrailBase"
+  },
+  "pulse": [
+   {
+    "material": "GlowArcane",
+    "speed": 1.6,
+    "min": 0.0,
+    "max": 0.4
+   }
+  ]
+ },
+ "report": {
+  "id": "W16_Riftcoil",
+  "name": "Riftcoil",
+  "tier": "Epic",
+  "length": 2.456,
+  "butt_z": -0.665,
+  "tip_end_z": 1.791,
+  "grip_radius": 0.103,
+  "max_radius": 0.203,
+  "tris": 8104,
+  "meshparts": [
+   "W16_Riftcoil_Copper",
+   "W16_Riftcoil_GlassBlue",
+   "W16_Riftcoil_GlowArcane",
+   "W16_Riftcoil_LeatherDark",
+   "W16_Riftcoil_MagicShell",
+   "W16_Riftcoil_Steel",
+   "W16_Riftcoil_SteelDark",
+   "W16_Riftcoil_Cube_Copper",
+   "W16_Riftcoil_Cube_GlassBlue",
+   "W16_Riftcoil_Cube_GlowArcane",
+   "W16_Riftcoil_Cube_Steel",
+   "W16_Riftcoil_Halo_Copper",
+   "W16_Riftcoil_Halo_GlowArcane",
+   "W16_Riftcoil_Halo_Steel"
+  ],
+  "problems": []
+ }
+}

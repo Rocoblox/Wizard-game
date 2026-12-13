@@ -1,0 +1,21 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); Blender +Z = Roblox up",
+ "meshes": {
+  "WaterSpire": {
+   "size": [
+    3.4545,
+    7.5461,
+    3.4571
+   ],
+   "tris": 5536
+  },
+  "IceHarpoon": {
+   "size": [
+    1.5465,
+    1.2729,
+    3.52
+   ],
+   "tris": 284
+  }
+ }
+}

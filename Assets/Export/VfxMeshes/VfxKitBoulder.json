@@ -1,0 +1,37 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y)",
+ "meshes": {
+  "Boulder": {
+   "size": [
+    1.9791,
+    1.8479,
+    2.0036
+   ],
+   "tris": 1520
+  },
+  "BoulderChunk1": {
+   "size": [
+    2.4514,
+    1.5205,
+    1.4088
+   ],
+   "tris": 320
+  },
+  "BoulderChunk2": {
+   "size": [
+    1.513,
+    1.4944,
+    1.3965
+   ],
+   "tris": 320
+  },
+  "BoulderChunk3": {
+   "size": [
+    1.8477,
+    1.3446,
+    1.4619
+   ],
+   "tris": 320
+  }
+ }
+}

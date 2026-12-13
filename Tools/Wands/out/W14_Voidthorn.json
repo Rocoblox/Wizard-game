@@ -1,0 +1,81 @@
+{
+ "info": {
+  "name": "Voidthorn",
+  "tier": "Epic",
+  "element": "Shadow",
+  "blurb": "Thorned obsidian; a violet core burns in dark glass while five shards circle it."
+ },
+ "fx": {
+  "light": {
+   "color": "#8E5BFF",
+   "brightness": 1.0,
+   "range": 6,
+   "at": "FX_Core",
+   "flicker": 0.08
+  },
+  "emitters": [
+   {
+    "preset": "Void",
+    "at": "FX_Core",
+    "color": "#2A1A44",
+    "color2": "#8E5BFF",
+    "rate": 8
+   },
+   {
+    "preset": "Smoke",
+    "at": "Tip",
+    "color": "#1A1424",
+    "rate": 3
+   },
+   {
+    "preset": "Sparkle",
+    "at": "FX_Shard",
+    "color": "#B79BFF",
+    "rate": 3
+   },
+   {
+    "preset": "Motes",
+    "at": "FX_Core",
+    "color": "#9C7BFF",
+    "color2": "#3A2466",
+    "rate": 3
+   }
+  ],
+  "trail": {
+   "color": "#7A4BE0",
+   "from": "Tip",
+   "to": "FX_TrailBase"
+  },
+  "pulse": [
+   {
+    "material": "GlowViolet",
+    "speed": 1.1,
+    "min": 0.0,
+    "max": 0.4
+   }
+  ]
+ },
+ "report": {
+  "id": "W14_Voidthorn",
+  "name": "Voidthorn",
+  "tier": "Epic",
+  "length": 2.37,
+  "butt_z": -0.62,
+  "tip_end_z": 1.75,
+  "grip_radius": 0.087,
+  "max_radius": 0.248,
+  "tris": 5122,
+  "meshparts": [
+   "W14_Voidthorn_BlackGold",
+   "W14_Voidthorn_GlassVoid",
+   "W14_Voidthorn_GlowViolet",
+   "W14_Voidthorn_LeatherDark",
+   "W14_Voidthorn_Obsidian",
+   "W14_Voidthorn_Halo_BlackGold",
+   "W14_Voidthorn_Shards_GlowViolet",
+   "W14_Voidthorn_Shards_MagicShellViolet",
+   "W14_Voidthorn_Shards_Obsidian"
+  ],
+  "problems": []
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y)",
+ "meshes": {
+  "DirtMound": {
+   "size": [
+    2.1094,
+    0.7027,
+    3.0644
+   ],
+   "tris": 1840
+  }
+ }
+}

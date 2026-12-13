@@ -1,0 +1,29 @@
+{
+ "kit": "Decor",
+ "axes": "roblox = (-x, z, y) of blender",
+ "modules": {
+  "Decor": {
+   "parts": [
+    {
+     "name": "Decor_Rope",
+     "material": "Rope",
+     "roblox_material": "Fabric",
+     "color": "#9C8559",
+     "glow": false,
+     "center": [
+      0.0,
+      15.5488,
+      41.5
+     ],
+     "size": [
+      36.0342,
+      4.0015,
+      75.12
+     ],
+     "tris": 2884
+    }
+   ],
+   "markers": []
+  }
+ }
+}

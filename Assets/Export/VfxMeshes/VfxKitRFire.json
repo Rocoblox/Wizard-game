@@ -1,0 +1,45 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); Blender +Z = Roblox up",
+ "meshes": {
+  "PlasmaFilaments": {
+   "size": [
+    1.6426,
+    1.8395,
+    1.4889
+   ],
+   "tris": 4688
+  },
+  "FireVortex": {
+   "size": [
+    1.9487,
+    2.8249,
+    1.9558
+   ],
+   "tris": 4288
+  },
+  "LavaPool": {
+   "size": [
+    2.2806,
+    0.2694,
+    2.2665
+   ],
+   "tris": 1952
+  },
+  "GeyserColumn": {
+   "size": [
+    2.1839,
+    4.4714,
+    2.21
+   ],
+   "tris": 3724
+  },
+  "SolarLoop": {
+   "size": [
+    2.3637,
+    1.53,
+    0.2947
+   ],
+   "tris": 1764
+  }
+ }
+}

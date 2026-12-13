@@ -1,0 +1,7 @@
+*.blend1
+*.rbxl.lock
+*.rbxlx.lock
+sourcemap.json
+__pycache__/
+waveletNoiseTile.bin
+Tools/FrameStrip/strips/

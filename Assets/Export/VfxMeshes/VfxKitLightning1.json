@@ -1,0 +1,57 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); Blender +Z = Roblox up",
+ "meshes": {
+  "LightningForkA": {
+   "size": [
+    1.4984,
+    4.0195,
+    1.0384
+   ],
+   "tris": 1278,
+   "origin_from_centre": [
+    0.2265,
+    0.0015,
+    0.2531
+   ]
+  },
+  "LightningForkB": {
+   "size": [
+    1.1835,
+    4.0182,
+    0.8445
+   ],
+   "tris": 1022,
+   "origin_from_centre": [
+    -0.3811,
+    0.0003,
+    -0.2164
+   ]
+  },
+  "LightningForkC": {
+   "size": [
+    0.998,
+    4.0164,
+    1.3729
+   ],
+   "tris": 1102,
+   "origin_from_centre": [
+    -0.0492,
+    -0.0012,
+    -0.4681
+   ]
+  },
+  "ScorchStar": {
+   "size": [
+    2.6129,
+    0.035,
+    2.4777
+   ],
+   "tris": 2070,
+   "origin_from_centre": [
+    0.0014,
+    -0.0175,
+    -0.0045
+   ]
+  }
+ }
+}

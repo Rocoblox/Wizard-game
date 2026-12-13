@@ -1,0 +1,45 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); Blender +Z = Roblox up",
+ "meshes": {
+  "LightBow": {
+   "size": [
+    0.122,
+    2.0088,
+    0.6567
+   ],
+   "tris": 1308
+  },
+  "SunSigil": {
+   "size": [
+    2.0,
+    0.024,
+    2.0
+   ],
+   "tris": 1728
+  },
+  "StarCorona": {
+   "size": [
+    1.5061,
+    1.9529,
+    1.6728
+   ],
+   "tris": 1124
+  },
+  "LightCurtain": {
+   "size": [
+    2.04,
+    2.0,
+    0.0723
+   ],
+   "tris": 168
+  },
+  "HaloRing": {
+   "size": [
+    2.4396,
+    0.024,
+    2.4396
+   ],
+   "tris": 1312
+  }
+ }
+}

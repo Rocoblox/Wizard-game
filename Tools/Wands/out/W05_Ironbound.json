@@ -1,0 +1,43 @@
+{
+ "info": {
+  "name": "Ironbound",
+  "tier": "Common",
+  "element": "Earth",
+  "blurb": "A heavy practice wand of dark walnut, banded and shod in hammered iron. Built to take a beating."
+ },
+ "fx": {
+  "light": {
+   "color": "#FFD9A0",
+   "brightness": 0.35,
+   "range": 3,
+   "at": "Tip"
+  },
+  "emitters": [
+   {
+    "preset": "Motes",
+    "at": "Tip",
+    "color": "#D9C49A",
+    "rate": 2,
+    "size": 0.7
+   }
+  ]
+ },
+ "report": {
+  "id": "W05_Ironbound",
+  "name": "Ironbound",
+  "tier": "Common",
+  "length": 2.04,
+  "butt_z": -0.65,
+  "tip_end_z": 1.39,
+  "grip_radius": 0.1,
+  "max_radius": 0.1,
+  "tris": 2298,
+  "meshparts": [
+   "W05_Ironbound_Iron",
+   "W05_Ironbound_IronDark",
+   "W05_Ironbound_Steel",
+   "W05_Ironbound_WoodWalnut"
+  ],
+  "problems": []
+ }
+}

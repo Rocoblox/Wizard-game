@@ -1,0 +1,6382 @@
+{
+ "axes": "roblox = (-x, z, y) of blender; origin = grip centre",
+ "wands": {
+  "W01_BirchTwig": {
+   "info": {
+    "name": "Birch Twig",
+    "tier": "Common",
+    "element": "Arcane",
+    "blurb": "A pale birch branch, bark still on the grip, a faint blue spark at the tip."
+   },
+   "fx": {
+    "light": {
+     "color": "#8FD0FF",
+     "brightness": 0.6,
+     "range": 4,
+     "at": "Tip"
+    },
+    "emitters": [
+     {
+      "preset": "Sparkle",
+      "at": "Tip",
+      "color": "#BFE6FF",
+      "rate": 3
+     }
+    ]
+   },
+   "report": {
+    "id": "W01_BirchTwig",
+    "name": "Birch Twig",
+    "tier": "Common",
+    "length": 1.986,
+    "butt_z": -0.585,
+    "tip_end_z": 1.401,
+    "grip_radius": 0.097,
+    "max_radius": 0.108,
+    "tris": 1842,
+    "meshparts": [
+     "W01_BirchTwig_GlowArcane",
+     "W01_BirchTwig_WoodBirch",
+     "W01_BirchTwig_WoodBirchBark",
+     "W01_BirchTwig_WoodPale"
+    ],
+    "problems": []
+   },
+   "parts": [
+    {
+     "name": "W01_BirchTwig_WoodPale",
+     "material": "WoodPale",
+     "roblox_material": "Wood",
+     "color": "#E6DDCB",
+     "transparency": 0.0,
+     "center": [
+      0.0018,
+      -0.0004,
+      0.1
+     ],
+     "size": [
+      0.1874,
+      0.1861,
+      0.92
+     ],
+     "tris": 528
+    },
+    {
+     "name": "W01_BirchTwig_WoodBirchBark",
+     "material": "WoodBirchBark",
+     "roblox_material": "Wood",
+     "color": "#3A3532",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      -0.0001,
+      0.0975
+     ],
+     "size": [
+      0.19,
+      0.1912,
+      0.975
+     ],
+     "tris": 410
+    },
+    {
+     "name": "W01_BirchTwig_WoodBirch",
+     "material": "WoodBirch",
+     "roblox_material": "Wood",
+     "color": "#D8CBB0",
+     "transparency": 0.0,
+     "center": [
+      -0.0114,
+      0.0051,
+      -0.86
+     ],
+     "size": [
+      0.1672,
+      0.1583,
+      1.0
+     ],
+     "tris": 804
+    },
+    {
+     "name": "W01_BirchTwig_GlowArcane",
+     "material": "GlowArcane",
+     "roblox_material": "Neon",
+     "color": "#6FC8FF",
+     "transparency": 0.0,
+     "center": [
+      0.0147,
+      0.0056,
+      -1.375
+     ],
+     "size": [
+      0.0495,
+      0.052,
+      0.052
+     ],
+     "tris": 100
+    }
+   ],
+   "markers": [
+    {
+     "name": "Tip",
+     "kind": "tip",
+     "pos": [
+      0.0147,
+      0.0056,
+      -1.39
+     ]
+    }
+   ]
+  },
+  "W02_OakRod": {
+   "info": {
+    "name": "Oak Rod",
+    "tier": "Common",
+    "element": "Arcane",
+    "blurb": "A plain, honest rod of turned oak with an iron cap and a quartz nub that holds a faint spark."
+   },
+   "fx": {
+    "light": {
+     "color": "#DDEBFF",
+     "brightness": 0.4,
+     "range": 3,
+     "at": "Tip"
+    },
+    "emitters": [
+     {
+      "preset": "Sparkle",
+      "at": "Tip",
+      "color": "#E8F4FF",
+      "rate": 2,
+      "size": 0.8
+     }
+    ]
+   },
+   "report": {
+    "id": "W02_OakRod",
+    "name": "Oak Rod",
+    "tier": "Common",
+    "length": 2.004,
+    "butt_z": -0.622,
+    "tip_end_z": 1.382,
+    "grip_radius": 0.088,
+    "max_radius": 0.1,
+    "tris": 2726,
+    "meshparts": [
+     "W02_OakRod_GlassClear",
+     "W02_OakRod_GlowWhite",
+     "W02_OakRod_Iron",
+     "W02_OakRod_IronDark",
+     "W02_OakRod_OakBurn",
+     "W02_OakRod_WoodOak"
+    ],
+    "problems": []
+   },
+   "parts": [
+    {
+     "name": "W02_OakRod_Iron",
+     "material": "Iron",
+     "roblox_material": "Metal",
+     "color": "#3C3E42",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      -0.0,
+      -0.3507
+     ],
+     "size": [
+      0.196,
+      0.196,
+      1.9115
+     ],
+     "tris": 816
+    },
+    {
+     "name": "W02_OakRod_IronDark",
+     "material": "IronDark",
+     "roblox_material": "Metal",
+     "color": "#1F2023",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      -0.0,
+      -0.3018
+     ],
+     "size": [
+      0.2,
+      0.2,
+      1.8475
+     ],
+     "tris": 382
+    },
+    {
+     "name": "W02_OakRod_WoodOak",
+     "material": "WoodOak",
+     "roblox_material": "Wood",
+     "color": "#6B4A2F",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      -0.0,
+      -0.3435
+     ],
+     "size": [
+      0.186,
+      0.1832,
+      1.743
+     ],
+     "tris": 1116
+    },
+    {
+     "name": "W02_OakRod_OakBurn",
+     "material": "OakBurn",
+     "roblox_material": "Wood",
+     "color": "#2E1E14",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -0.0595
+     ],
+     "size": [
+      0.163,
+      0.1605,
+      0.573
+     ],
+     "tris": 324
+    },
+    {
+     "name": "W02_OakRod_GlassClear",
+     "material": "GlassClear",
+     "roblox_material": "Glass",
+     "color": "#DDEFF7",
+     "transparency": 0.55,
+     "center": [
+      0.0,
+      0.0,
+      -1.322
+     ],
+     "size": [
+      0.042,
+      0.0364,
+      0.12
+     ],
+     "tris": 24
+    },
+    {
+     "name": "W02_OakRod_GlowWhite",
+     "material": "GlowWhite",
+     "roblox_material": "Neon",
+     "color": "#E8F4FF",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.31
+     ],
+     "size": [
+      0.0152,
+      0.0152,
+      0.016
+     ],
+     "tris": 64
+    }
+   ],
+   "markers": [
+    {
+     "name": "Tip",
+     "kind": "tip",
+     "pos": [
+      0.0,
+      0.0,
+      -1.39
+     ]
+    }
+   ]
+  },
+  "W03_AshApprentice": {
+   "info": {
+    "name": "Ash Apprentice",
+    "tier": "Common",
+    "element": "Arcane",
+    "blurb": "A neat apprentice's wand of turned ash and brass, with a ring at the butt to hang it from a belt."
+   },
+   "fx": {
+    "light": {
+     "color": "#9FD4FF",
+     "brightness": 0.45,
+     "range": 3,
+     "at": "Tip"
+    },
+    "emitters": [
+     {
+      "preset": "Motes",
+      "at": "Tip",
+      "color": "#BFE6FF",
+      "rate": 2,
+      "size": 0.7
+     }
+    ]
+   },
+   "report": {
+    "id": "W03_AshApprentice",
+    "name": "Ash Apprentice",
+    "tier": "Common",
+    "length": 2.074,
+    "butt_z": -0.704,
+    "tip_end_z": 1.37,
+    "grip_radius": 0.09,
+    "max_radius": 0.094,
+    "tris": 2856,
+    "meshparts": [
+     "W03_AshApprentice_Brass",
+     "W03_AshApprentice_WoodAsh"
+    ],
+    "problems": []
+   },
+   "parts": [
+    {
+     "name": "W03_AshApprentice_Brass",
+     "material": "Brass",
+     "roblox_material": "Metal",
+     "color": "#B08A3E",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      -0.0,
+      -0.1587
+     ],
+     "size": [
+      0.17,
+      0.1674,
+      1.7265
+     ],
+     "tris": 1148
+    },
+    {
+     "name": "W03_AshApprentice_WoodAsh",
+     "material": "WoodAsh",
+     "roblox_material": "Wood",
+     "color": "#B7976C",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      -0.0,
+      -0.43
+     ],
+     "size": [
+      0.188,
+      0.188,
+      1.88
+     ],
+     "tris": 1708
+    }
+   ],
+   "markers": [
+    {
+     "name": "Tip",
+     "kind": "tip",
+     "pos": [
+      0.0,
+      0.0,
+      -1.38
+     ]
+    }
+   ]
+  },
+  "W04_WillowSwitch": {
+   "info": {
+    "name": "Willow Switch",
+    "tier": "Common",
+    "element": "Wind",
+    "blurb": "A crooked willow switch bound in twine, its split tip pinching a pale wind-worn stone."
+   },
+   "fx": {
+    "light": {
+     "color": "#DFF3EE",
+     "brightness": 0.35,
+     "range": 3,
+     "at": "Tip"
+    },
+    "emitters": [
+     {
+      "preset": "Motes",
+      "at": "Tip",
+      "color": "#E4F6F1",
+      "rate": 2,
+      "size": 0.7
+     }
+    ]
+   },
+   "report": {
+    "id": "W04_WillowSwitch",
+    "name": "Willow Switch",
+    "tier": "Common",
+    "length": 1.951,
+    "butt_z": -0.585,
+    "tip_end_z": 1.366,
+    "grip_radius": 0.105,
+    "max_radius": 0.105,
+    "tris": 2838,
+    "meshparts": [
+     "W04_WillowSwitch_TwinePale",
+     "W04_WillowSwitch_WillowDark",
+     "W04_WillowSwitch_WindStone",
+     "W04_WillowSwitch_WoodWillow"
+    ],
+    "problems": []
+   },
+   "parts": [
+    {
+     "name": "W04_WillowSwitch_WoodWillow",
+     "material": "WoodWillow",
+     "roblox_material": "Wood",
+     "color": "#8C7350",
+     "transparency": 0.0,
+     "center": [
+      -0.0134,
+      -0.0004,
+      -0.4103
+     ],
+     "size": [
+      0.1741,
+      0.1455,
+      1.9106
+     ],
+     "tris": 892
+    },
+    {
+     "name": "W04_WillowSwitch_WillowDark",
+     "material": "WillowDark",
+     "roblox_material": "Wood",
+     "color": "#5A4630",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      -0.0,
+      -0.326
+     ],
+     "size": [
+      0.142,
+      0.142,
+      1.822
+     ],
+     "tris": 162
+    },
+    {
+     "name": "W04_WillowSwitch_TwinePale",
+     "material": "TwinePale",
+     "roblox_material": "Fabric",
+     "color": "#BFAE88",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0023,
+      -0.4212
+     ],
+     "size": [
+      0.177,
+      0.205,
+      1.5265
+     ],
+     "tris": 1664
+    },
+    {
+     "name": "W04_WillowSwitch_WindStone",
+     "material": "WindStone",
+     "roblox_material": "Marble",
+     "color": "#D6E2E3",
+     "transparency": 0.0,
+     "center": [
+      0.0207,
+      -0.0113,
+      -1.315
+     ],
+     "size": [
+      0.0414,
+      0.039,
+      0.0545
+     ],
+     "tris": 120
+    }
+   ],
+   "markers": [
+    {
+     "name": "Tip",
+     "kind": "tip",
+     "pos": [
+      0.0207,
+      -0.0113,
+      -1.39
+     ]
+    }
+   ]
+  },
+  "W05_Ironbound": {
+   "info": {
+    "name": "Ironbound",
+    "tier": "Common",
+    "element": "Earth",
+    "blurb": "A heavy practice wand of dark walnut, banded and shod in hammered iron. Built to take a beating."
+   },
+   "fx": {
+    "light": {
+     "color": "#FFD9A0",
+     "brightness": 0.35,
+     "range": 3,
+     "at": "Tip"
+    },
+    "emitters": [
+     {
+      "preset": "Motes",
+      "at": "Tip",
+      "color": "#D9C49A",
+      "rate": 2,
+      "size": 0.7
+     }
+    ]
+   },
+   "report": {
+    "id": "W05_Ironbound",
+    "name": "Ironbound",
+    "tier": "Common",
+    "length": 2.04,
+    "butt_z": -0.65,
+    "tip_end_z": 1.39,
+    "grip_radius": 0.1,
+    "max_radius": 0.1,
+    "tris": 2298,
+    "meshparts": [
+     "W05_Ironbound_Iron",
+     "W05_Ironbound_IronDark",
+     "W05_Ironbound_Steel",
+     "W05_Ironbound_WoodWalnut"
+    ],
+    "problems": []
+   },
+   "parts": [
+    {
+     "name": "W05_Ironbound_IronDark",
+     "material": "IronDark.001",
+     "roblox_material": "Metal",
+     "color": "#1F2023",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      -0.0,
+      0.5838
+     ],
+     "size": [
+      0.15,
+      0.15,
+      0.1325
+     ],
+     "tris": 60
+    },
+    {
+     "name": "W05_Ironbound_Iron",
+     "material": "Iron.001",
+     "roblox_material": "Metal",
+     "color": "#3C3E42",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -0.435
+     ],
+     "size": [
+      0.2006,
+      0.2006,
+      1.91
+     ],
+     "tris": 1230
+    },
+    {
+     "name": "W05_Ironbound_Steel",
+     "material": "Steel",
+     "roblox_material": "Metal",
+     "color": "#9AA2AC",
+     "transparency": 0.0,
+     "center": [
+      -0.0045,
+      -0.0054,
+      -0.215
+     ],
+     "size": [
+      0.1811,
+      0.1828,
+      1.592
+     ],
+     "tris": 496
+    },
+    {
+     "name": "W05_Ironbound_WoodWalnut",
+     "material": "WoodWalnut",
+     "roblox_material": "Wood",
+     "color": "#4A3122",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      -0.0,
+      -0.3475
+     ],
+     "size": [
+      0.192,
+      0.192,
+      1.665
+     ],
+     "tris": 512
+    }
+   ],
+   "markers": [
+    {
+     "name": "Tip",
+     "kind": "tip",
+     "pos": [
+      0.0,
+      0.0,
+      -1.41
+     ]
+    }
+   ]
+  },
+  "W06_Copperleaf": {
+   "info": {
+    "name": "Copperleaf",
+    "tier": "Uncommon",
+    "element": "Earth",
+    "blurb": "Walnut wound with copper wire; three copper leaves cup a green glass bead with a living lime glow."
+   },
+   "fx": {
+    "light": {
+     "color": "#B8F25A",
+     "brightness": 0.55,
+     "range": 4,
+     "at": "Tip",
+     "flicker": 0.0
+    },
+    "emitters": [
+     {
+      "preset": "Motes",
+      "at": "Tip",
+      "color": "#B8F25A",
+      "color2": "#56E08A",
+      "rate": 3
+     },
+     {
+      "preset": "Flare",
+      "at": "FX_Bead",
+      "color": "#9EE86A",
+      "rate": 1,
+      "size": 0.6
+     }
+    ],
+    "pulse": [
+     {
+      "material": "GlowLime",
+      "speed": 0.9,
+      "min": 0.0,
+      "max": 0.3
+     }
+    ]
+   },
+   "report": {
+    "id": "W06_Copperleaf",
+    "name": "Copperleaf",
+    "tier": "Uncommon",
+    "length": 2.2,
+    "butt_z": -0.63,
+    "tip_end_z": 1.57,
+    "grip_radius": 0.096,
+    "max_radius": 0.109,
+    "tris": 4346,
+    "meshparts": [
+     "W06_Copperleaf_Copper",
+     "W06_Copperleaf_CopperAged",
+     "W06_Copperleaf_GlassGreen",
+     "W06_Copperleaf_GlowLime",
+     "W06_Copperleaf_WoodWalnut"
+    ],
+    "problems": []
+   },
+   "parts": [
+    {
+     "name": "W06_Copperleaf_Copper",
+     "material": "Copper",
+     "roblox_material": "Metal",
+     "color": "#B06A3E",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      -0.0,
+      -0.47
+     ],
+     "size": [
+      0.218,
+      0.218,
+      2.2
+     ],
+     "tris": 2978
+    },
+    {
+     "name": "W06_Copperleaf_WoodWalnut",
+     "material": "WoodWalnut.001",
+     "roblox_material": "Wood",
+     "color": "#4A3122",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -0.395
+     ],
+     "size": [
+      0.192,
+      0.192,
+      1.83
+     ],
+     "tris": 720
+    },
+    {
+     "name": "W06_Copperleaf_CopperAged",
+     "material": "CopperAged",
+     "roblox_material": "Metal",
+     "color": "#5E8C7A",
+     "transparency": 0.0,
+     "center": [
+      0.0071,
+      -0.0001,
+      -1.4295
+     ],
+     "size": [
+      0.1541,
+      0.1463,
+      0.223
+     ],
+     "tris": 468
+    },
+    {
+     "name": "W06_Copperleaf_GlassGreen",
+     "material": "GlassGreen",
+     "roblox_material": "Glass",
+     "color": "#5ED38A",
+     "transparency": 0.35,
+     "center": [
+      0.0,
+      0.0,
+      -1.462
+     ],
+     "size": [
+      0.1255,
+      0.132,
+      0.132
+     ],
+     "tris": 80
+    },
+    {
+     "name": "W06_Copperleaf_GlowLime",
+     "material": "GlowLime",
+     "roblox_material": "Neon",
+     "color": "#B8F25A",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.462
+     ],
+     "size": [
+      0.0609,
+      0.064,
+      0.064
+     ],
+     "tris": 100
+    }
+   ],
+   "markers": [
+    {
+     "name": "FX_Bead",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -1.462
+     ]
+    },
+    {
+     "name": "Tip",
+     "kind": "tip",
+     "pos": [
+      0.0,
+      0.0,
+      -1.535
+     ]
+    }
+   ]
+  },
+  "W07_Frostpine": {
+   "info": {
+    "name": "Frostpine",
+    "tier": "Uncommon",
+    "element": "Frost",
+    "blurb": "Frosted pine wrapped in white cloth; a cluster of ice crystals grows from the tip."
+   },
+   "fx": {
+    "light": {
+     "color": "#A8E6FF",
+     "brightness": 0.55,
+     "range": 4,
+     "at": "Tip",
+     "flicker": 0.0
+    },
+    "emitters": [
+     {
+      "preset": "Frost",
+      "at": "Tip",
+      "color": "#DFF4FF",
+      "color2": "#A8E6FF",
+      "rate": 4
+     },
+     {
+      "preset": "Mist",
+      "at": "FX_Cluster",
+      "color": "#A8E6FF",
+      "rate": 2,
+      "size": 0.7
+     }
+    ],
+    "pulse": [
+     {
+      "material": "GlowFrost",
+      "speed": 0.7,
+      "min": 0.0,
+      "max": 0.3
+     }
+    ]
+   },
+   "report": {
+    "id": "W07_Frostpine",
+    "name": "Frostpine",
+    "tier": "Uncommon",
+    "length": 2.215,
+    "butt_z": -0.665,
+    "tip_end_z": 1.55,
+    "grip_radius": 0.094,
+    "max_radius": 0.111,
+    "tris": 4250,
+    "meshparts": [
+     "W07_Frostpine_ClothWhite",
+     "W07_Frostpine_GlassBlue",
+     "W07_Frostpine_GlowFrost",
+     "W07_Frostpine_Ice",
+     "W07_Frostpine_Silver",
+     "W07_Frostpine_WoodFrost"
+    ],
+    "problems": []
+   },
+   "parts": [
+    {
+     "name": "W07_Frostpine_Silver",
+     "material": "Silver",
+     "roblox_material": "Metal",
+     "color": "#C9CED6",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      -0.0,
+      -0.3775
+     ],
+     "size": [
+      0.204,
+      0.204,
+      1.925
+     ],
+     "tris": 1310
+    },
+    {
+     "name": "W07_Frostpine_Ice",
+     "material": "Ice",
+     "roblox_material": "Ice",
+     "color": "#BFE4F2",
+     "transparency": 0.15,
+     "center": [
+      0.0015,
+      0.0089,
+      -0.4225
+     ],
+     "size": [
+      0.1981,
+      0.2047,
+      2.1744
+     ],
+     "tris": 460
+    },
+    {
+     "name": "W07_Frostpine_ClothWhite",
+     "material": "ClothWhite",
+     "roblox_material": "Fabric",
+     "color": "#E7E2D6",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      -0.0007,
+      0.0688
+     ],
+     "size": [
+      0.186,
+      0.1858,
+      0.784
+     ],
+     "tris": 1984
+    },
+    {
+     "name": "W07_Frostpine_WoodFrost",
+     "material": "WoodFrost",
+     "roblox_material": "Wood",
+     "color": "#A9B7C2",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      -0.0,
+      -0.405
+     ],
+     "size": [
+      0.164,
+      0.164,
+      1.81
+     ],
+     "tris": 448
+    },
+    {
+     "name": "W07_Frostpine_GlassBlue",
+     "material": "GlassBlue",
+     "roblox_material": "Glass",
+     "color": "#5FB8E8",
+     "transparency": 0.35,
+     "center": [
+      0.0,
+      0.0,
+      -1.425
+     ],
+     "size": [
+      0.076,
+      0.0658,
+      0.25
+     ],
+     "tris": 24
+    },
+    {
+     "name": "W07_Frostpine_GlowFrost",
+     "material": "GlowFrost",
+     "roblox_material": "Neon",
+     "color": "#A8E6FF",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.415
+     ],
+     "size": [
+      0.036,
+      0.0312,
+      0.18
+     ],
+     "tris": 24
+    }
+   ],
+   "markers": [
+    {
+     "name": "FX_Cluster",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -1.42
+     ]
+    },
+    {
+     "name": "Tip",
+     "kind": "tip",
+     "pos": [
+      0.0,
+      0.0,
+      -1.54
+     ]
+    }
+   ]
+  },
+  "W08_Emberwood": {
+   "info": {
+    "name": "Emberwood",
+    "tier": "Uncommon",
+    "element": "Fire",
+    "blurb": "Charred wood still burning inside: ember cracks glow up the shaft to a smouldering amber point."
+   },
+   "fx": {
+    "light": {
+     "color": "#FF8A3A",
+     "brightness": 0.6,
+     "range": 4,
+     "at": "Tip",
+     "flicker": 0.3
+    },
+    "emitters": [
+     {
+      "preset": "Embers",
+      "at": "Tip",
+      "color": "#FFB347",
+      "color2": "#FF3326",
+      "rate": 5
+     },
+     {
+      "preset": "Smoke",
+      "at": "FX_Head",
+      "color": "#2A2422",
+      "rate": 2,
+      "size": 0.7
+     }
+    ],
+    "pulse": [
+     {
+      "material": "GlowEmber",
+      "speed": 1.6,
+      "min": 0.0,
+      "max": 0.4
+     },
+     {
+      "material": "GlowAmber",
+      "speed": 1.1,
+      "min": 0.0,
+      "max": 0.3
+     }
+    ]
+   },
+   "report": {
+    "id": "W08_Emberwood",
+    "name": "Emberwood",
+    "tier": "Uncommon",
+    "length": 2.163,
+    "butt_z": -0.618,
+    "tip_end_z": 1.545,
+    "grip_radius": 0.102,
+    "max_radius": 0.104,
+    "tris": 4262,
+    "meshparts": [
+     "W08_Emberwood_GlassAmber",
+     "W08_Emberwood_GlowAmber",
+     "W08_Emberwood_GlowEmber",
+     "W08_Emberwood_IronDark",
+     "W08_Emberwood_LeatherDark",
+     "W08_Emberwood_WoodCharred"
+    ],
+    "problems": []
+   },
+   "parts": [
+    {
+     "name": "W08_Emberwood_IronDark",
+     "material": "IronDark.002",
+     "roblox_material": "Metal",
+     "color": "#1F2023",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      -0.0,
+      -0.4504
+     ],
+     "size": [
+      0.208,
+      0.208,
+      2.1008
+     ],
+     "tris": 2238
+    },
+    {
+     "name": "W08_Emberwood_GlassAmber",
+     "material": "GlassAmber",
+     "roblox_material": "Glass",
+     "color": "#E8A23A",
+     "transparency": 0.3,
+     "center": [
+      0.0,
+      0.0,
+      -0.4636
+     ],
+     "size": [
+      0.116,
+      0.116,
+      2.1628
+     ],
+     "tris": 180
+    },
+    {
+     "name": "W08_Emberwood_GlowAmber",
+     "material": "GlowAmber",
+     "roblox_material": "Neon",
+     "color": "#FFB347",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -0.4321
+     ],
+     "size": [
+      0.054,
+      0.054,
+      2.0858
+     ],
+     "tris": 96
+    },
+    {
+     "name": "W08_Emberwood_WoodCharred",
+     "material": "WoodCharred",
+     "roblox_material": "WoodPlanks",
+     "color": "#211C1B",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      -0.0,
+      -0.405
+     ],
+     "size": [
+      0.168,
+      0.1638,
+      1.79
+     ],
+     "tris": 532
+    },
+    {
+     "name": "W08_Emberwood_LeatherDark",
+     "material": "LeatherDark",
+     "roblox_material": "Leather",
+     "color": "#2A201C",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      0.045
+     ],
+     "size": [
+      0.186,
+      0.186,
+      0.71
+     ],
+     "tris": 220
+    },
+    {
+     "name": "W08_Emberwood_GlowEmber",
+     "material": "GlowEmber",
+     "roblox_material": "Neon",
+     "color": "#FF6A1F",
+     "transparency": 0.0,
+     "center": [
+      -0.0039,
+      -0.0056,
+      -0.9159
+     ],
+     "size": [
+      0.1079,
+      0.1048,
+      0.9122
+     ],
+     "tris": 996
+    }
+   ],
+   "markers": [
+    {
+     "name": "FX_Head",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -1.45
+     ]
+    },
+    {
+     "name": "Tip",
+     "kind": "tip",
+     "pos": [
+      0.0,
+      0.0,
+      -1.53
+     ]
+    }
+   ]
+  },
+  "W09_Tidecaller": {
+   "info": {
+    "name": "Tidecaller",
+    "tier": "Uncommon",
+    "element": "Water",
+    "blurb": "Sea-bleached driftwood with a shell pommel; a silver wave holds a droplet of the tide."
+   },
+   "fx": {
+    "light": {
+     "color": "#2FD6C8",
+     "brightness": 0.5,
+     "range": 4,
+     "at": "Tip",
+     "flicker": 0.0
+    },
+    "emitters": [
+     {
+      "preset": "Drip",
+      "at": "Tip",
+      "color": "#8FEDE6",
+      "color2": "#2FD6C8",
+      "rate": 2
+     },
+     {
+      "preset": "Mist",
+      "at": "FX_Drop",
+      "color": "#3FD0C9",
+      "rate": 2,
+      "size": 0.6
+     }
+    ],
+    "pulse": [
+     {
+      "material": "GlowAqua",
+      "speed": 0.8,
+      "min": 0.0,
+      "max": 0.3
+     }
+    ]
+   },
+   "report": {
+    "id": "W09_Tidecaller",
+    "name": "Tidecaller",
+    "tier": "Uncommon",
+    "length": 2.191,
+    "butt_z": -0.663,
+    "tip_end_z": 1.528,
+    "grip_radius": 0.098,
+    "max_radius": 0.133,
+    "tris": 4340,
+    "meshparts": [
+     "W09_Tidecaller_GlassAqua",
+     "W09_Tidecaller_GlowAqua",
+     "W09_Tidecaller_LeatherBlue",
+     "W09_Tidecaller_Shell",
+     "W09_Tidecaller_Silver",
+     "W09_Tidecaller_WoodDrift"
+    ],
+    "problems": []
+   },
+   "parts": [
+    {
+     "name": "W09_Tidecaller_Shell",
+     "material": "Shell",
+     "roblox_material": "Marble",
+     "color": "#E8DCCB",
+     "transparency": 0.0,
+     "center": [
+      -0.0047,
+      0.0045,
+      0.5554
+     ],
+     "size": [
+      0.1482,
+      0.1375,
+      0.2152
+     ],
+     "tris": 1264
+    },
+    {
+     "name": "W09_Tidecaller_Silver",
+     "material": "Silver.001",
+     "roblox_material": "Metal",
+     "color": "#C9CED6",
+     "transparency": 0.0,
+     "center": [
+      0.0095,
+      -0.0048,
+      -0.4677
+     ],
+     "size": [
+      0.215,
+      0.2056,
+      1.9554
+     ],
+     "tris": 1760
+    },
+    {
+     "name": "W09_Tidecaller_WoodDrift",
+     "material": "WoodDrift",
+     "roblox_material": "Wood",
+     "color": "#9A9288",
+     "transparency": 0.0,
+     "center": [
+      0.0001,
+      0.0003,
+      -0.415
+     ],
+     "size": [
+      0.1703,
+      0.1644,
+      1.77
+     ],
+     "tris": 804
+    },
+    {
+     "name": "W09_Tidecaller_LeatherBlue",
+     "material": "LeatherBlue",
+     "roblox_material": "Leather",
+     "color": "#22324A",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      -0.0,
+      0.05
+     ],
+     "size": [
+      0.184,
+      0.184,
+      0.56
+     ],
+     "tris": 188
+    },
+    {
+     "name": "W09_Tidecaller_GlassAqua",
+     "material": "GlassAqua",
+     "roblox_material": "Glass",
+     "color": "#3FD0C9",
+     "transparency": 0.35,
+     "center": [
+      0.012,
+      0.0099,
+      -1.4215
+     ],
+     "size": [
+      0.13,
+      0.13,
+      0.213
+     ],
+     "tris": 224
+    },
+    {
+     "name": "W09_Tidecaller_GlowAqua",
+     "material": "GlowAqua",
+     "roblox_material": "Neon",
+     "color": "#2FD6C8",
+     "transparency": 0.0,
+     "center": [
+      0.012,
+      0.0099,
+      -1.38
+     ],
+     "size": [
+      0.0571,
+      0.06,
+      0.06
+     ],
+     "tris": 100
+    }
+   ],
+   "markers": [
+    {
+     "name": "FX_Drop",
+     "kind": "fx",
+     "pos": [
+      0.012,
+      0.0099,
+      -1.39
+     ]
+    },
+    {
+     "name": "Tip",
+     "kind": "tip",
+     "pos": [
+      0.012,
+      0.0099,
+      -1.53
+     ]
+    }
+   ]
+  },
+  "W10_Stormspire": {
+   "info": {
+    "name": "Stormspire",
+    "tier": "Rare",
+    "element": "Lightning",
+    "blurb": "Dark iron bound with silver runes; three twisted prongs cage a storm crystal that crackles between them."
+   },
+   "fx": {
+    "light": {
+     "color": "#9FD4FF",
+     "brightness": 0.8,
+     "range": 5,
+     "at": "FX_Core",
+     "flicker": 0.25
+    },
+    "emitters": [
+     {
+      "preset": "Flare",
+      "at": "FX_Core",
+      "color": "#BFE3FF",
+      "rate": 1,
+      "size": 0.8
+     },
+     {
+      "preset": "Sparkle",
+      "at": "Tip",
+      "color": "#DDF0FF",
+      "color2": "#9FD4FF",
+      "rate": 5
+     },
+     {
+      "preset": "Orbit",
+      "at": "FX_Core",
+      "color": "#9FD4FF",
+      "rate": 3,
+      "radius": 0.14,
+      "count": 3
+     }
+    ],
+    "beams": [
+     {
+      "preset": "Arc",
+      "a": "FX_A",
+      "b": "FX_B",
+      "color": "#9FD4FF"
+     },
+     {
+      "preset": "Arc",
+      "a": "FX_B",
+      "b": "FX_C",
+      "color": "#9FD4FF"
+     },
+     {
+      "preset": "Arc",
+      "a": "FX_C",
+      "b": "FX_A",
+      "color": "#9FD4FF"
+     }
+    ],
+    "trail": {
+     "color": "#8FC8FF",
+     "from": "Tip",
+     "to": "FX_TrailBase"
+    },
+    "pulse": [
+     {
+      "material": "GlowStorm",
+      "speed": 2.0,
+      "min": 0.0,
+      "max": 0.4
+     }
+    ]
+   },
+   "report": {
+    "id": "W10_Stormspire",
+    "name": "Stormspire",
+    "tier": "Rare",
+    "length": 2.325,
+    "butt_z": -0.635,
+    "tip_end_z": 1.69,
+    "grip_radius": 0.096,
+    "max_radius": 0.126,
+    "tris": 4332,
+    "meshparts": [
+     "W10_Stormspire_GlassStorm",
+     "W10_Stormspire_GlowStorm",
+     "W10_Stormspire_Iron",
+     "W10_Stormspire_IronDark",
+     "W10_Stormspire_LeatherBlue",
+     "W10_Stormspire_Silver"
+    ],
+    "problems": []
+   },
+   "parts": [
+    {
+     "name": "W10_Stormspire_IronDark",
+     "material": "IronDark.003",
+     "roblox_material": "Metal",
+     "color": "#1F2023",
+     "transparency": 0.0,
+     "center": [
+      -0.0001,
+      0.0082,
+      -0.5315
+     ],
+     "size": [
+      0.223,
+      0.2363,
+      2.303
+     ],
+     "tris": 1074
+    },
+    {
+     "name": "W10_Stormspire_GlassStorm",
+     "material": "GlassStorm",
+     "roblox_material": "Glass",
+     "color": "#A9D8F5",
+     "transparency": 0.4,
+     "center": [
+      0.0,
+      0.0,
+      -0.5309
+     ],
+     "size": [
+      0.1,
+      0.0866,
+      2.3182
+     ],
+     "tris": 54
+    },
+    {
+     "name": "W10_Stormspire_GlowStorm",
+     "material": "GlowStorm",
+     "roblox_material": "Neon",
+     "color": "#9FD4FF",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -0.5025
+     ],
+     "size": [
+      0.1117,
+      0.1037,
+      2.275
+     ],
+     "tris": 396
+    },
+    {
+     "name": "W10_Stormspire_Silver",
+     "material": "Silver.002",
+     "roblox_material": "Metal",
+     "color": "#C9CED6",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      -0.0,
+      -0.5536
+     ],
+     "size": [
+      0.206,
+      0.2082,
+      2.2572
+     ],
+     "tris": 2304
+    },
+    {
+     "name": "W10_Stormspire_LeatherBlue",
+     "material": "LeatherBlue.001",
+     "roblox_material": "Leather",
+     "color": "#22324A",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      -0.0,
+      0.065
+     ],
+     "size": [
+      0.184,
+      0.184,
+      0.85
+     ],
+     "tris": 220
+    },
+    {
+     "name": "W10_Stormspire_Iron",
+     "material": "Iron.002",
+     "roblox_material": "Metal",
+     "color": "#3C3E42",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -0.885
+     ],
+     "size": [
+      0.1035,
+      0.1035,
+      0.97
+     ],
+     "tris": 284
+    }
+   ],
+   "markers": [
+    {
+     "name": "FX_TrailBase",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -1.38
+     ]
+    },
+    {
+     "name": "FX_A",
+     "kind": "fx",
+     "pos": [
+      -0.0,
+      0.1128,
+      -1.5128
+     ]
+    },
+    {
+     "name": "FX_B",
+     "kind": "fx",
+     "pos": [
+      0.0977,
+      -0.0564,
+      -1.5128
+     ]
+    },
+    {
+     "name": "FX_C",
+     "kind": "fx",
+     "pos": [
+      -0.0977,
+      -0.0564,
+      -1.5128
+     ]
+    },
+    {
+     "name": "FX_Core",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -1.53
+     ]
+    },
+    {
+     "name": "Tip",
+     "kind": "tip",
+     "pos": [
+      0.0,
+      0.0,
+      -1.69
+     ]
+    }
+   ]
+  },
+  "W11_Galeheart": {
+   "info": {
+    "name": "Galeheart",
+    "tier": "Rare",
+    "element": "Wind",
+    "blurb": "Pale wood and silver; four swept vanes hold a white wind orb, a silver ring drifts around them."
+   },
+   "fx": {
+    "light": {
+     "color": "#DDF2FF",
+     "brightness": 0.8,
+     "range": 5,
+     "at": "Tip",
+     "flicker": 0.0
+    },
+    "emitters": [
+     {
+      "preset": "Orbit",
+      "at": "FX_Orb",
+      "color": "#E8F4FF",
+      "rate": 3,
+      "radius": 0.3,
+      "count": 3
+     },
+     {
+      "preset": "Motes",
+      "at": "Tip",
+      "color": "#CFEFFF",
+      "color2": "#8FD0FF",
+      "rate": 4
+     },
+     {
+      "preset": "Sparkle",
+      "at": "FX_Ring",
+      "color": "#F2FAFF",
+      "rate": 3
+     }
+    ],
+    "trail": {
+     "color": "#CFEFFF",
+     "from": "Tip",
+     "to": "FX_TrailBase"
+    },
+    "pulse": [
+     {
+      "material": "GlowWhite",
+      "speed": 1.4,
+      "min": 0.0,
+      "max": 0.35
+     }
+    ]
+   },
+   "report": {
+    "id": "W11_Galeheart",
+    "name": "Galeheart",
+    "tier": "Rare",
+    "length": 2.243,
+    "butt_z": -0.603,
+    "tip_end_z": 1.64,
+    "grip_radius": 0.088,
+    "max_radius": 0.325,
+    "tris": 6220,
+    "meshparts": [
+     "W11_Galeheart_GlassClear",
+     "W11_Galeheart_GlowFrost",
+     "W11_Galeheart_GlowWhite",
+     "W11_Galeheart_MagicShell",
+     "W11_Galeheart_SilverSatin",
+     "W11_Galeheart_Steel",
+     "W11_Galeheart_WoodPale",
+     "W11_Galeheart_Ring_GlowWhite",
+     "W11_Galeheart_Ring_SilverSatin"
+    ],
+    "problems": []
+   },
+   "parts": [
+    {
+     "name": "W11_Galeheart_SilverSatin",
+     "material": "SilverSatin",
+     "roblox_material": "Metal",
+     "color": "#CDD3DB",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -0.5275
+     ],
+     "size": [
+      0.55,
+      0.55,
+      2.225
+     ],
+     "tris": 2974
+    },
+    {
+     "name": "W11_Galeheart_GlassClear",
+     "material": "GlassClear.001",
+     "roblox_material": "Glass",
+     "color": "#DDEFF7",
+     "transparency": 0.55,
+     "center": [
+      0.0,
+      -0.0,
+      0.5858
+     ],
+     "size": [
+      0.084,
+      0.084,
+      0.0336
+     ],
+     "tris": 30
+    },
+    {
+     "name": "W11_Galeheart_Steel",
+     "material": "Steel.001",
+     "roblox_material": "Metal",
+     "color": "#9AA2AC",
+     "transparency": 0.0,
+     "center": [
+      -0.0007,
+      0.0002,
+      0.0401
+     ],
+     "size": [
+      0.1715,
+      0.1707,
+      0.7681
+     ],
+     "tris": 772
+    },
+    {
+     "name": "W11_Galeheart_WoodPale",
+     "material": "WoodPale.001",
+     "roblox_material": "Wood",
+     "color": "#E6DDCB",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -0.91
+     ],
+     "size": [
+      0.1113,
+      0.1113,
+      0.94
+     ],
+     "tris": 796
+    },
+    {
+     "name": "W11_Galeheart_MagicShell",
+     "material": "MagicShell",
+     "roblox_material": "ForceField",
+     "color": "#8FD8FF",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.52
+     ],
+     "size": [
+      0.148,
+      0.148,
+      0.148
+     ],
+     "tris": 440
+    },
+    {
+     "name": "W11_Galeheart_GlowWhite",
+     "material": "GlowWhite.001",
+     "roblox_material": "Neon",
+     "color": "#E8F4FF",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.52
+     ],
+     "size": [
+      0.0761,
+      0.08,
+      0.08
+     ],
+     "tris": 80
+    },
+    {
+     "name": "W11_Galeheart_GlowFrost",
+     "material": "GlowFrost.001",
+     "roblox_material": "Neon",
+     "color": "#A8E6FF",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.3754
+     ],
+     "size": [
+      0.4774,
+      0.4774,
+      0.2773
+     ],
+     "tris": 424
+    },
+    {
+     "name": "W11_Galeheart_Ring_SilverSatin",
+     "material": "SilverSatin",
+     "roblox_material": "Metal",
+     "color": "#CDD3DB",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.33
+     ],
+     "size": [
+      0.644,
+      0.6394,
+      0.0963
+     ],
+     "tris": 384,
+     "group": "Ring",
+     "spin": 45.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.33
+     ],
+     "bob": 0.02,
+     "bob_speed": 0.8
+    },
+    {
+     "name": "W11_Galeheart_Ring_GlowWhite",
+     "material": "GlowWhite.001",
+     "roblox_material": "Neon",
+     "color": "#E8F4FF",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.33
+     ],
+     "size": [
+      0.4684,
+      0.4684,
+      0.0825
+     ],
+     "tris": 320,
+     "group": "Ring",
+     "spin": 45.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.33
+     ],
+     "bob": 0.02,
+     "bob_speed": 0.8
+    }
+   ],
+   "markers": [
+    {
+     "name": "FX_Ring",
+     "kind": "fx",
+     "pos": [
+      -0.31,
+      0.0,
+      -1.33
+     ],
+     "props": {
+      "group": "Ring"
+     }
+    },
+    {
+     "name": "FX_Orb",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -1.52
+     ]
+    },
+    {
+     "name": "FX_TrailBase",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -1.2
+     ]
+    },
+    {
+     "name": "Tip",
+     "kind": "tip",
+     "pos": [
+      0.0,
+      0.0,
+      -1.645
+     ]
+    }
+   ]
+  },
+  "W12_GeodeScepter": {
+   "info": {
+    "name": "Geode Scepter",
+    "tier": "Rare",
+    "element": "Earth",
+    "blurb": "Slate and bronze; a split geode opens around a glowing amber crystal spire."
+   },
+   "fx": {
+    "light": {
+     "color": "#FFB347",
+     "brightness": 0.8,
+     "range": 5,
+     "at": "FX_Core",
+     "flicker": 0.05
+    },
+    "emitters": [
+     {
+      "preset": "Motes",
+      "at": "FX_Core",
+      "color": "#E8C08A",
+      "color2": "#8A7A66",
+      "rate": 4
+     },
+     {
+      "preset": "Sparkle",
+      "at": "Tip",
+      "color": "#FFD08A",
+      "rate": 3
+     },
+     {
+      "preset": "Flare",
+      "at": "FX_Core",
+      "color": "#FFB347",
+      "rate": 1,
+      "size": 0.8
+     }
+    ],
+    "trail": {
+     "color": "#FFB347",
+     "from": "Tip",
+     "to": "FX_TrailBase"
+    },
+    "pulse": [
+     {
+      "material": "GlowAmber",
+      "speed": 0.9,
+      "min": 0.0,
+      "max": 0.3
+     }
+    ]
+   },
+   "report": {
+    "id": "W12_GeodeScepter",
+    "name": "Geode Scepter",
+    "tier": "Rare",
+    "length": 2.315,
+    "butt_z": -0.645,
+    "tip_end_z": 1.67,
+    "grip_radius": 0.085,
+    "max_radius": 0.213,
+    "tris": 6352,
+    "meshparts": [
+     "W12_GeodeScepter_AmberDeep",
+     "W12_GeodeScepter_Bronze",
+     "W12_GeodeScepter_GlassAmber",
+     "W12_GeodeScepter_GlowAmber",
+     "W12_GeodeScepter_Marble",
+     "W12_GeodeScepter_Slate",
+     "W12_GeodeScepter_SlateDark"
+    ],
+    "problems": []
+   },
+   "parts": [
+    {
+     "name": "W12_GeodeScepter_SlateDark",
+     "material": "SlateDark",
+     "roblox_material": "Slate",
+     "color": "#34373B",
+     "transparency": 0.0,
+     "center": [
+      -0.0018,
+      -0.0001,
+      0.1325
+     ],
+     "size": [
+      0.1816,
+      0.1995,
+      1.0249
+     ],
+     "tris": 472
+    },
+    {
+     "name": "W12_GeodeScepter_Bronze",
+     "material": "Bronze",
+     "roblox_material": "Metal",
+     "color": "#8E6A3C",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -0.457
+     ],
+     "size": [
+      0.2236,
+      0.4263,
+      2.0475
+     ],
+     "tris": 3152
+    },
+    {
+     "name": "W12_GeodeScepter_Slate",
+     "material": "Slate",
+     "roblox_material": "Slate",
+     "color": "#4D5156",
+     "transparency": 0.0,
+     "center": [
+      0.0011,
+      -0.0042,
+      -0.9795
+     ],
+     "size": [
+      0.2358,
+      0.4102,
+      1.039
+     ],
+     "tris": 832
+    },
+    {
+     "name": "W12_GeodeScepter_Marble",
+     "material": "Marble",
+     "roblox_material": "Marble",
+     "color": "#E9E6DF",
+     "transparency": 0.0,
+     "center": [
+      -0.0,
+      0.0,
+      -1.3802
+     ],
+     "size": [
+      0.2415,
+      0.2997,
+      0.2357
+     ],
+     "tris": 560
+    },
+    {
+     "name": "W12_GeodeScepter_AmberDeep",
+     "material": "AmberDeep",
+     "roblox_material": "Glass",
+     "color": "#6E4318",
+     "transparency": 0.0,
+     "center": [
+      -0.0,
+      0.0,
+      -1.3797
+     ],
+     "size": [
+      0.203,
+      0.2746,
+      0.2041
+     ],
+     "tris": 184
+    },
+    {
+     "name": "W12_GeodeScepter_GlowAmber",
+     "material": "GlowAmber.001",
+     "roblox_material": "Neon",
+     "color": "#FFB347",
+     "transparency": 0.0,
+     "center": [
+      0.0101,
+      -0.0044,
+      -1.45
+     ],
+     "size": [
+      0.1224,
+      0.2106,
+      0.3
+     ],
+     "tris": 184
+    },
+    {
+     "name": "W12_GeodeScepter_GlassAmber",
+     "material": "GlassAmber.001",
+     "roblox_material": "Glass",
+     "color": "#E8A23A",
+     "transparency": 0.3,
+     "center": [
+      -0.0004,
+      -0.0021,
+      -1.47
+     ],
+     "size": [
+      0.1948,
+      0.2388,
+      0.4
+     ],
+     "tris": 968
+    }
+   ],
+   "markers": [
+    {
+     "name": "FX_Core",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -1.45
+     ]
+    },
+    {
+     "name": "FX_TrailBase",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -1.25
+     ]
+    },
+    {
+     "name": "Tip",
+     "kind": "tip",
+     "pos": [
+      0.0,
+      0.0,
+      -1.68
+     ]
+    }
+   ]
+  },
+  "W13_Moonsilver": {
+   "info": {
+    "name": "Moonsilver",
+    "tier": "Rare",
+    "element": "Light",
+    "blurb": "White wood and silver; a crescent moon cradles a floating pearl."
+   },
+   "fx": {
+    "light": {
+     "color": "#DCEBFF",
+     "brightness": 0.9,
+     "range": 5,
+     "at": "FX_Orb",
+     "flicker": 0.0
+    },
+    "emitters": [
+     {
+      "preset": "Flare",
+      "at": "FX_Orb",
+      "color": "#E8F0FF",
+      "rate": 1,
+      "size": 0.9
+     },
+     {
+      "preset": "Motes",
+      "at": "FX_Orb",
+      "color": "#EAF2FF",
+      "color2": "#A8C8FF",
+      "rate": 3
+     },
+     {
+      "preset": "Sparkle",
+      "at": "FX_HornL",
+      "color": "#F4F8FF",
+      "rate": 2
+     }
+    ],
+    "trail": {
+     "color": "#D8E6FF",
+     "from": "Tip",
+     "to": "FX_TrailBase"
+    },
+    "pulse": [
+     {
+      "material": "GlowFrost",
+      "speed": 0.8,
+      "min": 0.0,
+      "max": 0.3
+     }
+    ]
+   },
+   "report": {
+    "id": "W13_Moonsilver",
+    "name": "Moonsilver",
+    "tier": "Rare",
+    "length": 2.175,
+    "butt_z": -0.572,
+    "tip_end_z": 1.602,
+    "grip_radius": 0.089,
+    "max_radius": 0.191,
+    "tris": 6246,
+    "meshparts": [
+     "W13_Moonsilver_GlassBlue",
+     "W13_Moonsilver_GlassClear",
+     "W13_Moonsilver_GlowFrost",
+     "W13_Moonsilver_SilverSatin",
+     "W13_Moonsilver_WoodPale",
+     "W13_Moonsilver_Orb_GlowFrost",
+     "W13_Moonsilver_Orb_MagicShell",
+     "W13_Moonsilver_Orb_Pearl"
+    ],
+    "problems": []
+   },
+   "parts": [
+    {
+     "name": "W13_Moonsilver_SilverSatin",
+     "material": "SilverSatin.001",
+     "roblox_material": "Metal",
+     "color": "#CDD3DB",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -0.5148
+     ],
+     "size": [
+      0.184,
+      0.3792,
+      2.1745
+     ],
+     "tris": 3962
+    },
+    {
+     "name": "W13_Moonsilver_GlassClear",
+     "material": "GlassClear.002",
+     "roblox_material": "Glass",
+     "color": "#DDEFF7",
+     "transparency": 0.55,
+     "center": [
+      0.0,
+      -0.0,
+      0.5138
+     ],
+     "size": [
+      0.1331,
+      0.14,
+      0.0735
+     ],
+     "tris": 38
+    },
+    {
+     "name": "W13_Moonsilver_GlowFrost",
+     "material": "GlowFrost.002",
+     "roblox_material": "Neon",
+     "color": "#A8E6FF",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -0.4856
+     ],
+     "size": [
+      0.0609,
+      0.3528,
+      2.0908
+     ],
+     "tris": 450
+    },
+    {
+     "name": "W13_Moonsilver_WoodPale",
+     "material": "WoodPale.002",
+     "roblox_material": "Wood",
+     "color": "#E6DDCB",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      -0.0,
+      -0.3975
+     ],
+     "size": [
+      0.1466,
+      0.156,
+      1.685
+     ],
+     "tris": 756
+    },
+    {
+     "name": "W13_Moonsilver_GlassBlue",
+     "material": "GlassBlue.001",
+     "roblox_material": "Glass",
+     "color": "#5FB8E8",
+     "transparency": 0.35,
+     "center": [
+      0.0,
+      0.0,
+      -1.348
+     ],
+     "size": [
+      0.0944,
+      0.048,
+      0.048
+     ],
+     "tris": 336
+    },
+    {
+     "name": "W13_Moonsilver_Orb_Pearl",
+     "material": "Pearl",
+     "roblox_material": "SmoothPlastic",
+     "color": "#EFEDE6",
+     "transparency": 0.0,
+     "center": [
+      -0.0,
+      0.0,
+      -1.52
+     ],
+     "size": [
+      0.104,
+      0.104,
+      0.104
+     ],
+     "tris": 288,
+     "group": "Orb",
+     "spin": 30.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.52
+     ],
+     "bob": 0.025,
+     "bob_speed": 0.7
+    },
+    {
+     "name": "W13_Moonsilver_Orb_MagicShell",
+     "material": "MagicShell.001",
+     "roblox_material": "ForceField",
+     "color": "#8FD8FF",
+     "transparency": 0.0,
+     "center": [
+      -0.0,
+      0.0,
+      -1.52
+     ],
+     "size": [
+      0.1229,
+      0.1261,
+      0.128
+     ],
+     "tris": 224,
+     "group": "Orb",
+     "spin": 30.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.52
+     ],
+     "bob": 0.025,
+     "bob_speed": 0.7
+    },
+    {
+     "name": "W13_Moonsilver_Orb_GlowFrost",
+     "material": "GlowFrost.002",
+     "roblox_material": "Neon",
+     "color": "#A8E6FF",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.52
+     ],
+     "size": [
+      0.113,
+      0.1041,
+      0.0477
+     ],
+     "tris": 192,
+     "group": "Orb",
+     "spin": 30.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.52
+     ],
+     "bob": 0.025,
+     "bob_speed": 0.7
+    }
+   ],
+   "markers": [
+    {
+     "name": "FX_Orb",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -1.52
+     ],
+     "props": {
+      "group": "Orb"
+     }
+    },
+    {
+     "name": "FX_HornL",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.1615,
+      -1.5901
+     ]
+    },
+    {
+     "name": "FX_TrailBase",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -1.3
+     ]
+    },
+    {
+     "name": "Tip",
+     "kind": "tip",
+     "pos": [
+      0.0,
+      0.0,
+      -1.58
+     ]
+    }
+   ]
+  },
+  "W14_Voidthorn": {
+   "info": {
+    "name": "Voidthorn",
+    "tier": "Epic",
+    "element": "Shadow",
+    "blurb": "Thorned obsidian; a violet core burns in dark glass while five shards circle it."
+   },
+   "fx": {
+    "light": {
+     "color": "#8E5BFF",
+     "brightness": 1.0,
+     "range": 6,
+     "at": "FX_Core",
+     "flicker": 0.08
+    },
+    "emitters": [
+     {
+      "preset": "Void",
+      "at": "FX_Core",
+      "color": "#2A1A44",
+      "color2": "#8E5BFF",
+      "rate": 8
+     },
+     {
+      "preset": "Smoke",
+      "at": "Tip",
+      "color": "#1A1424",
+      "rate": 3
+     },
+     {
+      "preset": "Sparkle",
+      "at": "FX_Shard",
+      "color": "#B79BFF",
+      "rate": 3
+     },
+     {
+      "preset": "Motes",
+      "at": "FX_Core",
+      "color": "#9C7BFF",
+      "color2": "#3A2466",
+      "rate": 3
+     }
+    ],
+    "trail": {
+     "color": "#7A4BE0",
+     "from": "Tip",
+     "to": "FX_TrailBase"
+    },
+    "pulse": [
+     {
+      "material": "GlowViolet",
+      "speed": 1.1,
+      "min": 0.0,
+      "max": 0.4
+     }
+    ]
+   },
+   "report": {
+    "id": "W14_Voidthorn",
+    "name": "Voidthorn",
+    "tier": "Epic",
+    "length": 2.37,
+    "butt_z": -0.62,
+    "tip_end_z": 1.75,
+    "grip_radius": 0.087,
+    "max_radius": 0.248,
+    "tris": 5122,
+    "meshparts": [
+     "W14_Voidthorn_BlackGold",
+     "W14_Voidthorn_GlassVoid",
+     "W14_Voidthorn_GlowViolet",
+     "W14_Voidthorn_LeatherDark",
+     "W14_Voidthorn_Obsidian",
+     "W14_Voidthorn_Halo_BlackGold",
+     "W14_Voidthorn_Shards_GlowViolet",
+     "W14_Voidthorn_Shards_MagicShellViolet",
+     "W14_Voidthorn_Shards_Obsidian"
+    ],
+    "problems": []
+   },
+   "parts": [
+    {
+     "name": "W14_Voidthorn_BlackGold",
+     "material": "BlackGold",
+     "roblox_material": "Metal",
+     "color": "#2B2622",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      -0.0125,
+      -0.5621
+     ],
+     "size": [
+      0.2088,
+      0.2059,
+      2.2781
+     ],
+     "tris": 1906
+    },
+    {
+     "name": "W14_Voidthorn_Obsidian",
+     "material": "Obsidian",
+     "roblox_material": "Glass",
+     "color": "#141218",
+     "transparency": 0.0,
+     "center": [
+      -0.0091,
+      0.001,
+      -0.36
+     ],
+     "size": [
+      0.2074,
+      0.2,
+      1.96
+     ],
+     "tris": 760
+    },
+    {
+     "name": "W14_Voidthorn_LeatherDark",
+     "material": "LeatherDark.001",
+     "roblox_material": "Leather",
+     "color": "#2A201C",
+     "transparency": 0.0,
+     "center": [
+      -0.0007,
+      0.0008,
+      0.03
+     ],
+     "size": [
+      0.1572,
+      0.1566,
+      0.82
+     ],
+     "tris": 1104
+    },
+    {
+     "name": "W14_Voidthorn_GlowViolet",
+     "material": "GlowViolet",
+     "roblox_material": "Neon",
+     "color": "#8E5BFF",
+     "transparency": 0.0,
+     "center": [
+      0.0024,
+      -0.0022,
+      -1.0937
+     ],
+     "size": [
+      0.1133,
+      0.1096,
+      1.1526
+     ],
+     "tris": 432
+    },
+    {
+     "name": "W14_Voidthorn_GlassVoid",
+     "material": "GlassVoid",
+     "roblox_material": "Glass",
+     "color": "#4B3B78",
+     "transparency": 0.35,
+     "center": [
+      0.0,
+      0.0,
+      -1.57
+     ],
+     "size": [
+      0.12,
+      0.1039,
+      0.36
+     ],
+     "tris": 24
+    },
+    {
+     "name": "W14_Voidthorn_Shards_Obsidian",
+     "material": "Obsidian",
+     "roblox_material": "Glass",
+     "color": "#141218",
+     "transparency": 0.0,
+     "center": [
+      -0.0104,
+      0.009,
+      -1.4951
+     ],
+     "size": [
+      0.4675,
+      0.4669,
+      0.2102
+     ],
+     "tris": 100,
+     "group": "Shards",
+     "spin": 55.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.5
+     ],
+     "bob": 0.02,
+     "bob_speed": 0.9
+    },
+    {
+     "name": "W14_Voidthorn_Shards_GlowViolet",
+     "material": "GlowViolet",
+     "roblox_material": "Neon",
+     "color": "#8E5BFF",
+     "transparency": 0.0,
+     "center": [
+      -0.0191,
+      0.0,
+      -1.48
+     ],
+     "size": [
+      0.3815,
+      0.3991,
+      0.022
+     ],
+     "tris": 100,
+     "group": "Shards",
+     "spin": 55.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.5
+     ],
+     "bob": 0.02,
+     "bob_speed": 0.9
+    },
+    {
+     "name": "W14_Voidthorn_Shards_MagicShellViolet",
+     "material": "MagicShellViolet",
+     "roblox_material": "ForceField",
+     "color": "#9C7BFF",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.455
+     ],
+     "size": [
+      0.4056,
+      0.4056,
+      0.0056
+     ],
+     "tris": 320,
+     "group": "Shards",
+     "spin": 55.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.5
+     ],
+     "bob": 0.02,
+     "bob_speed": 0.9
+    },
+    {
+     "name": "W14_Voidthorn_Halo_BlackGold",
+     "material": "BlackGold",
+     "roblox_material": "Metal",
+     "color": "#2B2622",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      -0.0025,
+      -1.6359
+     ],
+     "size": [
+      0.2633,
+      0.2147,
+      0.0852
+     ],
+     "tris": 376,
+     "group": "Halo",
+     "spin": -80.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.63
+     ],
+     "bob": 0.0,
+     "bob_speed": 1.0
+    }
+   ],
+   "markers": [
+    {
+     "name": "FX_Shard",
+     "kind": "fx",
+     "pos": [
+      -0.2,
+      0.0,
+      -1.5
+     ],
+     "props": {
+      "group": "Shards"
+     }
+    },
+    {
+     "name": "FX_Core",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -1.52
+     ]
+    },
+    {
+     "name": "FX_TrailBase",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -1.3
+     ]
+    },
+    {
+     "name": "Tip",
+     "kind": "tip",
+     "pos": [
+      0.0,
+      0.0,
+      -1.76
+     ]
+    }
+   ]
+  },
+  "W15_PrismLance": {
+   "info": {
+    "name": "Prism Lance",
+    "tier": "Epic",
+    "element": "Light",
+    "blurb": "Crystal segments bound in gold; a long prism point with a spinning ring of coloured gems."
+   },
+   "fx": {
+    "light": {
+     "color": "#FFF2D0",
+     "brightness": 1.0,
+     "range": 6,
+     "at": "Tip",
+     "flicker": 0.0
+    },
+    "emitters": [
+     {
+      "preset": "Sparkle",
+      "at": "Tip",
+      "color": "#FFFFFF",
+      "color2": "#9FD4FF",
+      "rate": 5
+     },
+     {
+      "preset": "Flare",
+      "at": "Tip",
+      "color": "#FFF2D0",
+      "rate": 1,
+      "size": 0.8
+     },
+     {
+      "preset": "Orbit",
+      "at": "FX_Ring",
+      "color": "#BFE6FF",
+      "rate": 3,
+      "radius": 0.2,
+      "count": 3
+     },
+     {
+      "preset": "Motes",
+      "at": "FX_Ring",
+      "color": "#FFE7A8",
+      "color2": "#8FD0FF",
+      "rate": 3
+     }
+    ],
+    "trail": {
+     "color": "#FFF2D0",
+     "from": "Tip",
+     "to": "FX_TrailBase"
+    },
+    "pulse": [
+     {
+      "material": "GlowWhite",
+      "speed": 1.6,
+      "min": 0.0,
+      "max": 0.35
+     }
+    ]
+   },
+   "report": {
+    "id": "W15_PrismLance",
+    "name": "Prism Lance",
+    "tier": "Epic",
+    "length": 2.4,
+    "butt_z": -0.62,
+    "tip_end_z": 1.78,
+    "grip_radius": 0.087,
+    "max_radius": 0.198,
+    "tris": 5956,
+    "meshparts": [
+     "W15_PrismLance_ClothWhite",
+     "W15_PrismLance_GlassClear",
+     "W15_PrismLance_GlowWhite",
+     "W15_PrismLance_Gold",
+     "W15_PrismLance_Glints_GlassClear",
+     "W15_PrismLance_Glints_GlowWhite",
+     "W15_PrismLance_Ring_GlassAmber",
+     "W15_PrismLance_Ring_GlassAqua",
+     "W15_PrismLance_Ring_GlassBlue",
+     "W15_PrismLance_Ring_GlassGold",
+     "W15_PrismLance_Ring_GlassGreen",
+     "W15_PrismLance_Ring_GlassViolet",
+     "W15_PrismLance_Ring_Gold"
+    ],
+    "problems": []
+   },
+   "parts": [
+    {
+     "name": "W15_PrismLance_Gold",
+     "material": "Gold",
+     "roblox_material": "Metal",
+     "color": "#D4AA4F",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -0.5353
+     ],
+     "size": [
+      0.174,
+      0.174,
+      2.0705
+     ],
+     "tris": 3148
+    },
+    {
+     "name": "W15_PrismLance_GlassClear",
+     "material": "GlassClear.003",
+     "roblox_material": "Glass",
+     "color": "#DDEFF7",
+     "transparency": 0.55,
+     "center": [
+      0.0,
+      0.0,
+      -0.58
+     ],
+     "size": [
+      0.1206,
+      0.1045,
+      2.4
+     ],
+     "tris": 180
+    },
+    {
+     "name": "W15_PrismLance_GlowWhite",
+     "material": "GlowWhite.002",
+     "roblox_material": "Neon",
+     "color": "#E8F4FF",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -0.587
+     ],
+     "size": [
+      0.032,
+      0.0277,
+      2.266
+     ],
+     "tris": 64
+    },
+    {
+     "name": "W15_PrismLance_ClothWhite",
+     "material": "ClothWhite.001",
+     "roblox_material": "Fabric",
+     "color": "#E7E2D6",
+     "transparency": 0.0,
+     "center": [
+      -0.0007,
+      0.0005,
+      0.03
+     ],
+     "size": [
+      0.1552,
+      0.1552,
+      0.82
+     ],
+     "tris": 992
+    },
+    {
+     "name": "W15_PrismLance_Ring_Gold",
+     "material": "Gold",
+     "roblox_material": "Metal",
+     "color": "#D4AA4F",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.48
+     ],
+     "size": [
+      0.368,
+      0.363,
+      0.052
+     ],
+     "tris": 1332,
+     "group": "Ring",
+     "spin": 70.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.48
+     ],
+     "bob": 0.015,
+     "bob_speed": 1.0
+    },
+    {
+     "name": "W15_PrismLance_Ring_GlassBlue",
+     "material": "GlassBlue.002",
+     "roblox_material": "Glass",
+     "color": "#5FB8E8",
+     "transparency": 0.35,
+     "center": [
+      -0.1863,
+      0.0,
+      -1.48
+     ],
+     "size": [
+      0.0231,
+      0.0381,
+      0.044
+     ],
+     "tris": 22,
+     "group": "Ring",
+     "spin": 70.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.48
+     ],
+     "bob": 0.015,
+     "bob_speed": 1.0
+    },
+    {
+     "name": "W15_PrismLance_Ring_GlassGreen",
+     "material": "GlassGreen.001",
+     "roblox_material": "Glass",
+     "color": "#5ED38A",
+     "transparency": 0.35,
+     "center": [
+      -0.094,
+      0.1644,
+      -1.48
+     ],
+     "size": [
+      0.033,
+      0.0261,
+      0.044
+     ],
+     "tris": 22,
+     "group": "Ring",
+     "spin": 70.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.48
+     ],
+     "bob": 0.015,
+     "bob_speed": 1.0
+    },
+    {
+     "name": "W15_PrismLance_Ring_GlassAmber",
+     "material": "GlassAmber.002",
+     "roblox_material": "Glass",
+     "color": "#E8A23A",
+     "transparency": 0.3,
+     "center": [
+      0.094,
+      0.1644,
+      -1.48
+     ],
+     "size": [
+      0.033,
+      0.0261,
+      0.044
+     ],
+     "tris": 22,
+     "group": "Ring",
+     "spin": 70.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.48
+     ],
+     "bob": 0.015,
+     "bob_speed": 1.0
+    },
+    {
+     "name": "W15_PrismLance_Ring_GlassViolet",
+     "material": "GlassViolet",
+     "roblox_material": "Glass",
+     "color": "#8A5CE0",
+     "transparency": 0.3,
+     "center": [
+      0.1863,
+      0.0,
+      -1.48
+     ],
+     "size": [
+      0.0231,
+      0.0381,
+      0.044
+     ],
+     "tris": 22,
+     "group": "Ring",
+     "spin": 70.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.48
+     ],
+     "bob": 0.015,
+     "bob_speed": 1.0
+    },
+    {
+     "name": "W15_PrismLance_Ring_GlassAqua",
+     "material": "GlassAqua.001",
+     "roblox_material": "Glass",
+     "color": "#3FD0C9",
+     "transparency": 0.35,
+     "center": [
+      0.094,
+      -0.1644,
+      -1.48
+     ],
+     "size": [
+      0.033,
+      0.0261,
+      0.044
+     ],
+     "tris": 22,
+     "group": "Ring",
+     "spin": 70.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.48
+     ],
+     "bob": 0.015,
+     "bob_speed": 1.0
+    },
+    {
+     "name": "W15_PrismLance_Ring_GlassGold",
+     "material": "GlassGold",
+     "roblox_material": "Glass",
+     "color": "#F2C75A",
+     "transparency": 0.3,
+     "center": [
+      -0.094,
+      -0.1644,
+      -1.48
+     ],
+     "size": [
+      0.033,
+      0.0261,
+      0.044
+     ],
+     "tris": 22,
+     "group": "Ring",
+     "spin": 70.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.48
+     ],
+     "bob": 0.015,
+     "bob_speed": 1.0
+    },
+    {
+     "name": "W15_PrismLance_Glints_GlassClear",
+     "material": "GlassClear.003",
+     "roblox_material": "Glass",
+     "color": "#DDEFF7",
+     "transparency": 0.55,
+     "center": [
+      -0.0014,
+      -0.0286,
+      -1.6864
+     ],
+     "size": [
+      0.2293,
+      0.204,
+      0.1328
+     ],
+     "tris": 48,
+     "group": "Glints",
+     "spin": -110.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.65
+     ],
+     "bob": 0.02,
+     "bob_speed": 1.3
+    },
+    {
+     "name": "W15_PrismLance_Glints_GlowWhite",
+     "material": "GlowWhite.002",
+     "roblox_material": "Neon",
+     "color": "#E8F4FF",
+     "transparency": 0.0,
+     "center": [
+      -0.0014,
+      -0.0277,
+      -1.685
+     ],
+     "size": [
+      0.2098,
+      0.1849,
+      0.071
+     ],
+     "tris": 60,
+     "group": "Glints",
+     "spin": -110.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.65
+     ],
+     "bob": 0.02,
+     "bob_speed": 1.3
+    }
+   ],
+   "markers": [
+    {
+     "name": "FX_Ring",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -1.48
+     ],
+     "props": {
+      "group": "Ring"
+     }
+    },
+    {
+     "name": "FX_TrailBase",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -1.35
+     ]
+    },
+    {
+     "name": "Tip",
+     "kind": "tip",
+     "pos": [
+      0.0,
+      0.0,
+      -1.785
+     ]
+    }
+   ]
+  },
+  "W16_Riftcoil": {
+   "info": {
+    "name": "Riftcoil",
+    "tier": "Epic",
+    "element": "Arcane",
+    "blurb": "Steel and copper coil around a living thread of arcane light; a rune cube turns above the claws."
+   },
+   "fx": {
+    "light": {
+     "color": "#7FCBFF",
+     "brightness": 0.9,
+     "range": 6,
+     "at": "Tip",
+     "flicker": 0.05
+    },
+    "emitters": [
+     {
+      "preset": "Flare",
+      "at": "Tip",
+      "color": "#8FD4FF",
+      "rate": 2,
+      "size": 0.9
+     },
+     {
+      "preset": "Sparkle",
+      "at": "Tip",
+      "color": "#CFEFFF",
+      "rate": 5
+     },
+     {
+      "preset": "Orbit",
+      "at": "FX_CubeOrbit",
+      "color": "#6FC8FF",
+      "rate": 3,
+      "radius": 0.16,
+      "count": 3
+     },
+     {
+      "preset": "Motes",
+      "at": "FX_Core",
+      "color": "#6FC8FF",
+      "color2": "#B06A3E",
+      "rate": 2,
+      "size": 0.6
+     }
+    ],
+    "beams": [
+     {
+      "preset": "Arc",
+      "a": "FX_ClawA",
+      "b": "FX_ClawC",
+      "color": "#9FD4FF"
+     },
+     {
+      "preset": "Arc",
+      "a": "FX_CoreTop",
+      "b": "Tip",
+      "color": "#6FC8FF"
+     }
+    ],
+    "trail": {
+     "color": "#6FC8FF",
+     "from": "Tip",
+     "to": "FX_TrailBase"
+    },
+    "pulse": [
+     {
+      "material": "GlowArcane",
+      "speed": 1.6,
+      "min": 0.0,
+      "max": 0.4
+     }
+    ]
+   },
+   "report": {
+    "id": "W16_Riftcoil",
+    "name": "Riftcoil",
+    "tier": "Epic",
+    "length": 2.456,
+    "butt_z": -0.665,
+    "tip_end_z": 1.791,
+    "grip_radius": 0.103,
+    "max_radius": 0.203,
+    "tris": 8104,
+    "meshparts": [
+     "W16_Riftcoil_Copper",
+     "W16_Riftcoil_GlassBlue",
+     "W16_Riftcoil_GlowArcane",
+     "W16_Riftcoil_LeatherDark",
+     "W16_Riftcoil_MagicShell",
+     "W16_Riftcoil_Steel",
+     "W16_Riftcoil_SteelDark",
+     "W16_Riftcoil_Cube_Copper",
+     "W16_Riftcoil_Cube_GlassBlue",
+     "W16_Riftcoil_Cube_GlowArcane",
+     "W16_Riftcoil_Cube_Steel",
+     "W16_Riftcoil_Halo_Copper",
+     "W16_Riftcoil_Halo_GlowArcane",
+     "W16_Riftcoil_Halo_Steel"
+    ],
+    "problems": []
+   },
+   "parts": [
+    {
+     "name": "W16_Riftcoil_Steel",
+     "material": "Steel.002",
+     "roblox_material": "Metal",
+     "color": "#9AA2AC",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -0.5619
+     ],
+     "size": [
+      0.2798,
+      0.2798,
+      2.4197
+     ],
+     "tris": 2344
+    },
+    {
+     "name": "W16_Riftcoil_Copper",
+     "material": "Copper.001",
+     "roblox_material": "Metal",
+     "color": "#B06A3E",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -0.5589
+     ],
+     "size": [
+      0.2798,
+      0.2798,
+      2.4257
+     ],
+     "tris": 3172
+    },
+    {
+     "name": "W16_Riftcoil_GlassBlue",
+     "material": "GlassBlue.003",
+     "roblox_material": "Glass",
+     "color": "#5FB8E8",
+     "transparency": 0.35,
+     "center": [
+      0.0,
+      0.0,
+      0.0838
+     ],
+     "size": [
+      0.2447,
+      0.2447,
+      1.1616
+     ],
+     "tris": 270
+    },
+    {
+     "name": "W16_Riftcoil_GlowArcane",
+     "material": "GlowArcane.001",
+     "roblox_material": "Neon",
+     "color": "#6FC8FF",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -0.562
+     ],
+     "size": [
+      0.2397,
+      0.239,
+      2.446
+     ],
+     "tris": 420
+    },
+    {
+     "name": "W16_Riftcoil_LeatherDark",
+     "material": "LeatherDark.002",
+     "roblox_material": "Leather",
+     "color": "#2A201C",
+     "transparency": 0.0,
+     "center": [
+      -0.0023,
+      0.0002,
+      0.03
+     ],
+     "size": [
+      0.1876,
+      0.1897,
+      0.86
+     ],
+     "tris": 666
+    },
+    {
+     "name": "W16_Riftcoil_SteelDark",
+     "material": "SteelDark",
+     "roblox_material": "Metal",
+     "color": "#5A626C",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -0.52
+     ],
+     "size": [
+      0.208,
+      0.208,
+      0.0069
+     ],
+     "tris": 120
+    },
+    {
+     "name": "W16_Riftcoil_MagicShell",
+     "material": "MagicShell.002",
+     "roblox_material": "ForceField",
+     "color": "#8FD8FF",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.03
+     ],
+     "size": [
+      0.06,
+      0.06,
+      0.78
+     ],
+     "tris": 68
+    },
+    {
+     "name": "W16_Riftcoil_Cube_GlassBlue",
+     "material": "GlassBlue.003",
+     "roblox_material": "Glass",
+     "color": "#5FB8E8",
+     "transparency": 0.35,
+     "center": [
+      0.0,
+      0.0,
+      -1.68
+     ],
+     "size": [
+      0.1527,
+      0.1764,
+      0.1824
+     ],
+     "tris": 44,
+     "group": "Cube",
+     "spin": 60.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.68
+     ],
+     "bob": 0.02,
+     "bob_speed": 1.2
+    },
+    {
+     "name": "W16_Riftcoil_Cube_GlowArcane",
+     "material": "GlowArcane.001",
+     "roblox_material": "Neon",
+     "color": "#6FC8FF",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.68
+     ],
+     "size": [
+      0.0622,
+      0.0719,
+      0.0727
+     ],
+     "tris": 44,
+     "group": "Cube",
+     "spin": 60.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.68
+     ],
+     "bob": 0.02,
+     "bob_speed": 1.2
+    },
+    {
+     "name": "W16_Riftcoil_Cube_Steel",
+     "material": "Steel.002",
+     "roblox_material": "Metal",
+     "color": "#9AA2AC",
+     "transparency": 0.0,
+     "center": [
+      0.0006,
+      0.0,
+      -1.68
+     ],
+     "size": [
+      0.1749,
+      0.1999,
+      0.2102
+     ],
+     "tris": 192,
+     "group": "Cube",
+     "spin": 60.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.68
+     ],
+     "bob": 0.02,
+     "bob_speed": 1.2
+    },
+    {
+     "name": "W16_Riftcoil_Cube_Copper",
+     "material": "Copper.001",
+     "roblox_material": "Metal",
+     "color": "#B06A3E",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.68
+     ],
+     "size": [
+      0.1837,
+      0.2081,
+      0.2229
+     ],
+     "tris": 304,
+     "group": "Cube",
+     "spin": 60.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.68
+     ],
+     "bob": 0.02,
+     "bob_speed": 1.2
+    },
+    {
+     "name": "W16_Riftcoil_Halo_Steel",
+     "material": "Steel.002",
+     "roblox_material": "Metal",
+     "color": "#9AA2AC",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.68
+     ],
+     "size": [
+      0.391,
+      0.3719,
+      0.1279
+     ],
+     "tris": 256,
+     "group": "Halo",
+     "spin": -45.0,
+     "spin_axis": [
+      0.0,
+      -0.309,
+      -0.9511
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.68
+     ],
+     "bob": 0.0,
+     "bob_speed": 1.0
+    },
+    {
+     "name": "W16_Riftcoil_Halo_GlowArcane",
+     "material": "GlowArcane.001",
+     "roblox_material": "Neon",
+     "color": "#6FC8FF",
+     "transparency": 0.0,
+     "center": [
+      -0.0475,
+      0.0,
+      -1.68
+     ],
+     "size": [
+      0.31,
+      0.3395,
+      0.1283
+     ],
+     "tris": 60,
+     "group": "Halo",
+     "spin": -45.0,
+     "spin_axis": [
+      0.0,
+      -0.309,
+      -0.9511
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.68
+     ],
+     "bob": 0.0,
+     "bob_speed": 1.0
+    },
+    {
+     "name": "W16_Riftcoil_Halo_Copper",
+     "material": "Copper.001",
+     "roblox_material": "Metal",
+     "color": "#B06A3E",
+     "transparency": 0.0,
+     "center": [
+      -0.0397,
+      0.0,
+      -1.68
+     ],
+     "size": [
+      0.3058,
+      0.3363,
+      0.1416
+     ],
+     "tris": 144,
+     "group": "Halo",
+     "spin": -45.0,
+     "spin_axis": [
+      0.0,
+      -0.309,
+      -0.9511
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.68
+     ],
+     "bob": 0.0,
+     "bob_speed": 1.0
+    }
+   ],
+   "markers": [
+    {
+     "name": "FX_ClawA",
+     "kind": "fx",
+     "pos": [
+      -0.0764,
+      0.0764,
+      -1.775
+     ]
+    },
+    {
+     "name": "FX_ClawB",
+     "kind": "fx",
+     "pos": [
+      0.0764,
+      0.0764,
+      -1.775
+     ]
+    },
+    {
+     "name": "FX_ClawC",
+     "kind": "fx",
+     "pos": [
+      0.0764,
+      -0.0764,
+      -1.775
+     ]
+    },
+    {
+     "name": "FX_ClawD",
+     "kind": "fx",
+     "pos": [
+      -0.0764,
+      -0.0764,
+      -1.775
+     ]
+    },
+    {
+     "name": "FX_CubeOrbit",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -1.68
+     ]
+    },
+    {
+     "name": "FX_Core",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -1.0
+     ]
+    },
+    {
+     "name": "FX_CoreTop",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -1.49
+     ]
+    },
+    {
+     "name": "FX_TrailBase",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -1.42
+     ]
+    },
+    {
+     "name": "Tip",
+     "kind": "tip",
+     "pos": [
+      0.0,
+      0.0,
+      -1.68
+     ]
+    }
+   ]
+  },
+  "W17_SolarCrown": {
+   "info": {
+    "name": "Solar Crown",
+    "tier": "Legendary",
+    "element": "Light / Fire",
+    "blurb": "A gold filigree wand crowned with eight sun-blades around a captive sun; two rings turn against each other."
+   },
+   "fx": {
+    "light": [
+     {
+      "color": "#FFD27A",
+      "brightness": 1.2,
+      "range": 8,
+      "at": "Tip",
+      "flicker": 0.04
+     },
+     {
+      "color": "#FFB347",
+      "brightness": 0.4,
+      "range": 3,
+      "at": "FX_CrownBase"
+     }
+    ],
+    "emitters": [
+     {
+      "preset": "Rays",
+      "at": "Tip",
+      "color": "#FFE3A0",
+      "color2": "#FFB347",
+      "rate": 2,
+      "size": 1.1
+     },
+     {
+      "preset": "Flare",
+      "at": "Tip",
+      "color": "#FFD15C",
+      "rate": 2,
+      "size": 1.0
+     },
+     {
+      "preset": "Sparkle",
+      "at": "FX_RingA",
+      "color": "#FFF1C4",
+      "rate": 4
+     },
+     {
+      "preset": "Embers",
+      "at": "Tip",
+      "color": "#FFD15C",
+      "color2": "#FF6A1F",
+      "rate": 5,
+      "size": 0.7
+     },
+     {
+      "preset": "Orbit",
+      "at": "Tip",
+      "color": "#FFD15C",
+      "rate": 3,
+      "radius": 0.28,
+      "count": 4
+     }
+    ],
+    "trail": {
+     "color": "#FFD15C",
+     "from": "Tip",
+     "to": "FX_TrailBase"
+    },
+    "pulse": [
+     {
+      "material": "GlowGold",
+      "speed": 1.1,
+      "min": 0.0,
+      "max": 0.35
+     },
+     {
+      "material": "GlowAmber",
+      "speed": 0.7,
+      "min": 0.0,
+      "max": 0.3
+     }
+    ]
+   },
+   "report": {
+    "id": "W17_SolarCrown",
+    "name": "Solar Crown",
+    "tier": "Legendary",
+    "length": 2.502,
+    "butt_z": -0.65,
+    "tip_end_z": 1.852,
+    "grip_radius": 0.099,
+    "max_radius": 0.295,
+    "tris": 9186,
+    "meshparts": [
+     "W17_SolarCrown_GlassAmber",
+     "W17_SolarCrown_GlowAmber",
+     "W17_SolarCrown_GlowGold",
+     "W17_SolarCrown_Gold",
+     "W17_SolarCrown_GoldDark",
+     "W17_SolarCrown_Ivory",
+     "W17_SolarCrown_LeatherCream",
+     "W17_SolarCrown_RingA_GlowGold",
+     "W17_SolarCrown_RingA_Gold",
+     "W17_SolarCrown_RingB_GlowAmber",
+     "W17_SolarCrown_RingB_GoldDark",
+     "W17_SolarCrown_Sun_GlassGold",
+     "W17_SolarCrown_Sun_GlowGold"
+    ],
+    "problems": []
+   },
+   "parts": [
+    {
+     "name": "W17_SolarCrown_Gold",
+     "material": "Gold.001",
+     "roblox_material": "Metal",
+     "color": "#D4AA4F",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -0.6072
+     ],
+     "size": [
+      0.3855,
+      0.3855,
+      2.4889
+     ],
+     "tris": 3924
+    },
+    {
+     "name": "W17_SolarCrown_GoldDark",
+     "material": "GoldDark",
+     "roblox_material": "Metal",
+     "color": "#9C7A33",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      -0.0,
+      -0.5236
+     ],
+     "size": [
+      0.236,
+      0.236,
+      2.1912
+     ],
+     "tris": 2100
+    },
+    {
+     "name": "W17_SolarCrown_GlassAmber",
+     "material": "GlassAmber.003",
+     "roblox_material": "Glass",
+     "color": "#E8A23A",
+     "transparency": 0.3,
+     "center": [
+      0.0,
+      0.0,
+      -0.4695
+     ],
+     "size": [
+      0.2358,
+      0.2358,
+      2.2389
+     ],
+     "tris": 294
+    },
+    {
+     "name": "W17_SolarCrown_GlowAmber",
+     "material": "GlowAmber.002",
+     "roblox_material": "Neon",
+     "color": "#FFB347",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -0.4675
+     ],
+     "size": [
+      0.2305,
+      0.2298,
+      2.2309
+     ],
+     "tris": 260
+    },
+    {
+     "name": "W17_SolarCrown_LeatherCream",
+     "material": "LeatherCream",
+     "roblox_material": "Leather",
+     "color": "#CDBB93",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      -0.0,
+      0.035
+     ],
+     "size": [
+      0.164,
+      0.1599,
+      0.87
+     ],
+     "tris": 136
+    },
+    {
+     "name": "W17_SolarCrown_Ivory",
+     "material": "Ivory",
+     "roblox_material": "Marble",
+     "color": "#EDE3CC",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.07
+     ],
+     "size": [
+      0.1012,
+      0.1012,
+      0.86
+     ],
+     "tris": 476
+    },
+    {
+     "name": "W17_SolarCrown_GlowGold",
+     "material": "GlowGold",
+     "roblox_material": "Neon",
+     "color": "#FFD15C",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.3352
+     ],
+     "size": [
+      0.3511,
+      0.3511,
+      0.9624
+     ],
+     "tris": 420
+    },
+    {
+     "name": "W17_SolarCrown_Sun_GlowGold",
+     "material": "GlowGold",
+     "roblox_material": "Neon",
+     "color": "#FFD15C",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.74
+     ],
+     "size": [
+      0.09,
+      0.09,
+      0.068
+     ],
+     "tris": 216,
+     "group": "Sun",
+     "spin": 30.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.74
+     ],
+     "bob": 0.015,
+     "bob_speed": 0.8
+    },
+    {
+     "name": "W17_SolarCrown_Sun_GlassGold",
+     "material": "GlassGold.001",
+     "roblox_material": "Glass",
+     "color": "#F2C75A",
+     "transparency": 0.3,
+     "center": [
+      0.0,
+      0.0,
+      -1.74
+     ],
+     "size": [
+      0.116,
+      0.116,
+      0.116
+     ],
+     "tris": 288,
+     "group": "Sun",
+     "spin": 30.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.74
+     ],
+     "bob": 0.015,
+     "bob_speed": 0.8
+    },
+    {
+     "name": "W17_SolarCrown_RingA_Gold",
+     "material": "Gold.001",
+     "roblox_material": "Metal",
+     "color": "#D4AA4F",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.74
+     ],
+     "size": [
+      0.555,
+      0.5385,
+      0.1676
+     ],
+     "tris": 560,
+     "group": "RingA",
+     "spin": 40.0,
+     "spin_axis": [
+      0.0,
+      -0.2419,
+      -0.9703
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.74
+     ],
+     "bob": 0.0,
+     "bob_speed": 1.0
+    },
+    {
+     "name": "W17_SolarCrown_RingA_GlowGold",
+     "material": "GlowGold",
+     "roblox_material": "Neon",
+     "color": "#FFD15C",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.74
+     ],
+     "size": [
+      0.59,
+      0.5725,
+      0.1539
+     ],
+     "tris": 64,
+     "group": "RingA",
+     "spin": 40.0,
+     "spin_axis": [
+      0.0,
+      -0.2419,
+      -0.9703
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.74
+     ],
+     "bob": 0.0,
+     "bob_speed": 1.0
+    },
+    {
+     "name": "W17_SolarCrown_RingB_GoldDark",
+     "material": "GoldDark",
+     "roblox_material": "Metal",
+     "color": "#9C7A33",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.75
+     ],
+     "size": [
+      0.4519,
+      0.462,
+      0.1053
+     ],
+     "tris": 288,
+     "group": "RingB",
+     "spin": -55.0,
+     "spin_axis": [
+      0.2079,
+      0.0,
+      -0.9781
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.75
+     ],
+     "bob": 0.0,
+     "bob_speed": 1.0
+    },
+    {
+     "name": "W17_SolarCrown_RingB_GlowAmber",
+     "material": "GlowAmber.002",
+     "roblox_material": "Neon",
+     "color": "#FFB347",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.75
+     ],
+     "size": [
+      0.4203,
+      0.4302,
+      0.1031
+     ],
+     "tris": 160,
+     "group": "RingB",
+     "spin": -55.0,
+     "spin_axis": [
+      0.2079,
+      0.0,
+      -0.9781
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.75
+     ],
+     "bob": 0.0,
+     "bob_speed": 1.0
+    }
+   ],
+   "markers": [
+    {
+     "name": "FX_CrownBase",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -1.62
+     ]
+    },
+    {
+     "name": "FX_RingA",
+     "kind": "fx",
+     "pos": [
+      -0.27,
+      0.0,
+      -1.74
+     ],
+     "props": {
+      "group": "RingA"
+     }
+    },
+    {
+     "name": "FX_TrailBase",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -1.5
+     ]
+    },
+    {
+     "name": "Tip",
+     "kind": "tip",
+     "pos": [
+      0.0,
+      0.0,
+      -1.74
+     ]
+    }
+   ]
+  },
+  "W18_Wyrmscale": {
+   "info": {
+    "name": "Wyrmscale",
+    "tier": "Legendary",
+    "element": "Fire",
+    "blurb": "Clad in wyrm scales; a gold talon clutches a living ember between two swept horns."
+   },
+   "fx": {
+    "light": [
+     {
+      "color": "#FF7A2E",
+      "brightness": 1.1,
+      "range": 7,
+      "at": "Tip",
+      "flicker": 0.25
+     },
+     {
+      "color": "#FF3326",
+      "brightness": 0.35,
+      "range": 3,
+      "at": "FX_Wrist",
+      "flicker": 0.15
+     }
+    ],
+    "emitters": [
+     {
+      "preset": "Flare",
+      "at": "Tip",
+      "color": "#FF8A3D",
+      "rate": 2,
+      "size": 1.0
+     },
+     {
+      "preset": "Embers",
+      "at": "Tip",
+      "color": "#FFB347",
+      "color2": "#C8102E",
+      "rate": 8
+     },
+     {
+      "preset": "Smoke",
+      "at": "FX_Smoke",
+      "color": "#2A1E1A",
+      "rate": 3,
+      "size": 0.8
+     },
+     {
+      "preset": "Rays",
+      "at": "Tip",
+      "color": "#FF9A4A",
+      "color2": "#FF3326",
+      "rate": 1,
+      "size": 0.8
+     },
+     {
+      "preset": "Embers",
+      "at": "FX_HornA",
+      "color": "#FF6A1F",
+      "color2": "#3A1A10",
+      "rate": 2,
+      "size": 0.6
+     }
+    ],
+    "trail": {
+     "color": "#FF6A1F",
+     "from": "Tip",
+     "to": "FX_TrailBase"
+    },
+    "pulse": [
+     {
+      "material": "GlowEmber",
+      "speed": 1.4,
+      "min": 0.0,
+      "max": 0.4
+     },
+     {
+      "material": "GlowAmber",
+      "speed": 0.9,
+      "min": 0.0,
+      "max": 0.3
+     }
+    ]
+   },
+   "report": {
+    "id": "W18_Wyrmscale",
+    "name": "Wyrmscale",
+    "tier": "Legendary",
+    "length": 2.57,
+    "butt_z": -0.68,
+    "tip_end_z": 1.89,
+    "grip_radius": 0.097,
+    "max_radius": 0.234,
+    "tris": 9528,
+    "meshparts": [
+     "W18_Wyrmscale_BlackGold",
+     "W18_Wyrmscale_GlassAmber",
+     "W18_Wyrmscale_GlassRed",
+     "W18_Wyrmscale_GlowEmber",
+     "W18_Wyrmscale_Gold",
+     "W18_Wyrmscale_Horn",
+     "W18_Wyrmscale_LeatherRed",
+     "W18_Wyrmscale_WyrmBelly",
+     "W18_Wyrmscale_WyrmScale",
+     "W18_Wyrmscale_Cinders_GlowEmber",
+     "W18_Wyrmscale_Cinders_Obsidian",
+     "W18_Wyrmscale_Ember_GlowAmber",
+     "W18_Wyrmscale_Ember_GlowEmber",
+     "W18_Wyrmscale_ScaleRing_Gold"
+    ],
+    "problems": []
+   },
+   "parts": [
+    {
+     "name": "W18_Wyrmscale_BlackGold",
+     "material": "BlackGold.001",
+     "roblox_material": "Metal",
+     "color": "#2B2622",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -0.485
+     ],
+     "size": [
+      0.216,
+      0.2127,
+      2.25
+     ],
+     "tris": 1326
+    },
+    {
+     "name": "W18_Wyrmscale_Gold",
+     "material": "Gold.002",
+     "roblox_material": "Metal",
+     "color": "#D4AA4F",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -0.5932
+     ],
+     "size": [
+      0.226,
+      0.262,
+      2.4767
+     ],
+     "tris": 3296
+    },
+    {
+     "name": "W18_Wyrmscale_Horn",
+     "material": "Horn",
+     "roblox_material": "Marble",
+     "color": "#2B211C",
+     "transparency": 0.0,
+     "center": [
+      0.0002,
+      0.0,
+      -0.6052
+     ],
+     "size": [
+      0.2337,
+      0.467,
+      2.5704
+     ],
+     "tris": 798
+    },
+    {
+     "name": "W18_Wyrmscale_GlassRed",
+     "material": "GlassRed",
+     "roblox_material": "Glass",
+     "color": "#D8342C",
+     "transparency": 0.3,
+     "center": [
+      -0.0234,
+      0.0,
+      0.0828
+     ],
+     "size": [
+      0.1821,
+      0.2087,
+      1.1436
+     ],
+     "tris": 96
+    },
+    {
+     "name": "W18_Wyrmscale_GlowEmber",
+     "material": "GlowEmber.001",
+     "roblox_material": "Neon",
+     "color": "#FF6A1F",
+     "transparency": 0.0,
+     "center": [
+      -0.026,
+      0.0,
+      -0.3668
+     ],
+     "size": [
+      0.1713,
+      0.1947,
+      2.0415
+     ],
+     "tris": 200
+    },
+    {
+     "name": "W18_Wyrmscale_LeatherRed",
+     "material": "LeatherRed",
+     "roblox_material": "Leather",
+     "color": "#4E1C17",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      -0.0,
+      0.035
+     ],
+     "size": [
+      0.172,
+      0.1677,
+      0.87
+     ],
+     "tris": 980
+    },
+    {
+     "name": "W18_Wyrmscale_WyrmBelly",
+     "material": "WyrmBelly",
+     "roblox_material": "Slate",
+     "color": "#3A1512",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.04
+     ],
+     "size": [
+      0.1,
+      0.1,
+      0.92
+     ],
+     "tris": 116
+    },
+    {
+     "name": "W18_Wyrmscale_WyrmScale",
+     "material": "WyrmScale",
+     "roblox_material": "Slate",
+     "color": "#4A140F",
+     "transparency": 0.0,
+     "center": [
+      -0.0005,
+      0.0,
+      -1.0294
+     ],
+     "size": [
+      0.1219,
+      0.1219,
+      0.9354
+     ],
+     "tris": 2064
+    },
+    {
+     "name": "W18_Wyrmscale_GlassAmber",
+     "material": "GlassAmber.004",
+     "roblox_material": "Glass",
+     "color": "#E8A23A",
+     "transparency": 0.3,
+     "center": [
+      -0.0,
+      0.0,
+      -1.72
+     ],
+     "size": [
+      0.156,
+      0.156,
+      0.156
+     ],
+     "tris": 288
+    },
+    {
+     "name": "W18_Wyrmscale_Ember_GlowEmber",
+     "material": "GlowEmber.001",
+     "roblox_material": "Neon",
+     "color": "#FF6A1F",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.72
+     ],
+     "size": [
+      0.0571,
+      0.06,
+      0.06
+     ],
+     "tris": 80,
+     "group": "Ember",
+     "spin": 50.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.72
+     ],
+     "bob": 0.008,
+     "bob_speed": 1.5
+    },
+    {
+     "name": "W18_Wyrmscale_Ember_GlowAmber",
+     "material": "GlowAmber.003",
+     "roblox_material": "Neon",
+     "color": "#FFB347",
+     "transparency": 0.0,
+     "center": [
+      -0.0126,
+      0.0,
+      -1.7172
+     ],
+     "size": [
+      0.0759,
+      0.0876,
+      0.0643
+     ],
+     "tris": 48,
+     "group": "Ember",
+     "spin": 50.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.72
+     ],
+     "bob": 0.008,
+     "bob_speed": 1.5
+    },
+    {
+     "name": "W18_Wyrmscale_Cinders_Obsidian",
+     "material": "Obsidian.001",
+     "roblox_material": "Glass",
+     "color": "#141218",
+     "transparency": 0.0,
+     "center": [
+      -0.04,
+      0.0,
+      -1.7175
+     ],
+     "size": [
+      0.262,
+      0.2991,
+      0.075
+     ],
+     "tris": 48,
+     "group": "Cinders",
+     "spin": 70.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.72
+     ],
+     "bob": 0.02,
+     "bob_speed": 0.9
+    },
+    {
+     "name": "W18_Wyrmscale_Cinders_GlowEmber",
+     "material": "GlowEmber.001",
+     "roblox_material": "Neon",
+     "color": "#FF6A1F",
+     "transparency": 0.0,
+     "center": [
+      -0.04,
+      0.0,
+      -1.722
+     ],
+     "size": [
+      0.2597,
+      0.2958,
+      0.022
+     ],
+     "tris": 60,
+     "group": "Cinders",
+     "spin": 70.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.72
+     ],
+     "bob": 0.02,
+     "bob_speed": 0.9
+    },
+    {
+     "name": "W18_Wyrmscale_ScaleRing_Gold",
+     "material": "Gold.002",
+     "roblox_material": "Metal",
+     "color": "#D4AA4F",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.4467
+     ],
+     "size": [
+      0.1883,
+      0.1883,
+      0.0593
+     ],
+     "tris": 128,
+     "group": "ScaleRing",
+     "spin": -35.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.44
+     ],
+     "bob": 0.01,
+     "bob_speed": 0.7
+    }
+   ],
+   "markers": [
+    {
+     "name": "FX_HornA",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.19,
+      -1.89
+     ]
+    },
+    {
+     "name": "FX_Wrist",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -1.56
+     ]
+    },
+    {
+     "name": "FX_Smoke",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -1.82
+     ]
+    },
+    {
+     "name": "FX_TrailBase",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -1.52
+     ]
+    },
+    {
+     "name": "Tip",
+     "kind": "tip",
+     "pos": [
+      0.0,
+      0.0,
+      -1.72
+     ]
+    }
+   ]
+  },
+  "W19_TempestSovereign": {
+   "info": {
+    "name": "Tempest Sovereign",
+    "tier": "Legendary",
+    "element": "Lightning / Wind",
+    "blurb": "A split storm-spear: three floating blades crackle around a captive bolt while the wind turns below."
+   },
+   "fx": {
+    "light": [
+     {
+      "color": "#9FD4FF",
+      "brightness": 1.1,
+      "range": 8,
+      "at": "Tip",
+      "flicker": 0.3
+     },
+     {
+      "color": "#3E8CFF",
+      "brightness": 0.4,
+      "range": 3,
+      "at": "FX_Gale",
+      "flicker": 0.1
+     }
+    ],
+    "emitters": [
+     {
+      "preset": "Flare",
+      "at": "Tip",
+      "color": "#9FD4FF",
+      "rate": 2,
+      "size": 0.9
+     },
+     {
+      "preset": "Rays",
+      "at": "Tip",
+      "color": "#CFE8FF",
+      "color2": "#3E8CFF",
+      "rate": 1,
+      "size": 0.9
+     },
+     {
+      "preset": "Sparkle",
+      "at": "FX_SegA",
+      "color": "#E8F4FF",
+      "rate": 5
+     },
+     {
+      "preset": "Mist",
+      "at": "FX_Gale",
+      "color": "#5F8FD0",
+      "rate": 2,
+      "size": 0.9
+     },
+     {
+      "preset": "Orbit",
+      "at": "FX_Gale",
+      "color": "#9FD4FF",
+      "rate": 3,
+      "radius": 0.22,
+      "count": 3
+     }
+    ],
+    "beams": [
+     {
+      "preset": "Arc",
+      "a": "FX_SegA",
+      "b": "FX_SegB",
+      "color": "#BFE2FF"
+     },
+     {
+      "preset": "Arc",
+      "a": "FX_SegB",
+      "b": "FX_SegC",
+      "color": "#BFE2FF"
+     },
+     {
+      "preset": "Arc",
+      "a": "FX_SegC",
+      "b": "FX_SegA",
+      "color": "#9FD4FF"
+     }
+    ],
+    "trail": {
+     "color": "#9FD4FF",
+     "from": "Tip",
+     "to": "FX_TrailBase"
+    },
+    "pulse": [
+     {
+      "material": "GlowStorm",
+      "speed": 2.2,
+      "min": 0.0,
+      "max": 0.45
+     }
+    ]
+   },
+   "report": {
+    "id": "W19_TempestSovereign",
+    "name": "Tempest Sovereign",
+    "tier": "Legendary",
+    "length": 2.65,
+    "butt_z": -0.65,
+    "tip_end_z": 2.0,
+    "grip_radius": 0.094,
+    "max_radius": 0.205,
+    "tris": 6870,
+    "meshparts": [
+     "W19_TempestSovereign_GlassBlue",
+     "W19_TempestSovereign_GlowStorm",
+     "W19_TempestSovereign_LeatherBlue",
+     "W19_TempestSovereign_Silver",
+     "W19_TempestSovereign_StormEnamel",
+     "W19_TempestSovereign_StormSteel",
+     "W19_TempestSovereign_Core_GlowStorm",
+     "W19_TempestSovereign_Core_MagicShell",
+     "W19_TempestSovereign_Gale_MagicShell",
+     "W19_TempestSovereign_Gale_Silver",
+     "W19_TempestSovereign_Split_GlowStorm",
+     "W19_TempestSovereign_Split_Silver",
+     "W19_TempestSovereign_Split_StormSteel"
+    ],
+    "problems": []
+   },
+   "parts": [
+    {
+     "name": "W19_TempestSovereign_Silver",
+     "material": "Silver.003",
+     "roblox_material": "Metal",
+     "color": "#C9CED6",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0118,
+      -0.4757
+     ],
+     "size": [
+      0.2286,
+      0.2403,
+      2.2329
+     ],
+     "tris": 2832
+    },
+    {
+     "name": "W19_TempestSovereign_StormEnamel",
+     "material": "StormEnamel",
+     "roblox_material": "SmoothPlastic",
+     "color": "#16245A",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -0.494
+     ],
+     "size": [
+      0.221,
+      0.2176,
+      2.144
+     ],
+     "tris": 556
+    },
+    {
+     "name": "W19_TempestSovereign_GlowStorm",
+     "material": "GlowStorm.001",
+     "roblox_material": "Neon",
+     "color": "#9FD4FF",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0166,
+      -0.4105
+     ],
+     "size": [
+      0.1989,
+      0.1932,
+      2.117
+     ],
+     "tris": 376
+    },
+    {
+     "name": "W19_TempestSovereign_GlassBlue",
+     "material": "GlassBlue.004",
+     "roblox_material": "Glass",
+     "color": "#5FB8E8",
+     "transparency": 0.35,
+     "center": [
+      0.0,
+      0.0228,
+      0.0817
+     ],
+     "size": [
+      0.2107,
+      0.1873,
+      1.1364
+     ],
+     "tris": 96
+    },
+    {
+     "name": "W19_TempestSovereign_LeatherBlue",
+     "material": "LeatherBlue.002",
+     "roblox_material": "Leather",
+     "color": "#22324A",
+     "transparency": 0.0,
+     "center": [
+      -0.0021,
+      0.0002,
+      0.035
+     ],
+     "size": [
+      0.1838,
+      0.1857,
+      0.87
+     ],
+     "tris": 666
+    },
+    {
+     "name": "W19_TempestSovereign_StormSteel",
+     "material": "StormSteel",
+     "roblox_material": "Metal",
+     "color": "#1E2D5A",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.06
+     ],
+     "size": [
+      0.0977,
+      0.0993,
+      0.88
+     ],
+     "tris": 536
+    },
+    {
+     "name": "W19_TempestSovereign_Core_GlowStorm",
+     "material": "GlowStorm.001",
+     "roblox_material": "Neon",
+     "color": "#9FD4FF",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.79
+     ],
+     "size": [
+      0.046,
+      0.0398,
+      0.38
+     ],
+     "tris": 24,
+     "group": "Core",
+     "spin": -90.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.76
+     ],
+     "bob": 0.01,
+     "bob_speed": 2.0
+    },
+    {
+     "name": "W19_TempestSovereign_Core_MagicShell",
+     "material": "MagicShell.003",
+     "roblox_material": "ForceField",
+     "color": "#8FD8FF",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.79
+     ],
+     "size": [
+      0.066,
+      0.0572,
+      0.42
+     ],
+     "tris": 24,
+     "group": "Core",
+     "spin": -90.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.76
+     ],
+     "bob": 0.01,
+     "bob_speed": 2.0
+    },
+    {
+     "name": "W19_TempestSovereign_Split_StormSteel",
+     "material": "StormSteel",
+     "roblox_material": "Metal",
+     "color": "#1E2D5A",
+     "transparency": 0.0,
+     "center": [
+      -0.0176,
+      0.0,
+      -1.7662
+     ],
+     "size": [
+      0.2504,
+      0.2671,
+      0.3736
+     ],
+     "tris": 276,
+     "group": "Split",
+     "spin": 25.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.75
+     ],
+     "bob": 0.012,
+     "bob_speed": 1.1
+    },
+    {
+     "name": "W19_TempestSovereign_Split_Silver",
+     "material": "Silver.003",
+     "roblox_material": "Metal",
+     "color": "#C9CED6",
+     "transparency": 0.0,
+     "center": [
+      -0.0167,
+      0.0,
+      -1.7577
+     ],
+     "size": [
+      0.2643,
+      0.2839,
+      0.391
+     ],
+     "tris": 960,
+     "group": "Split",
+     "spin": 25.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.75
+     ],
+     "bob": 0.012,
+     "bob_speed": 1.1
+    },
+    {
+     "name": "W19_TempestSovereign_Split_GlowStorm",
+     "material": "GlowStorm.001",
+     "roblox_material": "Neon",
+     "color": "#9FD4FF",
+     "transparency": 0.0,
+     "center": [
+      -0.0238,
+      0.005,
+      -1.6738
+     ],
+     "size": [
+      0.2502,
+      0.276,
+      0.2529
+     ],
+     "tris": 132,
+     "group": "Split",
+     "spin": 25.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.75
+     ],
+     "bob": 0.012,
+     "bob_speed": 1.1
+    },
+    {
+     "name": "W19_TempestSovereign_Gale_Silver",
+     "material": "Silver.003",
+     "roblox_material": "Metal",
+     "color": "#C9CED6",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.56
+     ],
+     "size": [
+      0.348,
+      0.3446,
+      0.0536
+     ],
+     "tris": 216,
+     "group": "Gale",
+     "spin": 140.0,
+     "spin_axis": [
+      0.0,
+      -0.1392,
+      -0.9903
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.56
+     ],
+     "bob": 0.0,
+     "bob_speed": 1.0
+    },
+    {
+     "name": "W19_TempestSovereign_Gale_MagicShell",
+     "material": "MagicShell.003",
+     "roblox_material": "ForceField",
+     "color": "#8FD8FF",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.56
+     ],
+     "size": [
+      0.41,
+      0.406,
+      0.0571
+     ],
+     "tris": 176,
+     "group": "Gale",
+     "spin": 140.0,
+     "spin_axis": [
+      0.0,
+      -0.1392,
+      -0.9903
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.56
+     ],
+     "bob": 0.0,
+     "bob_speed": 1.0
+    }
+   ],
+   "markers": [
+    {
+     "name": "FX_TrailBase",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -1.55
+     ]
+    },
+    {
+     "name": "FX_SegA",
+     "kind": "fx",
+     "pos": [
+      -0.0639,
+      0.0,
+      -1.7388
+     ],
+     "props": {
+      "group": "Split"
+     }
+    },
+    {
+     "name": "FX_SegB",
+     "kind": "fx",
+     "pos": [
+      0.0319,
+      0.0553,
+      -1.7388
+     ],
+     "props": {
+      "group": "Split"
+     }
+    },
+    {
+     "name": "FX_SegC",
+     "kind": "fx",
+     "pos": [
+      0.0319,
+      -0.0553,
+      -1.7388
+     ],
+     "props": {
+      "group": "Split"
+     }
+    },
+    {
+     "name": "FX_Gale",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -1.56
+     ]
+    },
+    {
+     "name": "Tip",
+     "kind": "tip",
+     "pos": [
+      0.0,
+      0.0,
+      -1.76
+     ]
+    }
+   ]
+  },
+  "W20_EclipseHeart": {
+   "info": {
+    "name": "Eclipse Heart",
+    "tier": "Mythic",
+    "element": "Shadow / Fire",
+    "blurb": "A black sun eclipses a burning heart-stone; its red corona flares while runes circle in the dark."
+   },
+   "fx": {
+    "light": [
+     {
+      "color": "#FF2A1F",
+      "brightness": 1.3,
+      "range": 9,
+      "at": "FX_Core",
+      "flicker": 0.12
+     },
+     {
+      "color": "#C8102E",
+      "brightness": 0.6,
+      "range": 5,
+      "at": "Tip",
+      "flicker": 0.2
+     }
+    ],
+    "emitters": [
+     {
+      "preset": "Rays",
+      "at": "FX_Core",
+      "color": "#FF5A3C",
+      "color2": "#C8102E",
+      "rate": 2,
+      "size": 1.2
+     },
+     {
+      "preset": "Flare",
+      "at": "Tip",
+      "color": "#FF3326",
+      "rate": 2,
+      "size": 1.1
+     },
+     {
+      "preset": "Void",
+      "at": "Tip",
+      "color": "#1A0A10",
+      "rate": 8,
+      "size": 0.9
+     },
+     {
+      "preset": "Embers",
+      "at": "FX_Core",
+      "color": "#FF6A1F",
+      "color2": "#3A0A0A",
+      "rate": 6,
+      "size": 0.8
+     },
+     {
+      "preset": "Smoke",
+      "at": "FX_Disc",
+      "color": "#120A0C",
+      "rate": 3,
+      "size": 0.9
+     },
+     {
+      "preset": "Orbit",
+      "at": "FX_Core",
+      "color": "#FF3326",
+      "rate": 3,
+      "radius": 0.3,
+      "count": 3
+     }
+    ],
+    "beams": [
+     {
+      "preset": "Arc",
+      "a": "FX_ArmA",
+      "b": "FX_ArmB",
+      "color": "#FF4A3A"
+     }
+    ],
+    "trail": {
+     "color": "#C8102E",
+     "from": "Tip",
+     "to": "FX_TrailBase"
+    },
+    "pulse": [
+     {
+      "material": "GlowCrimson",
+      "speed": 0.9,
+      "min": 0.0,
+      "max": 0.4
+     },
+     {
+      "material": "GlowRed",
+      "speed": 1.6,
+      "min": 0.0,
+      "max": 0.35
+     }
+    ]
+   },
+   "report": {
+    "id": "W20_EclipseHeart",
+    "name": "Eclipse Heart",
+    "tier": "Mythic",
+    "length": 2.594,
+    "butt_z": -0.646,
+    "tip_end_z": 1.948,
+    "grip_radius": 0.099,
+    "max_radius": 0.252,
+    "tris": 10132,
+    "meshparts": [
+     "W20_EclipseHeart_BlackGold",
+     "W20_EclipseHeart_GlassRed",
+     "W20_EclipseHeart_GlowCrimson",
+     "W20_EclipseHeart_Gold",
+     "W20_EclipseHeart_LeatherDark",
+     "W20_EclipseHeart_Eclipse_BlackGold",
+     "W20_EclipseHeart_Eclipse_GlowRed",
+     "W20_EclipseHeart_Eclipse_MagicShellCrimson",
+     "W20_EclipseHeart_Eclipse_VoidBlack",
+     "W20_EclipseHeart_Heart_GlassRed",
+     "W20_EclipseHeart_Heart_GlowCrimson",
+     "W20_EclipseHeart_Runes_BlackGold",
+     "W20_EclipseHeart_Runes_GlowRed"
+    ],
+    "problems": []
+   },
+   "parts": [
+    {
+     "name": "W20_EclipseHeart_BlackGold",
+     "material": "BlackGold.002",
+     "roblox_material": "Metal",
+     "color": "#2B2622",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.005,
+      -0.5783
+     ],
+     "size": [
+      0.225,
+      0.2316,
+      2.4487
+     ],
+     "tris": 1792
+    },
+    {
+     "name": "W20_EclipseHeart_Gold",
+     "material": "Gold.003",
+     "roblox_material": "Metal",
+     "color": "#D4AA4F",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.021,
+      -0.6128
+     ],
+     "size": [
+      0.2657,
+      0.2648,
+      2.5073
+     ],
+     "tris": 3704
+    },
+    {
+     "name": "W20_EclipseHeart_GlowCrimson",
+     "material": "GlowCrimson",
+     "roblox_material": "Neon",
+     "color": "#C8102E",
+     "transparency": 0.0,
+     "center": [
+      -0.0038,
+      -0.0,
+      -0.6187
+     ],
+     "size": [
+      0.2061,
+      0.1956,
+      2.5145
+     ],
+     "tris": 1608
+    },
+    {
+     "name": "W20_EclipseHeart_GlassRed",
+     "material": "GlassRed.001",
+     "roblox_material": "Glass",
+     "color": "#D8342C",
+     "transparency": 0.3,
+     "center": [
+      -0.009,
+      -0.0,
+      0.0518
+     ],
+     "size": [
+      0.2007,
+      0.1987,
+      1.0804
+     ],
+     "tris": 154
+    },
+    {
+     "name": "W20_EclipseHeart_LeatherDark",
+     "material": "LeatherDark.003",
+     "roblox_material": "Leather",
+     "color": "#2A201C",
+     "transparency": 0.0,
+     "center": [
+      -0.0021,
+      0.0002,
+      0.035
+     ],
+     "size": [
+      0.1838,
+      0.1857,
+      0.87
+     ],
+     "tris": 666
+    },
+    {
+     "name": "W20_EclipseHeart_Heart_GlowCrimson",
+     "material": "GlowCrimson",
+     "roblox_material": "Neon",
+     "color": "#C8102E",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.75
+     ],
+     "size": [
+      0.0841,
+      0.08,
+      0.1128
+     ],
+     "tris": 20,
+     "group": "Heart",
+     "spin": 35.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.75
+     ],
+     "bob": 0.008,
+     "bob_speed": 1.0
+    },
+    {
+     "name": "W20_EclipseHeart_Heart_GlassRed",
+     "material": "GlassRed.001",
+     "roblox_material": "Glass",
+     "color": "#D8342C",
+     "transparency": 0.3,
+     "center": [
+      -0.0,
+      0.0,
+      -1.75
+     ],
+     "size": [
+      0.132,
+      0.132,
+      0.132
+     ],
+     "tris": 288,
+     "group": "Heart",
+     "spin": 35.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.75
+     ],
+     "bob": 0.008,
+     "bob_speed": 1.0
+    },
+    {
+     "name": "W20_EclipseHeart_Eclipse_VoidBlack",
+     "material": "VoidBlack",
+     "roblox_material": "SmoothPlastic",
+     "color": "#07060A",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.928
+     ],
+     "size": [
+      0.228,
+      0.228,
+      0.04
+     ],
+     "tris": 280,
+     "group": "Eclipse",
+     "spin": -18.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.93
+     ],
+     "bob": 0.012,
+     "bob_speed": 0.6
+    },
+    {
+     "name": "W20_EclipseHeart_Eclipse_BlackGold",
+     "material": "BlackGold.002",
+     "roblox_material": "Metal",
+     "color": "#2B2622",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.9125
+     ],
+     "size": [
+      0.4214,
+      0.365,
+      0.048
+     ],
+     "tris": 520,
+     "group": "Eclipse",
+     "spin": -18.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.93
+     ],
+     "bob": 0.012,
+     "bob_speed": 0.6
+    },
+    {
+     "name": "W20_EclipseHeart_Eclipse_GlowRed",
+     "material": "GlowRed",
+     "roblox_material": "Neon",
+     "color": "#FF3326",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.9142
+     ],
+     "size": [
+      0.3899,
+      0.3377,
+      0.0386
+     ],
+     "tris": 520,
+     "group": "Eclipse",
+     "spin": -18.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.93
+     ],
+     "bob": 0.012,
+     "bob_speed": 0.6
+    },
+    {
+     "name": "W20_EclipseHeart_Eclipse_MagicShellCrimson",
+     "material": "MagicShellCrimson",
+     "roblox_material": "ForceField",
+     "color": "#C81E16",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.902
+     ],
+     "size": [
+      0.376,
+      0.376,
+      0.032
+     ],
+     "tris": 280,
+     "group": "Eclipse",
+     "spin": -18.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.93
+     ],
+     "bob": 0.012,
+     "bob_speed": 0.6
+    },
+    {
+     "name": "W20_EclipseHeart_Runes_BlackGold",
+     "material": "BlackGold.002",
+     "roblox_material": "Metal",
+     "color": "#2B2622",
+     "transparency": 0.0,
+     "center": [
+      -0.0167,
+      0.0,
+      -1.75
+     ],
+     "size": [
+      0.4585,
+      0.4821,
+      0.1371
+     ],
+     "tris": 220,
+     "group": "Runes",
+     "spin": 40.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.75
+     ],
+     "bob": 0.015,
+     "bob_speed": 0.8
+    },
+    {
+     "name": "W20_EclipseHeart_Runes_GlowRed",
+     "material": "GlowRed",
+     "roblox_material": "Neon",
+     "color": "#FF3326",
+     "transparency": 0.0,
+     "center": [
+      -0.019,
+      0.0,
+      -1.7499
+     ],
+     "size": [
+      0.4654,
+      0.49,
+      0.1129
+     ],
+     "tris": 80,
+     "group": "Runes",
+     "spin": 40.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.75
+     ],
+     "bob": 0.015,
+     "bob_speed": 0.8
+    }
+   ],
+   "markers": [
+    {
+     "name": "FX_ArmA",
+     "kind": "fx",
+     "pos": [
+      -0.0,
+      0.075,
+      -1.865
+     ]
+    },
+    {
+     "name": "FX_ArmB",
+     "kind": "fx",
+     "pos": [
+      0.065,
+      -0.0375,
+      -1.865
+     ]
+    },
+    {
+     "name": "FX_ArmC",
+     "kind": "fx",
+     "pos": [
+      -0.065,
+      -0.0375,
+      -1.865
+     ]
+    },
+    {
+     "name": "FX_Core",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -1.75
+     ]
+    },
+    {
+     "name": "FX_Disc",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -1.96
+     ]
+    },
+    {
+     "name": "FX_TrailBase",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -1.55
+     ]
+    },
+    {
+     "name": "Tip",
+     "kind": "tip",
+     "pos": [
+      0.0,
+      0.0,
+      -1.99
+     ]
+    }
+   ]
+  },
+  "W21_AstralSingularity": {
+   "info": {
+    "name": "Astral Singularity",
+    "tier": "Mythic",
+    "element": "Arcane / Cosmic",
+    "blurb": "A captive black star: its burning disc turns, two suns orbit it, and the night sky shows through the shaft."
+   },
+   "fx": {
+    "light": [
+     {
+      "color": "#FFC46B",
+      "brightness": 1.4,
+      "range": 10,
+      "at": "Tip",
+      "flicker": 0.05
+     },
+     {
+      "color": "#8E5BFF",
+      "brightness": 0.6,
+      "range": 5,
+      "at": "FX_Jet",
+      "flicker": 0.1
+     }
+    ],
+    "emitters": [
+     {
+      "preset": "Rays",
+      "at": "Tip",
+      "color": "#FFE3A0",
+      "color2": "#FF5A3C",
+      "rate": 2,
+      "size": 1.3
+     },
+     {
+      "preset": "Void",
+      "at": "Tip",
+      "color": "#0A0712",
+      "rate": 10,
+      "size": 1.0
+     },
+     {
+      "preset": "Flare",
+      "at": "FX_StarA",
+      "color": "#E8F4FF",
+      "rate": 2,
+      "size": 0.7
+     },
+     {
+      "preset": "Sparkle",
+      "at": "FX_Jet",
+      "color": "#CDB8FF",
+      "rate": 6
+     },
+     {
+      "preset": "Motes",
+      "at": "FX_Neck",
+      "color": "#8E5BFF",
+      "color2": "#6FC8FF",
+      "rate": 4,
+      "size": 0.7
+     },
+     {
+      "preset": "Orbit",
+      "at": "Tip",
+      "color": "#FFD15C",
+      "rate": 4,
+      "radius": 0.34,
+      "count": 4
+     }
+    ],
+    "beams": [
+     {
+      "preset": "Arc",
+      "a": "FX_StarA",
+      "b": "Tip",
+      "color": "#CDB8FF"
+     },
+     {
+      "preset": "Arc",
+      "a": "FX_StarB",
+      "b": "Tip",
+      "color": "#FFD15C"
+     }
+    ],
+    "trail": {
+     "color": "#8E5BFF",
+     "from": "Tip",
+     "to": "FX_TrailBase"
+    },
+    "pulse": [
+     {
+      "material": "GlowGold",
+      "speed": 1.3,
+      "min": 0.0,
+      "max": 0.35
+     },
+     {
+      "material": "GlowViolet",
+      "speed": 0.8,
+      "min": 0.0,
+      "max": 0.4
+     },
+     {
+      "material": "GlowWhite",
+      "speed": 2.4,
+      "min": 0.0,
+      "max": 0.3
+     }
+    ]
+   },
+   "report": {
+    "id": "W21_AstralSingularity",
+    "name": "Astral Singularity",
+    "tier": "Mythic",
+    "length": 2.75,
+    "butt_z": -0.675,
+    "tip_end_z": 2.075,
+    "grip_radius": 0.099,
+    "max_radius": 0.371,
+    "tris": 9774,
+    "meshparts": [
+     "W21_AstralSingularity_CosmicMetal",
+     "W21_AstralSingularity_GlassViolet",
+     "W21_AstralSingularity_GlowGold",
+     "W21_AstralSingularity_GlowViolet",
+     "W21_AstralSingularity_GlowWhite",
+     "W21_AstralSingularity_Gold",
+     "W21_AstralSingularity_LeatherDark",
+     "W21_AstralSingularity_VoidBlack",
+     "W21_AstralSingularity_Accretion_GlowEmber",
+     "W21_AstralSingularity_Accretion_GlowGold",
+     "W21_AstralSingularity_Accretion_MagicShellAmber",
+     "W21_AstralSingularity_Belt_GlowViolet",
+     "W21_AstralSingularity_Stars_GlowWhite"
+    ],
+    "problems": []
+   },
+   "parts": [
+    {
+     "name": "W21_AstralSingularity_CosmicMetal",
+     "material": "CosmicMetal",
+     "roblox_material": "Metal",
+     "color": "#1B1D2B",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -0.549
+     ],
+     "size": [
+      0.224,
+      0.2206,
+      2.262
+     ],
+     "tris": 1322
+    },
+    {
+     "name": "W21_AstralSingularity_Gold",
+     "material": "Gold.004",
+     "roblox_material": "Metal",
+     "color": "#D4AA4F",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -0.5607
+     ],
+     "size": [
+      0.2974,
+      0.2974,
+      2.4228
+     ],
+     "tris": 3870
+    },
+    {
+     "name": "W21_AstralSingularity_GlassViolet",
+     "material": "GlassViolet.001",
+     "roblox_material": "Glass",
+     "color": "#8A5CE0",
+     "transparency": 0.3,
+     "center": [
+      0.0,
+      0.0,
+      -0.5185
+     ],
+     "size": [
+      0.3016,
+      0.3021,
+      2.387
+     ],
+     "tris": 616
+    },
+    {
+     "name": "W21_AstralSingularity_GlowViolet",
+     "material": "GlowViolet.001",
+     "roblox_material": "Neon",
+     "color": "#8E5BFF",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -0.7145
+     ],
+     "size": [
+      0.2924,
+      0.2918,
+      2.721
+     ],
+     "tris": 660
+    },
+    {
+     "name": "W21_AstralSingularity_LeatherDark",
+     "material": "LeatherDark.004",
+     "roblox_material": "Leather",
+     "color": "#2A201C",
+     "transparency": 0.0,
+     "center": [
+      -0.0021,
+      0.0002,
+      0.035
+     ],
+     "size": [
+      0.1838,
+      0.1857,
+      0.87
+     ],
+     "tris": 666
+    },
+    {
+     "name": "W21_AstralSingularity_GlowWhite",
+     "material": "GlowWhite.003",
+     "roblox_material": "Neon",
+     "color": "#E8F4FF",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.2638
+     ],
+     "size": [
+      0.2143,
+      0.2136,
+      1.0284
+     ],
+     "tris": 620
+    },
+    {
+     "name": "W21_AstralSingularity_VoidBlack",
+     "material": "VoidBlack.001",
+     "roblox_material": "SmoothPlastic",
+     "color": "#07060A",
+     "transparency": 0.0,
+     "center": [
+      -0.0,
+      0.0,
+      -1.88
+     ],
+     "size": [
+      0.084,
+      0.084,
+      0.084
+     ],
+     "tris": 288
+    },
+    {
+     "name": "W21_AstralSingularity_GlowGold",
+     "material": "GlowGold.001",
+     "roblox_material": "Neon",
+     "color": "#FFD15C",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.88
+     ],
+     "size": [
+      0.103,
+      0.104,
+      0.104
+     ],
+     "tris": 336
+    },
+    {
+     "name": "W21_AstralSingularity_Accretion_MagicShellAmber",
+     "material": "MagicShellAmber",
+     "roblox_material": "ForceField",
+     "color": "#FF9A2E",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.88
+     ],
+     "size": [
+      0.304,
+      0.2587,
+      0.1658
+     ],
+     "tris": 288,
+     "group": "Accretion",
+     "spin": 150.0,
+     "spin_axis": [
+      0.0,
+      -0.5299,
+      -0.848
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.88
+     ],
+     "bob": 0.0,
+     "bob_speed": 1.0
+    },
+    {
+     "name": "W21_AstralSingularity_Accretion_GlowGold",
+     "material": "GlowGold.001",
+     "roblox_material": "Neon",
+     "color": "#FFD15C",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.88
+     ],
+     "size": [
+      0.2951,
+      0.1747,
+      0.1092
+     ],
+     "tris": 516,
+     "group": "Accretion",
+     "spin": 150.0,
+     "spin_axis": [
+      0.0,
+      -0.5299,
+      -0.848
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.88
+     ],
+     "bob": 0.0,
+     "bob_speed": 1.0
+    },
+    {
+     "name": "W21_AstralSingularity_Accretion_GlowEmber",
+     "material": "GlowEmber.002",
+     "roblox_material": "Neon",
+     "color": "#FF6A1F",
+     "transparency": 0.0,
+     "center": [
+      0.0,
+      0.0,
+      -1.8802
+     ],
+     "size": [
+      0.305,
+      0.2587,
+      0.162
+     ],
+     "tris": 316,
+     "group": "Accretion",
+     "spin": 150.0,
+     "spin_axis": [
+      0.0,
+      -0.5299,
+      -0.848
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.88
+     ],
+     "bob": 0.0,
+     "bob_speed": 1.0
+    },
+    {
+     "name": "W21_AstralSingularity_Stars_GlowWhite",
+     "material": "GlowWhite.003",
+     "roblox_material": "Neon",
+     "color": "#E8F4FF",
+     "transparency": 0.0,
+     "center": [
+      -0.0077,
+      0.0,
+      -1.8877
+     ],
+     "size": [
+      0.5639,
+      0.034,
+      0.3406
+     ],
+     "tris": 136,
+     "group": "Stars",
+     "spin": 60.0,
+     "spin_axis": [
+      0.4695,
+      0.0,
+      -0.8829
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.88
+     ],
+     "bob": 0.0,
+     "bob_speed": 1.0
+    },
+    {
+     "name": "W21_AstralSingularity_Belt_GlowViolet",
+     "material": "GlowViolet.001",
+     "roblox_material": "Neon",
+     "color": "#8E5BFF",
+     "transparency": 0.0,
+     "center": [
+      0.0025,
+      -0.0258,
+      -1.821
+     ],
+     "size": [
+      0.7007,
+      0.6874,
+      0.0799
+     ],
+     "tris": 140,
+     "group": "Belt",
+     "spin": -25.0,
+     "spin_axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "spin_center": [
+      0.0,
+      0.0,
+      -1.88
+     ],
+     "bob": 0.02,
+     "bob_speed": 0.5
+    }
+   ],
+   "markers": [
+    {
+     "name": "FX_Neck",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -1.64
+     ]
+    },
+    {
+     "name": "FX_Jet",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -2.05
+     ]
+    },
+    {
+     "name": "FX_StarA",
+     "kind": "fx",
+     "pos": [
+      -0.2384,
+      0.0,
+      -2.0068
+     ],
+     "props": {
+      "group": "Stars"
+     }
+    },
+    {
+     "name": "FX_StarB",
+     "kind": "fx",
+     "pos": [
+      0.2384,
+      0.0,
+      -1.7532
+     ],
+     "props": {
+      "group": "Stars"
+     }
+    },
+    {
+     "name": "FX_TrailBase",
+     "kind": "fx",
+     "pos": [
+      0.0,
+      0.0,
+      -1.62
+     ]
+    },
+    {
+     "name": "Tip",
+     "kind": "tip",
+     "pos": [
+      0.0,
+      0.0,
+      -1.88
+     ]
+    }
+   ]
+  }
+ }
+}

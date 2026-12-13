@@ -1,0 +1,43 @@
+{
+ "info": {
+  "name": "Willow Switch",
+  "tier": "Common",
+  "element": "Wind",
+  "blurb": "A crooked willow switch bound in twine, its split tip pinching a pale wind-worn stone."
+ },
+ "fx": {
+  "light": {
+   "color": "#DFF3EE",
+   "brightness": 0.35,
+   "range": 3,
+   "at": "Tip"
+  },
+  "emitters": [
+   {
+    "preset": "Motes",
+    "at": "Tip",
+    "color": "#E4F6F1",
+    "rate": 2,
+    "size": 0.7
+   }
+  ]
+ },
+ "report": {
+  "id": "W04_WillowSwitch",
+  "name": "Willow Switch",
+  "tier": "Common",
+  "length": 1.951,
+  "butt_z": -0.585,
+  "tip_end_z": 1.366,
+  "grip_radius": 0.105,
+  "max_radius": 0.105,
+  "tris": 2838,
+  "meshparts": [
+   "W04_WillowSwitch_TwinePale",
+   "W04_WillowSwitch_WillowDark",
+   "W04_WillowSwitch_WindStone",
+   "W04_WillowSwitch_WoodWillow"
+  ],
+  "problems": []
+ }
+}

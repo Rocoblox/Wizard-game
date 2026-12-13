@@ -1,0 +1,53 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); Blender +Z = Roblox up",
+ "meshes": {
+  "RollerShell": {
+   "size": [
+    2.026,
+    2.24,
+    2.24
+   ],
+   "tris": 3840
+  },
+  "CageBars": {
+   "size": [
+    2.0,
+    2.05,
+    0.1039
+   ],
+   "tris": 456
+  },
+  "PlowBlade": {
+   "size": [
+    2.0,
+    1.28,
+    0.471
+   ],
+   "tris": 832
+  },
+  "GrappleClaw": {
+   "size": [
+    0.8561,
+    1.8033,
+    0.8561
+   ],
+   "tris": 1056
+  },
+  "LiftTalon": {
+   "size": [
+    2.0543,
+    2.139,
+    2.3706
+   ],
+   "tris": 1428
+  },
+  "Bomblet": {
+   "size": [
+    1.1,
+    1.95,
+    1.1
+   ],
+   "tris": 180
+  }
+ }
+}

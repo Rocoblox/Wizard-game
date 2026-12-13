@@ -1,0 +1,37 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); Blender +Z = Roblox up",
+ "meshes": {
+  "ArcBurst": {
+   "size": [
+    1.629,
+    1.7387,
+    1.6225
+   ],
+   "tris": 976
+  },
+  "JaggedRing": {
+   "size": [
+    2.2885,
+    0.0981,
+    2.4266
+   ],
+   "tris": 968
+  },
+  "CoilTunnel": {
+   "size": [
+    2.1895,
+    2.1645,
+    6.062
+   ],
+   "tris": 696
+  },
+  "ArcCage": {
+   "size": [
+    2.1389,
+    2.1182,
+    2.106
+   ],
+   "tris": 984
+  }
+ }
+}

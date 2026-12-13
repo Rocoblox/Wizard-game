@@ -1,0 +1,57 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); Blender +Z = Roblox up",
+ "meshes": {
+  "IceCrust": {
+   "size": [
+    3.0072,
+    1.1516,
+    3.2099
+   ],
+   "tris": 472,
+   "origin_from_centre": [
+    -0.069,
+    -0.0045,
+    -0.0159
+   ]
+  },
+  "IceSpikeCluster": {
+   "size": [
+    2.2431,
+    2.3931,
+    1.6093
+   ],
+   "tris": 332,
+   "origin_from_centre": [
+    0.0193,
+    -0.9618,
+    0.021
+   ]
+  },
+  "IceShardSpire": {
+   "size": [
+    2.1167,
+    4.0657,
+    1.0958
+   ],
+   "tris": 216,
+   "origin_from_centre": [
+    -0.129,
+    -1.8615,
+    -0.001
+   ]
+  },
+  "IceFeetPatch": {
+   "size": [
+    4.6542,
+    1.0277,
+    4.8838
+   ],
+   "tris": 488,
+   "origin_from_centre": [
+    -0.0226,
+    -0.4414,
+    -0.0554
+   ]
+  }
+ }
+}

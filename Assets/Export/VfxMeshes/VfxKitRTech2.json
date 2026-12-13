@@ -1,0 +1,29 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); Blender +Z = Roblox up",
+ "meshes": {
+  "RampartPanel": {
+   "size": [
+    1.9694,
+    2.167,
+    0.4104
+   ],
+   "tris": 616
+  },
+  "FissureLip": {
+   "size": [
+    3.0095,
+    0.6568,
+    4.073
+   ],
+   "tris": 420
+  },
+  "PrismCore": {
+   "size": [
+    1.9601,
+    1.56,
+    1.9601
+   ],
+   "tris": 800
+  }
+ }
+}

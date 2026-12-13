@@ -1,0 +1,23 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); Blender +Z = Roblox up",
+ "meshes": {
+  "SurfWave": {
+   "size": [
+    3.0,
+    1.3296,
+    2.018
+   ],
+   "tris": 2240,
+   "base_below_centre": 0.6648
+  },
+  "GustRing": {
+   "size": [
+    2.4721,
+    0.5273,
+    2.4663
+   ],
+   "tris": 2160,
+   "base_below_centre": 0.2636
+  }
+ }
+}

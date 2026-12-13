@@ -1,0 +1,45 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); Blender +Z = Roblox up",
+ "meshes": {
+  "RuneSigil": {
+   "size": [
+    2.0,
+    0.039,
+    2.0
+   ],
+   "tris": 3976
+  },
+  "CrystalPanel": {
+   "size": [
+    2.0,
+    2.202,
+    0.6387
+   ],
+   "tris": 1036
+  },
+  "LanceShardA": {
+   "size": [
+    0.4835,
+    1.5955,
+    0.4905
+   ],
+   "tris": 24
+  },
+  "LanceShardB": {
+   "size": [
+    0.6483,
+    1.4597,
+    0.4983
+   ],
+   "tris": 44
+  },
+  "LanceShardC": {
+   "size": [
+    0.4364,
+    0.6938,
+    0.4401
+   ],
+   "tris": 24
+  }
+ }
+}

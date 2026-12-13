@@ -1,0 +1,73 @@
+{
+ "info": {
+  "name": "Geode Scepter",
+  "tier": "Rare",
+  "element": "Earth",
+  "blurb": "Slate and bronze; a split geode opens around a glowing amber crystal spire."
+ },
+ "fx": {
+  "light": {
+   "color": "#FFB347",
+   "brightness": 0.8,
+   "range": 5,
+   "at": "FX_Core",
+   "flicker": 0.05
+  },
+  "emitters": [
+   {
+    "preset": "Motes",
+    "at": "FX_Core",
+    "color": "#E8C08A",
+    "color2": "#8A7A66",
+    "rate": 4
+   },
+   {
+    "preset": "Sparkle",
+    "at": "Tip",
+    "color": "#FFD08A",
+    "rate": 3
+   },
+   {
+    "preset": "Flare",
+    "at": "FX_Core",
+    "color": "#FFB347",
+    "rate": 1,
+    "size": 0.8
+   }
+  ],
+  "trail": {
+   "color": "#FFB347",
+   "from": "Tip",
+   "to": "FX_TrailBase"
+  },
+  "pulse": [
+   {
+    "material": "GlowAmber",
+    "speed": 0.9,
+    "min": 0.0,
+    "max": 0.3
+   }
+  ]
+ },
+ "report": {
+  "id": "W12_GeodeScepter",
+  "name": "Geode Scepter",
+  "tier": "Rare",
+  "length": 2.315,
+  "butt_z": -0.645,
+  "tip_end_z": 1.67,
+  "grip_radius": 0.085,
+  "max_radius": 0.213,
+  "tris": 6352,
+  "meshparts": [
+   "W12_GeodeScepter_AmberDeep",
+   "W12_GeodeScepter_Bronze",
+   "W12_GeodeScepter_GlassAmber",
+   "W12_GeodeScepter_GlowAmber",
+   "W12_GeodeScepter_Marble",
+   "W12_GeodeScepter_Slate",
+   "W12_GeodeScepter_SlateDark"
+  ],
+  "problems": []
+ }
+}

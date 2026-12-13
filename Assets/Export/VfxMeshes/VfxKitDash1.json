@@ -1,0 +1,31 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); Blender +Z = Roblox up",
+ "meshes": {
+  "IceSheet": {
+   "size": [
+    4.5049,
+    0.7197,
+    6.0
+   ],
+   "tris": 916,
+   "origin_from_centre": [
+    -0.0261,
+    -0.2998,
+    0.0
+   ]
+  },
+  "EmberCrack": {
+   "size": [
+    3.09,
+    0.08,
+    6.1033
+   ],
+   "tris": 972,
+   "origin_from_centre": [
+    0.2527,
+    -0.04,
+    0.0045
+   ]
+  }
+ }
+}

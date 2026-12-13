@@ -1,0 +1,37 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); Blender +Z = Roblox up",
+ "meshes": {
+  "VoidShard": {
+   "size": [
+    0.955,
+    3.17,
+    0.4162
+   ],
+   "tris": 82
+  },
+  "ShadowHand": {
+   "size": [
+    1.089,
+    0.8863,
+    2.7654
+   ],
+   "tris": 1760
+  },
+  "VeilDrape": {
+   "size": [
+    2.0195,
+    2.0356,
+    0.3288
+   ],
+   "tris": 5456
+  },
+  "VoidRift": {
+   "size": [
+    2.0231,
+    0.04,
+    2.0476
+   ],
+   "tris": 576
+  }
+ }
+}

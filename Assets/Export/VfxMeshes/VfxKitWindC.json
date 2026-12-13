@@ -1,0 +1,63 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); Blender +Z = Roblox up",
+ "meshes": {
+  "WindWisp": {
+   "size": [
+    2.0,
+    0.1257,
+    1.0
+   ],
+   "tris": 2832,
+   "pivot": [
+    0.0,
+    -0.0005,
+    0.5
+   ]
+  },
+  "WindBlades": {
+   "size": [
+    1.9447,
+    0.194,
+    0.7666
+   ],
+   "tris": 3552,
+   "pivot": [
+    0.0,
+    0.0495,
+    0.6167
+   ]
+  },
+  "TwisterFunnel": {
+   "size": [
+    2.328,
+    3.83,
+    2.1952
+   ],
+   "tris": 4456
+  },
+  "AirRope": {
+   "size": [
+    0.392,
+    4.0453,
+    0.3953
+   ],
+   "tris": 3492
+  },
+  "PressureCone": {
+   "size": [
+    2.1288,
+    1.6895,
+    2.0751
+   ],
+   "tris": 2016
+  },
+  "Leaf": {
+   "size": [
+    0.3116,
+    0.166,
+    0.7108
+   ],
+   "tris": 472
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); Blender +Z = Roblox up; Roblox X = -Blender x, Z = +Blender y",
+ "pivot": "Roblox studs from the bounding-box centre (set as PivotOffset; PivotFrac = pivot / Size)",
+ "texture": "CrystalLook (asset 95880762032759), template <Name>_Look",
+ "meshes": {
+  "IceLance": {
+   "size": [
+    0.8701,
+    4.35,
+    0.5653
+   ],
+   "tris": 378,
+   "pivot": [
+    -0.0,
+    -2.175,
+    -0.0283
+   ]
+  },
+  "IceChainLink": {
+   "size": [
+    0.8659,
+    0.1472,
+    1.2697
+   ],
+   "tris": 546
+  },
+  "IceChunk": {
+   "size": [
+    1.161,
+    1.0919,
+    1.0036
+   ],
+   "tris": 126,
+   "pivot": [
+    0.1046,
+    -0.5459,
+    -0.0826
+   ]
+  },
+  "IceShell": {
+   "size": [
+    3.2224,
+    4.7167,
+    3.4944
+   ],
+   "tris": 966,
+   "pivot": [
+    -0.0162,
+    -2.3584,
+    0.0336
+   ]
+  }
+ }
+}

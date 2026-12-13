@@ -1,0 +1,68 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); Blender +Z = Roblox up",
+ "meshes": {
+  "QuartzCluster": {
+   "size": [
+    1.6228,
+    2.208,
+    1.1259
+   ],
+   "tris": 288,
+   "centre_z_was": 0.8944
+  },
+  "QuartzSpire": {
+   "size": [
+    0.8467,
+    3.056,
+    0.7769
+   ],
+   "tris": 96,
+   "centre_z_was": 1.472
+  },
+  "SinkRim": {
+   "size": [
+    2.1492,
+    0.5669,
+    2.2258
+   ],
+   "tris": 288,
+   "centre_z_was": 0.007
+  },
+  "SinkFunnel": {
+   "size": [
+    1.7954,
+    0.9321,
+    1.8051
+   ],
+   "tris": 2496,
+   "centre_z_was": -0.4559
+  },
+  "MudSplat": {
+   "size": [
+    1.9982,
+    0.1308,
+    1.9672
+   ],
+   "tris": 1520,
+   "centre_z_was": 0.0154
+  },
+  "MudBlob": {
+   "size": [
+    2.2105,
+    1.8719,
+    2.1311
+   ],
+   "tris": 560,
+   "centre_z_was": -0.0475
+  },
+  "EclipseCorona": {
+   "size": [
+    3.3471,
+    0.02,
+    3.3509
+   ],
+   "tris": 4280,
+   "centre_z_was": 0.0
+  }
+ }
+}

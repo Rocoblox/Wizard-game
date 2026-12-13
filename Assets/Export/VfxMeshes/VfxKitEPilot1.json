@@ -1,0 +1,21 @@
+{
+ "axes": "Roblox size (X, Y, Z) = Blender (x, z, y); Blender +Z = Roblox up",
+ "meshes": {
+  "MudClaw": {
+   "size": [
+    1.9767,
+    1.5126,
+    2.7491
+   ],
+   "tris": 4624
+  },
+  "MudRope": {
+   "size": [
+    0.8975,
+    4.2801,
+    0.9021
+   ],
+   "tris": 2748
+  }
+ }
+}
