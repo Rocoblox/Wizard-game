@@ -1,0 +1,793 @@
+{
+ "kit": "Portal",
+ "axes": "roblox = (-x, z, y) of blender",
+ "modules": {
+  "PRP_Portal": {
+   "parts": [
+    {
+     "name": "PRP_Portal_StoneLantern",
+     "material": "StoneLantern",
+     "roblox_material": "Granite",
+     "color": "#8C887F",
+     "glow": false,
+     "center": [
+      -0.0228,
+      6.2385,
+      -0.6804
+     ],
+     "size": [
+      16.8452,
+      14.8672,
+      3.9589
+     ],
+     "tris": 1860
+    },
+    {
+     "name": "PRP_Portal_StoneMoss",
+     "material": "StoneMoss",
+     "roblox_material": "Rock",
+     "color": "#77786C",
+     "glow": false,
+     "center": [
+      0.0365,
+      6.0178,
+      -0.2953
+     ],
+     "size": [
+      15.6098,
+      12.0533,
+      4.9979
+     ],
+     "tris": 1320
+    },
+    {
+     "name": "PRP_Portal_PortalRune",
+     "material": "PortalRune",
+     "roblox_material": "Neon",
+     "color": "#8E6BFF",
+     "glow": true,
+     "center": [
+      0.0,
+      7.5544,
+      -1.4156
+     ],
+     "size": [
+      10.6289,
+      9.7413,
+      0.5489
+     ],
+     "tris": 376
+    },
+    {
+     "name": "PRP_Portal_StoneFound",
+     "material": "StoneFound",
+     "roblox_material": "Cobblestone",
+     "color": "#6B6761",
+     "glow": false,
+     "center": [
+      0.0291,
+      6.4075,
+      -0.5241
+     ],
+     "size": [
+      16.5009,
+      12.455,
+      4.1482
+     ],
+     "tris": 704
+    },
+    {
+     "name": "PRP_Portal_PortalLip",
+     "material": "PortalLip",
+     "roblox_material": "Slate",
+     "color": "#2A2238",
+     "glow": false,
+     "center": [
+      0.0,
+      5.6134,
+      0.0
+     ],
+     "size": [
+      11.599,
+      13.5731,
+      2.26
+     ],
+     "tris": 832
+    },
+    {
+     "name": "PRP_Portal_StoneCurb",
+     "material": "StoneCurb",
+     "roblox_material": "Granite",
+     "color": "#5C5A56",
+     "glow": false,
+     "center": [
+      0.0,
+      0.125,
+      -0.3
+     ],
+     "size": [
+      14.4,
+      0.25,
+      4.6
+     ],
+     "tris": 44
+    },
+    {
+     "name": "PRP_Portal_StonePaveWarm",
+     "material": "StonePaveWarm",
+     "roblox_material": "Slate",
+     "color": "#8A8378",
+     "glow": false,
+     "center": [
+      0.0,
+      0.375,
+      -0.325
+     ],
+     "size": [
+      6.8,
+      0.25,
+      3.85
+     ],
+     "tris": 44
+    },
+    {
+     "name": "PRP_Portal_Moss",
+     "material": "Moss",
+     "roblox_material": "Grass",
+     "color": "#4F5E34",
+     "glow": false,
+     "center": [
+      0.011,
+      1.1094,
+      -1.5181
+     ],
+     "size": [
+      14.9763,
+      0.2447,
+      1.2214
+     ],
+     "tris": 160
+    }
+   ],
+   "markers": [
+    {
+     "name": "Portal_Light",
+     "kind": "light",
+     "pos": [
+      0.0,
+      5.0,
+      -1.6
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#8E6BFF",
+      "range": 22,
+      "brightness": 3,
+      "preview_power": 900,
+      "pulse": true
+     }
+    },
+    {
+     "name": "Portal_Sound",
+     "kind": "sound",
+     "pos": [
+      0.0,
+      5.0,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "sound": "ambient_hum",
+      "roll_off_max": 70,
+      "note": "looping deep hum + whoosh; only existing Roblox sound ids"
+     }
+    },
+    {
+     "name": "Portal_Trigger",
+     "kind": "portal_trigger",
+     "pos": [
+      0.0,
+      4.5,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "size": [
+       5.6,
+       1.2,
+       8.0
+      ],
+      "note": "touching it sends the player to the battleground arrival shrine"
+     }
+    },
+    {
+     "name": "Portal_Motes",
+     "kind": "portal_motes",
+     "pos": [
+      0.0,
+      5.0,
+      -0.7
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "radius": 5.8,
+      "note": "Disc emitter, ShapeInOut Inward"
+     }
+    },
+    {
+     "name": "Portal_Mist",
+     "kind": "portal_mist",
+     "pos": [
+      0.0,
+      0.8,
+      -2.2
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "size": [
+       9,
+       2,
+       1
+      ]
+     }
+    },
+    {
+     "name": "Portal_Spark00",
+     "kind": "portal_spark",
+     "pos": [
+      -3.3958,
+      1.6959,
+      -0.6
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "note": "lightning crackle on the rim"
+     }
+    },
+    {
+     "name": "Portal_Spark01",
+     "kind": "portal_spark",
+     "pos": [
+      -4.0866,
+      3.9992,
+      -0.6
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "note": "lightning crackle on the rim"
+     }
+    },
+    {
+     "name": "Portal_Spark02",
+     "kind": "portal_spark",
+     "pos": [
+      -4.0078,
+      6.4916,
+      -0.6
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "note": "lightning crackle on the rim"
+     }
+    },
+    {
+     "name": "Portal_Spark03",
+     "kind": "portal_spark",
+     "pos": [
+      -3.1747,
+      8.7022,
+      -0.6
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "note": "lightning crackle on the rim"
+     }
+    },
+    {
+     "name": "Portal_Spark04",
+     "kind": "portal_spark",
+     "pos": [
+      -1.7479,
+      10.2145,
+      -0.6
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "note": "lightning crackle on the rim"
+     }
+    },
+    {
+     "name": "Portal_Spark05",
+     "kind": "portal_spark",
+     "pos": [
+      -0.0,
+      10.75,
+      -0.6
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "note": "lightning crackle on the rim"
+     }
+    },
+    {
+     "name": "Portal_Spark06",
+     "kind": "portal_spark",
+     "pos": [
+      1.7479,
+      10.2145,
+      -0.6
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "note": "lightning crackle on the rim"
+     }
+    },
+    {
+     "name": "Portal_Spark07",
+     "kind": "portal_spark",
+     "pos": [
+      3.1747,
+      8.7022,
+      -0.6
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "note": "lightning crackle on the rim"
+     }
+    },
+    {
+     "name": "Portal_Spark08",
+     "kind": "portal_spark",
+     "pos": [
+      4.0078,
+      6.4916,
+      -0.6
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "note": "lightning crackle on the rim"
+     }
+    },
+    {
+     "name": "Portal_Spark09",
+     "kind": "portal_spark",
+     "pos": [
+      4.0866,
+      3.9992,
+      -0.6
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "note": "lightning crackle on the rim"
+     }
+    },
+    {
+     "name": "COL_PortalSideL",
+     "kind": "collision",
+     "pos": [
+      5.4,
+      6.3,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      2.0,
+      2.0,
+      2.0
+     ],
+     "props": {
+      "size": [
+       2.6,
+       2.4,
+       12.6
+      ]
+     }
+    },
+    {
+     "name": "COL_PortalSideR",
+     "kind": "collision",
+     "pos": [
+      -5.4,
+      6.3,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      2.0,
+      2.0,
+      2.0
+     ],
+     "props": {
+      "size": [
+       2.6,
+       2.4,
+       12.6
+      ]
+     }
+    },
+    {
+     "name": "COL_PortalTop",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      11.9,
+      0.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      2.0,
+      2.0,
+      2.0
+     ],
+     "props": {
+      "size": [
+       13.0,
+       2.4,
+       2.4
+      ]
+     }
+    },
+    {
+     "name": "COL_PortalBase",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      0.25,
+      -0.3
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      2.0,
+      2.0,
+      2.0
+     ],
+     "props": {
+      "size": [
+       14.4,
+       4.6,
+       0.5
+      ]
+     }
+    },
+    {
+     "name": "COL_PortalBack",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      5.0,
+      0.9
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      2.0,
+      2.0,
+      2.0
+     ],
+     "props": {
+      "size": [
+       8.4,
+       0.4,
+       10.0
+      ],
+      "note": "stops players walking through from behind"
+     }
+    }
+   ]
+  },
+  "PortalFX": {
+   "parts": [
+    {
+     "name": "PortalFX_Tunnel",
+     "material": "FX_Tunnel",
+     "roblox_material": "SmoothPlastic",
+     "color": "#808080",
+     "glow": false,
+     "center": [
+      0.0,
+      5.0,
+      0.5
+     ],
+     "size": [
+      11.6,
+      11.6,
+      1.1
+     ],
+     "tris": 1216,
+     "props": {
+      "kind": "portal_fx",
+      "spin_deg_per_s": -30.0
+     }
+    },
+    {
+     "name": "PortalFX_Counter",
+     "material": "FX_Counter",
+     "roblox_material": "SmoothPlastic",
+     "color": "#808080",
+     "glow": false,
+     "center": [
+      0.0,
+      5.0,
+      -0.25
+     ],
+     "size": [
+      11.6,
+      11.6,
+      0.0
+     ],
+     "tris": 1216,
+     "props": {
+      "kind": "portal_fx",
+      "spin_deg_per_s": 40.0
+     }
+    },
+    {
+     "name": "PortalFX_Swirl",
+     "material": "FX_Swirl",
+     "roblox_material": "SmoothPlastic",
+     "color": "#808080",
+     "glow": false,
+     "center": [
+      0.0,
+      5.0,
+      -0.45
+     ],
+     "size": [
+      11.6,
+      11.6,
+      0.0
+     ],
+     "tris": 1216,
+     "props": {
+      "kind": "portal_fx",
+      "spin_deg_per_s": -80.0
+     }
+    },
+    {
+     "name": "PortalFX_Wisps",
+     "material": "FX_Wisps",
+     "roblox_material": "SmoothPlastic",
+     "color": "#808080",
+     "glow": false,
+     "center": [
+      0.0,
+      5.0,
+      -0.62
+     ],
+     "size": [
+      11.02,
+      11.02,
+      0.0
+     ],
+     "tris": 1216,
+     "props": {
+      "kind": "portal_fx",
+      "spin_deg_per_s": -144.0
+     }
+    },
+    {
+     "name": "PortalFX_Core",
+     "material": "FX_Core",
+     "roblox_material": "SmoothPlastic",
+     "color": "#808080",
+     "glow": false,
+     "center": [
+      0.0,
+      5.0,
+      -0.7146
+     ],
+     "size": [
+      3.8792,
+      3.8792,
+      0.0
+     ],
+     "tris": 224,
+     "props": {
+      "kind": "portal_fx",
+      "spin_deg_per_s": 0.0
+     }
+    }
+   ],
+   "markers": []
+  }
+ }
+}

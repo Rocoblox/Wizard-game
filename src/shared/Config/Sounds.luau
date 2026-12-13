@@ -195,6 +195,16 @@ return {
 		Pitch = 1.3,
 		Length = 0.9,
 	},
+	-- arena prop / step breaking (same rock-shatter sounds as WallBreak, quieter and closer; PLACEHOLDER:
+	-- wood and leaf versions later)
+	PropBreak = {
+		Id = { id(9114856304), id(9114855870), { Id = id(9119050031), Pitch = 1.0 } },
+		Volume = 0.4,
+		MinRange = 6,
+		Range = 70,
+		Pitch = 1.4,
+		Length = 0.7,
+	},
 	-- ===== Batch 1c =====
 	-- Electric Zaps 4 / 6 / Electric Arcing 6 (SFX), high and short: electricity gathering in the hand
 	-- (was Tesla Coil 3)

@@ -64,6 +64,17 @@ Built in Blender (`Tools/SpawnAlley/`, see its README and `SPAWN_ALLEY_PLAN.md`)
   vendor-at-the-door idea as W-decisions.
 - Spares: two other Spell vendor candidates in `ServerStorage.HubVendorSpares`.
 
+## Battleground portal + Wand Shop becomes a house (2026-12-12, W-018 / W-058)
+
+- **Portal** on the torii plaza (`Tools/Portal`, README there): stone ring with a living violet vortex. Five round
+  layers spin at their own speeds (client only), motes drift in, mist at the foot, lightning crackles on the rim,
+  the light pulses, it hums. **Walking in sends you to the arena arrival shrine** (`PortalService`).
+- **Wand Shop → ordinary townhouse** `BLD_Town_18` (W-058): no vendor or prompt. Hub has 2 vendors (Spell, Forge).
+  Where the cosmetics shop goes is Q-W47.
+- Decor clearance fixed (props no longer inside walls or bamboo skirts; `Tools/SpawnAlley/audit_overlaps.py`,
+  `solve_clearance.py`); unlit paper windows got a darker paper + lattice so they read as windows.
+- The alley is rebuilt where the owner keeps it: `Workspace.Model.SpawnAlley` (`studio_place` keeps the parent).
+
 ## Spell Shop, Forge, Spellbook, Showcase + Flame Burst (2026-12-09, SPELL_PLAN.md batch 0 + 1a)
 
 Step-by-step plan for all spells: `SPELL_PLAN.md`. Saved as place version 26. Waiting for owner review.

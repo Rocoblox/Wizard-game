@@ -1,6 +1,7 @@
 -- All tunable values in one place.
 
 return {
+	Arena = require(script.Arena),
 	Combat = require(script.Combat),
 	Controls = require(script.Controls),
 	Hub = require(script.Hub),

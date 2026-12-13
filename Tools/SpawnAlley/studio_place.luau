@@ -11,7 +11,9 @@ local Config = require(ReplicatedStorage:WaitForChild("Shared"):WaitForChild("Co
 local ORIGIN = CFrame.new(Config.Hub.Origin)
 local templates = ReplicatedStorage.Assets.SpawnAlley
 
-local old = workspace:FindFirstChild("SpawnAlley")
+-- rebuilt in the same place: the owner keeps it inside a folder/model in Workspace
+local old = workspace:FindFirstChild("SpawnAlley", true)
+local parent = (old and old.Parent) or workspace
 if old then
 	old:Destroy()
 end
@@ -76,7 +78,7 @@ for i, inst in LAYOUT.instances do
 	end
 end
 
--- vendor characters (ReplicatedStorage.Assets.HubVendors.<Spell|Wand|Forge>) at each shop's _Vendor marker,
+-- vendor characters (ReplicatedStorage.Assets.HubVendors.<Spell|Forge>) at each shop's _Vendor marker,
 -- feet on the marker, facing the street (the shop's front, -Z)
 local vendors = ReplicatedStorage.Assets:FindFirstChild("HubVendors")
 local vendorCount = 0
@@ -128,7 +130,7 @@ for _, d in alley:GetDescendants() do
 	end
 end
 
-alley.Parent = workspace
+alley.Parent = parent
 local miss = {}
 for k in missing do
 	table.insert(miss, k)

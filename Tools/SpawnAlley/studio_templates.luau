@@ -66,7 +66,41 @@ local NOT_NEON = { PaperShoji = "#E9D9B8" }
 -- them. Walking is unchanged: the invisible boundary walls (studio_place) already stand on the facade lines.
 local CAMERA_BLOCK = { Plaster = true, PlasterAged = true, PlasterShadow = true, NamakoTile = true }
 
-local SHOP_IDS = { SHOP_Spell = "Spell", SHOP_Wand = "Wand", SHOP_Forge = "Forge" }
+-- The portal's spinning layers (Tools/Portal): texture (uploaded from Assets/VfxTextures/Portal), tint and glow.
+-- SurfaceAppearance can only be set up in Studio (not by game scripts), so it is done here.
+-- Transparency = the texture's alpha shows through (the glowing swirls); Overlay = opaque (the tunnel).
+local PORTAL_TEX = {
+	swirl = "rbxassetid://107990559520347",
+	wisps = "rbxassetid://121804229874678",
+	tunnel = "rbxassetid://100040138392233",
+}
+local PORTAL_LAYERS = {
+	PortalFX_Tunnel = { tex = "tunnel", tint = "#FFFFFF", glow = 0.6, opaque = true },
+	PortalFX_Counter = { tex = "swirl", tint = "#6A2EE0", glow = 1.2 },
+	PortalFX_Swirl = { tex = "swirl", tint = "#9A55FF", glow = 2.0 },
+	PortalFX_Wisps = { tex = "wisps", tint = "#B48AFF", glow = 2.4 },
+	PortalFX_Core = { tex = "swirl", tint = "#EEE2FF", glow = 4.0 },
+}
+
+local function dressPortalLayer(p: MeshPart)
+	local c = PORTAL_LAYERS[p.Name]
+	if not c then
+		return
+	end
+	local id = Content.fromUri(PORTAL_TEX[c.tex])
+	local sa = Instance.new("SurfaceAppearance")
+	sa.ColorMapContent = id
+	sa.EmissiveMaskContent = id
+	sa.EmissiveStrength = c.glow
+	sa.EmissiveTint = Color3.fromHex(c.tint)
+	sa.Color = Color3.fromHex(c.tint)
+	sa.AlphaMode = if c.opaque then Enum.AlphaMode.Overlay else Enum.AlphaMode.Transparency
+	sa.Parent = p
+	p.Material = Enum.Material.SmoothPlastic
+	p.Color = Color3.new(1, 1, 1)
+end
+
+local SHOP_IDS = { SHOP_Spell = "Spell", SHOP_Forge = "Forge" } -- the Wand Shop is a plain house now (W-058)
 local missing = {}
 local built = 0
 
@@ -89,7 +123,8 @@ for modName, mod in DATA.modules do
 		end
 		local p = src:Clone()
 		p.Anchored = true
-		p.Size = Vector3.new(spec.size[1], spec.size[2], spec.size[3])
+		-- flat layers (the portal's discs) have zero thickness: Roblox needs a little
+		p.Size = Vector3.new(math.max(spec.size[1], 0.05), math.max(spec.size[2], 0.05), math.max(spec.size[3], 0.05))
 		p.CFrame = CFrame.new(spec.center[1], spec.center[2], spec.center[3]) * FIX
 		local glow = spec.glow and not NOT_NEON[spec.material]
 		p.Material = if glow then Enum.Material.Neon else (Enum.Material :: any)[spec.roblox_material]
@@ -106,6 +141,19 @@ for modName, mod in DATA.modules do
 			if c:IsA("SurfaceAppearance") or c:IsA("Texture") or c:IsA("Decal") then
 				c:Destroy()
 			end
+		end
+		-- parts with a 'kind' (the portal's spinning layers) keep their settings as attributes and a tag;
+		-- the game code (PortalClient) dresses and spins them
+		if spec.props and spec.props.kind then
+			p.CastShadow = false
+			p:SetAttribute("Kind", spec.props.kind)
+			for k, v in spec.props do
+				if type(v) ~= "table" then
+					p:SetAttribute(k, v)
+				end
+			end
+			CollectionService:AddTag(p, "PortalFX")
+			dressPortalLayer(p)
 		end
 		p.Parent = visual
 	end
@@ -124,7 +172,9 @@ for modName, mod in DATA.modules do
 		local at = cf(m.pos, m.rot)
 		local props = m.props or {}
 		if m.kind == "collision" then
-			local size = Vector3.new(m.size[1], m.size[2], m.size[3])
+			-- a 'size' property (Blender x, y, z) wins over the empty's scale (Portal kit markers)
+			local ps = props.size
+			local size = if type(ps) == "table" then Vector3.new(ps[1], ps[3], ps[2]) else Vector3.new(m.size[1], m.size[2], m.size[3])
 			local p = Instance.new("Part")
 			p.Name = m.name
 			p.Anchored = true
@@ -178,6 +228,9 @@ for modName, mod in DATA.modules do
 			for k, v in props do
 				if type(v) ~= "table" then
 					p:SetAttribute(k, v)
+				elseif #v == 3 and type(v[1]) == "number" then
+					-- sizes like the portal trigger's: Blender (x, y, z) -> Roblox (x, z, y)
+					p:SetAttribute(k, Vector3.new(v[1], v[3], v[2]))
 				end
 			end
 		end

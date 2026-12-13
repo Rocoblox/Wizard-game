@@ -100,7 +100,7 @@ function ShowcaseUI.start()
 	local bar = new("Frame", {
 		Name = "Teleport",
 		Position = UDim2.fromOffset(12, 12),
-		Size = UDim2.fromOffset(330, 30),
+		Size = UDim2.fromOffset(430, 30),
 		BackgroundTransparency = 1,
 		Parent = gui,
 	}, {
@@ -120,7 +120,7 @@ function ShowcaseUI.start()
 		TextColor3 = Color3.fromRGB(240, 205, 130),
 		Parent = bar,
 	})
-	for i, where in ipairs({ { "Hub", "Hub" }, { "Lab", "Spell Lab" }, { "Showcase", "Showcase" } }) do
+	for i, where in ipairs({ { "Hub", "Hub" }, { "Lab", "Spell Lab" }, { "Showcase", "Showcase" }, { "Arena", "Arena" } }) do
 		btn(
 			bar,
 			where[2],

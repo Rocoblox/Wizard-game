@@ -11,7 +11,7 @@
 --   "Against", {wall, shot}  the wizard puts up a wall (Wind Wall, Waterfall...) and the front dummy fires
 --                        a spell back through it (to watch it bend aside or be put out)
 --   "Reset"              heal the dummies and put everyone back on their marks
---   "Go", "Hub"|"Lab"|"Showcase"   teleport the player (test buttons)
+--   "Go", "Hub"|"Lab"|"Showcase"|"Arena"   teleport the player (test buttons)
 
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
@@ -269,6 +269,16 @@ local function teleport(player: Player, where: string)
 		to = Config.Lab.LabSpawnAt
 	elseif where == "Showcase" then
 		to = O + cfg.CasterAt + Vector3.new(21, 3.5, 4) -- to the right of the caster: on the stage, outside the Force Slam radius (18)
+	elseif where == "Arena" then
+		-- the arrival shrine (Tools/Arena builds Workspace.Arena.Arrival.ArrivalPoint)
+		local arena = workspace:FindFirstChild("Arena")
+		local point = arena and arena:FindFirstChild("ArrivalPoint", true)
+		if point and point:IsA("BasePart") then
+			-- face north, toward the fight floor
+			char:PivotTo(CFrame.lookAt(point.Position + Vector3.new(0, 2, 0), point.Position + Vector3.new(0, 2, -10)))
+			return
+		end
+		to = Config.Arena.Origin + Config.Arena.ArrivalOffset
 	end
 	if to then
 		char:PivotTo(CFrame.new(to))

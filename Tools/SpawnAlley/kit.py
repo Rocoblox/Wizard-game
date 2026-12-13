@@ -65,6 +65,7 @@ PALETTE = {
     "NorenRust":      ("#7A3B22", "Fabric", 0.95, 0, 0),
     "NorenPrint":     ("#E6DCC3", "Fabric", 0.95, 0, 0),
     "PaperShoji":     ("#F0E6CF", "SmoothPlastic", 0.9, 0.6, 0),
+    "ShojiUnlit":     ("#8F8776", "SmoothPlastic", 0.9, 0, 0),   # unlit window paper at dusk (reads as paper, not wall)
     "LanternRed":     ("#C2401F", "Neon", 0.7, 2.0, 0),
     "LanternWhite":   ("#F4DDB0", "Neon", 0.7, 2.0, 0),
     "LanternGlow":    ("#FFB24A", "Neon", 0.5, 6.0, 0),
@@ -89,6 +90,9 @@ PALETTE = {
     "Gold":           ("#C9A14A", "Metal", 0.3, 0, 1.0),
     "Ink":            ("#1A1A1C", "SmoothPlastic", 0.6, 0, 0),
     "Vermilion":      ("#B5381F", "WoodPlanks", 0.6, 0, 0),
+    # battleground portal (Tools/Portal/portal.py)
+    "PortalRune":     ("#8E6BFF", "Neon", 0.5, 2.2, 0),
+    "PortalLip":      ("#2A2238", "Slate", 0.8, 0, 0),
 }
 
 

@@ -52,7 +52,8 @@ def module_collections():
         for c in bpy.data.collections:
             if c.name not in child:
                 scene_coll.children.link(c)
-    return [c for c in scene_coll.children]
+    # preview-only collections (e.g. PortalPreviewLife, _Preview) are never exported
+    return [c for c in scene_coll.children if "Preview" not in c.name and not c.name.startswith("_")]
 
 
 def export(kit_name):
@@ -73,6 +74,8 @@ def export(kit_name):
                 if me.users > 1:
                     o.data = me = me.copy()
                 me.transform(o.matrix_world)
+                if o.matrix_world.determinant() < 0:
+                    me.flip_normals()  # a mirrored object: keep its faces pointing outward
                 o.matrix_world = Matrix.Identity(4)
                 xs = [v.co for v in me.vertices]
                 if not xs:
@@ -91,6 +94,10 @@ def export(kit_name):
                     "glow": emit > 0, "center": rnd(to_rbx(c)), "size": rnd(size_rbx(mx - mn)),
                     "tris": len(me.loop_triangles),
                 })
+                if o.get("kind"):
+                    pr = {k: (o[k] if isinstance(o[k], (int, float, str)) else list(o[k]))
+                          for k in o.keys() if not k.startswith("_")}
+                    mod["parts"][-1]["props"] = pr
                 export_objs.append(o)
             elif o.type == "EMPTY" and o.get("kind"):
                 mw = o.matrix_world

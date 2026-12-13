@@ -10,6 +10,7 @@
 --   ShopRequest   player asks server    "buy an Element / craft / equip this" (PlayerSpells), answers ok + message
 --   GetSpellTree  player asks server    "every spell and its recipe" for the Spell Tree tab (W-044: recipes are shown)
 --   Showcase      player -> server      test places only: "make the showcase wizard cast this" / "take me there"
+--   ArenaBreak    server -> everyone    "these arena pieces broke (draw chunks) / grew back"
 
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
@@ -41,6 +42,7 @@ Remotes.OpenShop = event("OpenShop")
 Remotes.SpellData = event("SpellData")
 Remotes.Coins = event("Coins") -- server -> one player "+N Coins" (amount, reason, new total), W-052
 Remotes.Showcase = event("Showcase")
+Remotes.ArenaBreak = event("ArenaBreak") -- server -> everyone "these arena pieces broke / grew back" (ArenaBreak)
 Remotes.SteerAim = event("SteerAim") -- player -> server "where I aim now", while steering a spell (Sky Beam)
 
 local function fn(name: string): RemoteFunction

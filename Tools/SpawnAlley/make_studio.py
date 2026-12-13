@@ -46,7 +46,7 @@ def main():
     ids = json.load(open(ids_path)) if os.path.exists(ids_path) else {}
     template = open(os.path.join(HERE, "studio_templates.luau"), encoding="utf-8").read()
     written = []
-    for kit_name in ("Ground", "Buildings", "Props", "Shops", "Decor"):
+    for kit_name in ("Ground", "Buildings", "Props", "Shops", "Decor", "Portal"):
         js = os.path.join(EXPORT, kit_name + ".json")
         if not os.path.exists(js):
             continue

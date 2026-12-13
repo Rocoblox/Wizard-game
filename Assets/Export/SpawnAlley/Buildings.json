@@ -532,16 +532,16 @@
      "color": "#F0E6CF",
      "glow": true,
      "center": [
-      0.145,
-      9.635,
-      0.915
+      2.8,
+      5.9,
+      0.72
      ],
      "size": [
-      9.59,
-      12.83,
-      0.61
+      4.28,
+      5.36,
+      0.22
      ],
-     "tris": 36
+     "tris": 24
     },
     {
      "name": "BLD_Koshi_12_Plaster",
@@ -614,6 +614,24 @@
       20.6219
      ],
      "tris": 36
+    },
+    {
+     "name": "BLD_Koshi_12_ShojiUnlit",
+     "material": "ShojiUnlit",
+     "roblox_material": "SmoothPlastic",
+     "color": "#8F8776",
+     "glow": false,
+     "center": [
+      -2.7,
+      14.5,
+      1.14
+     ],
+     "size": [
+      3.9,
+      3.1,
+      0.16
+     ],
+     "tris": 12
     },
     {
      "name": "BLD_Koshi_12_StoneFound",
@@ -721,7 +739,7 @@
       20.9151,
       20.122
      ],
-     "tris": 324
+     "tris": 384
     }
    ],
    "markers": [
@@ -902,24 +920,6 @@
      "tris": 24
     },
     {
-     "name": "BLD_Shutter_15_PaperShoji",
-     "material": "PaperShoji",
-     "roblox_material": "SmoothPlastic",
-     "color": "#F0E6CF",
-     "glow": true,
-     "center": [
-      0.0,
-      14.925,
-      0.7
-     ],
-     "size": [
-      10.6,
-      3.43,
-      0.2
-     ],
-     "tris": 36
-    },
-    {
      "name": "BLD_Shutter_15_Plaster",
      "material": "Plaster",
      "roblox_material": "Plaster",
@@ -988,6 +988,24 @@
       18.0,
       11.9021,
       20.6219
+     ],
+     "tris": 36
+    },
+    {
+     "name": "BLD_Shutter_15_ShojiUnlit",
+     "material": "ShojiUnlit",
+     "roblox_material": "SmoothPlastic",
+     "color": "#8F8776",
+     "glow": false,
+     "center": [
+      0.0,
+      14.925,
+      0.7
+     ],
+     "size": [
+      10.6,
+      3.43,
+      0.2
      ],
      "tris": 36
     },
@@ -1338,16 +1356,16 @@
      "color": "#F0E6CF",
      "glow": true,
      "center": [
-      -2.5862,
-      13.48,
-      0.915
+      -0.9625,
+      5.9,
+      0.72
      ],
      "size": [
-      7.5275,
-      20.52,
-      0.61
+      4.28,
+      5.36,
+      0.22
      ],
-     "tris": 48
+     "tris": 24
     },
     {
      "name": "BLD_Tall_15_Plaster",
@@ -1420,6 +1438,24 @@
       20.6219
      ],
      "tris": 36
+    },
+    {
+     "name": "BLD_Tall_15_ShojiUnlit",
+     "material": "ShojiUnlit",
+     "roblox_material": "SmoothPlastic",
+     "color": "#8F8776",
+     "glow": false,
+     "center": [
+      -5.08,
+      14.045,
+      0.99
+     ],
+     "size": [
+      2.54,
+      19.39,
+      0.46
+     ],
+     "tris": 24
     },
     {
      "name": "BLD_Tall_15_StoneFound",
@@ -1545,7 +1581,7 @@
       27.9151,
       20.122
      ],
-     "tris": 876
+     "tris": 912
     }
    ],
    "markers": [
@@ -2226,15 +2262,15 @@
      "glow": true,
      "center": [
       0.0,
-      9.585,
-      2.0967
+      5.9,
+      0.72
      ],
      "size": [
-      18.1,
-      12.73,
-      2.9733
+      4.28,
+      5.36,
+      0.22
      ],
-     "tris": 60
+     "tris": 24
     },
     {
      "name": "BLD_Corner_18_Plaster",
@@ -2307,6 +2343,24 @@
       20.6219
      ],
      "tris": 36
+    },
+    {
+     "name": "BLD_Corner_18_ShojiUnlit",
+     "material": "ShojiUnlit",
+     "roblox_material": "SmoothPlastic",
+     "color": "#8F8776",
+     "glow": false,
+     "center": [
+      0.0,
+      5.6,
+      2.6833
+     ],
+     "size": [
+      18.1,
+      2.0,
+      1.8
+     ],
+     "tris": 24
     },
     {
      "name": "BLD_Corner_18_StoneFound",
@@ -2388,15 +2442,15 @@
      "glow": false,
      "center": [
       0.0,
-      8.5,
+      8.675,
       4.4317
      ],
      "size": [
       18.12,
-      14.2,
+      14.55,
       8.2033
      ],
-     "tris": 60
+     "tris": 72
     },
     {
      "name": "BLD_Corner_18_WoodDark",
@@ -3247,15 +3301,15 @@
      "glow": true,
      "center": [
       0.0,
-      9.585,
-      2.0967
+      5.9,
+      0.72
      ],
      "size": [
-      15.1,
-      12.73,
-      2.9733
+      4.28,
+      5.36,
+      0.22
      ],
-     "tris": 60
+     "tris": 24
     },
     {
      "name": "BLD_Corner_15_Plaster",
@@ -3328,6 +3382,24 @@
       20.6219
      ],
      "tris": 36
+    },
+    {
+     "name": "BLD_Corner_15_ShojiUnlit",
+     "material": "ShojiUnlit",
+     "roblox_material": "SmoothPlastic",
+     "color": "#8F8776",
+     "glow": false,
+     "center": [
+      0.0,
+      5.6,
+      2.6833
+     ],
+     "size": [
+      15.1,
+      2.0,
+      1.8
+     ],
+     "tris": 24
     },
     {
      "name": "BLD_Corner_15_StoneFound",
@@ -3409,15 +3481,15 @@
      "glow": false,
      "center": [
       0.0,
-      8.5,
+      8.675,
       4.4317
      ],
      "size": [
       15.12,
-      14.2,
+      14.55,
       8.2033
      ],
-     "tris": 48
+     "tris": 60
     },
     {
      "name": "BLD_Corner_15_WoodDark",
@@ -3653,15 +3725,15 @@
      "glow": true,
      "center": [
       0.0,
-      9.585,
-      2.0133
+      5.9,
+      0.72
      ],
      "size": [
-      18.1,
-      12.73,
-      2.8067
+      4.28,
+      5.36,
+      0.22
      ],
-     "tris": 60
+     "tris": 24
     },
     {
      "name": "BLD_Corner_18_D13_Plaster",
@@ -3734,6 +3806,24 @@
       19.6219
      ],
      "tris": 36
+    },
+    {
+     "name": "BLD_Corner_18_D13_ShojiUnlit",
+     "material": "ShojiUnlit",
+     "roblox_material": "SmoothPlastic",
+     "color": "#8F8776",
+     "glow": false,
+     "center": [
+      0.0,
+      5.6,
+      2.5167
+     ],
+     "size": [
+      18.1,
+      2.0,
+      1.8
+     ],
+     "tris": 24
     },
     {
      "name": "BLD_Corner_18_D13_StoneFound",
@@ -3815,15 +3905,15 @@
      "glow": false,
      "center": [
       0.0,
-      8.5,
+      8.675,
       4.0983
      ],
      "size": [
       18.12,
-      14.2,
+      14.55,
       7.5367
      ],
-     "tris": 60
+     "tris": 72
     },
     {
      "name": "BLD_Corner_18_D13_WoodDark",
@@ -4059,15 +4149,15 @@
      "glow": true,
      "center": [
       0.0,
-      9.585,
-      1.93
+      5.9,
+      0.72
      ],
      "size": [
-      18.1,
-      12.73,
-      2.64
+      4.28,
+      5.36,
+      0.22
      ],
-     "tris": 60
+     "tris": 24
     },
     {
      "name": "BLD_Corner_18_D8_Plaster",
@@ -4140,6 +4230,24 @@
       14.6219
      ],
      "tris": 36
+    },
+    {
+     "name": "BLD_Corner_18_D8_ShojiUnlit",
+     "material": "ShojiUnlit",
+     "roblox_material": "SmoothPlastic",
+     "color": "#8F8776",
+     "glow": false,
+     "center": [
+      0.0,
+      5.6,
+      2.35
+     ],
+     "size": [
+      18.1,
+      2.0,
+      1.8
+     ],
+     "tris": 24
     },
     {
      "name": "BLD_Corner_18_D8_StoneFound",
@@ -4221,15 +4329,15 @@
      "glow": false,
      "center": [
       0.0,
-      8.5,
+      8.675,
       3.415
      ],
      "size": [
       18.12,
-      14.2,
+      14.55,
       6.17
      ],
-     "tris": 60
+     "tris": 72
     },
     {
      "name": "BLD_Corner_18_D8_WoodDark",
@@ -4447,15 +4555,15 @@
      "glow": true,
      "center": [
       -2.8,
-      13.48,
+      5.9,
       0.72
      ],
      "size": [
       4.28,
-      20.52,
+      5.36,
       0.22
      ],
-     "tris": 36
+     "tris": 24
     },
     {
      "name": "BLD_Tall_12_Plaster",
@@ -4528,6 +4636,24 @@
       20.6219
      ],
      "tris": 36
+    },
+    {
+     "name": "BLD_Tall_12_ShojiUnlit",
+     "material": "ShojiUnlit",
+     "roblox_material": "SmoothPlastic",
+     "color": "#8F8776",
+     "glow": false,
+     "center": [
+      -3.68,
+      21.8,
+      0.78
+     ],
+     "size": [
+      1.24,
+      3.88,
+      0.04
+     ],
+     "tris": 12
     },
     {
      "name": "BLD_Tall_12_StoneFound",
@@ -4748,6 +4874,539 @@
       12.0,
       32.3592,
       14.3
+     ]
+    }
+   ]
+  },
+  "BLD_Town_18": {
+   "parts": [
+    {
+     "name": "BLD_Town_18_Bamboo",
+     "material": "Bamboo",
+     "roblox_material": "Wood",
+     "color": "#8E8A4E",
+     "glow": false,
+     "center": [
+      0.0,
+      4.385,
+      -0.785
+     ],
+     "size": [
+      16.5,
+      8.7512,
+      1.41
+     ],
+     "tris": 140
+    },
+    {
+     "name": "BLD_Town_18_BambooDry",
+     "material": "BambooDry",
+     "roblox_material": "Wood",
+     "color": "#B59B62",
+     "glow": false,
+     "center": [
+      0.0,
+      1.006,
+      -0.7956
+     ],
+     "size": [
+      16.48,
+      2.0021,
+      1.2192
+     ],
+     "tris": 760
+    },
+    {
+     "name": "BLD_Town_18_IronBlack",
+     "material": "IronBlack",
+     "roblox_material": "Metal",
+     "color": "#232426",
+     "glow": false,
+     "center": [
+      0.0,
+      8.73,
+      -0.325
+     ],
+     "size": [
+      4.9,
+      0.1,
+      0.45
+     ],
+     "tris": 24
+    },
+    {
+     "name": "BLD_Town_18_NorenPrint",
+     "material": "NorenPrint",
+     "roblox_material": "Fabric",
+     "color": "#E6DCC3",
+     "glow": false,
+     "center": [
+      0.0,
+      7.35,
+      -0.555
+     ],
+     "size": [
+      0.868,
+      0.868,
+      0.04
+     ],
+     "tris": 44
+    },
+    {
+     "name": "BLD_Town_18_NorenTeal",
+     "material": "NorenTeal",
+     "roblox_material": "Fabric",
+     "color": "#1F4A4A",
+     "glow": false,
+     "center": [
+      0.0,
+      7.33,
+      -0.5
+     ],
+     "size": [
+      4.5,
+      2.66,
+      0.06
+     ],
+     "tris": 36
+    },
+    {
+     "name": "BLD_Town_18_PaperShoji",
+     "material": "PaperShoji",
+     "roblox_material": "SmoothPlastic",
+     "color": "#F0E6CF",
+     "glow": true,
+     "center": [
+      0.0,
+      5.9,
+      0.72
+     ],
+     "size": [
+      4.28,
+      5.36,
+      0.22
+     ],
+     "tris": 24
+    },
+    {
+     "name": "BLD_Town_18_Plaster",
+     "material": "Plaster",
+     "roblox_material": "Plaster",
+     "color": "#E8DFCC",
+     "glow": false,
+     "center": [
+      0.0,
+      11.1833,
+      7.0
+     ],
+     "size": [
+      18.0,
+      20.8666,
+      14.0
+     ],
+     "tris": 280
+    },
+    {
+     "name": "BLD_Town_18_RoofRidge",
+     "material": "RoofRidge",
+     "roblox_material": "Slate",
+     "color": "#2E343B",
+     "glow": false,
+     "center": [
+      0.0,
+      17.4082,
+      3.875
+     ],
+     "size": [
+      20.96,
+      12.687,
+      8.65
+     ],
+     "tris": 204
+    },
+    {
+     "name": "BLD_Town_18_RoofTile",
+     "material": "RoofTile",
+     "roblox_material": "Slate",
+     "color": "#4C5560",
+     "glow": false,
+     "center": [
+      0.0,
+      16.7463,
+      6.9453
+     ],
+     "size": [
+      21.16,
+      13.1658,
+      20.9207
+     ],
+     "tris": 1512
+    },
+    {
+     "name": "BLD_Town_18_RoofTileDark",
+     "material": "RoofTileDark",
+     "roblox_material": "Slate",
+     "color": "#3A414A",
+     "glow": false,
+     "center": [
+      0.0,
+      16.1581,
+      7.0
+     ],
+     "size": [
+      21.0,
+      11.9021,
+      20.6219
+     ],
+     "tris": 36
+    },
+    {
+     "name": "BLD_Town_18_ShojiUnlit",
+     "material": "ShojiUnlit",
+     "roblox_material": "SmoothPlastic",
+     "color": "#8F8776",
+     "glow": false,
+     "center": [
+      0.225,
+      14.795,
+      0.91
+     ],
+     "size": [
+      13.35,
+      3.69,
+      0.62
+     ],
+     "tris": 36
+    },
+    {
+     "name": "BLD_Town_18_StoneFound",
+     "material": "StoneFound",
+     "roblox_material": "Cobblestone",
+     "color": "#6B6761",
+     "glow": false,
+     "center": [
+      0.0,
+      0.4,
+      6.85
+     ],
+     "size": [
+      18.0,
+      0.8,
+      14.3
+     ],
+     "tris": 44
+    },
+    {
+     "name": "BLD_Town_18_StonePaveWarm",
+     "material": "StonePaveWarm",
+     "roblox_material": "Slate",
+     "color": "#8A8378",
+     "glow": false,
+     "center": [
+      0.0,
+      0.225,
+      -0.775
+     ],
+     "size": [
+      4.3,
+      0.45,
+      1.05
+     ],
+     "tris": 44
+    },
+    {
+     "name": "BLD_Town_18_WindowGlow",
+     "material": "WindowGlow",
+     "roblox_material": "Neon",
+     "color": "#F2A54A",
+     "glow": true,
+     "center": [
+      5.625,
+      8.945,
+      0.99
+     ],
+     "size": [
+      5.45,
+      15.39,
+      0.46
+     ],
+     "tris": 24
+    },
+    {
+     "name": "BLD_Town_18_WoodBengara",
+     "material": "WoodBengara",
+     "roblox_material": "Wood",
+     "color": "#6E3226",
+     "glow": false,
+     "center": [
+      0.84,
+      8.675,
+      -0.08
+     ],
+     "size": [
+      14.92,
+      14.75,
+      1.04
+     ],
+     "tris": 528
+    },
+    {
+     "name": "BLD_Town_18_WoodCharred",
+     "material": "WoodCharred",
+     "roblox_material": "WoodPlanks",
+     "color": "#262021",
+     "glow": false,
+     "center": [
+      -5.625,
+      5.05,
+      0.425
+     ],
+     "size": [
+      5.15,
+      7.3,
+      0.19
+     ],
+     "tris": 36
+    },
+    {
+     "name": "BLD_Town_18_WoodDark",
+     "material": "WoodDark",
+     "roblox_material": "Wood",
+     "color": "#3B2A20",
+     "glow": false,
+     "center": [
+      0.0,
+      11.4774,
+      7.0
+     ],
+     "size": [
+      21.04,
+      21.3549,
+      20.4981
+     ],
+     "tris": 1556
+    },
+    {
+     "name": "BLD_Town_18_WoodWarm",
+     "material": "WoodWarm",
+     "roblox_material": "Wood",
+     "color": "#7A5238",
+     "glow": false,
+     "center": [
+      0.0,
+      11.3776,
+      7.0
+     ],
+     "size": [
+      21.0,
+      20.9151,
+      20.122
+     ],
+     "tris": 1128
+    }
+   ],
+   "markers": [
+    {
+     "name": "BLD_Town_18_Hook0",
+     "kind": "lantern_hook",
+     "pos": [
+      3.1,
+      9.6566,
+      -2.2
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "BLD_Town_18_PlantHook0",
+     "kind": "plant_hook",
+     "pos": [
+      6.0,
+      14.87,
+      -1.08
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "BLD_Town_18_PlantHook1",
+     "kind": "plant_hook",
+     "pos": [
+      3.9,
+      14.87,
+      -1.08
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "BLD_Town_18_PlantHook2",
+     "kind": "plant_hook",
+     "pos": [
+      1.8,
+      14.87,
+      -1.08
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "BLD_Town_18_Glow0",
+     "kind": "light",
+     "pos": [
+      5.625,
+      5.2,
+      -1.0
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#F2A54A",
+      "preview_power": 30
+     }
+    },
+    {
+     "name": "BLD_Town_18_Glow1",
+     "kind": "light",
+     "pos": [
+      3.9,
+      14.925,
+      -0.9
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "props": {
+      "color": "#F2A54A",
+      "preview_power": 30
+     }
+    },
+    {
+     "name": "COL_BLD_Town_18_Mass",
+     "kind": "collision",
+     "pos": [
+      0.0,
+      15.0,
+      6.85
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      18.0,
+      30.0,
+      14.3
+     ]
+    },
+    {
+     "name": "COL_BLD_Town_18_Inuyarai0",
+     "kind": "collision",
+     "pos": [
+      5.625,
+      1.1,
+      -0.9
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      5.55,
+      2.2,
+      1.2
+     ]
+    },
+    {
+     "name": "COL_BLD_Town_18_Inuyarai1",
+     "kind": "collision",
+     "pos": [
+      -5.625,
+      1.1,
+      -0.9
+     ],
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      5.55,
+      2.2,
+      1.2
      ]
     }
    ]

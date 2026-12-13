@@ -486,8 +486,21 @@ def amado(B, x0, x1, z0, z1):
             B.box("WoodDark", (a + 0.16, 0.28, zz - 0.05), (b - 0.16, 0.34, zz + 0.05))
 
 
-def renji_window(B, x0, x1, z0, z1, back="PaperShoji"):
+def kumiko(B, x0, x1, z0, z1, nx=3, nz=2):
+    """Thin shoji frame grid just in front of a paper backing (so the paper reads as shoji, not wall)."""
+    y0, y1 = 0.96, 1.04
+    for i in range(1, nx + 1):
+        c = x0 + (x1 - x0) * i / (nx + 1)
+        B.box("WoodWarm", (c - 0.035, y0, z0), (c + 0.035, y1, z1))
+    for j in range(1, nz + 1):
+        c = z0 + (z1 - z0) * j / (nz + 1)
+        B.box("WoodWarm", (x0, y0, c - 0.035), (x1, y1, c + 0.035))
+
+
+def renji_window(B, x0, x1, z0, z1, back="ShojiUnlit"):
     backing(B, x0, x1, z0, z1, back)
+    if back in ("ShojiUnlit", "PaperShoji"):
+        kumiko(B, x0, x1, z0, z1, nx=max(2, int((x1 - x0) / 1.1)), nz=1)
     B.box("WoodDark", (x0 - 0.16, -0.1, z0 - 0.16), (x1 + 0.16, 0.12, z0 + 0.02), bev=0.02)
     B.box("WoodDark", (x0 - 0.16, -0.1, z1 - 0.02), (x1 + 0.16, 0.12, z1 + 0.16), bev=0.02)
     n = max(3, int(round((x1 - x0) / 0.32)))
@@ -511,9 +524,11 @@ def mushiko(B, x0, x1, z0, z1, back="WoodCharred"):
     B.box("Plaster", (x0 - lip, -0.16, z0 - lip), (x1 + lip, 0.1, z0 + 0.02), bev=0.06)
 
 
-def koshi_window(B, x0, x1, z0, z1, back="PaperShoji"):
+def koshi_window(B, x0, x1, z0, z1, back="ShojiUnlit"):
     """Projecting bengara lattice window on an upper floor (deg-koshi)."""
     backing(B, x0, x1, z0, z1, back)
+    if back in ("ShojiUnlit", "PaperShoji"):
+        kumiko(B, x0, x1, z0, z1, nx=max(2, int((x1 - x0) / 1.2)), nz=2)
     m = "WoodBengara"
     B.box(m, (x0 - 0.22, -0.6, z0 - 0.05), (x0 + 0.03, 0.3, z1 + 0.05), bev=0.02)
     B.box(m, (x1 - 0.03, -0.6, z0 - 0.05), (x1 + 0.22, 0.3, z1 + 0.05), bev=0.02)
@@ -542,7 +557,7 @@ def shoji_window(B, x0, x1, z0, z1, glow_idx=(), n=4):
         xa, xb = x0 + pw * i - (0.04 if i else 0), x0 + pw * (i + 1) + (0.04 if i < n - 1 else 0)
         za, zb = z0 + 0.16, z1 - 0.16
         m = "WoodWarm"
-        paper = "WindowGlow" if i in glow_idx else "PaperShoji"
+        paper = "WindowGlow" if i in glow_idx else "ShojiUnlit"
         B.box(paper, (xa + 0.1, ya + 0.1, za + 0.1), (xb - 0.1, ya + 0.14, zb - 0.1))
         B.box(m, (xa, ya, za), (xa + 0.13, ya + 0.14, zb))
         B.box(m, (xb - 0.13, ya, za), (xb, ya + 0.14, zb))
@@ -719,7 +734,7 @@ def build_machiya(name, width, storeys=2, front="koshi", seed=1, depth=DEPTH, co
             cx = (x0 + x1) / 2
             hw = min(1.1, (x1 - x0) / 2 - 0.5)
             holes.append((cx - hw, cx + hw, 4.4, 6.9))
-            renji_window(B, cx - hw, cx + hw, 4.4, 6.9, back="PaperShoji")
+            renji_window(B, cx - hw, cx + hw, 4.4, 6.9, back="ShojiUnlit")
         if b.get("inu") and k in ("koshi", "amado", "plaster", "plaster_win"):
             inuyarai(B, x0 + 0.05, x1 - 0.05)
             inu_bays.append((x0, x1))
@@ -826,7 +841,7 @@ def default_upper(W, storeys, front, rng):
         g = 0.8
         w = min(3.8, hw - g - 1.3)
         up += [dict(t="koshi_win", x=(-g - w, -g), z=(13.0, 16.0), back="WindowGlow"),
-               dict(t="koshi_win", x=(g, g + w), z=(13.0, 16.0), back="PaperShoji")]
+               dict(t="koshi_win", x=(g, g + w), z=(13.0, 16.0), back="ShojiUnlit")]
     elif front == "shutter":
         m = min(hw - 1.7, 5.4)
         up += [dict(t="shoji", x=(-m, m), z=(12.95, 16.9), glow=(1,), n=max(2, int(round(2 * m / 2.6))))]
@@ -835,7 +850,7 @@ def default_upper(W, storeys, front, rng):
         up += [dict(t="koshi_win", x=(-m, m), z=(12.9, 16.4), back="WindowGlow")]
     elif front == "corner":
         m = min(hw - 2.5, 5.0)
-        up += [dict(t="mushiko", x=(-m, m), z=(13.0, 15.9), back="PaperShoji")]
+        up += [dict(t="mushiko", x=(-m, m), z=(13.0, 15.9), back="WoodCharred")]  # dark room behind the slats
     else:
         m = min(hw - 2.2, 6.4)
         up += [dict(t="mushiko", x=(-m, m), z=(13.0, 16.0), back="WoodCharred")]
@@ -918,7 +933,7 @@ def _side_renji(B, sx, xf, y0, y1, z0, z1):
     def bxx(mat, oa, ob, ya, yb, za, zb, bev=0.0):
         xa, xb = sorted((xf + sx * oa, xf + sx * ob))
         B.box(mat, (xa, ya, za), (xb, yb, zb), bev=bev)
-    bxx("PaperShoji", -0.02, 0.05, y0, y1, z0, z1)
+    bxx("ShojiUnlit", -0.02, 0.05, y0, y1, z0, z1)
     bxx("WoodDark", -0.05, 0.22, y0 - 0.16, y1 + 0.16, z0 - 0.16, z0, 0.02)
     bxx("WoodDark", -0.05, 0.22, y0 - 0.16, y1 + 0.16, z1, z1 + 0.16, 0.02)
     bxx("WoodDark", -0.05, 0.22, y0 - 0.16, y0, z0, z1, 0.02)
@@ -1364,12 +1379,19 @@ def build_all():
     built.append(build_machiya("BLD_Corner_18_D13", 18, 2, "corner", seed=8, depth=13, corner=True, noren="NorenTeal"))
     built.append(build_machiya("BLD_Corner_18_D8", 18, 2, "corner", seed=9, depth=8, corner=True, noren="NorenIndigo"))
     built.append(build_machiya("BLD_Tall_12", 12, 3, "tall", seed=10, noren="NorenRust"))
+    # replaces the Wand Shop in the spawn square (owner 2026-12-12): an ordinary townhouse, no shop
+    built.append(build_machiya(
+        "BLD_Town_18", 18, 2,
+        [dict(k="koshi", inu=True, glow=True), dict(k="door", w=DOOR_W), dict(k="amado", inu=True)],
+        seed=11, noren="NorenTeal", balcony2=(-7.4, -0.4),
+        upper=[dict(t="shoji", x=(-7.0, -0.8), z=(12.95, 16.9), glow=(1,), n=3),
+               dict(t="koshi_win", x=(1.6, 6.4), z=(13.0, 16.0), back="ShojiUnlit")]))
     return built
 
 
 MODULES = ["BLD_Koshi_18", "BLD_Koshi_12", "BLD_Shutter_15", "BLD_Tall_15", "BLD_Kura_12", "BLD_Gate_18",
            "BLD_Corner_18", "BLD_Roji_7", "BG_Rooftops", "BG_Pagoda",
-           "BLD_Corner_15", "BLD_Corner_18_D13", "BLD_Corner_18_D8", "BLD_Tall_12"]
+           "BLD_Corner_15", "BLD_Corner_18_D13", "BLD_Corner_18_D8", "BLD_Tall_12", "BLD_Town_18"]
 
 
 def stats(colls):
